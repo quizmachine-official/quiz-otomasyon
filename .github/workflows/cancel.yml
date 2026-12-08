@@ -1,0 +1,31 @@
+# Beğenmediğiniz bir günü iptal eder: Instagram'da paylaşılmaz, YouTube'daki zamanlanmış videolar silinir.
+name: Günü iptal et
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "İptal edilecek tarih (YYYY-AA-GG)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+jobs:
+  cancel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_TR: ${{ secrets.YT_REFRESH_TOKEN_TR }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+        run: python -m quiz.publish.runner --cancel ${{ inputs.date }}
+      - run: |
+          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"
+          git add state/ && git commit -m "İptal ${{ inputs.date }}" || exit 0
+          git pull --rebase -q && git push -q

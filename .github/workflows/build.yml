@@ -1,0 +1,74 @@
+# Her akşam 21:00'de (Türkiye) ertesi günün içeriğini üretir, YouTube'a zamanlanmış yükler,
+# Instagram dosyalarını paket olarak saklar ve özet e-postası gönderir.
+name: Günlük üretim
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Tarih (YYYY-AA-GG). Boş bırakılırsa yarın."
+        required: false
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      HAS_YT: ${{ secrets.YT_CLIENT_ID != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Gerekli programlar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+      - name: Tarihi belirle
+        id: d
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then echo "date=${{ inputs.date }}" >> $GITHUB_OUTPUT;
+          else echo "date=$(TZ=Europe/Istanbul date -d tomorrow +%F)" >> $GITHUB_OUTPUT; fi
+      - name: İçeriği üret
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m quiz.build_day --date ${{ steps.d.outputs.date }}
+      - name: YouTube'a zamanlanmış yükle
+        if: env.HAS_YT == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_TR: ${{ secrets.YT_REFRESH_TOKEN_TR }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+        run: python -m quiz.publish.runner --youtube ${{ steps.d.outputs.date }}
+      - name: Instagram paketini sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-${{ steps.d.outputs.date }}
+          retention-days: 4
+          path: |
+            out/${{ steps.d.outputs.date }}/manifest.json
+            out/${{ steps.d.outputs.date }}/*_set.json
+            out/${{ steps.d.outputs.date }}/*_reel.mp4
+            out/${{ steps.d.outputs.date }}/*_story*.mp4
+            out/${{ steps.d.outputs.date }}/*_carousel/*.mp4
+      - name: Özet e-postası
+        if: always()
+        env:
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python -m quiz.notify --preview ${{ steps.d.outputs.date }} || true
+      - name: Kayıtları depoya yaz
+        if: always()
+        run: |
+          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"
+          git add data/used_questions.jsonl state/ 2>/dev/null || true
+          git commit -m "Üretim kaydı ${{ steps.d.outputs.date }}" || exit 0
+          git pull --rebase -q && git push -q

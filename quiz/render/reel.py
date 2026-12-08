@@ -1,0 +1,181 @@
+"""Dikey Reel / Shorts üretici (1080x1920, 30 fps). Bir soru setinden 4 soru alır.
+Kullanım: python3 reel.py set.json out.mp4 "i1,i2,i3,i4" [--frames]
+Son soru cevapsız kalır: izleyici cevabı yoruma yazar.
+"""
+import json, math, os, subprocess, sys, wave
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+import quiz_long as Q
+from quiz_long import font, ease, pop, wrap, with_alpha, F_BOLD, F_REG, ORANGE, WHITE, GREEN, GREEN_D, RED, SOFT, LETTERS
+
+W, H, FPS = 1080, 1920, 30
+T_HOOK, T_ASK, T_REV, T_END = 2.2, 5.0, 2.6, 3.8
+TXT = {
+    "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
+           "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!"},
+    "en": {"hook_big": "{n} QUESTIONS", "hook_sub": "Can you get them all?", "q": "QUESTION", "end1": "Drop your answer below!",
+           "end2": "Full quiz on YouTube", "bubble": "The last one is tough!"},
+}
+
+def make_bg():
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    k = np.clip(np.hypot(xx - 540, yy - 300) / 1700, 0, 1)[..., None]
+    arr = np.array((62, 42, 30), np.float32) * (1 - k) + np.array((8, 6, 10), np.float32) * k
+    img = Image.fromarray(arr.astype(np.uint8)).convert("RGBA")
+    gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(gl)
+    g.polygon([(330, 0), (750, 0), (1000, 1920), (80, 1920)], fill=(255, 200, 150, 20))
+    g.ellipse((600, 1500, 1500, 2300), fill=(255, 107, 26, 30))
+    img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(50)))
+    return img
+
+BG = None
+def init():
+    global BG
+    Q.init(); BG = make_bg()
+
+def ct(d, cx, y, t, f, fill):
+    d.text((cx - d.textlength(t, font=f) / 2, y), t, font=f, fill=fill)
+
+def header(img, d, S):
+    Q.paste_mascot(img, 84, 120, 190)
+    Q.brand(d, 180, 165, 44, S)
+
+def frame_hook(t, S, T, n):
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    header(img, d, S)
+    k = pop(t / 0.5)
+    Q.paste_mascot(img, 380, W / 2, 720, scale=max(0.01, k))
+    a = ease((t - 0.3) / 0.4)
+    hb = T["hook_big"].format(n=n); fb = font(F_BOLD, 150)
+    while d.textlength(hb, font=fb) > W - 120 and fb.size > 60: fb = font(F_BOLD, fb.size - 4)
+    ct(d, W / 2, 980 + (150 - fb.size) * 0.5 + (1 - a) * 30, hb, fb, with_alpha(WHITE, 255 * a))
+    ct(d, W / 2, 1170, T["hook_sub"], font(F_BOLD, 64), with_alpha(ORANGE, 255 * ease((t - 0.6) / 0.4)))
+    img.alpha_composite(ov)
+    return img
+
+def frame_q(t, S, T, q, idx, n, reveal, final):
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    header(img, d, S)
+    # soru etiketi
+    lab = f'{T["q"]} {idx + 1}/{n}'
+    f = font(F_BOLD, 38); tw = d.textlength(lab, font=f)
+    d.rounded_rectangle((W / 2 - tw / 2 - 30, 300, W / 2 + tw / 2 + 30, 362), radius=31, fill=ORANGE)
+    ct(d, W / 2, 308, lab, f, WHITE)
+    # soru
+    fq = font(F_BOLD, 70)
+    lines = wrap(d, q["q"], fq, 900)
+    k = ease(t / 0.35)
+    y = 420
+    for ln in lines:
+        ct(d, W / 2, y + (1 - k) * 25, ln, fq, with_alpha(WHITE, 255 * k)); y += 88
+    cy = max(y + 110, 760)
+    asking = t < T_ASK or final
+    if t < T_ASK:
+        remain = T_ASK - t; r = 74
+        d.ellipse((W / 2 - r, cy - r, W / 2 + r, cy + r), fill=(0, 0, 0, 70))
+        d.arc((W / 2 - r, cy - r, W / 2 + r, cy + r), 0, 360, fill=(255, 255, 255, 50), width=13)
+        d.arc((W / 2 - r, cy - r, W / 2 + r, cy + r), -90, -90 + 360 * remain / T_ASK, fill=RED if remain <= 2 else ORANGE, width=13)
+        ct(d, W / 2, cy - 46, str(max(1, math.ceil(remain))), font(F_BOLD, 70), WHITE)
+    elif final:
+        ct(d, W / 2, cy - 46, "?", font(F_BOLD, 110), with_alpha(ORANGE, 255))
+    else:
+        s = pop((t - T_ASK) / 0.35); rr = 74 * max(0.01, s)
+        d.ellipse((W / 2 - rr, cy - rr, W / 2 + rr, cy + rr), fill=GREEN)
+        if s > 0.5:
+            d.line([(W / 2 - 32, cy + 2), (W / 2 - 8, cy + 28), (W / 2 + 36, cy - 24)], fill=WHITE, width=14, joint="curve")
+    # şıklar (alt alta)
+    top = cy + 130; bh, gap, x0, x1 = 128, 26, 90, 990
+    fo = font(F_BOLD, 50)
+    for i, opt in enumerate(q["opts"]):
+        ap = ease((t - 0.3 - i * 0.09) / 0.3)
+        if ap <= 0: continue
+        yy = top + i * (bh + gap); xo = (1 - ap) * 60
+        card, txt, lf, edge = (20, 14, 12, int(230 * ap)), with_alpha(WHITE, 255 * ap), ORANGE, with_alpha(ORANGE, 255 * ap)
+        if not asking:
+            if i == q["a"]: card, txt, lf, edge = GREEN + (255,), WHITE, GREEN_D, GREEN
+            else: card, txt, lf, edge = (20, 14, 12, 200), (150, 140, 135), (90, 80, 75), (90, 80, 75)
+        d.rounded_rectangle((x0 + xo, yy, x1 + xo, yy + bh), radius=34, fill=card, outline=edge, width=4)
+        lx = x0 + xo + 70; ly = yy + bh / 2
+        d.ellipse((lx - 42, ly - 42, lx + 42, ly + 42), fill=lf)
+        ct(d, lx, ly - 30, LETTERS[i], font(F_BOLD, 44), WHITE)
+        f2 = fo
+        while d.textlength(opt, font=f2) > x1 - x0 - 170 and f2.size > 32: f2 = font(F_BOLD, f2.size - 2)
+        d.text((x0 + xo + 140, ly - f2.size * 0.62), opt, font=f2, fill=txt)
+    # son soru: yorum çağrısı
+    if final and t >= T_ASK:
+        a = ease((t - T_ASK) / 0.35)
+        yb = top + 4 * (bh + gap) + 10
+        d.rounded_rectangle((90, yb, 990, yb + 170), radius=40, fill=with_alpha(ORANGE, 255 * a))
+        ct(d, W / 2, yb + 22, T["end1"], font(F_BOLD, 58), with_alpha(WHITE, 255 * a))
+        ct(d, W / 2, yb + 98, T["end2"] + ": " + " ".join(S["brand"]), font(F_REG, 40), with_alpha(WHITE, 255 * a))
+    img.alpha_composite(ov)
+    return img
+
+def scenes(S, picks):
+    n = len(picks); out = [("hook", T_HOOK, {})]
+    for j, qi in enumerate(picks):
+        final = j == n - 1
+        out.append(("q", T_ASK + (T_END if final else T_REV), {"qi": qi, "idx": j, "final": final}))
+    return out
+
+def draw(kind, t, S, T, kw, n):
+    if kind == "hook": return frame_hook(t, S, T, n)
+    return frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, t >= T_ASK, kw["final"])
+
+def audio(sc, path):
+    SR = Q.SR; total = sum(d for _, d, _ in sc)
+    buf = np.zeros(int(SR * (total + 0.3)))
+    def add(x, at):
+        i = int(at * SR); buf[i:i + len(x)] += x[:len(buf) - i]
+    t0 = 0
+    for kind, dur, kw in sc:
+        if kind == "hook":
+            for k, f in enumerate([523.25, 659.25, 783.99]): add(Q.tone(f, 0.5, 0.2), t0 + 0.1 + k * 0.1)
+        else:
+            for s in range(int(T_ASK)):
+                hi = T_ASK - s <= 2
+                add(Q.tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + s + 0.02)
+            if kw["final"]:
+                add(Q.tone(392, 0.6, 0.2), t0 + T_ASK); add(Q.tone(523.25, 0.9, 0.2), t0 + T_ASK + 0.15)
+            else:
+                add(Q.tone(659.25, 0.5, 0.2), t0 + T_ASK); add(Q.tone(987.77, 0.8, 0.2), t0 + T_ASK + 0.12)
+        t0 += dur
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(buf, -1, 1) * 32767).astype(np.int16).tobytes())
+
+def main():
+    src, out, picks = sys.argv[1], sys.argv[2], [int(x) for x in sys.argv[3].split(",")]
+    S = json.load(open(src, encoding="utf-8"))
+    render_reel(S, picks, out, frames="--frames" in sys.argv)
+
+def render_reel(S, picks, out, frames=False):
+    T = TXT[S.get("lang", "tr")]
+    init(); sc = scenes(S, picks); n = len(picks)
+    if frames:
+        fr = [draw("hook", 1.5, S, T, {}, n), draw("q", 3.0, S, T, sc[1][2], n), draw("q", 6.5, S, T, sc[1][2], n), draw("q", 7.5, S, T, sc[-1][2], n)]
+        sheet = Image.new("RGB", (4 * 540 + 50, 960 + 20), (90, 90, 90))
+        for i, im in enumerate(fr): sheet.paste(im.convert("RGB").resize((540, 960)), (10 + i * 550, 10))
+        sheet.save(os.path.splitext(out)[0] + "_frames.png"); return
+    tmp = out + ".v.mp4"
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+                          "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+    for kind, dur, kw in sc:
+        for f in range(int(round(dur * FPS))):
+            p.stdin.write(draw(kind, f / FPS, S, T, kw, n).convert("RGB").tobytes())
+    p.stdin.close(); p.wait()
+    wav = out + ".wav"; audio(sc, wav)
+    import music2
+    total = sum(d for _, d, _ in sc); mus = out + ".m.wav"
+    x = music2.render(S.get("reel_music", S.get("music", "neseli")), total + 0.5)
+    st = np.stack([x, np.roll(x, int(0.012 * music2.SR))], axis=1)
+    with wave.open(mus, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR); w.writeframes((st * 32767).astype(np.int16).tobytes())
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-i", mus, "-filter_complex",
+                    "[2:a]volume=0.25[m];[1:a]aformat=channel_layouts=stereo[s];[s][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", out + ".tmp.mp4"], check=True)
+    os.replace(out + ".tmp.mp4", out); os.remove(tmp); os.remove(wav); os.remove(mus)
+    return sum(d for _, d, _ in sc)
+
+if __name__ == "__main__":
+    main()

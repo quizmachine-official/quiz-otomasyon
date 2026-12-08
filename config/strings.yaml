@@ -1,0 +1,35 @@
+# Videolardaki sabit metinler. Temaya özel metinleri (başlık, Q-Bot yorumları vb.) yapay zeka her gün üretir.
+tr:
+  intro_big: "{n} SORU"
+  intro_sub: "Kaç tanesini bileceksin?"
+  intro_note: "Her soru için 7 saniye"
+  q_label: "SORU"
+  section_range: "Soru {a}–{b}"
+  score_title: "Skorun kaç?"
+  score_cta: "Skorunu yorumlara yaz"
+  outro_1: "Abone ol"
+  outro_2: "Yeni testleri kaçırma!"
+  fact_title: "BUNU BİLİYOR MUYDUN?"
+  levels: {easy: KOLAY, medium: ORTA, hard: ZOR, expert: UZMAN}
+  thumb_n: "{n} SORU"
+  thumb_badge_default: "KOLAYDAN ZORA"
+  hashtags: ["#genelkültür", "#quiz", "#bilgiyarışması"]
+  description_tail: "Kaç tanesini bildin? Skorunu yorumlara yaz 👇\nYeni testler için abone olmayı unutma!"
+  reel_tail: "Tam test YouTube'da: Quiz Makinesi"
+en:
+  intro_big: "{n} QUESTIONS"
+  intro_sub: "How many can you get right?"
+  intro_note: "7 seconds per question"
+  q_label: "QUESTION"
+  section_range: "Questions {a}–{b}"
+  score_title: "What's your score?"
+  score_cta: "Drop your score in the comments"
+  outro_1: "Subscribe"
+  outro_2: "Don't miss new quizzes!"
+  fact_title: "DID YOU KNOW?"
+  levels: {easy: EASY, medium: MEDIUM, hard: HARD, expert: EXPERT}
+  thumb_n: "{n} QUESTIONS"
+  thumb_badge_default: "EASY TO HARD"
+  hashtags: ["#trivia", "#quiz", "#generalknowledge"]
+  description_tail: "How many did you get right? Drop your score in the comments 👇\nSubscribe so you never miss a new quiz!"
+  reel_tail: "Full quiz on YouTube: Quiz Machine"

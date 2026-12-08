@@ -1,0 +1,514 @@
+"""Quiz Makinesi / Quiz Machine — yatay uzun video üretici (1920x1080, 30 fps).
+
+Kullanım:
+  python3 quiz_long.py set_tr_01.json out.mp4            # tam video
+  python3 quiz_long.py set_tr_01.json out.mp4 --frames   # sadece kontrol kareleri
+Soru seti ve tüm metinler JSON dosyasından gelir; aynı şablon TR ve global için çalışır.
+"""
+import json, math, os, subprocess, sys, wave
+from multiprocessing import Pool
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+A = lambda p: os.path.join(HERE, "..", "..", "assets", p)
+W, H, FPS = 1920, 1080, 30
+F_BOLD, F_REG = A("Outfit-Bold.ttf"), A("Outfit-Regular.ttf")
+
+# Marka renkleri
+NAVY_1 = (16, 33, 92)
+NAVY_2 = (6, 14, 44)
+ORANGE = (255, 107, 26)
+ORANGE_D = (201, 71, 10)
+WHITE = (255, 255, 255)
+SOFT = (196, 206, 236)
+INK = (30, 21, 12)
+GREEN = (34, 197, 94)
+GREEN_D = (21, 128, 61)
+RED = (239, 68, 68)
+LETTERS = "ABCD"
+
+T_INTRO, T_SECTION, T_ASK, T_REVEAL, T_SCORE, T_OUTRO = 5.0, 2.6, 7.0, 4.0, 7.0, 10.0
+T_FACT = 6.5
+
+_fc = {}
+def font(path, size):
+    k = (path, size)
+    if k not in _fc:
+        _fc[k] = ImageFont.truetype(path, size)
+    return _fc[k]
+
+def ease(t):
+    t = max(0.0, min(1.0, t)); return 1 - (1 - t) ** 3
+
+def pop(t):
+    """hafif taşan büyüme (0→1)."""
+    t = max(0.0, min(1.0, t)); c = 1.7
+    return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
+
+# ---------- arka plan ----------
+def make_bg(motif=None):
+    """Yarışma sahnesi: üstten spot ışığı, sıcak karanlık zemin."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    k = np.clip(np.hypot(xx - 960, yy - 200) / 1300, 0, 1)[..., None]
+    arr = np.array((60, 40, 30), np.float32) * (1 - k) + np.array((8, 6, 10), np.float32) * k
+    img = Image.fromarray(arr.astype(np.uint8)).convert("RGBA")
+    gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(gl)
+    g.polygon([(700, 0), (1220, 0), (1500, 1080), (420, 1080)], fill=(255, 200, 150, 22))
+    g.ellipse((1450, 750, 2300, 1400), fill=(255, 107, 26, 26))
+    img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(40)))
+    if motif == "geo":  # silik dünya küresi
+        m = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(m)
+        cx, cy, r = 1560, 640, 560; col = (255, 255, 255, 30)
+        g.ellipse((cx - r, cy - r, cx + r, cy + r), outline=col, width=4)
+        for k in range(1, 6):
+            rx = r * k / 6
+            g.ellipse((cx - rx, cy - r, cx + rx, cy + r), outline=col, width=3)
+        for k in range(-5, 6):
+            y = cy + r * k / 6; hw = (r * r - (y - cy) ** 2) ** 0.5
+            g.line((cx - hw, y, cx + hw, y), fill=col, width=3)
+        img.alpha_composite(m.filter(ImageFilter.GaussianBlur(1.5)))
+    return img
+
+BG = None
+MASCOT = None
+def init(motif=None):
+    global BG, MASCOT
+    BG = make_bg(motif)
+    MASCOT = Image.open(A("mascot.png")).convert("RGBA")
+
+_mc = {}
+def mascot(size):
+    if size not in _mc:
+        m = MASCOT.resize((size, size), Image.LANCZOS)
+        sh = Image.new("RGBA", (size + 80, size + 80), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(sh)
+        sd.ellipse((40, 58, 40 + size, 58 + size), fill=(0, 0, 0, 110))
+        sh = sh.filter(ImageFilter.GaussianBlur(18))
+        sh.alpha_composite(m, (40, 40))
+        _mc[size] = sh
+    return _mc[size]
+
+def paste_mascot(img, size, cx, cy, scale=1.0, alpha=1.0):
+    s = max(2, int(size * scale))
+    m = mascot(size) if scale == 1.0 else mascot(size).resize((s + int(80 * scale),) * 2, Image.LANCZOS)
+    if alpha < 1:
+        m = m.copy(); m.putalpha(m.getchannel("A").point(lambda v: int(v * alpha)))
+    img.alpha_composite(m, (int(cx - m.width / 2), int(cy - m.height / 2 + 9 * scale)))
+
+# ---------- yardımcılar ----------
+def wrap(d, text, f, max_w):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=f) <= max_w: cur = t
+        else: lines.append(cur); cur = w
+    if cur: lines.append(cur)
+    return lines
+
+def ctext(d, cx, y, text, f, fill):
+    d.text((cx - d.textlength(text, font=f) / 2, y), text, font=f, fill=fill)
+
+def bubble(d, x, cy, text, a=1.0, max_w=500, size=32, tail="left"):
+    """Konuşma balonu. x: kuyruğun ucu, cy: dikey merkez."""
+    if a <= 0 or not text: return
+    f = font(F_BOLD, size)
+    lines = wrap(d, text, f, max_w)
+    tw = max(d.textlength(l, font=f) for l in lines)
+    lh = int(size * 1.25); h = lh * len(lines) + 36; w = tw + 52
+    x0 = x + 22 if tail == "left" else x - 22 - w
+    y0 = cy - h / 2
+    col = (255, 255, 255, int(250 * a))
+    if tail == "left":
+        d.polygon([(x, cy), (x0 + 2, cy - 16), (x0 + 2, cy + 16)], fill=col)
+    else:
+        d.polygon([(x, cy), (x0 + w - 2, cy - 16), (x0 + w - 2, cy + 16)], fill=col)
+    d.rounded_rectangle((x0, y0, x0 + w, y0 + h), radius=26, fill=col)
+    for i, l in enumerate(lines):
+        d.text((x0 + 26, y0 + 16 + i * lh), l, font=f, fill=with_alpha((26, 20, 40), 255 * a))
+
+def with_alpha(c, a):
+    return tuple(c[:3]) + (int(max(0, min(255, a))),)
+
+def brand(d, x, y, size, S):
+    f = font(F_BOLD, size)
+    d.text((x, y), S["brand"][0], font=f, fill=WHITE)
+    x2 = x + d.textlength(S["brand"][0] + " ", font=f)
+    d.text((x2, y), S["brand"][1], font=f, fill=ORANGE)
+
+def top_bar(img, d, S, qi=None, lvl=None):
+    paste_mascot(img, 74, 92, 70)
+    brand(d, 150, 44, 40, S)
+    if qi is not None:
+        n = len(S["questions"])
+        lab = f'{S["q_label"]} {qi + 1}/{n}'
+        f = font(F_BOLD, 40)
+        ctext(d, W / 2, 44, lab, f, WHITE)
+        # ilerleme çubuğu
+        x0, x1, y = 760, 1160, 104
+        d.rounded_rectangle((x0, y, x1, y + 10), radius=5, fill=(255, 255, 255, 40))
+        d.rounded_rectangle((x0, y, x0 + (x1 - x0) * (qi + 1) / n, y + 10), radius=5, fill=ORANGE)
+    if lvl:
+        f = font(F_BOLD, 30)
+        txt = S["levels"][lvl]
+        tw = d.textlength(txt, font=f)
+        x1 = W - 70; x0 = x1 - tw - 56
+        d.rounded_rectangle((x0, 42, x1, 96), radius=27, fill=with_alpha(ORANGE, 255))
+        d.text((x0 + 28, 49), txt, font=f, fill=WHITE)
+
+# ---------- sahneler ----------
+def frame_intro(t, S):
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    k = pop(t / 0.6)
+    paste_mascot(img, 420, 560, 540, scale=max(0.01, k))
+    a1 = ease((t - 0.3) / 0.5); a2 = ease((t - 0.6) / 0.5); a3 = ease((t - 0.9) / 0.5)
+    x = 880
+    tw = d.textlength(S["title"], font=font(F_BOLD, 34))
+    d.rounded_rectangle((x, 270, x + tw + 60, 330), radius=30, fill=with_alpha(ORANGE, 255 * a1))
+    d.text((x + 30, 276), S["title"], font=font(F_BOLD, 34), fill=with_alpha(WHITE, 255 * a1))
+    fb = font(F_BOLD, 200)
+    while d.textlength(S["intro_big"], font=fb) > W - x - 90 and fb.size > 80:
+        fb = font(F_BOLD, fb.size - 4)
+    d.text((x - 6 + (1 - a2) * 40, 350 + (200 - fb.size) * 0.6), S["intro_big"], font=fb, fill=with_alpha(WHITE, 255 * a2))
+    d.text((x + (1 - a3) * 40, 600), S["intro_sub"], font=font(F_BOLD, 64), fill=with_alpha(ORANGE, 255 * a3))
+    d.text((x + (1 - a3) * 40, 690), S["intro_note"], font=font(F_REG, 40), fill=with_alpha(SOFT, 255 * a3))
+    if S.get("intro_bubble"):
+        bubble(d, 560, 820, S["intro_bubble"], ease((t - 1.3) / 0.4), max_w=560, size=36, tail="left") if False else None
+        ab = ease((t - 1.3) / 0.4)
+        if ab > 0:
+            bubble(d, 560, 820, S["intro_bubble"], ab, max_w=620, size=36)
+    img.alpha_composite(ov)
+    brand_ov(img, S)
+    return img
+
+def brand_ov(img, S):
+    d = ImageDraw.Draw(img)
+    brand(d, 70, H - 90, 36, S)
+
+def frame_section(t, S, lvl, a, b):
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    k = pop(t / 0.5)
+    fade = 1 - ease((t - (T_SECTION - 0.35)) / 0.35)
+    paste_mascot(img, 220, W / 2, 380, scale=max(0.01, k), alpha=fade)
+    f = font(F_BOLD, 170)
+    txt = S["levels"][lvl]
+    ctext(d, W / 2, 530 + (1 - ease(t / 0.5)) * 30, txt, f, with_alpha(WHITE, 255 * ease(t / 0.4) * fade))
+    ctext(d, W / 2, 740, S["section_range"].format(a=a, b=b), font(F_REG, 48), with_alpha(ORANGE, 255 * ease((t - 0.3) / 0.4) * fade))
+    sb = S.get("section_bubbles", {}).get(lvl)
+    if sb:
+        bubble(d, W / 2 + 130, 380, sb, ease((t - 0.5) / 0.3) * fade, max_w=520, size=34)
+    img.alpha_composite(ov)
+    return img
+
+def ring(d, cx, cy, r, frac, col, label):
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(0, 0, 0, 70))
+    d.arc((cx - r, cy - r, cx + r, cy + r), 0, 360, fill=(255, 255, 255, 50), width=12)
+    if frac > 0:
+        d.arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * frac, fill=col, width=12)
+    f = font(F_BOLD, 64)
+    ctext(d, cx, cy - 42, label, f, WHITE)
+
+_gc = {}
+def glow_layer(qi, revealed, gx0, gy0, bw, bh, gx, gy):
+    key = (qi, revealed)
+    if key not in _gc:
+        g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(g)
+        a = CUR_Q["a"]
+        for i in range(4):
+            if revealed and i != a: continue
+            x0 = gx0 + (i % 2) * (bw + gx); y0 = gy0 + (i // 2) * (bh + gy)
+            d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), radius=32, outline=GREEN if revealed else ORANGE, width=8)
+        _gc[key] = g.filter(ImageFilter.GaussianBlur(12))
+    return _gc[key]
+
+CUR_Q = None
+GLOW_PENDING = []
+def frame_question(t, S, qi):
+    global CUR_Q
+    q = S["questions"][qi]; CUR_Q = q
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    top_bar(img, d, S, qi, q["lvl"])
+    asking = t < T_ASK
+
+    # soru
+    fq = font(F_BOLD, 66)
+    lines = wrap(d, q["q"], fq, 1500)
+    k = ease(t / 0.4)
+    y = 215 + (1 - k) * 30
+    for ln in lines:
+        ctext(d, W / 2, y, ln, fq, with_alpha(WHITE, 255 * k))
+        y += 84
+    qb = 215 + 84 * len(lines)
+
+    # sayaç / onay
+    cx, cy, r = W / 2, qb + 105, 66
+    if asking:
+        remain = T_ASK - t
+        col = RED if remain <= 3 else ORANGE
+        ring(d, cx, cy, r, remain / T_ASK, col, str(max(1, math.ceil(remain))))
+    else:
+        s = pop((t - T_ASK) / 0.35)
+        rr = r * max(0.01, s)
+        d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=GREEN)
+        if s > 0.5:
+            pts = [(cx - 28, cy + 2), (cx - 6, cy + 26), (cx + 32, cy - 22)]
+            d.line(pts, fill=WHITE, width=13, joint="curve")
+
+    # Q-Bot ve konuşma balonu (sayacın sağında)
+    has_b = bool(q.get("bubble_ask") or q.get("bubble_reveal"))
+    mb = pop((t - 0.5) / 0.5) if has_b else 0
+    if mb > 0:
+        paste_mascot(img, 120, 1150, cy, scale=max(0.01, mb))
+    if asking:
+        bubble(d, 1215, cy, q.get("bubble_ask", ""), ease((t - 0.8) / 0.3), max_w=520)
+    else:
+        bubble(d, 1215, cy, q.get("bubble_reveal", ""), ease((t - T_ASK - 0.4) / 0.3), max_w=520)
+
+    # şıklar (2x2)
+    fo, fl = font(F_BOLD, 46), font(F_BOLD, 40)
+    bw, bh, gx, gy = 800, 128, 40, 30
+    gx0 = (W - (2 * bw + gx)) / 2
+    gy0 = cy + r + 60
+    for i, opt in enumerate(q["opts"]):
+        ap = ease((t - 0.35 - i * 0.1) / 0.35)
+        if ap <= 0: continue
+        col_i, row_i = i % 2, i // 2
+        x0 = gx0 + col_i * (bw + gx) + (1 - ap) * (60 if col_i else -60)
+        y0 = gy0 + row_i * (bh + gy)
+        card, txt, lfill, ltxt, edge = (20, 14, 12, int(230 * ap)), with_alpha(WHITE, 255 * ap), ORANGE, WHITE, with_alpha(ORANGE, 255 * ap)
+        if not asking:
+            rp = ease((t - T_ASK) / 0.3)
+            if i == q["a"]:
+                card, txt, lfill, edge = GREEN + (255,), WHITE, GREEN_D, GREEN
+            else:
+                card = (20, 14, 12, 200); txt = (150, 140, 135); edge = with_alpha((90, 80, 75), 255)
+                lfill = with_alpha((90, 80, 75), 255)
+        d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), radius=32, fill=card, outline=edge, width=4)
+        lx, ly = x0 + 68, y0 + bh / 2
+        d.ellipse((lx - 40, ly - 40, lx + 40, ly + 40), fill=lfill)
+        ctext(d, lx, ly - 29, LETTERS[i], fl, ltxt)
+        fo2 = fo
+        while d.textlength(opt, font=fo2) > bw - 170 and fo2.size > 30:
+            fo2 = font(F_BOLD, fo2.size - 2)
+        d.text((x0 + 132, ly - fo2.size * 0.62), opt, font=fo2, fill=txt)
+
+    # kart ışıması (önbellekli)
+    ga = ease((t - 0.9) / 0.4)
+    if ga > 0:
+        gimg = glow_layer(qi, not asking, gx0, gy0, bw, bh, gx, gy)
+        if ga < 1:
+            gimg = gimg.copy(); gimg.putalpha(gimg.getchannel("A").point(lambda v: int(v * ga)))
+        GLOW_PENDING.append(gimg)
+
+    # açıklama
+    if not asking:
+        a = ease((t - T_ASK - 0.35) / 0.4)
+        fw = font(F_REG, 40)
+        while d.textlength(q["why"], font=fw) > 1660 and fw.size > 26:
+            fw = font(F_REG, fw.size - 2)
+        tw = d.textlength(q["why"], font=fw)
+        ey = gy0 + 2 * (bh + gy) + 14
+        d.rounded_rectangle((W / 2 - tw / 2 - 40, ey, W / 2 + tw / 2 + 40, ey + 72), radius=36,
+                            fill=with_alpha((255, 255, 255), 28 * a))
+        ctext(d, W / 2, ey + 12, q["why"], fw, with_alpha(WHITE, 255 * a))
+    while GLOW_PENDING:
+        img.alpha_composite(GLOW_PENDING.pop())
+    img.alpha_composite(ov)
+    return img
+
+def frame_fact(t, S, qi):
+    q = S["questions"][qi]
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    top_bar(img, d, S, qi, q["lvl"])
+    fade = 1 - ease((t - (T_FACT - 0.35)) / 0.35)
+    k = pop(t / 0.5)
+    paste_mascot(img, 300, 400, 560, scale=max(0.01, k), alpha=fade)
+    a = ease((t - 0.25) / 0.4) * fade
+    x0, x1, y0, y1 = 640, 1780, 330, 790
+    d.rounded_rectangle((x0, y0, x1, y1), radius=40, fill=(20, 14, 12, int(235 * a)), outline=with_alpha(ORANGE, 255 * a), width=5)
+    ft = font(F_BOLD, 34); tt = S.get("fact_title", "BUNU BİLİYOR MUYDUN?")
+    tw = d.textlength(tt, font=ft)
+    d.rounded_rectangle((x0 + 60, y0 - 32, x0 + 60 + tw + 60, y0 + 32), radius=32, fill=with_alpha(ORANGE, 255 * a))
+    d.text((x0 + 90, y0 - 22), tt, font=ft, fill=with_alpha(WHITE, 255 * a))
+    ff = font(F_BOLD, 54)
+    lines = wrap(d, q["fact"], ff, x1 - x0 - 140)
+    ty = (y0 + y1) / 2 - len(lines) * 70 / 2
+    for i, l in enumerate(lines):
+        d.text((x0 + 70, ty + i * 70), l, font=ff, fill=with_alpha(WHITE, 255 * ease((t - 0.45) / 0.4) * fade))
+    img.alpha_composite(ov)
+    return img
+
+def frame_score(t, S):
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    top_bar(img, d, S)
+    ctext(d, W / 2, 150, S["score_title"], font(F_BOLD, 90), with_alpha(WHITE, 255 * ease(t / 0.4)))
+    rows = S["score_rows"]
+    for i, (rng, lab) in enumerate(rows):
+        a = ease((t - 0.4 - i * 0.25) / 0.4)
+        y = 310 + i * 130
+        x0, x1 = 460 + (1 - a) * 50, 1460 + (1 - a) * 50
+        hi = i == len(rows) - 1
+        d.rounded_rectangle((x0, y, x1, y + 106), radius=30, fill=with_alpha(ORANGE, 255 * a) if hi else (20, 14, 12, int(220 * a)),
+                            outline=with_alpha(ORANGE, 255 * a), width=4)
+        d.text((x0 + 44, y + 22), rng, font=font(F_BOLD, 52), fill=with_alpha(WHITE, 255 * a))
+        d.text((x0 + 300, y + 26), lab, font=font(F_BOLD if hi else F_REG, 48), fill=with_alpha(WHITE, 255 * a))
+    a = ease((t - 1.6) / 0.5)
+    ctext(d, W / 2, 870, S["score_cta"], font(F_BOLD, 56), with_alpha(ORANGE, 255 * a))
+    img.alpha_composite(ov)
+    return img
+
+def frame_outro(t, S):
+    """Sağ taraf YouTube bitiş ekranı öğeleri için boş bırakılır."""
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    k = pop(t / 0.6)
+    paste_mascot(img, 300, 420, 330, scale=max(0.01, k))
+    a = ease((t - 0.4) / 0.5)
+    ctext(d, 420, 520, S["brand"][0] + " " + S["brand"][1], font(F_BOLD, 64), with_alpha(WHITE, 255 * a))
+    # abone ol butonu
+    b = pop((t - 0.8) / 0.5)
+    if b > 0:
+        f = font(F_BOLD, 52)
+        tw = d.textlength(S["outro_1"], font=f)
+        w2, h2 = (tw + 120) * b, 96 * b
+        d.rounded_rectangle((420 - w2 / 2, 680 - h2 / 2, 420 + w2 / 2, 680 + h2 / 2), radius=int(48 * b), fill=RED)
+        if b > 0.8: ctext(d, 420, 648, S["outro_1"], f, WHITE)
+    ctext(d, 420, 770, S["outro_2"], font(F_REG, 44), with_alpha(SOFT, 255 * ease((t - 1.2) / 0.5)))
+    img.alpha_composite(ov)
+    return img
+
+# ---------- zaman çizelgesi ----------
+def timeline(S):
+    scenes = [("intro", T_INTRO, {})]
+    qs = S["questions"]; prev = None
+    for i, q in enumerate(qs):
+        if q["lvl"] != prev:
+            j = i
+            while j + 1 < len(qs) and qs[j + 1]["lvl"] == q["lvl"]: j += 1
+            scenes.append(("section", T_SECTION, {"lvl": q["lvl"], "a": i + 1, "b": j + 1}))
+            prev = q["lvl"]
+        scenes.append(("question", T_ASK + T_REVEAL, {"qi": i}))
+        if q.get("fact"):
+            scenes.append(("fact", T_FACT, {"qi": i}))
+    scenes.append(("score", T_SCORE, {}))
+    scenes.append(("outro", T_OUTRO, {}))
+    return scenes
+
+def draw(kind, t, S, kw):
+    if kind == "intro": return frame_intro(t, S)
+    if kind == "section": return frame_section(t, S, **kw)
+    if kind == "question": return frame_question(t, S, kw["qi"])
+    if kind == "score": return frame_score(t, S)
+    if kind == "fact": return frame_fact(t, S, kw["qi"])
+    return frame_outro(t, S)
+
+def render_scene(args):
+    idx, kind, dur, kw, S, outdir = args
+    init(S.get("bg_motif"))
+    path = os.path.join(outdir, f"s{idx:03d}.mp4"); tmp = path + ".tmp.mp4"
+    n = int(round(dur * FPS))
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                          "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
+                          "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
+    for f in range(n):
+        p.stdin.write(draw(kind, f / FPS, S, kw).convert("RGB").tobytes())
+    p.stdin.close()
+    if p.wait() == 0: os.replace(tmp, path)
+    return path
+
+# ---------- ses ----------
+SR = 44100
+def tone(freq, dur, vol=0.3, decay=6.0, harm=(1.0, 0.3)):
+    t = np.arange(int(SR * dur)) / SR
+    w = sum(a * np.sin(2 * np.pi * freq * (i + 1) * t) for i, a in enumerate(harm))
+    return vol * w * np.exp(-decay * t) * np.minimum(1, t * 400)
+
+def build_audio(S, scenes, path):
+    total = sum(d for _, d, _ in scenes)
+    buf = np.zeros(int(SR * (total + 0.5)))
+    def add(x, at):
+        i = int(at * SR); buf[i:i + len(x)] += x[:len(buf) - i]
+    t0 = 0.0
+    for kind, dur, kw in scenes:
+        if kind == "intro":
+            for k, f in enumerate([523.25, 659.25, 783.99, 1046.5]):
+                add(tone(f, 0.6, 0.22), t0 + 0.15 + k * 0.12)
+        elif kind == "section":
+            n = np.random.default_rng(1).standard_normal(int(SR * 0.5))
+            env = np.sin(np.linspace(0, np.pi, len(n))) ** 2
+            add(0.05 * n * env, t0)
+            add(tone(880, 0.4, 0.15), t0 + 0.25)
+        elif kind == "question":
+            for s in range(int(T_ASK)):
+                hi = T_ASK - s <= 3
+                add(tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + s + 0.02)
+            add(tone(659.25, 0.5, 0.2), t0 + T_ASK)
+            add(tone(987.77, 0.8, 0.2), t0 + T_ASK + 0.12)
+        elif kind == "fact":
+            for k, f in enumerate([1046.5, 1318.5, 1568.0]):
+                add(tone(f, 0.5, 0.13), t0 + 0.2 + k * 0.08)
+        elif kind == "score":
+            for k, f in enumerate([392, 523.25, 659.25]):
+                add(tone(f, 0.5, 0.18), t0 + 0.4 + k * 0.25)
+        elif kind == "outro":
+            add(tone(783.99, 0.7, 0.2), t0 + 0.8); add(tone(1046.5, 1.0, 0.2), t0 + 0.95)
+        t0 += dur
+    buf = np.clip(buf, -1, 1)
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((buf * 32767).astype(np.int16).tobytes())
+
+# ---------- ana ----------
+def main():
+    src, out = sys.argv[1], sys.argv[2]
+    S = json.load(open(src, encoding="utf-8"))
+    if "--frames" in sys.argv:
+        return render_frames(S, out)
+    render_video(S, out)
+
+def render_frames(S, out):
+    scenes = timeline(S)
+    work = os.path.splitext(out)[0] + "_parts"; os.makedirs(work, exist_ok=True)
+    init(S.get("bg_motif"))
+    picks = [("intro", 3.0, {}), ("section", 1.2, scenes[1][2]),
+             ("question", 4.0, {"qi": 3}), ("question", 12.0, {"qi": 3}),
+             ("question", 12.0, {"qi": 9}), ("score", 5.0, {}), ("outro", 4.0, {})]
+    for i, (k, t, kw) in enumerate(picks):
+        draw(k, t, S, kw).convert("RGB").save(os.path.join(work, f"f{i}_{k}.png"))
+    return work
+
+def render_video(S, out, workers=None):
+    import shutil
+    scenes = timeline(S)
+    work = os.path.splitext(out)[0] + "_parts"; os.makedirs(work, exist_ok=True)
+    jobs = [(i, k, d, kw, S, work) for i, (k, d, kw) in enumerate(scenes)]
+    with Pool(workers or min(len(jobs), os.cpu_count() or 2)) as pool:
+        parts = pool.map(render_scene, jobs)
+    with open(os.path.join(work, "list.txt"), "w") as f:
+        for p in parts: f.write(f"file '{os.path.abspath(p)}'\n")
+    vid = os.path.join(work, "video.mp4"); wav = os.path.join(work, "audio.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
+                    os.path.join(work, "list.txt"), "-c", "copy", vid], check=True)
+    build_audio(S, scenes, wav)
+    tmp = out + ".tmp.mp4"
+    total = sum(d for _, d, _ in scenes)
+    style = S.get("music")
+    if style:
+        import music2
+        mus = os.path.join(work, "music.wav")
+        x = music2.render(style, total + 0.5)
+        st = np.stack([x, np.roll(x, int(0.012 * music2.SR))], axis=1)
+        with wave.open(mus, "wb") as w:
+            w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR)
+            w.writeframes((st * 32767).astype(np.int16).tobytes())
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-i", mus, "-filter_complex",
+                        "[2:a]volume=0.22[m];[1:a]aformat=channel_layouts=stereo[s];[s][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]",
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", tmp], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", tmp], check=True)
+    os.replace(tmp, out)
+    shutil.rmtree(work, ignore_errors=True)
+    return sum(d for _, d, _ in scenes)
+
+if __name__ == "__main__":
+    main()

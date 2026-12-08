@@ -1,0 +1,42 @@
+# Her quiz kanalında çıkan, KULLANILMAYACAK klişe sorular (konu düzeyinde).
+# Üretici bu listeyi görür ve bunlardan kaçınır. Satır ekleyerek genişletebilirsiniz.
+Kızıl Gezegen hangisidir (Mars)
+Güneş Sistemi'nin en büyük gezegeni (Jüpiter)
+Ahtapotun kaç kalbi var (3)
+Dünyanın en küçük ülkesi (Vatikan)
+Avustralya'nın başkenti (Kanberra)
+Kanada'nın başkenti (Ottawa)
+Dünyanın en uzun nehri (Nil/Amazon)
+Dünyanın en yüksek dağı (Everest)
+Dünyanın en büyük okyanusu (Pasifik)
+Dünyanın en büyük çölü (Sahra/Antarktika)
+Mona Lisa'yı kim yaptı (Leonardo da Vinci)
+Mona Lisa hangi müzede (Louvre)
+Suyun kimyasal formülü (H2O)
+Suyun kaynama noktası (100 °C)
+İnsan vücudunda kaç kemik var (206)
+Işık hızı
+Romeo ve Juliet'in yazarı
+Türkiye'nin başkenti (Ankara)
+İstanbul'un fethi (1453)
+Bir yılda kaç gün var
+Gökkuşağında kaç renk var
+Örümceğin kaç bacağı var
+En hızlı kara hayvanı (çita)
+Fotosentezde hangi gaz kullanılır
+Penisilini kim buldu
+Altının simgesi (Au)
+Dünyanın en kalabalık ülkesi
+Japonya'nın para birimi (yen)
+Eyfel Kulesi hangi şehirde
+Özgürlük Heykeli hangi şehirde
+Big Ben hangi şehirde
+Dünyanın en büyük kıtası (Asya)
+Dünyanın en büyük adası (Grönland)
+Dünyanın en derin gölü (Baykal)
+Dünyanın en büyük gölü (Hazar)
+İlk modern olimpiyatlar (Atina 1896)
+Ay'a ilk ayak basan insan (Armstrong)
+Yerçekimini kim keşfetti (Newton)
+Telefonu kim icat etti (Bell)
+Ampulü kim icat etti (Edison)

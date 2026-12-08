@@ -1,0 +1,190 @@
+"""Bir günün tüm içeriğini üretir: sorular → doğrulama → videolar ve görseller → yayın listesi (manifest).
+
+Kullanım:
+  python -m quiz.build_day                       # yarının içeriği (Türkiye saatine göre)
+  python -m quiz.build_day --date 2026-12-14
+  python -m quiz.build_day --date 2026-12-14 --offline-set data/ornek_set_tr.json --langs tr   # yapay zekasız test
+"""
+import argparse, csv, json, os, sys, time, traceback
+from datetime import datetime, timedelta, date
+from zoneinfo import ZoneInfo
+import yaml
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "quiz", "render"))
+from . import db  # noqa: E402
+
+CFG = yaml.safe_load(open(os.path.join(ROOT, "config", "channels.yaml"), encoding="utf-8"))
+STR = yaml.safe_load(open(os.path.join(ROOT, "config", "strings.yaml"), encoding="utf-8"))
+TZ = ZoneInfo(CFG.get("timezone", "Europe/Istanbul"))
+
+AUTO_THEMES = [  # takvimde gün yoksa sırayla kullanılır
+    ("Bilim: Kimya ve Elementler", "Science: Chemistry & Elements"), ("Tarih: Orta Çağ", "History: The Middle Ages"),
+    ("Coğrafya: Başkentler ve Şehirler", "Geography: Capitals & Cities"), ("Hayvanlar: Okyanus Canlıları", "Animals: Ocean Life"),
+    ("Mucitler ve İcatlar", "Inventors & Inventions"), ("Sanat ve Mimari", "Art & Architecture"),
+    ("Genel Kültür (karışık)", "General Knowledge (mixed)"), ("Spor Tarihi", "Sports History"),
+    ("Uzay ve Astronomi", "Space & Astronomy"), ("Dünya Mutfakları", "World Cuisines"),
+    ("Türkiye: Doğa ve Coğrafya", "Europe: Nature & Geography"), ("Dil ve Kelimeler", "Language & Words"),
+    ("İnsan Vücudu", "The Human Body"), ("Bitkiler Dünyası", "The Plant World"),
+]
+
+def log(*a):
+    print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+def calendar_row(day):
+    with open(os.path.join(ROOT, "config", "calendar.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["date"] == str(day):
+                return r
+    tr, en = AUTO_THEMES[day.toordinal() % len(AUTO_THEMES)]
+    series = "Kolaydan Zora" if day.weekday() == 0 else "Temalı Test"
+    return {"date": str(day), "series": series, "tr_theme": tr, "en_theme": en, "special": "",
+            "instagram": "Reel + Carousel" if day.weekday() in (1, 4) else "Reel + Story", "tr_title": "", "en_title": ""}
+
+def music_for(series, theme):
+    m = CFG["music"]; t = theme.lower()
+    for k, v in m["by_keyword"].items():
+        if k in t: return v
+    return m["by_series"].get(series, m["default"])
+
+def motif_for(theme):
+    t = theme.lower()
+    return "geo" if any(k in t for k in ("coğrafya", "geography", "nehir", "river", "dağ", "mountain", "şehir", "cities")) else None
+
+def assemble(G, lang, series, theme):
+    """Üretilen içerik + sabit metinler → video şablonunun beklediği set."""
+    s = STR[lang]; n = len(G["questions"])
+    rows = [["0–10", ""], ["11–20", ""], ["21–26", ""], ["27–30", ""]]
+    for r, lab in zip(rows, G.get("score_labels", [])): r[1] = lab
+    S = {
+        "lang": lang, "brand": CFG["channels"][lang]["brand"], "title": G.get("screen_title", theme.upper())[:24],
+        "intro_big": s["intro_big"].format(n=n), "intro_sub": s["intro_sub"], "intro_note": s["intro_note"],
+        "intro_bubble": G.get("intro_bubble", ""), "q_label": s["q_label"], "section_range": s["section_range"],
+        "score_title": s["score_title"], "score_rows": rows, "score_cta": s["score_cta"],
+        "outro_1": s["outro_1"], "outro_2": s["outro_2"], "fact_title": s["fact_title"], "levels": s["levels"],
+        "section_bubbles": G.get("section_bubbles", {}), "music": music_for(series, theme),
+        "reel_music": "neseli" if music_for(series, theme) != "neseli" else "yarisma",
+        "bg_motif": motif_for(theme), "questions": G["questions"],
+        "meta": {k: G.get(k) for k in ("youtube_title", "youtube_intro", "tags", "thumb_top", "thumb_badge",
+                                       "reel_caption", "carousel_caption", "reel_picks", "carousel_picks", "story_pick")},
+    }
+    return S
+
+def at(day, hhmm):
+    h, m = map(int, hhmm.split(":"))
+    d = day if h >= 6 else day + timedelta(days=1)  # gece yarısından sonraki saatler ertesi güne düşer
+    return datetime(d.year, d.month, d.day, h, m, tzinfo=TZ).isoformat()
+
+def render_all(S, day, outdir, row, log=log):
+    import quiz_long, reel, thumb, social
+    lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = CFG["channels"][lang]
+    p = lambda name: os.path.join(outdir, f"{day}_{lang}_{name}")
+    files = {}
+    reuse = os.environ.get("QUIZ_REUSE") == "1"  # geliştirme: var olan videoyu yeniden üretme
+    log(f"[{lang}] uzun video")
+    if not (reuse and os.path.exists(p("video.mp4"))):
+        quiz_long.render_video(S, p("video.mp4"), workers=4)
+    files["video"] = p("video.mp4")
+    log(f"[{lang}] kapak")
+    thumb.main(m.get("thumb_top") or S["title"], s["thumb_n"].format(n=len(S["questions"])),
+               m.get("thumb_badge") or s["thumb_badge_default"], p("thumbnail.png")); files["thumbnail"] = p("thumbnail.png")
+    log(f"[{lang}] reel/shorts")
+    if not (reuse and os.path.exists(p("reel.mp4"))):
+        reel.render_reel(S, m["reel_picks"], p("reel.mp4"))
+    files["reel"] = p("reel.mp4")
+    log(f"[{lang}] story'ler")
+    social.story_q(S, m["story_pick"], p("story1.jpg")); social.story_answer(S, m["story_pick"], p("story2.jpg"))
+    social.story_new(S, files["thumbnail"], p("story3.jpg"))
+    for k in (1, 2, 3):
+        social.image_to_video(p(f"story{k}.jpg"), p(f"story{k}.mp4"), dur=7, music_style=S.get("reel_music", "neseli"))
+        files[f"story{k}"] = p(f"story{k}.mp4")
+    if "carousel" in row.get("instagram", "").lower():
+        log(f"[{lang}] carousel")
+        cdir = p("carousel"); social.carousel(S, m["carousel_picks"], cdir)
+        slides = []
+        for f in sorted(os.listdir(cdir)):
+            if f.endswith(".jpg"):
+                v = os.path.join(cdir, f[:-4] + ".mp4")
+                social.image_to_video(os.path.join(cdir, f), v, dur=5, music_style=S.get("reel_music", "neseli"), zoom=False)
+                slides.append(v)
+        files["carousel"] = slides
+    return files
+
+def manifest_entries(S, files, day, row):
+    lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = CFG["channels"][lang]
+    title = (row.get(f"{lang}_title") if row.get("_series_native") else "") or m.get("youtube_title") or S["title"]
+    desc = f'{m.get("youtube_intro", "")}\n\n{s["description_tail"]}\n\n{" ".join(s["hashtags"])}'.strip()
+    tags = (m.get("tags") or [])[:15]
+    E = []
+    yt, ig = ch["youtube"], ch["instagram"]
+    if yt.get("enabled"):
+        E.append(dict(platform="youtube", channel=lang, kind="video", file=files["video"], thumbnail=files["thumbnail"],
+                      title=title[:100], description=desc, tags=tags, category_id=yt["category_id"],
+                      language=yt["default_language"], publish_at=at(day, yt["video_time"])))
+        E.append(dict(platform="youtube", channel=lang, kind="short", file=files["reel"],
+                      title=(title[:88] + " #shorts"), description=(m.get("reel_caption") or "") + "\n\n" + s["reel_tail"],
+                      tags=tags, category_id=yt["category_id"], language=yt["default_language"], publish_at=at(day, yt["short_time"])))
+    if ig.get("enabled"):
+        cap = (m.get("reel_caption") or "") + "\n" + s["reel_tail"]
+        E.append(dict(platform="instagram", channel=lang, kind="reel", file=files["reel"], caption=cap, publish_at=at(day, ig["reel_time"])))
+        for k, key in ((1, "story_question_time"), (2, "story_answer_time"), (3, "story_new_video_time")):
+            E.append(dict(platform="instagram", channel=lang, kind="story", file=files[f"story{k}"], publish_at=at(day, ig[key])))
+        if files.get("carousel"):
+            E.append(dict(platform="instagram", channel=lang, kind="carousel", files=files["carousel"],
+                          caption=m.get("carousel_caption") or "", publish_at=at(day, ig["carousel_time"])))
+    return E
+
+def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True):
+    from . import generate, verify
+    row = calendar_row(day)
+    series_native = row["series"]
+    series = CFG["series_fallback"].get(series_native, series_native)
+    row["_series_native"] = series == series_native
+    out = os.path.join(out_root or os.path.join(ROOT, "out"), str(day)); os.makedirs(out, exist_ok=True)
+    manifest = {"date": str(day), "series": series, "row": row, "entries": [], "warnings": [], "sets": {}}
+    for lang in langs:
+        theme = row[f"{lang}_theme"]
+        log(f"[{lang}] tema: {theme} ({series})")
+        if offline_sets and lang in offline_sets:
+            S = json.load(open(offline_sets[lang], encoding="utf-8"))
+            S.setdefault("meta", {"reel_picks": [7, 14, 21, 28], "carousel_picks": [4, 9, 14, 21, 26], "story_pick": 0,
+                                  "youtube_title": row.get(f"{lang}_title") or S["title"], "youtube_intro": "", "tags": [],
+                                  "reel_caption": "", "carousel_caption": ""})
+        else:
+            G = generate.generate(lang, theme, row.get("special", ""), series, CFG["models"]["generate"])
+            S = assemble(G, lang, series, theme)
+            S, unresolved = verify.verify_and_fix(S, lang, theme, CFG["models"]["verify"],
+                                                  web_search=CFG["models"].get("verify_web_search", False), log=log)
+            if unresolved:
+                manifest["warnings"].append(f"{lang}: {len(unresolved)} soru doğrulanamadı (soru no: {[i + 1 for i in unresolved]})")
+            S = generate.normalize(S) if not unresolved else S
+        set_path = os.path.join(out, f"{day}_{lang}_set.json")
+        json.dump(S, open(set_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        manifest["sets"][lang] = set_path
+        files = render_all(S, day, out, row)
+        rel = lambda x: os.path.relpath(x, out)
+        for e in manifest_entries(S, files, day, row):
+            for k in ("file", "thumbnail"):
+                if k in e: e[k] = rel(e[k])
+            if "files" in e: e["files"] = [rel(f) for f in e["files"]]
+            manifest["entries"].append(e)
+        if record:
+            db.record(S, day)
+    json.dump(manifest, open(os.path.join(out, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    log(f"bitti: {len(manifest['entries'])} paylaşım hazır -> {out}")
+    return manifest
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date"); ap.add_argument("--langs", default="tr,en")
+    ap.add_argument("--offline-set", action="append", default=[], help="yapay zekasız test için hazır set (dil dosya adından)")
+    ap.add_argument("--out"); ap.add_argument("--no-record", action="store_true")
+    a = ap.parse_args()
+    day = date.fromisoformat(a.date) if a.date else (datetime.now(TZ) + timedelta(days=CFG["review"]["build_days_ahead"])).date()
+    offline = {}
+    for pth in a.offline_set:
+        offline["en" if "_en" in os.path.basename(pth) else "tr"] = pth
+    build(day, tuple(a.langs.split(",")), offline or None, a.out, record=not a.no_record)
+
+if __name__ == "__main__":
+    main()

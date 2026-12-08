@@ -1,0 +1,64 @@
+# Kanal ayarları. Saatler Türkiye saatidir (Europe/Istanbul).
+timezone: Europe/Istanbul
+
+models:
+  generate: claude-sonnet-5-5     # soruları yazan model
+  verify: claude-sonnet-5-5       # cevapları ayrıca kontrol eden model
+  verify_web_search: true         # şüpheli sorularda web araması yap (az sayıda, ek ücretli)
+
+review:
+  build_days_ahead: 1             # içerik yayından 1 gün önce hazırlanır
+  email_preview: true             # hazırlanan içerik özeti e-postayla gelir (veto penceresi)
+
+channels:
+  tr:
+    lang: tr
+    brand: [Quiz, Makinesi]
+    youtube:
+      enabled: true
+      video_time: "20:00"
+      short_time: "13:00"
+      category_id: "27"           # Eğitim
+      default_language: tr
+    instagram:
+      enabled: true
+      reel_time: "20:00"
+      story_question_time: "10:00"
+      story_answer_time: "14:00"
+      story_new_video_time: "20:30"
+      carousel_time: "12:00"      # sadece takvimde carousel olan günler
+  en:
+    lang: en
+    brand: [Quiz, Machine]
+    youtube:
+      enabled: true
+      video_time: "02:00"         # ABD akşamına denk gelir
+      short_time: "21:00"
+      category_id: "27"
+      default_language: en
+    instagram:
+      enabled: true
+      reel_time: "02:00"
+      story_question_time: "16:00"
+      story_answer_time: "22:00"
+      story_new_video_time: "02:30"
+      carousel_time: "19:00"
+
+# Bu seriler için ekran şablonu henüz yok; o günler "Temalı Test" olarak üretilir.
+series_fallback:
+  "Doğru mu Yanlış mı?": "Temalı Test"
+  "Hangisi Daha...?": "Temalı Test"
+  "Hangisi Önce Oldu?": "Temalı Test"
+  "Harfler & Sayılar": "Temalı Test"
+  "Zihinden Hesapla": "Temalı Test"
+  "Mantık Soruları": "Temalı Test"
+  "Hafıza Testi": "Temalı Test"
+  "Atasözü Tamamla / Finish the Idiom": "Temalı Test"
+  "Kim Söyledi?": "Temalı Test"
+
+# Seriye ve temaya göre müzik
+music:
+  default: yarisma
+  by_series: {"Kolaydan Zora": yarisma, "Temalı Test": neseli}
+  by_keyword: {"uzay": uzay, "space": uzay, "gece": uzay, "mitoloji": gerilim, "tarih": lofi, "history": lofi,
+               "edebiyat": lofi, "literature": lofi, "sanat": lofi, "art": lofi, "müzik": lofi, "matematik": retro, "mantık": retro}

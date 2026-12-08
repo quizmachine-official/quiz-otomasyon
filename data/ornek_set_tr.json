@@ -1,0 +1,427 @@
+{
+ "lang": "tr",
+ "brand": [
+  "Quiz",
+  "Makinesi"
+ ],
+ "title": "GENEL KÜLTÜR TESTİ",
+ "intro_big": "30 SORU",
+ "intro_sub": "Kaç tanesini bileceksin?",
+ "intro_note": "Her soru için 7 saniye",
+ "intro_bubble": "Haftaya beyin jimnastiğiyle başlıyoruz!",
+ "q_label": "SORU",
+ "section_range": "Soru {a}–{b}",
+ "score_title": "Skorun kaç?",
+ "score_rows": [
+  [
+   "0–10",
+   "Isınma turu, devam!"
+  ],
+  [
+   "11–20",
+   "Fena değil"
+  ],
+  [
+   "21–26",
+   "Çok iyi!"
+  ],
+  [
+   "27–30",
+   "Genel kültür ustası"
+  ]
+ ],
+ "score_cta": "Skorunu yorumlara yaz",
+ "outro_1": "Abone ol",
+ "outro_2": "Yeni testleri kaçırma!",
+ "fact_title": "BUNU BİLİYOR MUYDUN?",
+ "music": "yarisma",
+ "levels": {
+  "easy": "KOLAY",
+  "medium": "ORTA",
+  "hard": "ZOR",
+  "expert": "UZMAN"
+ },
+ "section_bubbles": {
+  "easy": "Isınma turu, rahat ol.",
+  "medium": "Şimdi biraz ısınıyor...",
+  "hard": "İşler ciddileşiyor!",
+  "expert": "Buraya kadar geldiysen helal!"
+ },
+ "questions": [
+  {
+   "q": "Botanik açıdan hangisi bir meyvedir?",
+   "opts": [
+    "Soğan",
+    "Domates",
+    "Patates",
+    "Havuç"
+   ],
+   "a": 1,
+   "why": "Çiçekten gelişip tohum taşıdığı için domates bir meyvedir.",
+   "bubble_ask": "İlk soru, tuzaklı başlıyoruz!",
+   "bubble_reveal": "Salata sandığın şey meyveymiş!",
+   "lvl": "easy"
+  },
+  {
+   "q": "Klasik futbol topundaki siyah parçalar hangi şekildedir?",
+   "opts": [
+    "Beşgen",
+    "Üçgen",
+    "Kare",
+    "Altıgen"
+   ],
+   "a": 0,
+   "why": "Klasik top 12 siyah beşgen ve 20 beyaz altıgenden oluşur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Gökkuşağının en dış rengi hangisidir?",
+   "opts": [
+    "Kırmızı",
+    "Yeşil",
+    "Sarı",
+    "Mor"
+   ],
+   "a": 0,
+   "why": "Ana gökkuşağında kırmızı en dışta, mor en içtedir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangisi yumurtlayan bir memelidir?",
+   "opts": [
+    "Yarasa",
+    "Ornitorenk",
+    "Yunus",
+    "Penguen"
+   ],
+   "a": 1,
+   "why": "Ornitorenk, yumurtlayan çok az memeliden biridir.",
+   "fact": "Erkek ornitorenklerin arka ayaklarında zehirli bir mahmuz bulunur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bir satranç tahtasında kaç kare vardır?",
+   "opts": [
+    "36",
+    "49",
+    "64",
+    "81"
+   ],
+   "a": 2,
+   "why": "Tahta 8'e 8'dir: toplam 64 kare.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bal peteklerinin gözleri hangi şekildedir?",
+   "opts": [
+    "Daire",
+    "Altıgen",
+    "Beşgen",
+    "Kare"
+   ],
+   "a": 1,
+   "why": "Altıgen, en az balmumuyla en fazla alanı sağlar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Türk alfabesinde kaç harf vardır?",
+   "opts": [
+    "26",
+    "28",
+    "29",
+    "31"
+   ],
+   "a": 2,
+   "why": "8 ünlü ve 21 ünsüz harf vardır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bir zürafanın boynunda kaç omur vardır?",
+   "opts": [
+    "7",
+    "14",
+    "21",
+    "30"
+   ],
+   "a": 0,
+   "why": "İnsanla aynı sayıda: 7. Sadece her biri çok daha uzun.",
+   "bubble_reveal": "Bizimle aynı! Ama boyu biraz farklı...",
+   "lvl": "easy"
+  },
+  {
+   "q": "Depremleri kaydeden alete ne ad verilir?",
+   "opts": [
+    "Barometre",
+    "Sismograf",
+    "Termometre",
+    "Higrometre"
+   ],
+   "a": 1,
+   "why": "Sismograf, yer sarsıntılarını ölçer ve kaydeder.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Maraton koşusu yaklaşık kaç kilometredir?",
+   "opts": [
+    "21",
+    "30",
+    "42",
+    "50"
+   ],
+   "a": 2,
+   "why": "Resmi maraton mesafesi 42,195 kilometredir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Türk lirası simgesi hangi yıl kabul edildi?",
+   "opts": [
+    "2005",
+    "2009",
+    "2012",
+    "2016"
+   ],
+   "a": 2,
+   "why": "Simge 1 Mart 2012'de kabul edildi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Kahvenin anavatanı olarak kabul edilen ülke hangisidir?",
+   "opts": [
+    "Brezilya",
+    "Kolombiya",
+    "Yemen",
+    "Etiyopya"
+   ],
+   "a": 3,
+   "why": "Kahve bitkisi Etiyopya'dan dünyaya yayıldı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "47 teli olan klasik çalgı hangisidir?",
+   "opts": [
+    "Piyano",
+    "Ud",
+    "Kanun",
+    "Arp"
+   ],
+   "a": 3,
+   "why": "Pedallı konser arpında 47 tel bulunur.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Padişahlar Topkapı Sarayı'ndan hangi saraya taşındı?",
+   "opts": [
+    "Çırağan",
+    "Beylerbeyi",
+    "Yıldız",
+    "Dolmabahçe"
+   ],
+   "a": 3,
+   "why": "Dolmabahçe Sarayı 1856'da tamamlandı ve hanedan oraya geçti.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Deniz atlarında yavruları hangisi taşır?",
+   "opts": [
+    "Hiçbiri",
+    "İkisi birlikte",
+    "Dişi",
+    "Erkek"
+   ],
+   "a": 3,
+   "why": "Dişi yumurtaları erkeğin kesesine bırakır, doğumu erkek yapar.",
+   "bubble_ask": "Bu soruda çok kişi yanılıyor!",
+   "bubble_reveal": "Babalar iş başında!",
+   "fact": "Bazı deniz atı türlerinde erkekler tek seferde binden fazla yavru dünyaya getirebilir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "\"Robot\" kelimesi ilk olarak hangi dilden yayıldı?",
+   "opts": [
+    "Rusça",
+    "Japonca",
+    "Almanca",
+    "Çekçe"
+   ],
+   "a": 3,
+   "why": "Karel Čapek'in 1920 tarihli oyunuyla yayıldı; \"robota\" angarya demek.",
+   "bubble_ask": "Bu soru benim için özel...",
+   "bubble_reveal": "Benim adım da buradan geliyor!",
+   "lvl": "medium"
+  },
+  {
+   "q": "Kapadokya'daki peri bacaları nasıl oluştu?",
+   "opts": [
+    "İnsanlar oyarak",
+    "Volkanik tüflerin aşınmasıyla",
+    "Buzulların taşımasıyla",
+    "Meteor çarpmasıyla"
+   ],
+   "a": 1,
+   "why": "Volkan küllerinden oluşan tüfleri rüzgar ve yağmur aşındırdı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Bir futbol maçında sahada en az kaç oyuncu olmalıdır?",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "a": 2,
+   "why": "Bir takımın oyuncu sayısı 7'nin altına düşerse maç devam etmez.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangi hayvan beyninin yarısıyla uyuyabilir?",
+   "opts": [
+    "Fil",
+    "At",
+    "Yunus",
+    "Kedi"
+   ],
+   "a": 2,
+   "why": "Yunusların beyninin bir yarısı uyurken diğer yarısı uyanık kalır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangi yemek UNESCO Kültürel Miras listesindedir?",
+   "opts": [
+    "İskender",
+    "Mantı",
+    "Keşkek",
+    "Lahmacun"
+   ],
+   "a": 2,
+   "why": "Keşkek geleneği 2011'de listeye girdi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Eyfel Kulesi sıcak havada yaklaşık ne kadar uzar?",
+   "opts": [
+    "1 cm",
+    "15 cm",
+    "1 metre",
+    "5 metre"
+   ],
+   "a": 1,
+   "why": "Demir ısınınca genleşir; kule yazın 15 cm'ye kadar uzayabilir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "En fazla saat dilimine yayılan ülke hangisidir?",
+   "opts": [
+    "ABD",
+    "Rusya",
+    "Çin",
+    "Fransa"
+   ],
+   "a": 3,
+   "why": "Denizaşırı topraklarıyla Fransa 12 saat dilimine yayılır.",
+   "bubble_ask": "Aklına ilk gelen cevap yanlış olabilir!",
+   "lvl": "hard"
+  },
+  {
+   "q": "Doğru saklanırsa binlerce yıl bozulmayan besin hangisidir?",
+   "opts": [
+    "Süt",
+    "Bal",
+    "Peynir",
+    "Ekmek"
+   ],
+   "a": 1,
+   "why": "Az nem ve asidik yapısı mikropların çoğalmasını engeller.",
+   "fact": "Arkeologlar Mısır mezarlarında binlerce yıllık bal kavanozları buldu.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Satrançta son sıraya ulaşan piyona ne olur?",
+   "opts": [
+    "Oyun biter",
+    "Şah hariç bir taşa terfi eder",
+    "Geri döner",
+    "Tahtadan çıkar"
+   ],
+   "a": 1,
+   "why": "Piyon vezir, kale, fil ya da ata dönüşebilir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Kuşların bugünkü torunu olduğu canlı grubu hangisidir?",
+   "opts": [
+    "Memeliler",
+    "Amfibiler",
+    "Dinozorlar",
+    "Balıklar"
+   ],
+   "a": 2,
+   "why": "Kuşlar, theropod dinozorlarının yaşayan torunlarıdır.",
+   "bubble_reveal": "Bahçedeki serçe aslında bir dinozor!",
+   "lvl": "hard"
+  },
+  {
+   "q": "İlk modern Olimpiyat Oyunları nerede yapıldı?",
+   "opts": [
+    "Atina",
+    "Paris",
+    "Roma",
+    "Londra"
+   ],
+   "a": 0,
+   "why": "Modern olimpiyatlar 1896'da Atina'da başladı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Oda sıcaklığında sıvı olan metal hangisidir?",
+   "opts": [
+    "Kalay",
+    "Cıva",
+    "Kurşun",
+    "Galyum"
+   ],
+   "a": 1,
+   "why": "Galyum ise 29,8 °C'de, avuçta eriyecek kadar düşük sıcaklıkta erir.",
+   "bubble_reveal": "Galyum'u seçtiysen çok yaklaştın!",
+   "lvl": "expert"
+  },
+  {
+   "q": "Osmanlı'nın ilk resmi gazetesi hangisidir?",
+   "opts": [
+    "Tercüman-ı Ahval",
+    "Ceride-i Havadis",
+    "Takvim-i Vekayi",
+    "Tasvir-i Efkâr"
+   ],
+   "a": 2,
+   "why": "Takvim-i Vekayi 1831'de II. Mahmud döneminde yayımlandı.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Hangi gezegen yan yatmış gibi döner?",
+   "opts": [
+    "Uranüs",
+    "Satürn",
+    "Venüs",
+    "Neptün"
+   ],
+   "a": 0,
+   "why": "Uranüs'ün ekseni yaklaşık 98 derece eğiktir.",
+   "fact": "Uranüs'te bir kutup yaklaşık 42 yıl boyunca kesintisiz gündüz yaşar.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Resmi olarak hem Latin hem Kiril alfabesiyle yazılan dil hangisidir?",
+   "opts": [
+    "Bulgarca",
+    "Hırvatça",
+    "Rusça",
+    "Sırpça"
+   ],
+   "a": 3,
+   "why": "Sırbistan'da iki alfabe de kullanılır; anayasal alfabe Kiril'dir.",
+   "bubble_reveal": "Testi bitirdin, tebrikler!",
+   "lvl": "expert"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+# Instagram erişim anahtarlarını her ayın 1'inde yeniler (60 günde bir süreleri doluyor).
+name: Anahtar yenileme
+on:
+  schedule:
+    - cron: "0 5 1 * *"
+  workflow_dispatch:
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pynacl
+      - env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
+          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
+        run: python -m quiz.refresh_tokens

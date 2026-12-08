@@ -1,0 +1,430 @@
+{
+ "lang": "en",
+ "brand": [
+  "Quiz",
+  "Machine"
+ ],
+ "title": "GENERAL KNOWLEDGE QUIZ",
+ "intro_big": "30 QUESTIONS",
+ "intro_sub": "How many can you get right?",
+ "intro_note": "7 seconds per question",
+ "intro_bubble": "Let's warm up those brains!",
+ "q_label": "QUESTION",
+ "section_range": "Questions {a}–{b}",
+ "score_title": "What's your score?",
+ "score_rows": [
+  [
+   "0–10",
+   "Keep warming up!"
+  ],
+  [
+   "11–20",
+   "Not bad"
+  ],
+  [
+   "21–26",
+   "Very good!"
+  ],
+  [
+   "27–30",
+   "Trivia master"
+  ]
+ ],
+ "score_cta": "Drop your score in the comments",
+ "outro_1": "Subscribe",
+ "outro_2": "Don't miss new quizzes!",
+ "fact_title": "DID YOU KNOW?",
+ "music": "yarisma",
+ "reel_music": "neseli",
+ "levels": {
+  "easy": "EASY",
+  "medium": "MEDIUM",
+  "hard": "HARD",
+  "expert": "EXPERT"
+ },
+ "section_bubbles": {
+  "easy": "Warm-up round, relax.",
+  "medium": "Getting warmer...",
+  "hard": "Now it gets serious!",
+  "expert": "Made it this far? Respect!"
+ },
+ "questions": [
+  {
+   "q": "Botanically speaking, which of these is a fruit?",
+   "opts": [
+    "Carrot",
+    "Potato",
+    "Onion",
+    "Tomato"
+   ],
+   "a": 3,
+   "why": "It grows from a flower and carries seeds, so it's a fruit.",
+   "bubble_ask": "First question, and it's a sneaky one!",
+   "bubble_reveal": "Your salad was a fruit salad all along!",
+   "lvl": "easy"
+  },
+  {
+   "q": "On a classic soccer ball, what shape are the black patches?",
+   "opts": [
+    "Pentagons",
+    "Hexagons",
+    "Squares",
+    "Triangles"
+   ],
+   "a": 0,
+   "why": "The classic ball has 12 black pentagons and 20 white hexagons.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which color is on the outer edge of a rainbow?",
+   "opts": [
+    "Yellow",
+    "Violet",
+    "Red",
+    "Green"
+   ],
+   "a": 2,
+   "why": "In a primary rainbow, red is on the outside and violet on the inside.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these is an egg-laying mammal?",
+   "opts": [
+    "Bat",
+    "Dolphin",
+    "Platypus",
+    "Penguin"
+   ],
+   "a": 2,
+   "why": "The platypus is one of the very few mammals that lay eggs.",
+   "fact": "Male platypuses have a venomous spur on their hind legs.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How many squares are on a chessboard?",
+   "opts": [
+    "36",
+    "49",
+    "64",
+    "81"
+   ],
+   "a": 2,
+   "why": "The board is 8 by 8: 64 squares in total.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What shape are the cells of a honeycomb?",
+   "opts": [
+    "Pentagons",
+    "Squares",
+    "Hexagons",
+    "Circles"
+   ],
+   "a": 2,
+   "why": "Hexagons hold the most honey with the least wax.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How many letters are in the Greek alphabet?",
+   "opts": [
+    "20",
+    "22",
+    "24",
+    "26"
+   ],
+   "a": 2,
+   "why": "From alpha to omega, there are 24 letters.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How many vertebrae are in a giraffe's neck?",
+   "opts": [
+    "7",
+    "14",
+    "21",
+    "30"
+   ],
+   "a": 0,
+   "why": "Seven, just like humans. Each one is just much longer.",
+   "bubble_reveal": "Same as us! Just a little taller...",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is a device that records earthquakes called?",
+   "opts": [
+    "Hygrometer",
+    "Barometer",
+    "Seismograph",
+    "Thermometer"
+   ],
+   "a": 2,
+   "why": "A seismograph detects and records ground motion.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Roughly how long is a marathon?",
+   "opts": [
+    "21 km",
+    "30 km",
+    "42 km",
+    "50 km"
+   ],
+   "a": 2,
+   "why": "The official distance is 42.195 km, or 26.2 miles.",
+   "lvl": "easy"
+  },
+  {
+   "q": "In which year did euro notes and coins enter circulation?",
+   "opts": [
+    "1999",
+    "2002",
+    "2005",
+    "2008"
+   ],
+   "a": 1,
+   "why": "The euro launched electronically in 1999; cash followed on 1 January 2002.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which country is considered the birthplace of coffee?",
+   "opts": [
+    "Colombia",
+    "Ethiopia",
+    "Brazil",
+    "Yemen"
+   ],
+   "a": 1,
+   "why": "The coffee plant spread to the world from Ethiopia.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which classical instrument has 47 strings?",
+   "opts": [
+    "Zither",
+    "Lute",
+    "Piano",
+    "Harp"
+   ],
+   "a": 3,
+   "why": "A pedal concert harp has 47 strings.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Before the French Revolution, where was the French royal court based?",
+   "opts": [
+    "Louvre",
+    "Versailles",
+    "Tuileries",
+    "Fontainebleau"
+   ],
+   "a": 1,
+   "why": "Louis XIV moved the court to Versailles in 1682.",
+   "lvl": "medium"
+  },
+  {
+   "q": "In seahorses, which parent carries the babies?",
+   "opts": [
+    "Both together",
+    "Female",
+    "Neither",
+    "Male"
+   ],
+   "a": 3,
+   "why": "The female places her eggs in the male's pouch, and he gives birth.",
+   "bubble_ask": "Lots of people get this one wrong!",
+   "bubble_reveal": "Dads on duty!",
+   "fact": "In some seahorse species, a male can give birth to over a thousand babies at once.",
+   "lvl": "medium"
+  },
+  {
+   "q": "The word \"robot\" first spread from which language?",
+   "opts": [
+    "Russian",
+    "German",
+    "Czech",
+    "Japanese"
+   ],
+   "a": 2,
+   "why": "It spread through Karel Čapek's 1920 play; \"robota\" means forced labor.",
+   "bubble_ask": "This one is personal...",
+   "bubble_reveal": "That's where my name comes from!",
+   "lvl": "medium"
+  },
+  {
+   "q": "How did Cappadocia's fairy chimneys form?",
+   "opts": [
+    "Carved by people",
+    "Erosion of volcanic tuff",
+    "Glaciers moving rocks",
+    "A meteor impact"
+   ],
+   "a": 1,
+   "why": "Wind and rain eroded soft rock formed from volcanic ash.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is the minimum number of players a soccer team needs on the field?",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "a": 2,
+   "why": "If a team drops below 7 players, the match cannot continue.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which animal can sleep with half of its brain?",
+   "opts": [
+    "Horse",
+    "Cat",
+    "Elephant",
+    "Dolphin"
+   ],
+   "a": 3,
+   "why": "One half of a dolphin's brain sleeps while the other stays awake.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which tradition is on UNESCO's Intangible Cultural Heritage list?",
+   "opts": [
+    "Belgian waffles",
+    "Fish and chips",
+    "Texas barbecue",
+    "Neapolitan pizza-making"
+   ],
+   "a": 3,
+   "why": "The art of the Neapolitan pizzaiuolo was added in 2017.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Roughly how much can the Eiffel Tower grow in summer heat?",
+   "opts": [
+    "1 cm",
+    "15 cm",
+    "1 meter",
+    "5 meters"
+   ],
+   "a": 1,
+   "why": "Iron expands when heated; the tower can grow up to about 15 cm.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which country spans the most time zones?",
+   "opts": [
+    "Russia",
+    "China",
+    "France",
+    "USA"
+   ],
+   "a": 2,
+   "why": "With its overseas territories, France spans 12 time zones.",
+   "bubble_ask": "Your first guess might be wrong!",
+   "bubble_reveal": "Overseas territories change everything!",
+   "lvl": "hard"
+  },
+  {
+   "q": "Stored properly, which food can last for thousands of years?",
+   "opts": [
+    "Bread",
+    "Honey",
+    "Cheese",
+    "Milk"
+   ],
+   "a": 1,
+   "why": "Low moisture and acidity stop most microbes from growing.",
+   "fact": "Archaeologists have found jars of honey thousands of years old in Egyptian tombs.",
+   "lvl": "hard"
+  },
+  {
+   "q": "In chess, what happens when a pawn reaches the last row?",
+   "opts": [
+    "It promotes to any piece but a king",
+    "The game ends",
+    "It moves back",
+    "It leaves the board"
+   ],
+   "a": 0,
+   "why": "The pawn can become a queen, rook, bishop or knight.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Birds are the living descendants of which group?",
+   "opts": [
+    "Fish",
+    "Amphibians",
+    "Mammals",
+    "Dinosaurs"
+   ],
+   "a": 3,
+   "why": "Birds descend from theropod dinosaurs.",
+   "bubble_reveal": "That sparrow in your garden? A dinosaur!",
+   "lvl": "hard"
+  },
+  {
+   "q": "Where were the first modern Olympic Games held?",
+   "opts": [
+    "Rome",
+    "London",
+    "Paris",
+    "Athens"
+   ],
+   "a": 3,
+   "why": "The modern Olympics began in Athens in 1896.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which metal is liquid at room temperature?",
+   "opts": [
+    "Lead",
+    "Tin",
+    "Gallium",
+    "Mercury"
+   ],
+   "a": 3,
+   "why": "Gallium, though, melts at 29.8 °C, warm enough to melt in your hand.",
+   "bubble_ask": "Expert round! There's a trap here.",
+   "bubble_reveal": "Picked gallium? So close!",
+   "lvl": "expert"
+  },
+  {
+   "q": "Around which year did Gutenberg develop his printing press?",
+   "opts": [
+    "1240",
+    "1440",
+    "1640",
+    "1740"
+   ],
+   "a": 1,
+   "why": "Gutenberg developed movable-type printing in Mainz around 1440.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which planet spins as if it's lying on its side?",
+   "opts": [
+    "Saturn",
+    "Uranus",
+    "Venus",
+    "Neptune"
+   ],
+   "a": 1,
+   "why": "Uranus is tilted about 98 degrees.",
+   "fact": "On Uranus, each pole gets around 42 years of continuous daylight.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which language is officially written in both Latin and Cyrillic scripts?",
+   "opts": [
+    "Russian",
+    "Serbian",
+    "Croatian",
+    "Bulgarian"
+   ],
+   "a": 1,
+   "why": "Both scripts are used in Serbia; Cyrillic is the constitutional one.",
+   "bubble_reveal": "You finished the quiz, well done!",
+   "lvl": "expert"
+  }
+ ]
+}
