@@ -163,15 +163,20 @@ def frame_intro(t, S):
     paste_mascot(img, 420, 560, 540, scale=max(0.01, k))
     a1 = ease((t - 0.3) / 0.5); a2 = ease((t - 0.6) / 0.5); a3 = ease((t - 0.9) / 0.5)
     x = 880
-    tw = d.textlength(S["title"], font=font(F_BOLD, 34))
-    d.rounded_rectangle((x, 270, x + tw + 60, 330), radius=30, fill=with_alpha(ORANGE, 255 * a1))
-    d.text((x + 30, 276), S["title"], font=font(F_BOLD, 34), fill=with_alpha(WHITE, 255 * a1))
     fb = font(F_BOLD, 200)
     while d.textlength(S["intro_big"], font=fb) > W - x - 90 and fb.size > 80:
         fb = font(F_BOLD, fb.size - 4)
-    d.text((x - 6 + (1 - a2) * 40, 350 + (200 - fb.size) * 0.6), S["intro_big"], font=fb, fill=with_alpha(WHITE, 255 * a2))
-    d.text((x + (1 - a3) * 40, 600), S["intro_sub"], font=font(F_BOLD, 64), fill=with_alpha(ORANGE, 255 * a3))
-    d.text((x + (1 - a3) * 40, 690), S["intro_note"], font=font(F_REG, 40), fill=with_alpha(SOFT, 255 * a3))
+    d.text((x - 6 + (1 - a2) * 40, 300 + (200 - fb.size) * 0.6), S["intro_big"], font=fb, fill=with_alpha(WHITE, 255 * a2))
+    # alt satır: günün konusu (bugünkü tema), altında kısa not
+    ft = font(F_BOLD, 72)
+    while d.textlength(S["title"], font=ft) > W - x - 70 and ft.size > 36:
+        ft = font(F_BOLD, ft.size - 2)
+    d.text((x + (1 - a3) * 40, 560), S["title"], font=ft, fill=with_alpha(ORANGE, 255 * a3))
+    note = f'{S["intro_sub"]} · {S["intro_note"]}'
+    fn = font(F_REG, 40)
+    while d.textlength(note, font=fn) > W - x - 70 and fn.size > 26:
+        fn = font(F_REG, fn.size - 1)
+    d.text((x + (1 - a3) * 40, 670), note, font=fn, fill=with_alpha(SOFT, 255 * a3))
     if S.get("intro_bubble"):
         bubble(d, 560, 820, S["intro_bubble"], ease((t - 1.3) / 0.4), max_w=560, size=36, tail="left") if False else None
         ab = ease((t - 1.3) / 0.4)

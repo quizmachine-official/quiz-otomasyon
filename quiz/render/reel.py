@@ -56,10 +56,15 @@ def frame_hook(t, S, T, n):
     hb = (T["lv_big"].format(lv=S["levels"][lvl]) if lvl else T["hook_big"].format(n=n)); fb = font(F_BOLD, 150)
     while d.textlength(hb, font=fb) > W - 120 and fb.size > 60: fb = font(F_BOLD, fb.size - 4)
     ct(d, W / 2, 980 + (150 - fb.size) * 0.5 + (1 - a) * 30, hb, fb, with_alpha(WHITE, 255 * a))
+    # alt satır: günün konusu; altında kısa not
+    a2 = ease((t - 0.6) / 0.4)
+    ft = font(F_BOLD, 66)
+    while d.textlength(S["title"], font=ft) > W - 100 and ft.size > 34: ft = font(F_BOLD, ft.size - 2)
+    ct(d, W / 2, 1165, S["title"], ft, with_alpha(LEVEL_COLORS[lvl] if lvl else ORANGE, 255 * a2))
     sub = T["lv_sub"].format(n=n) if lvl else T["hook_sub"]
-    fs = font(F_BOLD, 64)
-    while d.textlength(sub, font=fs) > W - 100 and fs.size > 36: fs = font(F_BOLD, fs.size - 2)
-    ct(d, W / 2, 1170, sub, fs, with_alpha(LEVEL_COLORS[lvl] if lvl else ORANGE, 255 * ease((t - 0.6) / 0.4)))
+    fs = font(F_REG, 46)
+    while d.textlength(sub, font=fs) > W - 100 and fs.size > 28: fs = font(F_REG, fs.size - 2)
+    ct(d, W / 2, 1265, sub, fs, with_alpha(SOFT, 255 * a2))
     img.alpha_composite(ov)
     return img
 
