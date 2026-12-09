@@ -25,6 +25,8 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
         run: python -m quiz.yt_auth "$(jq -r '.inputs.code' "$GITHUB_EVENT_PATH")"
       - name: Kaydet
         run: |

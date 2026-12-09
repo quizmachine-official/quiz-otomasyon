@@ -11,12 +11,13 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googlea
 def service(channel):
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
-    from quiz.yt_auth import stored_refresh_token
+    from quiz.yt_auth import stored_refresh_token, client
+    cid, csecret = client(channel)
     rt = os.environ.get(f"YT_REFRESH_TOKEN_{channel.upper()}") or stored_refresh_token(channel)
     if not rt:
         raise RuntimeError(f"YouTube {channel.upper()} izni yok (YT_REFRESH_TOKEN_{channel.upper()} ya da state/yt_token_{channel.upper()}.enc)")
     creds = Credentials(None, refresh_token=rt,
-                        client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
+                        client_id=cid, client_secret=csecret,
                         token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 

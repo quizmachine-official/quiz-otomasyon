@@ -17,7 +17,14 @@ channels:
     youtube:
       enabled: true
       video_time: "20:00"
-      short_time: "13:00"
+      # Seviye Shorts'ları (uzun videonun bölümlerinden dikey kesitler). Google API kotası proje başına günde
+      # ~6 yükleme; iki kanal tek projedeyken kanal başına 1 video + 2 Shorts sığar. EN kanalı kendi projesine
+      # geçince (YT_CLIENT_ID_EN / YT_CLIENT_SECRET_EN) medium ve hard satırlarının başındaki # kaldırılır.
+      shorts:
+        - {level: easy, time: "13:00"}
+        # - {level: medium, time: "16:00"}
+        # - {level: hard, time: "18:00"}
+        - {level: expert, time: "22:00"}
       category_id: "27"           # Eğitim
       default_language: tr
     instagram:
@@ -33,7 +40,11 @@ channels:
     youtube:
       enabled: true
       video_time: "02:00"         # ABD akşamına denk gelir
-      short_time: "21:00"
+      shorts:
+        - {level: easy, time: "17:00"}
+        # - {level: medium, time: "19:00"}
+        # - {level: hard, time: "21:00"}
+        - {level: expert, time: "23:00"}
       category_id: "27"
       default_language: en
     instagram:

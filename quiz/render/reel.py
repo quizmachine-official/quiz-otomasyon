@@ -9,12 +9,18 @@ import quiz_long as Q
 from quiz_long import font, ease, pop, wrap, with_alpha, F_BOLD, F_REG, ORANGE, WHITE, GREEN, GREEN_D, RED, SOFT, LETTERS
 
 W, H, FPS = 1080, 1920, 30
+LEVEL_COLORS = {"easy": (46, 204, 113), "medium": (255, 140, 26), "hard": (231, 76, 60), "expert": (155, 89, 182)}
+MODE = {"level": None}  # seviye Shorts'u üretilirken {"level": "easy"} vb.
 T_HOOK, T_ASK, T_REV, T_END = 2.2, 5.0, 2.6, 3.8
 TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
-           "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!"},
+           "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",
+           "lv_big": "{lv} TURU", "lv_sub": "{n} soru · kaçını bilirsin?", "lv_end1": "{total} sorunun tamamı kanalda!",
+           "lv_end2": "Skorunu yorumlara yaz!"},
     "en": {"hook_big": "{n} QUESTIONS", "hook_sub": "Can you get them all?", "q": "QUESTION", "end1": "Drop your answer below!",
-           "end2": "Full quiz on YouTube", "bubble": "The last one is tough!"},
+           "end2": "Full quiz on YouTube", "bubble": "The last one is tough!",
+           "lv_big": "{lv} ROUND", "lv_sub": "{n} questions · how many can you get?", "lv_end1": "All {total} questions on the channel!",
+           "lv_end2": "Drop your score below!"},
 }
 
 def make_bg():
@@ -46,10 +52,14 @@ def frame_hook(t, S, T, n):
     k = pop(t / 0.5)
     Q.paste_mascot(img, 380, W / 2, 720, scale=max(0.01, k))
     a = ease((t - 0.3) / 0.4)
-    hb = T["hook_big"].format(n=n); fb = font(F_BOLD, 150)
+    lvl = MODE["level"]
+    hb = (T["lv_big"].format(lv=S["levels"][lvl]) if lvl else T["hook_big"].format(n=n)); fb = font(F_BOLD, 150)
     while d.textlength(hb, font=fb) > W - 120 and fb.size > 60: fb = font(F_BOLD, fb.size - 4)
     ct(d, W / 2, 980 + (150 - fb.size) * 0.5 + (1 - a) * 30, hb, fb, with_alpha(WHITE, 255 * a))
-    ct(d, W / 2, 1170, T["hook_sub"], font(F_BOLD, 64), with_alpha(ORANGE, 255 * ease((t - 0.6) / 0.4)))
+    sub = T["lv_sub"].format(n=n) if lvl else T["hook_sub"]
+    fs = font(F_BOLD, 64)
+    while d.textlength(sub, font=fs) > W - 100 and fs.size > 36: fs = font(F_BOLD, fs.size - 2)
+    ct(d, W / 2, 1170, sub, fs, with_alpha(LEVEL_COLORS[lvl] if lvl else ORANGE, 255 * ease((t - 0.6) / 0.4)))
     img.alpha_composite(ov)
     return img
 
@@ -57,9 +67,10 @@ def frame_q(t, S, T, q, idx, n, reveal, final):
     img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     header(img, d, S)
     # soru etiketi
-    lab = f'{T["q"]} {idx + 1}/{n}'
+    lvl = MODE["level"]
+    lab = (f'{S["levels"][lvl]} · ' if lvl else "") + f'{T["q"]} {idx + 1}/{n}'
     f = font(F_BOLD, 38); tw = d.textlength(lab, font=f)
-    d.rounded_rectangle((W / 2 - tw / 2 - 30, 300, W / 2 + tw / 2 + 30, 362), radius=31, fill=ORANGE)
+    d.rounded_rectangle((W / 2 - tw / 2 - 30, 300, W / 2 + tw / 2 + 30, 362), radius=31, fill=LEVEL_COLORS[lvl] if lvl else ORANGE)
     ct(d, W / 2, 308, lab, f, WHITE)
     # soru
     fq = font(F_BOLD, 70)
@@ -111,15 +122,31 @@ def frame_q(t, S, T, q, idx, n, reveal, final):
     img.alpha_composite(ov)
     return img
 
+def frame_end(t, S, T):
+    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    header(img, d, S)
+    Q.paste_mascot(img, 360, W / 2, 700, scale=max(0.01, pop(t / 0.5)))
+    a = ease((t - 0.2) / 0.4)
+    l1 = T["lv_end1"].format(total=len(S["questions"])); f1 = font(F_BOLD, 76)
+    lines = wrap(d, l1, f1, 940); y = 960
+    for ln in lines: ct(d, W / 2, y, ln, f1, with_alpha(WHITE, 255 * a)); y += 96
+    d.rounded_rectangle((140, y + 40, 940, y + 170), radius=40, fill=with_alpha(ORANGE, 255 * ease((t - 0.5) / 0.4)))
+    ct(d, W / 2, y + 74, T["lv_end2"], font(F_BOLD, 52), with_alpha(WHITE, 255 * ease((t - 0.5) / 0.4)))
+    img.alpha_composite(ov)
+    return img
+
 def scenes(S, picks):
     n = len(picks); out = [("hook", T_HOOK, {})]
+    lvl = MODE["level"]
     for j, qi in enumerate(picks):
-        final = j == n - 1
+        final = (j == n - 1) and not lvl
         out.append(("q", T_ASK + (T_END if final else T_REV), {"qi": qi, "idx": j, "final": final}))
+    if lvl: out.append(("end", 3.5, {}))
     return out
 
 def draw(kind, t, S, T, kw, n):
     if kind == "hook": return frame_hook(t, S, T, n)
+    if kind == "end": return frame_end(t, S, T)
     return frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, t >= T_ASK, kw["final"])
 
 def audio(sc, path):
@@ -131,6 +158,8 @@ def audio(sc, path):
     for kind, dur, kw in sc:
         if kind == "hook":
             for k, f in enumerate([523.25, 659.25, 783.99]): add(Q.tone(f, 0.5, 0.2), t0 + 0.1 + k * 0.1)
+        elif kind == "end":
+            for k, f in enumerate([783.99, 659.25, 783.99, 1046.5]): add(Q.tone(f, 0.4, 0.18), t0 + 0.1 + k * 0.12)
         else:
             for s in range(int(T_ASK)):
                 hi = T_ASK - s <= 2
@@ -149,11 +178,24 @@ def main():
     S = json.load(open(src, encoding="utf-8"))
     render_reel(S, picks, out, frames="--frames" in sys.argv)
 
+def render_level_short(S, level, out, n=4, avoid=(), frames=False):
+    """Uzun videonun bir zorluk bölümünden dikey Shorts: '<SEVİYE> TUR', n soru (hepsi cevaplı), sonda 'tamamı kanalda' kartı."""
+    idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == level]
+    pick = [i for i in idx if i not in avoid][:n]
+    if len(pick) < n: pick += [i for i in idx if i not in pick][:n - len(pick)]
+    MODE["level"] = level
+    try:
+        return render_reel(S, pick, out, frames=frames)
+    finally:
+        MODE["level"] = None
+
 def render_reel(S, picks, out, frames=False):
     T = TXT[S.get("lang", "tr")]
     init(); sc = scenes(S, picks); n = len(picks)
     if frames:
-        fr = [draw("hook", 1.5, S, T, {}, n), draw("q", 3.0, S, T, sc[1][2], n), draw("q", 6.5, S, T, sc[1][2], n), draw("q", 7.5, S, T, sc[-1][2], n)]
+        last = sc[-1]
+        fr = [draw("hook", 1.5, S, T, {}, n), draw("q", 3.0, S, T, sc[1][2], n), draw("q", 6.5, S, T, sc[1][2], n),
+              draw(last[0], 2.5 if last[0] == "end" else 7.5, S, T, last[2], n)]
         sheet = Image.new("RGB", (4 * 540 + 50, 960 + 20), (90, 90, 90))
         for i, im in enumerate(fr): sheet.paste(im.convert("RGB").resize((540, 960)), (10 + i * 550, 10))
         sheet.save(os.path.splitext(out)[0] + "_frames.png"); return

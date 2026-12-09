@@ -92,6 +92,11 @@ def render_all(S, day, outdir, row, log=log):
     if not (reuse and os.path.exists(p("reel.mp4"))):
         reel.render_reel(S, m["reel_picks"], p("reel.mp4"))
     files["reel"] = p("reel.mp4")
+    for sh in ch["youtube"].get("shorts", []):
+        lv = sh["level"]; log(f"[{lang}] shorts: {lv}")
+        if not (reuse and os.path.exists(p(f"short_{lv}.mp4"))):
+            reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=m.get("reel_picks") or ())
+        files[f"short_{lv}"] = p(f"short_{lv}.mp4")
     log(f"[{lang}] story'ler")
     social.story_q(S, m["story_pick"], p("story1.jpg")); social.story_answer(S, m["story_pick"], p("story2.jpg"))
     social.story_new(S, files["thumbnail"], p("story3.jpg"))
@@ -121,9 +126,13 @@ def manifest_entries(S, files, day, row):
         E.append(dict(platform="youtube", channel=lang, kind="video", file=files["video"], thumbnail=files["thumbnail"],
                       title=title[:100], description=desc, tags=tags, category_id=yt["category_id"],
                       language=yt["default_language"], publish_at=at(day, yt["video_time"])))
-        E.append(dict(platform="youtube", channel=lang, kind="short", file=files["reel"],
-                      title=(title[:88] + " #shorts"), description=(m.get("reel_caption") or "") + "\n\n" + s["reel_tail"],
-                      tags=tags, category_id=yt["category_id"], language=yt["default_language"], publish_at=at(day, yt["short_time"])))
+        base_t = (m.get("thumb_top") or S["title"]).strip()
+        for sh in yt.get("shorts", []):
+            lv = sh["level"]
+            stitle = f'{base_t} | {s["short_round"].format(lv=s["levels"][lv].capitalize() if lang == "en" else s["levels"][lv].title())} #shorts'
+            E.append(dict(platform="youtube", channel=lang, kind="short", level=lv, file=files[f"short_{lv}"],
+                          title=stitle[:100], description=s["short_desc"] + "\n{video_url}\n\n" + " ".join(s["hashtags"][:4]),
+                          tags=tags, category_id=yt["category_id"], language=yt["default_language"], publish_at=at(day, sh["time"])))
     if ig.get("enabled"):
         cap = (m.get("reel_caption") or "") + "\n" + s["reel_tail"]
         E.append(dict(platform="instagram", channel=lang, kind="reel", file=files["reel"], caption=cap, publish_at=at(day, ig["reel_time"])))
