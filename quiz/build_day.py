@@ -71,8 +71,12 @@ def assemble(G, lang, series, theme):
     return S
 
 def at(day, hhmm):
+    """'20:00' o gün; '+1 11:00' ertesi gün. 06:00'dan önceki saatler zaten ertesi güne düşer."""
+    plus = 0
+    if hhmm.startswith("+"):
+        p, hhmm = hhmm.split(None, 1); plus = int(p[1:])
     h, m = map(int, hhmm.split(":"))
-    d = day if h >= 6 else day + timedelta(days=1)  # gece yarısından sonraki saatler ertesi güne düşer
+    d = (day if h >= 6 else day + timedelta(days=1)) + timedelta(days=plus)
     return datetime(d.year, d.month, d.day, h, m, tzinfo=TZ).isoformat()
 
 def render_all(S, day, outdir, row, log=log):
