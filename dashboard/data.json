@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:16:16.783716+03:00",
+ "updated": "2026-12-09T23:44:22.760886+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -84,7 +84,7 @@
       "published": "2026-12-09T17:00:30Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration": 389,
@@ -97,7 +97,7 @@
       "published": "2026-12-09T12:41:56Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "duration": 34,
@@ -207,7 +207,7 @@
       "published": "2026-12-09T18:00:17Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration": 34,
@@ -244,13 +244,13 @@
    "date": "2026-12-09",
    "tr_yt_subs": 1,
    "tr_yt_views": 0,
-   "tr_yt_short_views": 1,
-   "tr_yt_long_views": 0,
+   "tr_yt_short_views": 7,
+   "tr_yt_long_views": 3,
    "tr_ig_followers": 0,
    "tr_ig_likes": 0,
    "en_yt_subs": 1,
    "en_yt_views": 0,
-   "en_yt_short_views": 0,
+   "en_yt_short_views": 3,
    "en_yt_long_views": 0,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -658,8 +658,8 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-09T20:15:53Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48395617599"
+    "at": "2026-12-09T20:44:00Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48401029976"
    }
   ],
   "links": {
