@@ -18,4 +18,4 @@ for ch in ("tr", "en"):
                 print(f"   - {v['snippet']['title'][:50]} | {s.get('privacyStatus')} | publishAt={s.get('publishAt')} "
                       f"| uploadStatus={s.get('uploadStatus')} | failure/reject={s.get('failureReason') or s.get('rejectionReason')}")
     except Exception as e:
-        print(f"{ch.upper()}: HATA {e}")
+        import traceback; print(f"{ch.upper()}: HATA {e!r}"); traceback.print_exc()
