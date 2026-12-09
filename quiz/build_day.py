@@ -151,13 +151,28 @@ def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True
                                   "youtube_title": row.get(f"{lang}_title") or S["title"], "youtube_intro": "", "tags": [],
                                   "reel_caption": "", "carousel_caption": ""})
         else:
-            G = generate.generate(lang, theme, row.get("special", ""), series, CFG["models"]["generate"])
-            S = assemble(G, lang, series, theme)
-            S, unresolved = verify.verify_and_fix(S, lang, theme, CFG["models"]["verify"],
-                                                  web_search=CFG["models"].get("verify_web_search", False), log=log)
-            if unresolved:
-                manifest["warnings"].append(f"{lang}: {len(unresolved)} soru doğrulanamadı (soru no: {[i + 1 for i in unresolved]})")
-            S = generate.normalize(S) if not unresolved else S
+            pre = os.path.join(ROOT, "sets", f"{day}_{lang}.json")
+            if os.path.exists(pre):
+                # Haftalık görevin önceden yazdığı set (Claude üyeliğiyle, ek ücretsiz)
+                log(f"[{lang}] hazır set kullanılıyor: {pre}")
+                G = json.load(open(pre, encoding="utf-8"))
+                errs = generate.check_set(G, lang)
+                errs = [e for e in errs if "daha önce kullanılmış" not in e or not os.environ.get("QUIZ_IGNORE_DUP")]
+                if errs:
+                    manifest["warnings"].append(f"{lang}: hazır sette sorunlar: {errs[:5]}")
+                S = assemble(generate.normalize(G), lang, series, theme)
+            elif os.environ.get("ANTHROPIC_API_KEY"):
+                G = generate.generate(lang, theme, row.get("special", ""), series, CFG["models"]["generate"])
+                S = assemble(G, lang, series, theme)
+                S, unresolved = verify.verify_and_fix(S, lang, theme, CFG["models"]["verify"],
+                                                      web_search=CFG["models"].get("verify_web_search", False), log=log)
+                if unresolved:
+                    manifest["warnings"].append(f"{lang}: {len(unresolved)} soru doğrulanamadı (soru no: {[i + 1 for i in unresolved]})")
+                S = generate.normalize(S) if not unresolved else S
+            else:
+                msg = f"{lang}: {day} için soru seti yok (sets/{day}_{lang}.json bulunamadı), bu dil atlandı"
+                log(msg); manifest["warnings"].append(msg)
+                continue
         set_path = os.path.join(out, f"{day}_{lang}_set.json")
         json.dump(S, open(set_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         manifest["sets"][lang] = set_path
