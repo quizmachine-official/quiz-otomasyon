@@ -1,0 +1,421 @@
+{
+ "screen_title": "OLİMPİYATLAR",
+ "intro_bubble": "Meşale yandı, oyunlar başlıyor!",
+ "section_bubbles": {
+  "easy": "Isınma turu, start çizgisindeyiz!",
+  "medium": "Yarı finale geldik...",
+  "hard": "Final heyecanı başladı!",
+  "expert": "Buraya geldiysen kürsüdesin!"
+ },
+ "score_labels": [
+  "Katılım belgesi senin!",
+  "Bronz madalya!",
+  "Gümüş madalya!",
+  "Altın madalya!"
+ ],
+ "youtube_title": "Olimpiyat Testi: Antik Yunan'dan Bugüne 🥇",
+ "youtube_intro": "Antik Olympia'dan Paris 2024'e, Naim Süleymanoğlu'ndan Usain Bolt'a 30 soruluk olimpiyat testi. Kaç madalya topladın? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "olimpiyat",
+  "spor",
+  "olimpiyat oyunları",
+  "Naim Süleymanoğlu",
+  "spor tarihi",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "OLİMPİYATLAR",
+ "thumb_badge": "ANTİK YUNAN'DAN BUGÜNE",
+ "reel_caption": "Olimpiyat testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🥇 #quiz #genelkültür #olimpiyat #spor",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🥇 #quiz #genelkültür #olimpiyat #spor",
+ "questions": [
+  {
+   "q": "Olimpiyat bayrağında kaç halka vardır?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "a": 1,
+   "why": "Bayrakta iç içe geçmiş beş halka bulunur.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, start verildi!",
+   "bubble_reveal": "Beş halka, beş kıta!"
+  },
+  {
+   "q": "Antik Olimpiyat oyunları hangi ülkede başladı?",
+   "opts": [
+    "İtalya",
+    "Yunanistan",
+    "Mısır",
+    "Türkiye"
+   ],
+   "a": 1,
+   "why": "Oyunlar Antik Yunan'daki Olympia'da düzenlenirdi.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Yaz Olimpiyatları kaç yılda bir yapılır?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "why": "Yaz Olimpiyatları dört yılda bir düzenlenir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Olimpiyatlarda üçüncü olana hangi madalya verilir?",
+   "opts": [
+    "Altın",
+    "Gümüş",
+    "Bronz",
+    "Platin"
+   ],
+   "a": 2,
+   "why": "Birinciye altın, ikinciye gümüş, üçüncüye bronz verilir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Olimpiyat ateşi geleneksel olarak nerede yakılır?",
+   "opts": [
+    "Atina",
+    "Olympia",
+    "Roma",
+    "Sparta"
+   ],
+   "a": 1,
+   "why": "Ateş, Yunanistan'daki antik Olympia'da güneş ışığıyla yakılır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangisi bir Kış Olimpiyatları sporudur?",
+   "opts": [
+    "Kayak",
+    "Yüzme",
+    "Basketbol",
+    "Voleybol"
+   ],
+   "a": 0,
+   "why": "Kayak, Kış Olimpiyatları'nın temel sporlarındandır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Modern Olimpiyatlar ilk kez hangi şehirde yapıldı?",
+   "opts": [
+    "Paris",
+    "Londra",
+    "Atina",
+    "Roma"
+   ],
+   "a": 2,
+   "why": "İlk modern oyunlar 1896'da Atina'da yapıldı.",
+   "lvl": "easy",
+   "bubble_reveal": "Her şey Atina'da başladı!"
+  },
+  {
+   "q": "Engelli sporcuların olimpiyatına ne ad verilir?",
+   "opts": [
+    "Paralimpik Oyunlar",
+    "Deaflimpik",
+    "Universiade",
+    "Akdeniz Oyunları"
+   ],
+   "a": 0,
+   "why": "Paralimpik Oyunlar, olimpiyatlarla aynı yıl ve şehirde yapılır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Usain Bolt hangi ülkenin sporcusudur?",
+   "opts": [
+    "Jamaika",
+    "ABD",
+    "Kenya",
+    "Trinidad ve Tobago"
+   ],
+   "a": 0,
+   "why": "Bolt, Jamaikalı efsanevi bir sprinterdir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Maraton koşusu yaklaşık kaç kilometredir?",
+   "opts": [
+    "21",
+    "30",
+    "42",
+    "50"
+   ],
+   "a": 2,
+   "why": "Maratonun resmi mesafesi 42,195 km'dir.",
+   "lvl": "easy",
+   "fact": "42,195 km, 1908 Londra'da koşulan mesafedir; 1921'de standart oldu."
+  },
+  {
+   "q": "Modern Olimpiyatların kurucusu kimdir?",
+   "opts": [
+    "Pierre de Coubertin",
+    "Avery Brundage",
+    "Juan A. Samaranch",
+    "Jacques Rogge"
+   ],
+   "a": 0,
+   "why": "Fransız Pierre de Coubertin oyunları 1896'da yeniden başlattı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "En çok olimpiyat madalyası kazanan sporcu kimdir?",
+   "opts": [
+    "Michael Phelps",
+    "Usain Bolt",
+    "Larisa Latınina",
+    "Carl Lewis"
+   ],
+   "a": 0,
+   "why": "ABD'li yüzücü Phelps toplam 28 madalyanın sahibidir.",
+   "lvl": "medium",
+   "fact": "Phelps'in 28 madalyasının 23'ü altındır."
+  },
+  {
+   "q": "Olimpiyat halkalarında hangi renk yoktur?",
+   "opts": [
+    "Mavi",
+    "Mor",
+    "Yeşil",
+    "Kırmızı"
+   ],
+   "a": 1,
+   "why": "Halkalar mavi, sarı, siyah, yeşil ve kırmızıdır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Türkiye'nin en çok olimpiyat madalyası aldığı dal?",
+   "opts": [
+    "Güreş",
+    "Halter",
+    "Boks",
+    "Atletizm"
+   ],
+   "a": 0,
+   "why": "Güreş, Türkiye'nin olimpiyatlardaki en başarılı dalıdır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Naim Süleymanoğlu hangi sporla ünlüdür?",
+   "opts": [
+    "Halter",
+    "Güreş",
+    "Judo",
+    "Boks"
+   ],
+   "a": 0,
+   "why": "Üç olimpiyatta üst üste altın kazanan bir halterciydi.",
+   "lvl": "medium",
+   "bubble_reveal": "Cep Herkülü'nü unutmak olmaz!"
+  },
+  {
+   "q": "2024 Yaz Olimpiyatları hangi şehirde yapıldı?",
+   "opts": [
+    "Paris",
+    "Tokyo",
+    "Los Angeles",
+    "Roma"
+   ],
+   "a": 0,
+   "why": "Paris oyunlara 1924'ten tam 100 yıl sonra yeniden ev sahipliği yaptı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Antik Olimpiyatlar hangi tanrı onuruna yapılırdı?",
+   "opts": [
+    "Zeus",
+    "Apollon",
+    "Ares",
+    "Poseidon"
+   ],
+   "a": 0,
+   "why": "Olympia, Zeus'a adanmış kutsal bir alandı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Citius, Altius, Fortius' sloganının anlamı nedir?",
+   "opts": [
+    "Daha hızlı, yüksek, güçlü",
+    "Barış, dostluk, saygı",
+    "Cesaret, onur, zafer",
+    "Birlik, beraberlik, güç"
+   ],
+   "a": 0,
+   "why": "Latince 'daha hızlı, daha yüksek, daha güçlü' demektir.",
+   "lvl": "medium",
+   "fact": "2021'de slogana 'Communiter' (birlikte) kelimesi eklendi."
+  },
+  {
+   "q": "Kış Olimpiyatları ilk kez hangi yıl yapıldı?",
+   "opts": [
+    "1896",
+    "1924",
+    "1948",
+    "1960"
+   ],
+   "a": 1,
+   "why": "İlk Kış Olimpiyatları 1924'te Fransa'nın Chamonix kentindeydi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Kulplu beygir hangi spor dalının aletidir?",
+   "opts": [
+    "Cimnastik",
+    "Binicilik",
+    "Halter",
+    "Eskrim"
+   ],
+   "a": 0,
+   "why": "Kulplu beygir, artistik cimnastikte erkeklerin aletidir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "1936 Berlin'de 4 altın kazanan ABD'li atlet kimdir?",
+   "opts": [
+    "Jesse Owens",
+    "Carl Lewis",
+    "Jim Thorpe",
+    "Bob Beamon"
+   ],
+   "a": 0,
+   "why": "Jesse Owens 100 m, 200 m, uzun atlama ve bayrakta kazandı.",
+   "lvl": "hard",
+   "bubble_ask": "Final heyecanı başladı!"
+  },
+  {
+   "q": "Hem Yaz hem Kış Olimpiyatı yapan ilk şehir hangisi?",
+   "opts": [
+    "Pekin",
+    "Londra",
+    "Los Angeles",
+    "Tokyo"
+   ],
+   "a": 0,
+   "why": "Pekin 2008 Yaz ve 2022 Kış oyunlarına ev sahipliği yaptı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Nadia Comăneci 1976'da hangi tarihi puanı aldı?",
+   "opts": [
+    "9,9",
+    "10,0",
+    "9,5",
+    "8,0"
+   ],
+   "a": 1,
+   "why": "Olimpiyat tarihinde cimnastikte ilk kusursuz 10'u aldı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Antik oyunların en eski kayıtlı yarışı hangisidir?",
+   "opts": [
+    "Stadion koşusu",
+    "Maraton",
+    "Araba yarışı",
+    "Pankration"
+   ],
+   "a": 0,
+   "why": "Yaklaşık 190 metrelik kısa sprint, stadion koşusuydu.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Türkiye ilk olimpiyat altınını hangi yıl kazandı?",
+   "opts": [
+    "1936",
+    "1948",
+    "1960",
+    "1984"
+   ],
+   "a": 1,
+   "why": "1948 Londra'da güreşte altın madalyalar geldi.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Olimpiyat bayrağı ilk kez hangi oyunlarda dalgalandı?",
+   "opts": [
+    "1896 Atina",
+    "1920 Anvers",
+    "1936 Berlin",
+    "1948 Londra"
+   ],
+   "a": 1,
+   "why": "Beş halkalı bayrak ilk kez 1920 Anvers'te kullanıldı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Antik Olimpiyatların ilk kaydı hangi yıla dayanır?",
+   "opts": [
+    "MÖ 776",
+    "MÖ 490",
+    "MÖ 1200",
+    "MS 100"
+   ],
+   "a": 0,
+   "why": "Geleneksel olarak ilk oyunlar MÖ 776'da yapıldı.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Antik Olimpiyatları sona erdiren Roma imparatoru?",
+   "opts": [
+    "I. Theodosius",
+    "Neron",
+    "Konstantin",
+    "Jüstinyen"
+   ],
+   "a": 0,
+   "why": "Oyunlar 393 civarında Theodosius döneminde sona erdi.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Olimpiyat meşale koşusu ilk kez hangi oyunlarda yapıldı?",
+   "opts": [
+    "1896 Atina",
+    "1928 Amsterdam",
+    "1936 Berlin",
+    "1960 Roma"
+   ],
+   "a": 2,
+   "why": "Olympia'dan stada meşale koşusu ilk kez 1936'da yapıldı.",
+   "lvl": "expert",
+   "fact": "Olimpiyat ateşi ilk kez 1928'de yandı; meşale koşusu 1936'da eklendi."
+  },
+  {
+   "q": "Maraton adını veren efsanevi koşucu kimdir?",
+   "opts": [
+    "Pheidippides",
+    "Leonidas",
+    "Perikles",
+    "Herodot"
+   ],
+   "a": 0,
+   "why": "Efsaneye göre Maraton'dan Atina'ya zafer haberini taşıdı.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, finiş çizgisi göründü!",
+   "bubble_reveal": "Altın madalya senin!"
+  }
+ ],
+ "reel_picks": [
+  11,
+  14,
+  22,
+  25
+ ],
+ "carousel_picks": [
+  0,
+  6,
+  13,
+  17,
+  24
+ ],
+ "story_pick": 10
+}

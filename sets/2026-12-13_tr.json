@@ -1,0 +1,421 @@
+{
+ "screen_title": "HAYVANLAR ALEMİ",
+ "intro_bubble": "Bugün doğa belgeseli modundayız!",
+ "section_bubbles": {
+  "easy": "Isınma turu, safari başlıyor!",
+  "medium": "Ormanın derinliklerine giriyoruz...",
+  "hard": "Vahşi doğa zorlaşıyor!",
+  "expert": "Buraya geldiysen gerçek bir doğa bilimcisin!"
+ },
+ "score_labels": [
+  "Hayvanat bahçesi ziyaretçisi",
+  "Doğa sever",
+  "Belgesel ustası",
+  "Gerçek bir zoolog!"
+ ],
+ "youtube_title": "Hayvanlar Alemi Testi: Şaşırtıcı Canlılar 🐾",
+ "youtube_intro": "Van kedisinden mavi balinaya, sinek kuşundan aksolotle 30 soruluk hayvanlar alemi testi. Kaçını bildin? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "hayvanlar",
+  "doğa",
+  "biyoloji",
+  "hayvanlar alemi",
+  "ilginç bilgiler",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "HAYVANLAR",
+ "thumb_badge": "ŞAŞIRTICI CANLILAR",
+ "reel_caption": "Hayvanlar alemi testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🐾 #quiz #genelkültür #hayvanlar #bilgiyarışması",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🐾 #quiz #genelkültür #hayvanlar #doğa",
+ "questions": [
+  {
+   "q": "Hangisi bir memelidir?",
+   "opts": [
+    "Yunus",
+    "Köpekbalığı",
+    "Penguen",
+    "Kaplumbağa"
+   ],
+   "a": 0,
+   "why": "Yunuslar akciğerle nefes alır ve yavrularını emzirir.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, safari başlıyor!",
+   "bubble_reveal": "Balık sanılan bir memeli!"
+  },
+  {
+   "q": "Arıların ürettiği tatlı besin hangisidir?",
+   "opts": [
+    "Bal",
+    "Pekmez",
+    "Reçel",
+    "Şurup"
+   ],
+   "a": 0,
+   "why": "Bal arıları çiçek nektarını bala dönüştürür.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangi hayvana 'çöl gemisi' denir?",
+   "opts": [
+    "Deve",
+    "At",
+    "Fil",
+    "Zürafa"
+   ],
+   "a": 0,
+   "why": "Deve, susuzluğa dayanıklılığıyla çölün taşıtıdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Pandalar en çok hangi bitkiyle beslenir?",
+   "opts": [
+    "Bambu",
+    "Okaliptüs",
+    "Mısır",
+    "Yosun"
+   ],
+   "a": 0,
+   "why": "Dev pandaların beslenmesinin büyük kısmı bambudur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Koalalar doğada hangi kıtada yaşar?",
+   "opts": [
+    "Afrika",
+    "Avustralya",
+    "Güney Amerika",
+    "Asya"
+   ],
+   "a": 1,
+   "why": "Koalalar yalnızca Avustralya'da yaşar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kurbağa yavrusuna ne ad verilir?",
+   "opts": [
+    "İribaş",
+    "Tırtıl",
+    "Pupa",
+    "Civciv"
+   ],
+   "a": 0,
+   "why": "Kurbağalar yumurtadan iribaş olarak çıkar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangisi soğukkanlı bir hayvandır?",
+   "opts": [
+    "Yılan",
+    "Kedi",
+    "Kartal",
+    "Yunus"
+   ],
+   "a": 0,
+   "why": "Sürüngenlerin vücut ısısı ortama göre değişir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangi kuş uçamaz?",
+   "opts": [
+    "Devekuşu",
+    "Kartal",
+    "Leylek",
+    "Martı"
+   ],
+   "a": 0,
+   "why": "Devekuşu uçamaz ama çok hızlı koşar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Ankara keçisinin ünlü yününe ne ad verilir?",
+   "opts": [
+    "Tiftik",
+    "Kaşmir",
+    "Kuzu yünü",
+    "İpek"
+   ],
+   "a": 0,
+   "why": "Ankara keçisinden elde edilen parlak lif tiftiktir.",
+   "lvl": "easy",
+   "bubble_reveal": "Ankara'nın meşhur keçisi!"
+  },
+  {
+   "q": "Kanguru yavrusunu nerede taşır?",
+   "opts": [
+    "Kesesinde",
+    "Sırtında",
+    "Ağzında",
+    "Kuyruğunda"
+   ],
+   "a": 0,
+   "why": "Kanguru yavruları anne kesesinde büyür.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Mavi balina neyle beslenir?",
+   "opts": [
+    "Kril",
+    "Fok",
+    "Köpekbalığı",
+    "Yosun"
+   ],
+   "a": 0,
+   "why": "Dev mavi balina, minik karides benzeri krillerle beslenir.",
+   "lvl": "medium",
+   "fact": "Mavi balina, Dünya'da yaşamış bilinen en büyük hayvandır."
+  },
+  {
+   "q": "Bukalemunun ünlü özelliği nedir?",
+   "opts": [
+    "Renk değiştirebilmesi",
+    "Uçabilmesi",
+    "Zehirli olması",
+    "Su altında nefes alması"
+   ],
+   "a": 0,
+   "why": "Bukalemunlar derilerindeki hücrelerle renk değiştirir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Van kedisinin ünlü özelliği hangisidir?",
+   "opts": [
+    "Yüzmeyi sevmesi",
+    "Tüysüz olması",
+    "Kuyruksuz olması",
+    "Kulaksız olması"
+   ],
+   "a": 0,
+   "why": "Van kedileri suyu seven nadir kedilerdendir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangi hayvan kış uykusuna yatar?",
+   "opts": [
+    "Ayı",
+    "Kurt",
+    "Tilki",
+    "Geyik"
+   ],
+   "a": 0,
+   "why": "Ayılar kışı inlerinde uyuşuk halde geçirir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Penguenlerin neredeyse tamamı nerede yaşar?",
+   "opts": [
+    "Güney Yarımküre",
+    "Kuzey Kutbu",
+    "Alaska",
+    "Grönland"
+   ],
+   "a": 0,
+   "why": "Penguenler büyük ölçüde Güney Yarımküre'de yaşar.",
+   "lvl": "medium",
+   "bubble_reveal": "Kutup ayısıyla hiç karşılaşmazlar!"
+  },
+  {
+   "q": "Kangal köpeği hangi ilimizle özdeşleşmiştir?",
+   "opts": [
+    "Sivas",
+    "Kars",
+    "Van",
+    "Aksaray"
+   ],
+   "a": 0,
+   "why": "Kangal, Sivas'ın bir ilçesinin adını taşır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangi hayvan memeli olduğu halde yumurtlar?",
+   "opts": [
+    "Ornitorenk",
+    "Yarasa",
+    "Balina",
+    "Kanguru"
+   ],
+   "a": 0,
+   "why": "Ornitorenk yumurtlayan nadir memelilerdendir.",
+   "lvl": "medium",
+   "fact": "Yumurtlayan memeliler yalnızca ornitorenk ve ekidnelerdir."
+  },
+  {
+   "q": "Zürafanın boynunda kaç omur vardır?",
+   "opts": [
+    "7",
+    "12",
+    "20",
+    "30"
+   ],
+   "a": 0,
+   "why": "Zürafanın da insan gibi 7 boyun omuru vardır.",
+   "lvl": "medium",
+   "fact": "Zürafanın boyun omurlarının her biri 25 cm'yi aşabilir."
+  },
+  {
+   "q": "Yarasalar karanlıkta yönlerini nasıl bulur?",
+   "opts": [
+    "Ses yankısıyla",
+    "Koku alarak",
+    "Isıyı görerek",
+    "Yıldızlara bakarak"
+   ],
+   "a": 0,
+   "why": "Yarasalar sesin yankısını dinleyerek yön bulur.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangi kuş geri geri uçabilir?",
+   "opts": [
+    "Sinek kuşu",
+    "Kırlangıç",
+    "Atmaca",
+    "Serçe"
+   ],
+   "a": 0,
+   "why": "Sinek kuşu geri geri uçabilen tek kuştur.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Dünyanın en büyük kertenkelesi hangisidir?",
+   "opts": [
+    "Komodo ejderi",
+    "Yeşil iguana",
+    "Gila canavarı",
+    "Bukalemun"
+   ],
+   "a": 0,
+   "why": "Komodo ejderi 3 metreye kadar uzayabilir.",
+   "lvl": "hard",
+   "bubble_ask": "Vahşi doğa zorlaşıyor!"
+  },
+  {
+   "q": "Salyangozun dişli diline ne ad verilir?",
+   "opts": [
+    "Radula",
+    "Pençe",
+    "Anten",
+    "Manto"
+   ],
+   "a": 0,
+   "why": "Radula, binlerce küçük dişle kaplı bir dildir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Flamingoların pembe rengi neyden kaynaklanır?",
+   "opts": [
+    "Yedikleri besinlerden",
+    "Güneş ışığından",
+    "Sıcak sudan",
+    "Tüy boyasından"
+   ],
+   "a": 0,
+   "why": "Yedikleri alg ve karideslerdeki pigmentler onları pembeleştirir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Antik Mısır'da kutsal sayılan böcek hangisidir?",
+   "opts": [
+    "Bok böceği (skarabe)",
+    "Uğur böceği",
+    "Ateş böceği",
+    "Çekirge"
+   ],
+   "a": 0,
+   "why": "Skarabe, güneşin döngüsünü simgelerdi.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Pike dalışında en hızlı kuş hangisidir?",
+   "opts": [
+    "Gökdoğan",
+    "Kartal",
+    "Albatros",
+    "Kırlangıç"
+   ],
+   "a": 0,
+   "why": "Gökdoğan dalışta saatte 300 km'yi aşabilir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Aslan sürüsünde avı çoğunlukla kim yapar?",
+   "opts": [
+    "Dişi aslanlar",
+    "Erkek aslanlar",
+    "Yavrular",
+    "Yaşlı aslanlar"
+   ],
+   "a": 0,
+   "why": "Sürünün avını büyük ölçüde dişiler birlikte yapar.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Parmak izi insanınkine çok benzeyen hayvan hangisi?",
+   "opts": [
+    "Koala",
+    "Kedi",
+    "Köpek",
+    "Kartal"
+   ],
+   "a": 0,
+   "why": "Koala parmak izleri mikroskopta bile insanınkine benzer.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Bal arıları dans ederek neyi bildirir?",
+   "opts": [
+    "Besin kaynağının yerini",
+    "Kraliçenin ölümünü",
+    "Yağmurun geleceğini",
+    "Kovanın yaşını"
+   ],
+   "a": 0,
+   "why": "Sallanma dansı, çiçeklerin yönünü ve uzaklığını anlatır.",
+   "lvl": "expert",
+   "fact": "Arıların dans dilini çözen Karl von Frisch 1973'te Nobel aldı."
+  },
+  {
+   "q": "Tardigratlara hangi lakap verilir?",
+   "opts": [
+    "Su ayısı",
+    "Deniz tavşanı",
+    "Yosun kedisi",
+    "Toprak kurdu"
+   ],
+   "a": 0,
+   "why": "Bu minik canlılar aşırı koşullarda hayatta kalabilir.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Aksolotlun ünlü yeteneği nedir?",
+   "opts": [
+    "Uzuvlarını yenilemesi",
+    "Renk değiştirmesi",
+    "Süzülerek uçması",
+    "Karanlıkta parlaması"
+   ],
+   "a": 0,
+   "why": "Aksolotl kopan bacaklarını bile yeniden oluşturabilir.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, finali yapıyoruz!",
+   "bubble_reveal": "Doğa bilimcisi ilan ediliyorsun!"
+  }
+ ],
+ "reel_picks": [
+  12,
+  17,
+  24,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  8,
+  14,
+  19,
+  22
+ ],
+ "story_pick": 10
+}

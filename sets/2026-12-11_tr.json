@@ -1,0 +1,421 @@
+{
+ "screen_title": "DAĞLAR VE ZİRVELER",
+ "intro_bubble": "Dünya Dağ Günü! Bugün zirveye tırmanıyoruz!",
+ "section_bubbles": {
+  "easy": "Etekten başlıyoruz, nefesini topla!",
+  "medium": "Ana kampa ulaştık...",
+  "hard": "Oksijen azalıyor!",
+  "expert": "Zirveye son metreler!"
+ },
+ "score_labels": [
+  "Ana kampta kaldın",
+  "Yarı yoldasın, devam!",
+  "Zirveye çok yakın!",
+  "Zirve senin!"
+ ],
+ "youtube_title": "Dünya Dağ Günü Özel: Dağlar ve Zirveler Testi ⛰️",
+ "youtube_intro": "11 Aralık Dünya Dağ Günü! Ağrı'dan Everest'e, Alpler'den And Dağları'na 30 soruluk dağ testi. Kaçını bildin? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "coğrafya",
+  "dağlar",
+  "Everest",
+  "Ağrı Dağı",
+  "Dünya Dağ Günü",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "DAĞLAR",
+ "thumb_badge": "DÜNYA DAĞ GÜNÜ",
+ "reel_caption": "Dünya Dağ Günü özel! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz ⛰️ #quiz #genelkültür #coğrafya #bilgiyarışması",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! ⛰️ #quiz #genelkültür #coğrafya #dağlar",
+ "questions": [
+  {
+   "q": "Türkiye'nin en yüksek dağı hangisidir?",
+   "opts": [
+    "Erciyes",
+    "Ağrı Dağı",
+    "Uludağ",
+    "Süphan"
+   ],
+   "a": 1,
+   "why": "Ağrı Dağı 5137 metreyle Türkiye'nin en yüksek dağıdır.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, tırmanışa başlıyoruz!",
+   "bubble_reveal": "5137 metreden selamlar!"
+  },
+  {
+   "q": "Everest hangi sıradağlar üzerindedir?",
+   "opts": [
+    "Alpler",
+    "And Dağları",
+    "Himalayalar",
+    "Rocky Dağları"
+   ],
+   "a": 2,
+   "why": "Everest, Nepal ile Çin sınırındaki Himalayalar'dadır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kilimanjaro hangi kıtadadır?",
+   "opts": [
+    "Asya",
+    "Afrika",
+    "Güney Amerika",
+    "Avustralya"
+   ],
+   "a": 1,
+   "why": "Kilimanjaro, Tanzanya'da bulunan Afrika'nın en yüksek dağıdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Lav püskürten dağlara ne ad verilir?",
+   "opts": [
+    "Volkan",
+    "Buzul",
+    "Kanyon",
+    "Plato"
+   ],
+   "a": 0,
+   "why": "Yanardağ ya da volkan, magmanın yüzeye çıktığı dağdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Uludağ hangi ilimizdedir?",
+   "opts": [
+    "Bursa",
+    "Bolu",
+    "Kayseri",
+    "Erzurum"
+   ],
+   "a": 0,
+   "why": "Uludağ, Bursa'nın simgesi olan kayak merkezidir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Japonya'nın simgesi olan ünlü dağ hangisidir?",
+   "opts": [
+    "Fuji",
+    "Etna",
+    "Olimpos",
+    "Matterhorn"
+   ],
+   "a": 0,
+   "why": "Fuji, Japonya'nın en yüksek ve en ünlü dağıdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Dünya Dağ Günü hangi tarihte kutlanır?",
+   "opts": [
+    "11 Aralık",
+    "22 Nisan",
+    "5 Haziran",
+    "21 Mart"
+   ],
+   "a": 0,
+   "why": "BM, 11 Aralık'ı Dünya Dağ Günü ilan etmiştir.",
+   "lvl": "easy",
+   "bubble_reveal": "Yani tam bugün!",
+   "fact": "Dünya Dağ Günü 2003'ten beri her yıl 11 Aralık'ta kutlanıyor."
+  },
+  {
+   "q": "And Dağları hangi kıtadadır?",
+   "opts": [
+    "Kuzey Amerika",
+    "Güney Amerika",
+    "Afrika",
+    "Avrupa"
+   ],
+   "a": 1,
+   "why": "And Dağları, Güney Amerika'nın batısı boyunca uzanır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Erciyes Dağı hangi ilimizdedir?",
+   "opts": [
+    "Kayseri",
+    "Niğde",
+    "Sivas",
+    "Konya"
+   ],
+   "a": 0,
+   "why": "Erciyes, Kayseri'nin hemen güneyinde yükselen bir volkandır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kaçkar Dağları hangi bölgemizdedir?",
+   "opts": [
+    "Karadeniz",
+    "Ege",
+    "Akdeniz",
+    "İç Anadolu"
+   ],
+   "a": 0,
+   "why": "Kaçkarlar, Rize ve Artvin'de yükselen Doğu Karadeniz dağlarıdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Alpler'in en yüksek zirvesi hangisidir?",
+   "opts": [
+    "Matterhorn",
+    "Mont Blanc",
+    "Jungfrau",
+    "Zugspitze"
+   ],
+   "a": 1,
+   "why": "Mont Blanc, Fransa-İtalya sınırında 4800 metreyi aşar.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Avrupa'nın en yüksek dağı Elbruz hangi ülkededir?",
+   "opts": [
+    "Gürcistan",
+    "Rusya",
+    "Türkiye",
+    "İsviçre"
+   ],
+   "a": 1,
+   "why": "Elbruz, Rusya'daki Kafkas Dağları'ndadır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Etna yanardağı hangi adadadır?",
+   "opts": [
+    "Sicilya",
+    "Sardinya",
+    "Girit",
+    "Korsika"
+   ],
+   "a": 0,
+   "why": "Etna, Sicilya'daki Avrupa'nın en etkin yanardağlarından biridir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Güney Amerika'nın en yüksek dağı hangisidir?",
+   "opts": [
+    "Aconcagua",
+    "Chimborazo",
+    "Huascarán",
+    "Illimani"
+   ],
+   "a": 0,
+   "why": "Aconcagua, Arjantin'de yaklaşık 6960 metredir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Everest'e ilk tırmananlar kimlerdir?",
+   "opts": [
+    "Hillary ve Tenzing",
+    "Mallory ve Irvine",
+    "Messner ve Habeler",
+    "Amundsen ve Scott"
+   ],
+   "a": 0,
+   "why": "Edmund Hillary ve Tenzing Norgay 1953'te zirveye ulaştı.",
+   "lvl": "medium",
+   "bubble_reveal": "Zirvede ilk bayrak 1953'te!"
+  },
+  {
+   "q": "Dünyanın en yüksek ikinci dağı hangisidir?",
+   "opts": [
+    "K2",
+    "Kangchenjunga",
+    "Lhotse",
+    "Makalu"
+   ],
+   "a": 0,
+   "why": "K2, Karakurum Dağları'nda 8611 metredir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Toroslar hangi bölgemiz boyunca uzanır?",
+   "opts": [
+    "Akdeniz",
+    "Karadeniz",
+    "Marmara",
+    "Ege"
+   ],
+   "a": 0,
+   "why": "Toros Dağları, Akdeniz kıyısına paralel uzanır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Kazdağları'nın antik çağdaki adı nedir?",
+   "opts": [
+    "İda",
+    "Olimpos",
+    "Parnassos",
+    "Tmolos"
+   ],
+   "a": 0,
+   "why": "Kazdağı, mitolojide İda Dağı olarak geçer.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Olimpos Dağı mitolojide kimlerin evidir?",
+   "opts": [
+    "Yunan tanrıları",
+    "Mısır tanrıları",
+    "İskandinav tanrıları",
+    "Roma imparatorları"
+   ],
+   "a": 0,
+   "why": "Zeus ve diğer Yunan tanrılarının Olimpos'ta yaşadığına inanılırdı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Dağa tırmandıkça hava sıcaklığı genelde ne olur?",
+   "opts": [
+    "Artar",
+    "Düşer",
+    "Değişmez",
+    "İkiye katlanır"
+   ],
+   "a": 1,
+   "why": "Yükseldikçe hava incelir ve soğur.",
+   "lvl": "medium",
+   "fact": "Sıcaklık her 1000 metrede ortalama 6,5 °C kadar düşer."
+  },
+  {
+   "q": "8000 metreyi aşan dağlar hangi iki sıradağdadır?",
+   "opts": [
+    "Himalaya ve Karakurum",
+    "Alpler ve Kafkaslar",
+    "And ve Rocky",
+    "Himalaya ve Toroslar"
+   ],
+   "a": 0,
+   "why": "14 dağın tamamı Himalaya ve Karakurum'dadır.",
+   "lvl": "hard",
+   "bubble_ask": "Oksijen azalıyor, dikkat!"
+  },
+  {
+   "q": "Dünyada 8000 metreyi aşan kaç dağ vardır?",
+   "opts": [
+    "8",
+    "11",
+    "14",
+    "20"
+   ],
+   "a": 2,
+   "why": "Bu 14 dağa 'sekizbinlikler' denir.",
+   "lvl": "hard",
+   "fact": "14 zirvenin hepsine ilk çıkan kişi Reinhold Messner'dir (1986)."
+  },
+  {
+   "q": "Erciyes Dağı'nın yüksekliği hangisine en yakındır?",
+   "opts": [
+    "2500 m",
+    "3900 m",
+    "4600 m",
+    "5100 m"
+   ],
+   "a": 1,
+   "why": "Erciyes yaklaşık 3917 metredir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Matterhorn hangi iki ülkenin sınırındadır?",
+   "opts": [
+    "İsviçre ve İtalya",
+    "Fransa ve İtalya",
+    "Avusturya ve Almanya",
+    "İsviçre ve Fransa"
+   ],
+   "a": 0,
+   "why": "Piramit biçimli Matterhorn, İsviçre-İtalya sınırındadır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Deniz tabanından ölçülünce en yüksek dağ hangisi?",
+   "opts": [
+    "Mauna Kea",
+    "Everest",
+    "Kilimanjaro",
+    "Aconcagua"
+   ],
+   "a": 0,
+   "why": "Hawaii'deki Mauna Kea, tabanından 10 km'yi aşar.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Everest'in Nepal dilindeki adı nedir?",
+   "opts": [
+    "Sagarmatha",
+    "Chomolungma",
+    "Annapurna",
+    "Dhaulagiri"
+   ],
+   "a": 0,
+   "why": "Nepalce adı Sagarmatha, Tibetçe adı Chomolungma'dır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Dünyanın en uzun kara sıradağı hangisidir?",
+   "opts": [
+    "And Dağları",
+    "Himalayalar",
+    "Rocky Dağları",
+    "Ural Dağları"
+   ],
+   "a": 0,
+   "why": "And Dağları yaklaşık 7000 km boyunca uzanır.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Everest'in 2020'de ilan edilen yüksekliği kaçtır?",
+   "opts": [
+    "8611 m",
+    "8848,86 m",
+    "8586 m",
+    "8516 m"
+   ],
+   "a": 1,
+   "why": "Nepal ve Çin ortak ölçümüyle 8848,86 m açıklandı.",
+   "lvl": "expert",
+   "fact": "Diğer şıklar K2, Kangchenjunga ve Lhotse'nin yükseklikleridir."
+  },
+  {
+   "q": "Avrupa ile Asya'yı ayıran dağ sırası hangisidir?",
+   "opts": [
+    "Ural Dağları",
+    "Alpler",
+    "Karpatlar",
+    "Pireneler"
+   ],
+   "a": 0,
+   "why": "Ural Dağları geleneksel olarak iki kıtanın sınırı kabul edilir.",
+   "lvl": "expert"
+  },
+  {
+   "q": "'Katil Dağ' lakaplı 8000'lik zirve hangisidir?",
+   "opts": [
+    "Nanga Parbat",
+    "Annapurna",
+    "Makalu",
+    "Cho Oyu"
+   ],
+   "a": 0,
+   "why": "Nanga Parbat, tırmanış tarihi boyunca bu lakapla anıldı.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, zirveye son adım!",
+   "bubble_reveal": "Zirvedesin, tebrikler!"
+  }
+ ],
+ "reel_picks": [
+  6,
+  14,
+  24,
+  21
+ ],
+ "carousel_picks": [
+  1,
+  4,
+  13,
+  15,
+  25
+ ],
+ "story_pick": 10
+}

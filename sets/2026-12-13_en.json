@@ -1,0 +1,421 @@
+{
+ "screen_title": "ANIMAL KINGDOM",
+ "intro_bubble": "Today we're in nature documentary mode!",
+ "section_bubbles": {
+  "easy": "Warm-up round, the safari begins!",
+  "medium": "Heading deep into the jungle...",
+  "hard": "The wild gets tougher!",
+  "expert": "Made it here? You're a true naturalist!"
+ },
+ "score_labels": [
+  "Zoo visitor",
+  "Nature lover",
+  "Documentary pro",
+  "True zoologist!"
+ ],
+ "youtube_title": "Animal Kingdom Quiz: Amazing Creatures 🐾",
+ "youtube_intro": "From blue whales to hummingbirds, from platypuses to axolotls: a 30-question animal kingdom quiz. How many did you get? Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "animal quiz",
+  "animals",
+  "nature",
+  "biology",
+  "wildlife",
+  "animal facts",
+  "trivia questions"
+ ],
+ "thumb_top": "ANIMALS",
+ "thumb_badge": "AMAZING CREATURES",
+ "reel_caption": "Animal kingdom quiz! Test yourself in 4 questions and drop the last answer below 🐾 #quiz #trivia #animals #generalknowledge",
+ "carousel_caption": "Swipe, answer, check on the last page! 🐾 #quiz #trivia #animals #nature",
+ "questions": [
+  {
+   "q": "Which of these is a mammal?",
+   "opts": [
+    "Dolphin",
+    "Shark",
+    "Penguin",
+    "Turtle"
+   ],
+   "a": 0,
+   "why": "Dolphins breathe air and feed their young milk.",
+   "lvl": "easy",
+   "bubble_ask": "First one, the safari begins!",
+   "bubble_reveal": "A mammal that looks like a fish!"
+  },
+  {
+   "q": "What sweet food do honeybees make?",
+   "opts": [
+    "Honey",
+    "Jam",
+    "Syrup",
+    "Milk"
+   ],
+   "a": 0,
+   "why": "Honeybees turn flower nectar into honey.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which animal is called the 'ship of the desert'?",
+   "opts": [
+    "Camel",
+    "Horse",
+    "Elephant",
+    "Giraffe"
+   ],
+   "a": 0,
+   "why": "Camels can go a long time without water.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What do giant pandas mostly eat?",
+   "opts": [
+    "Bamboo",
+    "Eucalyptus",
+    "Corn",
+    "Seaweed"
+   ],
+   "a": 0,
+   "why": "Bamboo makes up most of a giant panda's diet.",
+   "lvl": "easy"
+  },
+  {
+   "q": "On which continent do koalas live in the wild?",
+   "opts": [
+    "Africa",
+    "Australia",
+    "South America",
+    "Asia"
+   ],
+   "a": 1,
+   "why": "Koalas are found only in Australia.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is a baby frog called?",
+   "opts": [
+    "Tadpole",
+    "Caterpillar",
+    "Pupa",
+    "Chick"
+   ],
+   "a": 0,
+   "why": "Frogs hatch from eggs as tadpoles.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these is cold-blooded?",
+   "opts": [
+    "Snake",
+    "Cat",
+    "Eagle",
+    "Dolphin"
+   ],
+   "a": 0,
+   "why": "Reptiles' body temperature changes with their surroundings.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these birds cannot fly?",
+   "opts": [
+    "Ostrich",
+    "Eagle",
+    "Stork",
+    "Seagull"
+   ],
+   "a": 0,
+   "why": "Ostriches can't fly, but they run very fast.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is a group of wolves called?",
+   "opts": [
+    "Pack",
+    "Flock",
+    "Herd",
+    "School"
+   ],
+   "a": 0,
+   "why": "Wolves live and hunt in packs.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Where does a kangaroo carry its baby?",
+   "opts": [
+    "In its pouch",
+    "On its back",
+    "In its mouth",
+    "On its tail"
+   ],
+   "a": 0,
+   "why": "Baby kangaroos grow inside their mother's pouch.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What does the blue whale mainly eat?",
+   "opts": [
+    "Krill",
+    "Seals",
+    "Sharks",
+    "Seaweed"
+   ],
+   "a": 0,
+   "why": "The giant blue whale feeds on tiny shrimp-like krill.",
+   "lvl": "medium",
+   "fact": "The blue whale is the largest animal known to have ever lived."
+  },
+  {
+   "q": "What is a chameleon famous for?",
+   "opts": [
+    "Changing colour",
+    "Flying",
+    "Being venomous",
+    "Breathing underwater"
+   ],
+   "a": 0,
+   "why": "Special skin cells let chameleons change colour.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which animal hibernates through winter?",
+   "opts": [
+    "Bear",
+    "Wolf",
+    "Fox",
+    "Deer"
+   ],
+   "a": 0,
+   "why": "Bears spend the winter in a deep sleep in their dens.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Nearly all penguins live in the…?",
+   "opts": [
+    "Southern Hemisphere",
+    "Arctic",
+    "Alaska",
+    "Greenland"
+   ],
+   "a": 0,
+   "why": "Penguins live almost entirely south of the equator.",
+   "lvl": "medium",
+   "bubble_reveal": "They never meet polar bears!"
+  },
+  {
+   "q": "Which mammal lays eggs?",
+   "opts": [
+    "Platypus",
+    "Bat",
+    "Whale",
+    "Kangaroo"
+   ],
+   "a": 0,
+   "why": "The platypus is one of the rare egg-laying mammals.",
+   "lvl": "medium",
+   "fact": "The only egg-laying mammals are the platypus and the echidnas."
+  },
+  {
+   "q": "How many vertebrae are in a giraffe's neck?",
+   "opts": [
+    "7",
+    "12",
+    "20",
+    "30"
+   ],
+   "a": 0,
+   "why": "Giraffes have 7 neck vertebrae, just like humans.",
+   "lvl": "medium",
+   "fact": "Each of a giraffe's neck vertebrae can be over 25 cm long."
+  },
+  {
+   "q": "How do bats find their way in the dark?",
+   "opts": [
+    "Using echoes",
+    "By smell",
+    "Seeing heat",
+    "Following stars"
+   ],
+   "a": 0,
+   "why": "Bats listen to the echoes of their own calls.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is a baby kangaroo called?",
+   "opts": [
+    "Joey",
+    "Cub",
+    "Kit",
+    "Calf"
+   ],
+   "a": 0,
+   "why": "A baby kangaroo is called a joey.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which big cat lives in groups called prides?",
+   "opts": [
+    "Lion",
+    "Tiger",
+    "Leopard",
+    "Jaguar"
+   ],
+   "a": 0,
+   "why": "Lions are the only big cats that live in prides.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Turkey's Van cat is famous for loving…?",
+   "opts": [
+    "Swimming",
+    "Snow",
+    "Thunderstorms",
+    "Darkness"
+   ],
+   "a": 0,
+   "why": "Van cats are one of the rare cat breeds that enjoy water.",
+   "lvl": "medium",
+   "bubble_reveal": "Turkey's swimming cats!"
+  },
+  {
+   "q": "What is the world's largest lizard?",
+   "opts": [
+    "Komodo dragon",
+    "Green iguana",
+    "Gila monster",
+    "Chameleon"
+   ],
+   "a": 0,
+   "why": "Komodo dragons can grow up to 3 metres long.",
+   "lvl": "hard",
+   "bubble_ask": "The wild gets tougher!"
+  },
+  {
+   "q": "Which bird can fly backwards?",
+   "opts": [
+    "Hummingbird",
+    "Swallow",
+    "Hawk",
+    "Sparrow"
+   ],
+   "a": 0,
+   "why": "The hummingbird is the only bird that can fly backwards.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What is a snail's toothed tongue called?",
+   "opts": [
+    "Radula",
+    "Claw",
+    "Antenna",
+    "Mantle"
+   ],
+   "a": 0,
+   "why": "The radula is covered in thousands of tiny teeth.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What makes flamingos pink?",
+   "opts": [
+    "Their food",
+    "Sunlight",
+    "Warm water",
+    "Feather dye"
+   ],
+   "a": 0,
+   "why": "Pigments in the algae and shrimp they eat turn them pink.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which bird is the fastest in a hunting dive?",
+   "opts": [
+    "Peregrine falcon",
+    "Golden eagle",
+    "Albatross",
+    "Swift"
+   ],
+   "a": 0,
+   "why": "A diving peregrine can exceed 300 km/h.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Ancient Egyptians held which beetle sacred?",
+   "opts": [
+    "Scarab",
+    "Ladybird",
+    "Firefly",
+    "Stag beetle"
+   ],
+   "a": 0,
+   "why": "The scarab symbolised the daily cycle of the sun.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which animal has fingerprints very like a human's?",
+   "opts": [
+    "Koala",
+    "Cat",
+    "Dog",
+    "Eagle"
+   ],
+   "a": 0,
+   "why": "Koala prints look human even under a microscope.",
+   "lvl": "expert"
+  },
+  {
+   "q": "What does a honeybee's waggle dance tell others?",
+   "opts": [
+    "Where food is",
+    "The queen has died",
+    "Rain is coming",
+    "The hive's age"
+   ],
+   "a": 0,
+   "why": "The dance shows the direction and distance of flowers.",
+   "lvl": "expert",
+   "fact": "Karl von Frisch decoded the bee dance and won a Nobel Prize in 1973."
+  },
+  {
+   "q": "What nickname is given to tardigrades?",
+   "opts": [
+    "Water bears",
+    "Sea hares",
+    "Moss cats",
+    "Soil worms"
+   ],
+   "a": 0,
+   "why": "These tiny creatures survive extreme conditions.",
+   "lvl": "expert"
+  },
+  {
+   "q": "What is the axolotl famous for?",
+   "opts": [
+    "Regrowing limbs",
+    "Changing colour",
+    "Gliding",
+    "Glowing in the dark"
+   ],
+   "a": 0,
+   "why": "An axolotl can regrow lost legs and more.",
+   "lvl": "expert",
+   "bubble_ask": "Last one, here's the finale!",
+   "bubble_reveal": "You're officially a naturalist!"
+  }
+ ],
+ "reel_picks": [
+  13,
+  15,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  8,
+  14,
+  19,
+  22
+ ],
+ "story_pick": 11
+}

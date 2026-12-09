@@ -1,0 +1,421 @@
+{
+ "screen_title": "THE OLYMPICS",
+ "intro_bubble": "The flame is lit, let the Games begin!",
+ "section_bubbles": {
+  "easy": "Warm-up round, we're on the start line!",
+  "medium": "Into the semi-finals...",
+  "hard": "The final is heating up!",
+  "expert": "Made it here? You're on the podium!"
+ },
+ "score_labels": [
+  "Thanks for taking part!",
+  "Bronze medal!",
+  "Silver medal!",
+  "Gold medal!"
+ ],
+ "youtube_title": "Olympics Quiz: From Ancient Greece to Today 🥇",
+ "youtube_intro": "From ancient Olympia to Paris 2024, from Jesse Owens to Michael Phelps: a 30-question Olympics quiz. How many medals did you win? Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "Olympics",
+  "sports quiz",
+  "Olympic Games",
+  "sports history",
+  "Michael Phelps",
+  "Usain Bolt",
+  "trivia questions"
+ ],
+ "thumb_top": "THE OLYMPICS",
+ "thumb_badge": "ANCIENT GREECE TO TODAY",
+ "reel_caption": "Olympics quiz! Test yourself in 4 questions and drop the last answer below 🥇 #quiz #trivia #olympics #sports",
+ "carousel_caption": "Swipe, answer, check on the last page! 🥇 #quiz #trivia #olympics #sports",
+ "questions": [
+  {
+   "q": "How many rings are on the Olympic flag?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "a": 1,
+   "why": "The flag shows five interlocking rings.",
+   "lvl": "easy",
+   "bubble_ask": "First one, and they're off!",
+   "bubble_reveal": "Five rings for five continents!"
+  },
+  {
+   "q": "In which country did the ancient Olympics begin?",
+   "opts": [
+    "Italy",
+    "Greece",
+    "Egypt",
+    "Turkey"
+   ],
+   "a": 1,
+   "why": "They were held at Olympia in ancient Greece.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How often are the Summer Olympics held?",
+   "opts": [
+    "Every 2 years",
+    "Every 3 years",
+    "Every 4 years",
+    "Every 5 years"
+   ],
+   "a": 2,
+   "why": "The Summer Games take place every four years.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which medal goes to the athlete who comes third?",
+   "opts": [
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Copper"
+   ],
+   "a": 2,
+   "why": "Gold for first, silver for second, bronze for third.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these is a Winter Olympic sport?",
+   "opts": [
+    "Skiing",
+    "Swimming",
+    "Basketball",
+    "Volleyball"
+   ],
+   "a": 0,
+   "why": "Skiing is a core Winter Olympic sport.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Where were the first modern Olympics held in 1896?",
+   "opts": [
+    "Paris",
+    "London",
+    "Athens",
+    "Rome"
+   ],
+   "a": 2,
+   "why": "The first modern Games took place in Athens.",
+   "lvl": "easy",
+   "bubble_reveal": "It all started in Athens!"
+  },
+  {
+   "q": "What are the Olympics for athletes with disabilities?",
+   "opts": [
+    "Paralympics",
+    "Deaflympics",
+    "Universiade",
+    "Commonwealth Games"
+   ],
+   "a": 0,
+   "why": "The Paralympics follow the Olympics in the same host city.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Roughly how long is a marathon?",
+   "opts": [
+    "21 km",
+    "30 km",
+    "42 km",
+    "50 km"
+   ],
+   "a": 2,
+   "why": "The official marathon distance is 42.195 km.",
+   "lvl": "easy",
+   "fact": "42.195 km was the 1908 London course; it became standard in 1921."
+  },
+  {
+   "q": "Usain Bolt represents which country?",
+   "opts": [
+    "Jamaica",
+    "USA",
+    "Kenya",
+    "Trinidad and Tobago"
+   ],
+   "a": 0,
+   "why": "Bolt is Jamaica's legendary sprinter.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Where is the Olympic flame traditionally lit?",
+   "opts": [
+    "Athens",
+    "Olympia",
+    "Rome",
+    "Sparta"
+   ],
+   "a": 1,
+   "why": "It is lit by the sun's rays at ancient Olympia, Greece.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who founded the modern Olympic Games?",
+   "opts": [
+    "Pierre de Coubertin",
+    "Avery Brundage",
+    "Juan A. Samaranch",
+    "Jacques Rogge"
+   ],
+   "a": 0,
+   "why": "Frenchman Pierre de Coubertin revived the Games in 1896.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who has won the most Olympic medals ever?",
+   "opts": [
+    "Michael Phelps",
+    "Usain Bolt",
+    "Larisa Latynina",
+    "Carl Lewis"
+   ],
+   "a": 0,
+   "why": "US swimmer Michael Phelps won 28 medals.",
+   "lvl": "medium",
+   "fact": "23 of Phelps's 28 Olympic medals are gold."
+  },
+  {
+   "q": "Which colour is NOT in the Olympic rings?",
+   "opts": [
+    "Blue",
+    "Purple",
+    "Green",
+    "Red"
+   ],
+   "a": 1,
+   "why": "The rings are blue, yellow, black, green and red.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which city hosted the 2024 Summer Olympics?",
+   "opts": [
+    "Paris",
+    "Tokyo",
+    "Los Angeles",
+    "Rome"
+   ],
+   "a": 0,
+   "why": "Paris hosted again exactly 100 years after 1924.",
+   "lvl": "medium"
+  },
+  {
+   "q": "The ancient Games were held in honour of which god?",
+   "opts": [
+    "Zeus",
+    "Apollo",
+    "Ares",
+    "Poseidon"
+   ],
+   "a": 0,
+   "why": "Olympia was a sanctuary dedicated to Zeus.",
+   "lvl": "medium"
+  },
+  {
+   "q": "The motto 'Citius, Altius, Fortius' means…?",
+   "opts": [
+    "Faster, higher, stronger",
+    "Peace, friendship, respect",
+    "Courage, honour, glory",
+    "Unity, strength, pride"
+   ],
+   "a": 0,
+   "why": "It is Latin for 'faster, higher, stronger'.",
+   "lvl": "medium",
+   "fact": "In 2021 the word 'Communiter' (together) was added to the motto."
+  },
+  {
+   "q": "When were the first Winter Olympics held?",
+   "opts": [
+    "1896",
+    "1924",
+    "1948",
+    "1960"
+   ],
+   "a": 1,
+   "why": "The first Winter Games took place in Chamonix, France, in 1924.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Jesse Owens won four golds at which Olympics?",
+   "opts": [
+    "Berlin 1936",
+    "London 1948",
+    "Paris 1924",
+    "Rome 1960"
+   ],
+   "a": 0,
+   "why": "He won the 100 m, 200 m, long jump and relay.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Nadia Comăneci was the first gymnast to score…?",
+   "opts": [
+    "A perfect 10",
+    "A 9.9",
+    "A 9.5",
+    "A 15.0"
+   ],
+   "a": 0,
+   "why": "She scored the first perfect 10 in Olympic history in 1976.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which sport uses a pommel horse?",
+   "opts": [
+    "Gymnastics",
+    "Equestrian",
+    "Weightlifting",
+    "Fencing"
+   ],
+   "a": 0,
+   "why": "The pommel horse is a men's artistic gymnastics apparatus.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which city first hosted both Summer and Winter Games?",
+   "opts": [
+    "Beijing",
+    "London",
+    "Los Angeles",
+    "Tokyo"
+   ],
+   "a": 0,
+   "why": "Beijing hosted the 2008 Summer and 2022 Winter Games.",
+   "lvl": "hard",
+   "bubble_ask": "The final is heating up!"
+  },
+  {
+   "q": "In which Games did the Olympic flag first fly?",
+   "opts": [
+    "Athens 1896",
+    "Antwerp 1920",
+    "Berlin 1936",
+    "London 1948"
+   ],
+   "a": 1,
+   "why": "The five-ring flag debuted at Antwerp in 1920.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What was the oldest recorded event at the ancient Games?",
+   "opts": [
+    "Stadion sprint",
+    "Marathon",
+    "Chariot race",
+    "Pankration"
+   ],
+   "a": 0,
+   "why": "The stadion was a sprint of about 190 metres.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Turkish lifter Naim Süleymanoğlu was nicknamed…?",
+   "opts": [
+    "Pocket Hercules",
+    "Iron Mike",
+    "Lightning Bolt",
+    "Little Titan"
+   ],
+   "a": 0,
+   "why": "He won three straight Olympic golds in weightlifting.",
+   "lvl": "hard",
+   "bubble_reveal": "Small size, huge strength!"
+  },
+  {
+   "q": "Which wrestling style bans holds below the waist?",
+   "opts": [
+    "Greco-Roman",
+    "Freestyle",
+    "Sumo",
+    "Judo"
+   ],
+   "a": 0,
+   "why": "In Greco-Roman wrestling, only the upper body may be attacked.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which nation has won the most Summer Olympic medals?",
+   "opts": [
+    "United States",
+    "Soviet Union",
+    "Great Britain",
+    "China"
+   ],
+   "a": 0,
+   "why": "The USA leads the all-time Summer Games medal table.",
+   "lvl": "hard"
+  },
+  {
+   "q": "The first recorded ancient Olympics date back to…?",
+   "opts": [
+    "776 BC",
+    "490 BC",
+    "1200 BC",
+    "AD 100"
+   ],
+   "a": 0,
+   "why": "By tradition, the first Games were held in 776 BC.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which Roman emperor ended the ancient Olympics?",
+   "opts": [
+    "Theodosius I",
+    "Nero",
+    "Constantine",
+    "Justinian"
+   ],
+   "a": 0,
+   "why": "The Games ended around 393 under Theodosius I.",
+   "lvl": "expert"
+  },
+  {
+   "q": "The Olympic torch relay was first held at…?",
+   "opts": [
+    "Athens 1896",
+    "Amsterdam 1928",
+    "Berlin 1936",
+    "Rome 1960"
+   ],
+   "a": 2,
+   "why": "The first relay from Olympia to the stadium was in 1936.",
+   "lvl": "expert",
+   "fact": "The Olympic flame was first lit in 1928; the torch relay was added in 1936."
+  },
+  {
+   "q": "Which legendary runner gave the marathon its name?",
+   "opts": [
+    "Pheidippides",
+    "Leonidas",
+    "Pericles",
+    "Herodotus"
+   ],
+   "a": 0,
+   "why": "Legend says he ran from Marathon to Athens with news of victory.",
+   "lvl": "expert",
+   "bubble_ask": "Last one, the finish line is in sight!",
+   "bubble_reveal": "Gold medal for you!"
+  }
+ ],
+ "reel_picks": [
+  11,
+  13,
+  20,
+  23
+ ],
+ "carousel_picks": [
+  0,
+  5,
+  12,
+  15,
+  21
+ ],
+ "story_pick": 10
+}
