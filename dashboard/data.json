@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:39:00.032626+03:00",
+ "updated": "2026-12-09T18:43:18.850532+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -466,6 +466,38 @@
    "instagram": "Reel + Carousel"
   }
  ],
+ "todos": [
+  {
+   "title": "Gmail 2 Adımlı Doğrulama'yı aç (e-posta bildirimleri için)",
+   "due": "2026-12-12",
+   "done": false
+  },
+  {
+   "title": "YouTube API denetim başvurusu (kanallar birkaç hafta içerik biriktirince)",
+   "due": "2027-01-05",
+   "done": false
+  },
+  {
+   "title": "Alan adı al ve marka sitesine bağla",
+   "due": null,
+   "done": false
+  },
+  {
+   "title": "Global Instagram adını YouTube ile eşitle (quizmachinee)",
+   "due": null,
+   "done": false
+  },
+  {
+   "title": "Kanalları telefonla doğrula (özel kapaklar için)",
+   "due": "2026-12-09",
+   "done": true
+  },
+  {
+   "title": "Instagram ve YouTube otomasyonunu kur",
+   "due": "2026-12-09",
+   "done": true
+  }
+ ],
  "system": {
   "sets_ready_until": "2026-12-13",
   "sets_ahead_days": 4,
@@ -486,8 +518,8 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-09T15:38:37Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48338901315"
+    "at": "2026-12-09T15:42:56Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48339808193"
    }
   ],
   "links": {
