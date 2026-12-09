@@ -28,7 +28,7 @@ Her anahtar için "Name" kutusuna aşağıdaki adı, "Secret" kutusuna değeri y
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET` | YouTube izin bilgileri | 3 |
 | `YT_REFRESH_TOKEN_TR`, `YT_REFRESH_TOKEN_EN` | Her kanalın erişim anahtarı | 3 |
 | `IG_TOKEN_TR`, `IG_TOKEN_EN` | Instagram erişim anahtarları | 4 |
-| `IG_USER_ID_TR`, `IG_USER_ID_EN` | Instagram hesap numaraları | 4 |
+| `IG_USER_ID_TR`, `IG_USER_ID_EN` | (isteğe bağlı) Instagram hesap numaraları | 4 |
 | `GH_PAT` | Instagram anahtarlarını otomatik yenilemek için | 5 |
 
 ## 1. Anthropic API anahtarı
@@ -65,17 +65,20 @@ Denetimden geçmemiş projelerin yüklediği videolar **gizli** kalır. Başvuru
 https://support.google.com/youtube/contact/yt_api_form — "kendi kanallarıma otomatik yükleme" amacını yazın.
 Denetim sonuçlanana kadar YouTube adımı için ara çözümü birlikte kuracağız.
 
-## 4. Instagram
-1. İki Instagram hesabını da **İşletme (Business)** hesabına çevirin: Ayarlar → Hesap türü ve araçlar → İşletme hesabına geç.
-2. developers.facebook.com → **My Apps → Create App** → tür: **Business** → ad `quiz-otomasyon`.
-3. Uygulamaya **Instagram** ürününü ekleyin → **API setup with Instagram login**.
-4. **Roles → Instagram Testers** bölümüne iki hesabı ekleyin; her hesapta Instagram'da
-   Ayarlar → Uygulamalar ve web siteleri → Test davetleri bölümünden daveti kabul edin.
-5. API setup sayfasında her hesap için **Generate token** → çıkan anahtarı `IG_TOKEN_TR` / `IG_TOKEN_EN` olarak girin.
-6. Hesap numarası: aynı sayfada hesap adının yanında görünen numarayı `IG_USER_ID_TR` / `IG_USER_ID_EN` olarak girin.
+## 4. Instagram (Unified Login — anahtarın süresi dolmaz)
+1. İki Instagram hesabını da **İşletme (Business)** hesabına çevirin.
+2. developers.facebook.com → **Uygulamalarım → Uygulama oluştur** → kullanım durumu: **Instagram'da mesajlaşma ve içerik yönetimi**.
+3. Uygulamayı ayrı bir **iş portföyüne** (Quiz Machine) bağlayın; Unified Login sekmesi bunu ister.
+4. **Customize → API setup with Unified login → Create new configuration → Use this configuration**;
+   Redirect URL olarak herhangi bir HTTPS adresi (ör. `https://github.com/quizmachine-official`) kaydedin.
+5. **Roles → Add People → Instagram Tester** ile iki hesabı ekleyin; her hesapta
+   instagram.com/accounts/manage_access/ → **Test kullanıcısı davetleri** bölümünden daveti kabul edin.
+6. **Generate access tokens** bölümünde her hesap için **Generate token** → anahtar yalnızca bir kez gösterilir;
+   doğrudan `IG_TOKEN_TR` / `IG_TOKEN_EN` olarak GitHub Secrets'a girin.
+7. Hesap numaraları gerekmez; sistem kullanıcı adından bulur. Kontrol için Actions → **Instagram bağlantı kontrolü** → Run workflow.
 
-## 5. Anahtar yenileme izni (GH_PAT)
-Instagram anahtarları 60 günde bir dolar; sistem bunları her ay kendisi yeniler. Bunun için:
+## 5. Anahtar yenileme izni (GH_PAT) — Unified Login kullanılıyorsa GEREKMEZ
+Yalnızca eski Instagram Login anahtarları (60 günde dolar) için. Gerekirse:
 GitHub → profil resmi → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**
 - Repository access: **Only select repositories → quiz-otomasyon**
 - Permissions → Repository permissions → **Secrets: Read and write**

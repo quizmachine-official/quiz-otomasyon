@@ -20,5 +20,7 @@ if __name__ == "__main__":
         if not tok:
             continue
         new = instagram.refresh_token(tok)
+        if new is None:
+            print(f"IG_TOKEN_{ch}: süresi dolmayan anahtar, yenileme gerekmiyor"); continue
         put_secret(f"IG_TOKEN_{ch}", new)
         print(f"IG_TOKEN_{ch} yenilendi")
