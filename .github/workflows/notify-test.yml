@@ -1,0 +1,13 @@
+name: Bildirim testi
+on:
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create -R ${{ github.repository }} --title "🔔 Bildirim testi" --body "Bu bildirim telefonunuza geldiyse akşam önizlemeleri de gelecek demektir. Bu notu kapatabilirsiniz."
