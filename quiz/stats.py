@@ -202,7 +202,9 @@ def main():
     data["plan"] = [plan(today, cfg, cal, states), plan(today + timedelta(days=1), cfg, cal, states)]
     data["calendar"] = [{"date": r["date"], "series": r["series"], "tr": r["tr_theme"], "en": r["en_theme"],
                          "special": r.get("special"), "instagram": r.get("instagram")}
-                        for r in rows if str(today) <= r["date"] <= str(today + timedelta(days=13))]
+                        for r in rows if "2026-12-09" <= r["date"] <= str(today + timedelta(days=13))]
+    tp = os.path.join(ROOT, "config", "todos.yaml")
+    data["todos"] = yaml.safe_load(open(tp, encoding="utf-8")) if os.path.exists(tp) else []
     sets = sorted(os.path.basename(p)[:10] for p in glob.glob(os.path.join(ROOT, "sets", "*_tr.json")))
     ahead = [d for d in sets if d > str(today)]
     up = os.path.join(ROOT, "data", "used_questions.jsonl")

@@ -1,0 +1,7 @@
+# Panelde "Yapılacaklar" bölümünde görünür. done: true olanlar üstü çizili gösterilir.
+- {title: "Gmail 2 Adımlı Doğrulama'yı aç (e-posta bildirimleri için)", due: "2026-12-12", done: false}
+- {title: "YouTube API denetim başvurusu (kanallar birkaç hafta içerik biriktirince)", due: "2027-01-05", done: false}
+- {title: "Alan adı al ve marka sitesine bağla", due: null, done: false}
+- {title: "Global Instagram adını YouTube ile eşitle (quizmachinee)", due: null, done: false}
+- {title: "Kanalları telefonla doğrula (özel kapaklar için)", due: "2026-12-09", done: true}
+- {title: "Instagram ve YouTube otomasyonunu kur", due: "2026-12-09", done: true}
