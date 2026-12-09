@@ -86,7 +86,8 @@ def do_due():
             if e["platform"] != "instagram" or key(e) in st["done"]:
                 continue
             when = datetime.fromisoformat(e["publish_at"])
-            if when > now or now - when > timedelta(hours=6):  # vakti gelmemiş ya da çok gecikmiş
+            late = float(os.environ.get("QUIZ_MAX_LATE_HOURS") or 6)
+            if when > now or now - when > timedelta(hours=late):  # vakti gelmemiş ya da çok gecikmiş
                 continue
             try:
                 st["done"][key(e)] = {"id": instagram.publish(e, log), "channel": e["channel"], "at": now.isoformat()}

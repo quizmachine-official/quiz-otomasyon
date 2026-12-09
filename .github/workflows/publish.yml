@@ -15,6 +15,10 @@ on:
     - cron: "0 23 * * *"   # 02:00 TR
     - cron: "30 23 * * *"  # 02:30 TR
   workflow_dispatch:
+    inputs:
+      max_late_hours:
+        description: "Kaç saat gecikmiş paylaşımlar da yapılsın (varsayılan 6)"
+        required: false
 permissions:
   contents: write
   actions: read
@@ -46,6 +50,7 @@ jobs:
           IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
           IG_USER_ID_TR: ${{ secrets.IG_USER_ID_TR }}
           IG_USER_ID_EN: ${{ secrets.IG_USER_ID_EN }}
+          QUIZ_MAX_LATE_HOURS: ${{ inputs.max_late_hours }}
         run: python -m quiz.publish.runner --due
       - name: Kayıtları depoya yaz
         if: always()
