@@ -189,7 +189,7 @@ def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True
                 log(msg); manifest["warnings"].append(msg)
                 continue
         # her gün (ve her dil) farklı müzik: tarihten türeyen tohum
-        S["music_seed"] = int(day.replace("-", "")) * 10 + (1 if lang == "en" else 0)
+        S["music_seed"] = int(str(day).replace("-", "")) * 10 + (1 if lang == "en" else 0)
         set_path = os.path.join(out, f"{day}_{lang}_set.json")
         json.dump(S, open(set_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         manifest["sets"][lang] = set_path
