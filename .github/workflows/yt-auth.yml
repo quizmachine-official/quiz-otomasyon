@@ -1,0 +1,35 @@
+name: YouTube izni bağla
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Google izin ekranından dönen tek kullanımlık kod"
+        required: true
+concurrency: repo-writes
+permissions:
+  contents: write
+jobs:
+  auth:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodu gizle
+        run: |
+          CODE=$(jq -r '.inputs.code' "$GITHUB_EVENT_PATH")
+          echo "::add-mask::$CODE"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests cryptography
+      - name: İzni tamamla
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: python -m quiz.yt_auth "$(jq -r '.inputs.code' "$GITHUB_EVENT_PATH")"
+      - name: Kaydet
+        run: |
+          git config user.name quiz-bot
+          git config user.email quiz-bot@users.noreply.github.com
+          git add state/yt_token_*.enc
+          git commit -m "YouTube kanal izni güncellendi" || echo "değişiklik yok"
+          git push

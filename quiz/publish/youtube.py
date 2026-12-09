@@ -1,7 +1,7 @@
 """YouTube'a resmi API ile yükleme. Her kanalın kendi yenileme anahtarı (refresh token) vardır.
 
 Gerekli ortam değişkenleri (GitHub Secrets):
-  YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN_TR, YT_REFRESH_TOKEN_EN
+  YT_CLIENT_ID, YT_CLIENT_SECRET; kanal izni YT_REFRESH_TOKEN_TR/EN ya da şifreli state/yt_token_TR/EN.enc (quiz.yt_auth)
 Not: Google Cloud projesi YouTube denetiminden geçene kadar yüklenen videolar gizli kalır.
 """
 import os
@@ -11,7 +11,11 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googlea
 def service(channel):
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
-    creds = Credentials(None, refresh_token=os.environ[f"YT_REFRESH_TOKEN_{channel.upper()}"],
+    from quiz.yt_auth import stored_refresh_token
+    rt = os.environ.get(f"YT_REFRESH_TOKEN_{channel.upper()}") or stored_refresh_token(channel)
+    if not rt:
+        raise RuntimeError(f"YouTube {channel.upper()} izni yok (YT_REFRESH_TOKEN_{channel.upper()} ya da state/yt_token_{channel.upper()}.enc)")
+    creds = Credentials(None, refresh_token=rt,
                         client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
                         token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
