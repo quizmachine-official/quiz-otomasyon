@@ -1,0 +1,422 @@
+{
+ "screen_title": "KELİMELER & SAYILAR",
+ "intro_bubble": "Bugün harfler ve rakamlar kapışıyor!",
+ "section_bubbles": {
+  "easy": "Isınma turu, hesap makinesi yasak!",
+  "medium": "Kelimelerin kökenine iniyoruz...",
+  "hard": "Matematik öğretmenin gurur duyacak!",
+  "expert": "Buraya kadar geldiysen dahisin!"
+ },
+ "score_labels": [
+  "Sayılar seni sevmedi bugün",
+  "Fena değil, devam!",
+  "Kelime ve sayı ustası",
+  "Yürüyen ansiklopedi!"
+ ],
+ "youtube_title": "Kelimeler & Sayılar Testi: 30 Soruda Dil ve Matematik 🔢",
+ "youtube_intro": "Roma rakamlarından kelimelerin kökenine, asal sayılardan googol'a: 30 soruluk kelime ve sayı testi. Kaçını bildin? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "matematik",
+  "sayılar",
+  "kelimeler",
+  "Türkçe",
+  "test",
+  "bilmece",
+  "zeka soruları"
+ ],
+ "thumb_top": "KELİME & SAYI",
+ "thumb_badge": "DİL VE MATEMATİK",
+ "reel_caption": "Kelimeler mi sayılar mı? 4 soruda kendini dene, cevabını yorumlara yaz! 🔢 #quiz #genelkültür #bilgiyarışması #matematik",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🔢 #quiz #genelkültür #bilgiyarışması #kelimeler",
+ "questions": [
+  {
+   "q": "Bir düzinede kaç adet vardır?",
+   "opts": [
+    "10",
+    "12",
+    "20",
+    "24"
+   ],
+   "a": 1,
+   "why": "Düzine 12 adettir; yumurta kolileri buna göre yapılır.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, ısınma turu!",
+   "bubble_reveal": "Yumurtacılar bunu iyi bilir!"
+  },
+  {
+   "q": "Roma rakamıyla 'L' kaçı gösterir?",
+   "opts": [
+    "5",
+    "50",
+    "100",
+    "500"
+   ],
+   "a": 1,
+   "why": "Roma rakamlarında L = 50, C = 100, D = 500'dür.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Türk alfabesinde kaç harf vardır?",
+   "opts": [
+    "26",
+    "28",
+    "29",
+    "31"
+   ],
+   "a": 2,
+   "why": "1928'de kabul edilen Türk alfabesinde 29 harf bulunur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bir asır kaç yıldır?",
+   "opts": [
+    "10",
+    "50",
+    "100",
+    "1000"
+   ],
+   "a": 2,
+   "why": "Asır, yüzyıl demektir: 100 yıl.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangisi bir asal sayıdır?",
+   "opts": [
+    "21",
+    "27",
+    "29",
+    "33"
+   ],
+   "a": 2,
+   "why": "29 yalnızca 1'e ve kendisine bölünür.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Tersten okununca da aynı olan kelimeye ne denir?",
+   "opts": [
+    "Palindrom",
+    "Anagram",
+    "Akronim",
+    "Eş sesli"
+   ],
+   "a": 0,
+   "why": "'Kabak' ve 'ses' gibi kelimeler palindromdur.",
+   "lvl": "easy",
+   "bubble_reveal": "Kabak tersten de kabak!"
+  },
+  {
+   "q": "Bir üçgenin iç açıları toplamı kaç derecedir?",
+   "opts": [
+    "90",
+    "180",
+    "270",
+    "360"
+   ],
+   "a": 1,
+   "why": "Düzlemdeki her üçgenin iç açıları toplamı 180°'dir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Türkçede kaç ünlü (sesli) harf vardır?",
+   "opts": [
+    "5",
+    "6",
+    "8",
+    "10"
+   ],
+   "a": 2,
+   "why": "a, e, ı, i, o, ö, u, ü: toplam 8 ünlü.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bir saatte kaç saniye vardır?",
+   "opts": [
+    "360",
+    "600",
+    "3600",
+    "6000"
+   ],
+   "a": 2,
+   "why": "60 dakika × 60 saniye = 3600 saniye.",
+   "lvl": "easy"
+  },
+  {
+   "q": "En küçük asal sayı hangisidir?",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 2,
+   "why": "2 hem en küçük hem de tek çift asal sayıdır.",
+   "lvl": "easy",
+   "fact": "1 asal sayı sayılmaz; asal sayının tam iki farklı böleni olmalıdır."
+  },
+  {
+   "q": "Bir 'gros' kaç adettir?",
+   "opts": [
+    "100",
+    "120",
+    "144",
+    "256"
+   ],
+   "a": 2,
+   "why": "Gros, 12 düzine yani 144 adettir.",
+   "lvl": "medium",
+   "bubble_ask": "Bu birimi duyan var mı?"
+  },
+  {
+   "q": "'Abajur' kelimesi Türkçeye hangi dilden geçmiştir?",
+   "opts": [
+    "İtalyanca",
+    "Fransızca",
+    "Arapça",
+    "Farsça"
+   ],
+   "a": 1,
+   "why": "Fransızca 'abat-jour' kelimesinden gelir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Roma rakamlarıyla 'MCM' kaçtır?",
+   "opts": [
+    "1100",
+    "1400",
+    "1900",
+    "2100"
+   ],
+   "a": 2,
+   "why": "M = 1000, CM = 900: toplam 1900.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Pi sayısı yaklaşık kaçtır?",
+   "opts": [
+    "2,71",
+    "3,14",
+    "1,61",
+    "1,41"
+   ],
+   "a": 1,
+   "why": "Pi, çemberin çevresinin çapına oranıdır: ≈ 3,14.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Bir küpün kaç ayrıtı (kenarı) vardır?",
+   "opts": [
+    "6",
+    "8",
+    "12",
+    "24"
+   ],
+   "a": 2,
+   "why": "Küpün 6 yüzü, 8 köşesi ve 12 ayrıtı vardır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Çay' kelimesinin kökeni hangi dile dayanır?",
+   "opts": [
+    "Çince",
+    "Hintçe",
+    "Japonca",
+    "Rusça"
+   ],
+   "a": 0,
+   "why": "Kelime Çince 'cha'dan Farsça yoluyla bize geçmiştir.",
+   "lvl": "medium",
+   "fact": "Çay kelimesi dünyada iki ana yolla yayıldı: karadan 'çay', denizden 'tea'."
+  },
+  {
+   "q": "İkilik sistemdeki 1010 sayısı onlukta kaçtır?",
+   "opts": [
+    "8",
+    "10",
+    "12",
+    "20"
+   ],
+   "a": 1,
+   "why": "8 + 0 + 2 + 0 = 10.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Bir milyonda kaç sıfır vardır?",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": 1,
+   "why": "1.000.000: altı sıfır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Fibonacci dizisinde 8'den sonra hangi sayı gelir?",
+   "opts": [
+    "11",
+    "12",
+    "13",
+    "16"
+   ],
+   "a": 2,
+   "why": "Her sayı önceki ikisinin toplamıdır: 5 + 8 = 13.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Bir yılda yaklaşık kaç hafta vardır?",
+   "opts": [
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "a": 2,
+   "why": "365 gün ÷ 7 ≈ 52 hafta.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Kendi bölenlerinin toplamına eşit ilk sayı hangisi?",
+   "opts": [
+    "4",
+    "6",
+    "10",
+    "28"
+   ],
+   "a": 1,
+   "why": "6'nın bölenleri 1, 2, 3'ün toplamı yine 6'dır.",
+   "lvl": "hard",
+   "bubble_ask": "Şimdi işler ciddileşiyor!"
+  },
+  {
+   "q": "'Kurultay' kelimesinin kökeni hangi dildir?",
+   "opts": [
+    "Moğolca",
+    "Arapça",
+    "Farsça",
+    "Rusça"
+   ],
+   "a": 0,
+   "why": "Kurultay, Moğolca 'kurıltay' (toplantı) kelimesinden gelir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Hangisi hem kare hem küp sayıdır?",
+   "opts": [
+    "16",
+    "27",
+    "36",
+    "64"
+   ],
+   "a": 3,
+   "why": "64 = 8² = 4³.",
+   "lvl": "hard"
+  },
+  {
+   "q": "'Algoritma' kelimesi hangi bilginin adından gelir?",
+   "opts": [
+    "İbn-i Sina",
+    "el-Harezmi",
+    "Farabi",
+    "Biruni"
+   ],
+   "a": 1,
+   "why": "El-Harezmi'nin Latince adı 'Algoritmi'den türemiştir.",
+   "lvl": "hard",
+   "fact": "Cebir kelimesi de el-Harezmi'nin kitabındaki 'el-cebr' kelimesinden gelir."
+  },
+  {
+   "q": "Bir googol, 1'in ardından kaç sıfırdır?",
+   "opts": [
+    "10",
+    "50",
+    "100",
+    "1000"
+   ],
+   "a": 2,
+   "why": "Googol = 10 üzeri 100.",
+   "lvl": "hard",
+   "bubble_reveal": "Google adını buradan aldı!"
+  },
+  {
+   "q": "'Kahve' kelimesi Türkçeye hangi dilden gelmiştir?",
+   "opts": [
+    "Arapça",
+    "Farsça",
+    "İtalyanca",
+    "Portekizce"
+   ],
+   "a": 0,
+   "why": "Arapça 'kahve' kelimesinden geçmiştir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Aralarında 2 fark olan asal çiftlerine ne denir?",
+   "opts": [
+    "İkiz asallar",
+    "Kuzen asallar",
+    "Mersenne asalları",
+    "Dost sayılar"
+   ],
+   "a": 0,
+   "why": "11-13 ve 17-19 gibi çiftler ikiz asaldır.",
+   "lvl": "expert"
+  },
+  {
+   "q": "220 ve 284 hangi özel sayı çiftine örnektir?",
+   "opts": [
+    "İkiz asallar",
+    "Dost sayılar",
+    "Mükemmel sayılar",
+    "Fibonacci sayıları"
+   ],
+   "a": 1,
+   "why": "Her birinin bölenleri toplamı diğerine eşittir.",
+   "lvl": "expert",
+   "fact": "220 ve 284, bilinen en küçük dost sayı çiftidir; Pisagorcular da biliyordu."
+  },
+  {
+   "q": "Arapça 'sıfr' kelimesi asıl ne anlama gelir?",
+   "opts": [
+    "Boş",
+    "Daire",
+    "Yumurta",
+    "Başlangıç"
+   ],
+   "a": 0,
+   "why": "Sıfır, Arapça 'boş' anlamındaki 'sıfr'dan gelir.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Euler sayısı (e) yaklaşık kaçtır?",
+   "opts": [
+    "1,618",
+    "2,718",
+    "3,141",
+    "1,414"
+   ],
+   "a": 1,
+   "why": "e ≈ 2,718; doğal logaritmanın tabanıdır.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, finali yapıyoruz!",
+   "bubble_reveal": "Bunu bildiysen şapka çıkarıyorum!"
+  }
+ ],
+ "reel_picks": [
+  10,
+  13,
+  22,
+  27
+ ],
+ "carousel_picks": [
+  2,
+  11,
+  15,
+  20,
+  24
+ ],
+ "story_pick": 12
+}

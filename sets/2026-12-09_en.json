@@ -1,0 +1,422 @@
+{
+ "screen_title": "WORDS & NUMBERS",
+ "intro_bubble": "Letters vs. digits: let the battle begin!",
+ "section_bubbles": {
+  "easy": "Warm-up round, no calculators!",
+  "medium": "Time to dig into word origins...",
+  "hard": "Your math teacher would be proud!",
+  "expert": "Made it this far? You're a genius!"
+ },
+ "score_labels": [
+  "Numbers weren't your friend today",
+  "Not bad, keep going!",
+  "Word and number pro",
+  "Walking encyclopedia!"
+ ],
+ "youtube_title": "Words & Numbers Quiz: 30 Questions on Language and Math 🔢",
+ "youtube_intro": "From Roman numerals to word origins, from prime numbers to a googol: a 30-question words and numbers quiz. How many did you get? Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "math quiz",
+  "numbers",
+  "words",
+  "etymology",
+  "brain teaser",
+  "test",
+  "trivia questions"
+ ],
+ "thumb_top": "WORDS & NUMBERS",
+ "thumb_badge": "LANGUAGE & MATH",
+ "reel_caption": "Words or numbers? Test yourself in 4 questions and drop your answer below! 🔢 #quiz #trivia #generalknowledge #math",
+ "carousel_caption": "Swipe, answer, check on the last page! 🔢 #quiz #trivia #generalknowledge #words",
+ "questions": [
+  {
+   "q": "How many items are in a baker's dozen?",
+   "opts": [
+    "10",
+    "12",
+    "13",
+    "14"
+   ],
+   "a": 2,
+   "why": "A baker's dozen is 13: one extra on top of 12.",
+   "lvl": "easy",
+   "bubble_ask": "First one, easy warm-up!",
+   "bubble_reveal": "Bakers always add a bonus!"
+  },
+  {
+   "q": "What number does the Roman numeral 'C' stand for?",
+   "opts": [
+    "50",
+    "100",
+    "500",
+    "1000"
+   ],
+   "a": 1,
+   "why": "C = 100, from the Latin 'centum'.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How many letters are in the English alphabet?",
+   "opts": [
+    "24",
+    "25",
+    "26",
+    "27"
+   ],
+   "a": 2,
+   "why": "The modern English alphabet has 26 letters.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How many sides does a hexagon have?",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "a": 1,
+   "why": "'Hex' means six: a hexagon has 6 sides.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these is a prime number?",
+   "opts": [
+    "15",
+    "21",
+    "23",
+    "27"
+   ],
+   "a": 2,
+   "why": "23 can only be divided by 1 and itself.",
+   "lvl": "easy"
+  },
+  {
+   "q": "A word that reads the same backwards, like 'level', is a…?",
+   "opts": [
+    "Palindrome",
+    "Anagram",
+    "Acronym",
+    "Homophone"
+   ],
+   "a": 0,
+   "why": "'Level', 'radar' and 'kayak' are palindromes.",
+   "lvl": "easy",
+   "bubble_reveal": "Racecar works too!"
+  },
+  {
+   "q": "How many degrees are in a right angle?",
+   "opts": [
+    "45",
+    "90",
+    "180",
+    "360"
+   ],
+   "a": 1,
+   "why": "A right angle measures exactly 90°.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How many minutes are in a full day?",
+   "opts": [
+    "1,240",
+    "1,440",
+    "1,600",
+    "2,400"
+   ],
+   "a": 1,
+   "why": "24 hours × 60 minutes = 1,440.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is 7 × 8?",
+   "opts": [
+    "54",
+    "56",
+    "58",
+    "64"
+   ],
+   "a": 1,
+   "why": "7 × 8 = 56. Remember: 5, 6, 7, 8 → 56 = 7 × 8!",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which word is an anagram of 'listen'?",
+   "opts": [
+    "Silent",
+    "Little",
+    "Glisten",
+    "Lister"
+   ],
+   "a": 0,
+   "why": "Silent uses exactly the same six letters.",
+   "lvl": "easy",
+   "fact": "'Dormitory' is an anagram of 'dirty room': same letters, new meaning."
+  },
+  {
+   "q": "How many items make up a 'gross'?",
+   "opts": [
+    "100",
+    "120",
+    "144",
+    "200"
+   ],
+   "a": 2,
+   "why": "A gross is 12 dozen, or 144.",
+   "lvl": "medium",
+   "bubble_ask": "Who still uses this unit?"
+  },
+  {
+   "q": "The word 'algebra' comes from which language?",
+   "opts": [
+    "Greek",
+    "Latin",
+    "Arabic",
+    "Persian"
+   ],
+   "a": 2,
+   "why": "From Arabic 'al-jabr', meaning 'restoration'.",
+   "lvl": "medium",
+   "fact": "Al-jabr was in the title of al-Khwarizmi's 9th-century book on solving equations."
+  },
+  {
+   "q": "Which year is MCMXC in Roman numerals?",
+   "opts": [
+    "1890",
+    "1940",
+    "1990",
+    "2010"
+   ],
+   "a": 2,
+   "why": "M + CM + XC = 1000 + 900 + 90 = 1990.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is the binary number 1010 in decimal?",
+   "opts": [
+    "8",
+    "10",
+    "12",
+    "20"
+   ],
+   "a": 1,
+   "why": "8 + 0 + 2 + 0 = 10.",
+   "lvl": "medium"
+  },
+  {
+   "q": "How many edges does a cube have?",
+   "opts": [
+    "6",
+    "8",
+    "12",
+    "24"
+   ],
+   "a": 2,
+   "why": "A cube has 6 faces, 8 vertices and 12 edges.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which number comes after 13 in the Fibonacci sequence?",
+   "opts": [
+    "18",
+    "20",
+    "21",
+    "26"
+   ],
+   "a": 2,
+   "why": "Each number is the sum of the two before: 8 + 13 = 21.",
+   "lvl": "medium"
+  },
+  {
+   "q": "The word 'robot' was coined in a play from which country?",
+   "opts": [
+    "Czechoslovakia",
+    "Germany",
+    "Russia",
+    "Poland"
+   ],
+   "a": 0,
+   "why": "It comes from Karel Čapek's 1920 play R.U.R.",
+   "lvl": "medium",
+   "fact": "'Robota' means forced labour in Czech; Karel's brother Josef suggested the word."
+  },
+  {
+   "q": "How many zeros are in one billion?",
+   "opts": [
+    "6",
+    "9",
+    "12",
+    "15"
+   ],
+   "a": 1,
+   "why": "1,000,000,000 has nine zeros.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is the square root of 144?",
+   "opts": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "a": 1,
+   "why": "12 × 12 = 144.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is a word formed from initials, like 'NASA'?",
+   "opts": [
+    "Acronym",
+    "Palindrome",
+    "Anagram",
+    "Synonym"
+   ],
+   "a": 0,
+   "why": "An acronym is pronounced as a word: NASA, laser, scuba.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is the smallest perfect number?",
+   "opts": [
+    "4",
+    "6",
+    "10",
+    "28"
+   ],
+   "a": 1,
+   "why": "Its divisors 1, 2 and 3 add up to 6.",
+   "lvl": "hard",
+   "bubble_ask": "Now things get serious!"
+  },
+  {
+   "q": "'Algorithm' comes from the name of which scholar?",
+   "opts": [
+    "Avicenna",
+    "Al-Khwarizmi",
+    "Al-Farabi",
+    "Al-Biruni"
+   ],
+   "a": 1,
+   "why": "His Latinised name 'Algoritmi' became 'algorithm'.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which number is both a perfect square and a cube?",
+   "opts": [
+    "16",
+    "27",
+    "36",
+    "64"
+   ],
+   "a": 3,
+   "why": "64 = 8² = 4³.",
+   "lvl": "hard"
+  },
+  {
+   "q": "A googol is 1 followed by how many zeros?",
+   "opts": [
+    "10",
+    "50",
+    "100",
+    "1000"
+   ],
+   "a": 2,
+   "why": "A googol is 10 to the power of 100.",
+   "lvl": "hard",
+   "bubble_reveal": "Google was named after it!"
+  },
+  {
+   "q": "Which letter appears most often in English text?",
+   "opts": [
+    "A",
+    "E",
+    "T",
+    "S"
+   ],
+   "a": 1,
+   "why": "E is the most frequent letter in written English.",
+   "lvl": "hard"
+  },
+  {
+   "q": "The word 'salary' comes from the Latin word for…?",
+   "opts": [
+    "Salt",
+    "Silver",
+    "Bread",
+    "Wine"
+   ],
+   "a": 0,
+   "why": "'Salarium' comes from 'sal', Latin for salt.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What are prime pairs that differ by 2, like 11 and 13?",
+   "opts": [
+    "Twin primes",
+    "Cousin primes",
+    "Mersenne primes",
+    "Amicable pair"
+   ],
+   "a": 0,
+   "why": "Pairs like 17-19 and 29-31 are twin primes.",
+   "lvl": "expert"
+  },
+  {
+   "q": "220 and 284 are the smallest pair of what?",
+   "opts": [
+    "Twin primes",
+    "Amicable numbers",
+    "Perfect numbers",
+    "Fibonacci numbers"
+   ],
+   "a": 1,
+   "why": "Each one's divisors add up to the other number.",
+   "lvl": "expert",
+   "fact": "The Pythagoreans already knew the amicable pair 220 and 284."
+  },
+  {
+   "q": "'Zero' traces back to Arabic 'sifr', meaning…?",
+   "opts": [
+    "Empty",
+    "Circle",
+    "Egg",
+    "Beginning"
+   ],
+   "a": 0,
+   "why": "'Sifr' means empty; it also gave us the word 'cipher'.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Euler's number e is approximately…?",
+   "opts": [
+    "1.618",
+    "2.718",
+    "3.142",
+    "1.414"
+   ],
+   "a": 1,
+   "why": "e ≈ 2.718, the base of the natural logarithm.",
+   "lvl": "expert",
+   "bubble_ask": "Last one, here's the finale!",
+   "bubble_reveal": "Got this? Hats off to you!"
+  }
+ ],
+ "reel_picks": [
+  10,
+  12,
+  23,
+  26
+ ],
+ "carousel_picks": [
+  1,
+  11,
+  16,
+  21,
+  24
+ ],
+ "story_pick": 13
+}
