@@ -90,8 +90,47 @@ STYLES = {
                  chord="pad", chord_v=0.06, chord_hits=(0,), bass="long", drums=None, arp="bell", lead=None),
 }
 
-def render(style, total):
-    P = STYLES[style]; beat = 60 / P["bpm"]; bar = 4 * beat
+# --- günlük çeşitlilik: aynı tarz, her gün farklı parça (ton, tempo, akor dizisi, melodi, enstrüman)
+MAJOR = {"I": (0, [0, 4, 7]), "ii": (2, [0, 3, 7]), "iii": (4, [0, 3, 7]), "IV": (5, [0, 4, 7]), "V": (7, [0, 4, 7]),
+         "vi": (9, [0, 3, 7])}
+MINOR = {"i": (0, [0, 3, 7]), "iv": (5, [0, 3, 7]), "v": (7, [0, 3, 7]), "V": (7, [0, 4, 7]), "III": (3, [0, 4, 7]),
+         "VI": (8, [0, 4, 7]), "VII": (10, [0, 4, 7])}
+PROGS_MAJ = [["I", "V", "vi", "IV"], ["vi", "IV", "I", "V"], ["I", "vi", "IV", "V"], ["IV", "I", "V", "vi"],
+             ["I", "IV", "vi", "V"], ["I", "iii", "IV", "V"], ["ii", "V", "I", "vi"], ["I", "V", "IV", "IV"]]
+PROGS_MIN = [["i", "VI", "III", "VII"], ["i", "iv", "VII", "III"], ["i", "VI", "iv", "V"], ["i", "VII", "VI", "V"],
+             ["i", "iv", "v", "i"], ["VI", "VII", "i", "i"]]
+MODE = {"yarisma": "maj", "neseli": "maj", "retro": "maj", "lofi": "maj", "gerilim": "min", "uzay": "min"}
+EXTRA = {"lofi": [11], "uzay": [14]}  # lofi: maj7 renkleri, uzay: 9'lu açık akorlar
+
+def variant(style, seed):
+    """Tarzın karakterini koruyarak tohuma göre yeni bir parça tarifi üretir."""
+    P = dict(STYLES[style])
+    if seed is None:
+        return P
+    r = np.random.default_rng(seed)
+    P["bpm"] = int(round(P["bpm"] * r.uniform(0.92, 1.08)))
+    key = int(r.integers(-4, 5))
+    bank, table = (PROGS_MAJ, MAJOR) if MODE[style] == "maj" else (PROGS_MIN, MINOR)
+    prog_names = bank[int(r.integers(len(bank)))]
+    base = 48 + key  # akorlar C3 civarı
+    prog, roots = [], []
+    for name in prog_names:
+        deg, tri = table[name]
+        notes = [base + deg + i for i in tri] + [base + deg + e for e in EXTRA.get(style, [])]
+        notes = [n - 12 if n > 66 else n for n in notes]
+        prog.append(sorted(notes)); roots.append(base + deg - 12 if base + deg - 12 >= 33 else base + deg)
+    P["prog"], P["roots"] = prog, roots
+    if P.get("chord") == "epiano":
+        P["chord_hits"] = [(0, 2.5), (0, 1.5, 2.5, 3.5), (0, 2), (0, 0.75, 2, 2.75), (0, 3)][int(r.integers(5))]
+    leads = {"yarisma": [None, "bell", "pluck_lead"], "neseli": ["bell", "epiano_lead", "pluck_lead"],
+             "lofi": ["epiano_lead", "bell", None], "retro": ["chip"], "gerilim": [None, "pluck_lead"], "uzay": [None, "bell"]}
+    P["lead"] = leads[style][int(r.integers(len(leads[style])))]
+    P["arp_pat"] = int(r.integers(4))
+    P["mel_seed"] = int(r.integers(1_000_000))
+    return P
+
+def render(style, total, seed=None):
+    P = variant(style, seed); beat = 60 / P["bpm"]; bar = 4 * beat
     out = np.zeros(int((total + 3) * SR))
     def add(x, at):
         i = int(at * SR)
@@ -146,7 +185,9 @@ def render(style, total):
         # arpej
         ar = P.get("arp")
         if ar and (sec == 1 or b % 4 == 3 or ar in ("bell", "chip", "pluck_dark")):
-            seq = [ch[0], ch[1], ch[2], ch[1] + 12, ch[2], ch[1], ch[0] + 12, ch[2]]
+            pats = [[0, 1, 2, 4, 2, 1, 3, 2], [0, 2, 1, 2, 3, 2, 1, 2], [0, 1, 2, 3, 4, 3, 2, 1], [2, 1, 0, 1, 2, 4, 3, 1]]
+            pool = [ch[0], ch[1], ch[2], ch[0] + 12, ch[1] + 12]
+            seq = [pool[i] for i in pats[P.get("arp_pat", 0)]]
             for k, m in enumerate(seq):
                 tt = t0 + k * beat / 2
                 if ar == "pluck": add(pluck(hz(m + 12), beat / 2, 0.03), tt)
@@ -158,15 +199,18 @@ def render(style, total):
         if ld and sec == 1 or (ld and b % 8 >= 4 and not intro):
             key = (b % 4, sec)
             if key not in melody_cache:
-                r = np.random.default_rng(hash(key) % 1000 + 3)
+                r = np.random.default_rng((P.get("mel_seed", 3) + key[0] * 31 + key[1] * 7) % (2 ** 32))
                 tones = sorted(ch + [m + 12 for m in ch])
-                rhythm = [(0, 1), (1, 0.5), (1.5, 0.5), (2, 1), (3, 1)]
+                rhythms = [[(0, 1), (1, 0.5), (1.5, 0.5), (2, 1), (3, 1)], [(0, 1.5), (1.5, 0.5), (2, 2)],
+                           [(0, 0.5), (0.5, 0.5), (1, 1), (2.5, 0.5), (3, 1)], [(0, 1), (1, 1), (2, 0.5), (2.5, 1.5)]]
+                rhythm = rhythms[int(r.integers(len(rhythms)))]
                 melody_cache[key] = [(o, d, int(r.choice(tones))) for o, d in rhythm]
             for o, d, m in melody_cache[key]:
                 f = hz(m + 12); tt = t0 + o * beat
                 if ld == "bell": add(bell(f, d * beat * 1.4, 0.03), tt)
                 elif ld == "chip": add(chip(f, d * beat * 0.9, 0.022), tt)
                 elif ld == "epiano_lead": add(epiano(f, d * beat * 1.2, 0.035), tt)
+                elif ld == "pluck_lead": add(pluck(f, d * beat * 1.2, 0.04, "tri"), tt)
     out = out[:int(total * SR)]
     if P.get("vinyl"):
         crackle = (rng.random(len(out)) > 0.9993) * rng.standard_normal(len(out)) * 0.15

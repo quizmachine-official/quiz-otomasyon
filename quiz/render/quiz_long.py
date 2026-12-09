@@ -500,7 +500,7 @@ def render_video(S, out, workers=None):
     if style:
         import music2
         mus = os.path.join(work, "music.wav")
-        x = music2.render(style, total + 0.5)
+        x = music2.render(style, total + 0.5, seed=S.get("music_seed"))
         st = np.stack([x, np.roll(x, int(0.012 * music2.SR))], axis=1)
         with wave.open(mus, "wb") as w:
             w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR)

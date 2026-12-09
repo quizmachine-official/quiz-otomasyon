@@ -154,7 +154,7 @@ def carousel(S, picks, outdir):
     ct(d, w / 2, y + 115, t["full"] + ": " + " ".join(S["brand"]), font(F_REG, 40), (255, 255, 255, 200))
     img.convert("RGB").save(os.path.join(outdir, f"{n + 2:02d}_cevaplar.jpg"), quality=95)
 
-def image_to_video(img_path, out, dur=7.0, music_style="neseli", zoom=True):
+def image_to_video(img_path, out, dur=7.0, music_style="neseli", zoom=True, seed=None):
     """Durağan görseli hafif yakınlaşan, müzikli kısa videoya çevirir."""
     import subprocess, wave
     import music2
@@ -163,7 +163,7 @@ def image_to_video(img_path, out, dur=7.0, music_style="neseli", zoom=True):
     vf = (f"scale={W2*2}:{H2*2},zoompan=z='min(1+0.0006*on,1.04)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={W2}x{H2}:fps={fps},format=yuv420p"
           if zoom else f"format=yuv420p")
     mus = out + ".m.wav"
-    x = music2.render(music_style, dur + 0.5)
+    x = music2.render(music_style, dur + 0.5, seed=seed)
     st = np.stack([x, np.roll(x, int(0.012 * music2.SR))], axis=1) * 0.5
     with wave.open(mus, "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR); w.writeframes((st * 32767).astype(np.int16).tobytes())

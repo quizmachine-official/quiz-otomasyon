@@ -101,7 +101,8 @@ def render_all(S, day, outdir, row, log=log):
     social.story_q(S, m["story_pick"], p("story1.jpg")); social.story_answer(S, m["story_pick"], p("story2.jpg"))
     social.story_new(S, files["thumbnail"], p("story3.jpg"))
     for k in (1, 2, 3):
-        social.image_to_video(p(f"story{k}.jpg"), p(f"story{k}.mp4"), dur=7, music_style=S.get("reel_music", "neseli"))
+        social.image_to_video(p(f"story{k}.jpg"), p(f"story{k}.mp4"), dur=7, music_style=S.get("reel_music", "neseli"),
+                             seed=(S.get("music_seed") or 0) + 100 + k)
         files[f"story{k}"] = p(f"story{k}.mp4")
     if "carousel" in row.get("instagram", "").lower():
         log(f"[{lang}] carousel")
@@ -110,7 +111,8 @@ def render_all(S, day, outdir, row, log=log):
         for f in sorted(os.listdir(cdir)):
             if f.endswith(".jpg"):
                 v = os.path.join(cdir, f[:-4] + ".mp4")
-                social.image_to_video(os.path.join(cdir, f), v, dur=5, music_style=S.get("reel_music", "neseli"), zoom=False)
+                social.image_to_video(os.path.join(cdir, f), v, dur=5, music_style=S.get("reel_music", "neseli"), zoom=False,
+                                     seed=(S.get("music_seed") or 0) + 200)
                 slides.append(v)
         files["carousel"] = slides
     return files
@@ -182,6 +184,8 @@ def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True
                 msg = f"{lang}: {day} için soru seti yok (sets/{day}_{lang}.json bulunamadı), bu dil atlandı"
                 log(msg); manifest["warnings"].append(msg)
                 continue
+        # her gün (ve her dil) farklı müzik: tarihten türeyen tohum
+        S["music_seed"] = int(day.replace("-", "")) * 10 + (1 if lang == "en" else 0)
         set_path = os.path.join(out, f"{day}_{lang}_set.json")
         json.dump(S, open(set_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         manifest["sets"][lang] = set_path

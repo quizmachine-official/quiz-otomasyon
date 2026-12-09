@@ -214,7 +214,9 @@ def render_reel(S, picks, out, frames=False):
     wav = out + ".wav"; audio(sc, wav)
     import music2
     total = sum(d for _, d, _ in sc); mus = out + ".m.wav"
-    x = music2.render(S.get("reel_music", S.get("music", "neseli")), total + 0.5)
+    ms = S.get("music_seed")
+    if ms is not None: ms = ms + 1 + 10 * (["easy", "medium", "hard", "expert"].index(MODE["level"]) + 1 if MODE["level"] else 0)
+    x = music2.render(S.get("reel_music", S.get("music", "neseli")), total + 0.5, seed=ms)
     st = np.stack([x, np.roll(x, int(0.012 * music2.SR))], axis=1)
     with wave.open(mus, "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR); w.writeframes((st * 32767).astype(np.int16).tobytes())
