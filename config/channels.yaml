@@ -16,15 +16,15 @@ channels:
     brand: [Quiz, Makinesi]
     youtube:
       enabled: true
-      video_time: "20:00"
+      video_time: "18:00"
       # Seviye Shorts'ları (uzun videonun bölümlerinden dikey kesitler). Google API kotası proje başına günde
       # ~6 yükleme; her kanal kendi projesinde (TR: quiz-otomasyon, EN: quiz-otomasyon-en) → 1 video + 4 Shorts.
       # Shorts uzun videodan SONRA çıkar (açıklamadaki tam video bağlantısı çalışsın): aynı akşam + ertesi gün
       shorts:
-        - {level: easy, time: "21:30"}
-        - {level: medium, time: "+1 11:00"}
-        - {level: hard, time: "+1 14:00"}
-        - {level: expert, time: "+1 17:00"}
+        - {level: easy, time: "19:30"}
+        - {level: medium, time: "+1 09:00"}
+        - {level: hard, time: "+1 12:00"}
+        - {level: expert, time: "+1 15:00"}
       category_id: "27"           # Eğitim
       default_language: tr
     instagram:
@@ -39,12 +39,12 @@ channels:
     brand: [Quiz, Machine]
     youtube:
       enabled: true
-      video_time: "02:00"         # ABD akşamına denk gelir
-      shorts:                     # video 02:00'de (ertesi gün) çıkar; Shorts ondan sonra
-        - {level: easy, time: "+1 16:00"}
-        - {level: medium, time: "+1 19:00"}
-        - {level: hard, time: "+1 21:00"}
-        - {level: expert, time: "+1 23:00"}
+      video_time: "00:00"         # ABD öğleden sonrası (doğu 16:00, batı 13:00)
+      shorts:                     # video 00:00'da (ertesi gün) çıkar; Shorts ondan sonra
+        - {level: easy, time: "+1 14:00"}
+        - {level: medium, time: "+1 17:00"}
+        - {level: hard, time: "+1 19:00"}
+        - {level: expert, time: "+1 21:00"}
       category_id: "27"
       default_language: en
     instagram:
