@@ -1,0 +1,421 @@
+{
+ "screen_title": "NOBEL ÖDÜLLERİ",
+ "intro_bubble": "Bugün Nobel günü, kürsü bizim!",
+ "section_bubbles": {
+  "easy": "Isınma turu, madalyalar hazır!",
+  "medium": "Şimdi laboratuvara giriyoruz...",
+  "hard": "Komite seni izliyor!",
+  "expert": "Buraya geldiysen Nobel adayısın!"
+ },
+ "score_labels": [
+  "Bir dahaki yıla!",
+  "Fena değil, aday listesindesin",
+  "Çok iyi, finaldesin!",
+  "Nobel senin hakkın!"
+ ],
+ "youtube_title": "Nobel Ödülleri Testi: Kaç Kazananı Tanıyorsun? 🏅",
+ "youtube_intro": "10 Aralık, Nobel ödül töreni günü! Dinamitten Einstein'a, Marie Curie'den Aziz Sancar'a 30 soruluk Nobel testi. Kaçını bildin? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "Nobel",
+  "Nobel ödülü",
+  "bilim",
+  "tarih",
+  "Aziz Sancar",
+  "Marie Curie",
+  "Einstein"
+ ],
+ "thumb_top": "NOBEL ÖDÜLLERİ",
+ "thumb_badge": "10 ARALIK ÖZEL",
+ "reel_caption": "Nobel günü özel! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🏅 #quiz #genelkültür #nobel #bilgiyarışması",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🏅 #quiz #genelkültür #nobel #bilgiyarışması",
+ "questions": [
+  {
+   "q": "Nobel Ödülleri'nin kurucusu Alfred Nobel hangi ülkelidir?",
+   "opts": [
+    "Norveç",
+    "İsveç",
+    "Danimarka",
+    "Finlandiya"
+   ],
+   "a": 1,
+   "why": "Alfred Nobel 1833'te Stockholm'de doğmuş bir İsveçlidir.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, ısınma turu!",
+   "bubble_reveal": "Bir de dinamiti icat etti!"
+  },
+  {
+   "q": "Alfred Nobel'i zengin eden icat hangisidir?",
+   "opts": [
+    "Dinamit",
+    "Telefon",
+    "Ampul",
+    "Barut"
+   ],
+   "a": 0,
+   "why": "Dinamiti 1867'de patentledi ve büyük servet kazandı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Nobel Barış Ödülü hangi şehirde verilir?",
+   "opts": [
+    "Stockholm",
+    "Oslo",
+    "Cenevre",
+    "Kopenhag"
+   ],
+   "a": 1,
+   "why": "Barış Ödülü, Nobel'in isteğiyle Norveç'in başkenti Oslo'da verilir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Nobel ödül töreni her yıl hangi gün yapılır?",
+   "opts": [
+    "1 Ocak",
+    "10 Aralık",
+    "21 Mart",
+    "4 Temmuz"
+   ],
+   "a": 1,
+   "why": "Törenler her yıl 10 Aralık'ta düzenlenir.",
+   "lvl": "easy",
+   "bubble_reveal": "Yani tam bugün!",
+   "fact": "10 Aralık, Alfred Nobel'in 1896'daki ölüm yıldönümüdür."
+  },
+  {
+   "q": "Türkiye'nin ilk Nobel ödüllü ismi kimdir?",
+   "opts": [
+    "Aziz Sancar",
+    "Orhan Pamuk",
+    "Yaşar Kemal",
+    "Nazım Hikmet"
+   ],
+   "a": 1,
+   "why": "Orhan Pamuk 2006'da Edebiyat Nobeli'ni aldı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Aziz Sancar Nobel'i hangi dalda kazandı?",
+   "opts": [
+    "Fizik",
+    "Kimya",
+    "Tıp",
+    "Barış"
+   ],
+   "a": 1,
+   "why": "DNA onarımı çalışmalarıyla 2015 Kimya Nobeli'ni aldı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hem fizik hem kimya dalında Nobel alan bilim insanı kim?",
+   "opts": [
+    "Marie Curie",
+    "Lise Meitner",
+    "Rosalind Franklin",
+    "Ada Lovelace"
+   ],
+   "a": 0,
+   "why": "Marie Curie 1903'te fizik, 1911'de kimya ödülünü aldı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Albert Einstein Nobel'i hangi dalda aldı?",
+   "opts": [
+    "Fizik",
+    "Kimya",
+    "Matematik",
+    "Barış"
+   ],
+   "a": 0,
+   "why": "Einstein 1921 Fizik Nobeli'nin sahibidir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Barış dışındaki Nobeller hangi kentte takdim edilir?",
+   "opts": [
+    "Stockholm",
+    "Oslo",
+    "Helsinki",
+    "Viyana"
+   ],
+   "a": 0,
+   "why": "Fizik, kimya, tıp, edebiyat ve ekonomi ödülleri Stockholm'de verilir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangisi bir Nobel ödül dalı değildir?",
+   "opts": [
+    "Edebiyat",
+    "Matematik",
+    "Fizik",
+    "Barış"
+   ],
+   "a": 1,
+   "why": "Nobel'in vasiyetinde matematik dalı yoktur.",
+   "lvl": "easy",
+   "fact": "Matematikte Nobel olmadığı için en prestijli ödüllerden biri Fields Madalyası'dır."
+  },
+  {
+   "q": "Ekonomi dalında Nobel ilk kez hangi yıl verildi?",
+   "opts": [
+    "1901",
+    "1945",
+    "1969",
+    "1990"
+   ],
+   "a": 2,
+   "why": "Ekonomi ödülü İsveç Merkez Bankası tarafından eklendi ve 1969'da verildi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "İlk Nobel ödülleri hangi yıl verildi?",
+   "opts": [
+    "1895",
+    "1901",
+    "1910",
+    "1920"
+   ],
+   "a": 1,
+   "why": "İlk ödüller 1901'de sahiplerini buldu.",
+   "lvl": "medium",
+   "fact": "Nobel vasiyetini 1895'te yazdı; ödüller altı yıl sonra verilmeye başlandı."
+  },
+  {
+   "q": "Einstein Nobel'i özellikle hangi çalışmasıyla aldı?",
+   "opts": [
+    "Görelilik kuramı",
+    "Fotoelektrik etki",
+    "Kara delikler",
+    "Atom bombası"
+   ],
+   "a": 1,
+   "why": "Ödül, fotoelektrik etkiyi açıklamasıyla verildi.",
+   "lvl": "medium",
+   "bubble_reveal": "Görelilik değilmiş, şaşırdın mı?"
+  },
+  {
+   "q": "Nobel Barış Ödülü'nün en genç sahibi kimdir?",
+   "opts": [
+    "Malala Yousafzai",
+    "Greta Thunberg",
+    "Nadia Murad",
+    "Rigoberta Menchú"
+   ],
+   "a": 0,
+   "why": "Malala, 2014'te 17 yaşında ödülü aldı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Martin Luther King Jr. hangi Nobel'i aldı?",
+   "opts": [
+    "Edebiyat",
+    "Barış",
+    "Ekonomi",
+    "Tıp"
+   ],
+   "a": 1,
+   "why": "1964'te Nobel Barış Ödülü'ne layık görüldü.",
+   "lvl": "medium"
+  },
+  {
+   "q": "DNA'nın çift sarmal yapısı için Nobel alanlar kim?",
+   "opts": [
+    "Watson ve Crick",
+    "Pierre ve Marie Curie",
+    "Wright Kardeşler",
+    "Banting ve Best"
+   ],
+   "a": 0,
+   "why": "Watson, Crick ve Wilkins 1962 Tıp Nobeli'ni paylaştı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Nobel'i reddeden Jean-Paul Sartre hangi dalda seçilmişti?",
+   "opts": [
+    "Edebiyat",
+    "Barış",
+    "Felsefe",
+    "Ekonomi"
+   ],
+   "a": 0,
+   "why": "Sartre 1964 Edebiyat Nobeli'ni kabul etmedi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "İnsülinin keşfi hangi dalda Nobel getirdi?",
+   "opts": [
+    "Kimya",
+    "Fizik",
+    "Tıp",
+    "Barış"
+   ],
+   "a": 2,
+   "why": "Banting ve Macleod 1923 Tıp Nobeli'ni aldı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Nobel madalyalarının ön yüzünde kimin portresi var?",
+   "opts": [
+    "Alfred Nobel",
+    "İsveç Kralı",
+    "Albert Einstein",
+    "Marie Curie"
+   ],
+   "a": 0,
+   "why": "Madalyaların ön yüzünde Alfred Nobel'in profili bulunur.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Bob Dylan 2016'da hangi dalda Nobel aldı?",
+   "opts": [
+    "Edebiyat",
+    "Barış",
+    "Müzik",
+    "Sanat"
+   ],
+   "a": 0,
+   "why": "Şarkı sözleriyle Edebiyat Nobeli'ne layık görüldü.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Üç kez Nobel Barış Ödülü alan kuruluş hangisidir?",
+   "opts": [
+    "Kızılhaç (ICRC)",
+    "Birleşmiş Milletler",
+    "UNICEF",
+    "Sınır Tanımayan Doktorlar"
+   ],
+   "a": 0,
+   "why": "Uluslararası Kızılhaç Komitesi 1917, 1944 ve 1963'te ödül aldı.",
+   "lvl": "hard",
+   "bubble_ask": "İşler ciddileşiyor!"
+  },
+  {
+   "q": "Linus Pauling hangi iki dalda Nobel kazandı?",
+   "opts": [
+    "Kimya ve Barış",
+    "Fizik ve Kimya",
+    "Tıp ve Barış",
+    "Fizik ve Barış"
+   ],
+   "a": 0,
+   "why": "1954'te Kimya, 1962'de Barış ödülünü tek başına aldı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "1915 Fizik Nobeli'ni babasıyla paylaşan kimdir?",
+   "opts": [
+    "Lawrence Bragg",
+    "Aage Bohr",
+    "Max Planck",
+    "Enrico Fermi"
+   ],
+   "a": 0,
+   "why": "W. Lawrence Bragg ödülü babası William Henry Bragg ile paylaştı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Alfred Nobel 1896'da hangi şehirde öldü?",
+   "opts": [
+    "Stockholm",
+    "Paris",
+    "San Remo",
+    "Berlin"
+   ],
+   "a": 2,
+   "why": "Nobel son yıllarını geçirdiği İtalya'nın San Remo kentinde öldü.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Barış Ödülü'nü hangi ülkenin parlamentosunun seçtiği komite verir?",
+   "opts": [
+    "Norveç",
+    "İsveç",
+    "İsviçre",
+    "Danimarka"
+   ],
+   "a": 0,
+   "why": "Komitenin üyelerini Norveç parlamentosu (Storting) atar.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Nelson Mandela Barış Ödülü'nü kiminle paylaştı?",
+   "opts": [
+    "F. W. de Klerk",
+    "Desmond Tutu",
+    "Kofi Annan",
+    "Jimmy Carter"
+   ],
+   "a": 0,
+   "why": "1993'te apartheidin sona ermesi için birlikte ödüllendirildiler.",
+   "lvl": "hard"
+  },
+  {
+   "q": "97 yaşında Kimya Nobeli alan bilim insanının buluşu?",
+   "opts": [
+    "Lityum iyon pil",
+    "Lazer",
+    "Transistör",
+    "GPS"
+   ],
+   "a": 0,
+   "why": "John Goodenough 2019'da lityum iyon pil çalışmalarıyla ödül aldı.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Nobel'i reddetmek zorunda kalan Pasternak'ın romanı?",
+   "opts": [
+    "Doktor Jivago",
+    "Savaş ve Barış",
+    "Lolita",
+    "Usta ile Margarita"
+   ],
+   "a": 0,
+   "why": "Boris Pasternak 'Doktor Jivago'nun yazarıdır.",
+   "lvl": "expert",
+   "fact": "Pasternak 1958'de seçildi ama Sovyet yönetiminin baskısıyla ödülü reddetti."
+  },
+  {
+   "q": "Dinamitin içindeki temel patlayıcı madde hangisidir?",
+   "opts": [
+    "Nitrogliserin",
+    "TNT",
+    "Barut",
+    "Amonyum nitrat"
+   ],
+   "a": 0,
+   "why": "Nobel, nitrogliserini toprağa emdirerek güvenli hale getirdi.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Marie Curie 1911 Kimya Nobeli'ni hangi keşifle aldı?",
+   "opts": [
+    "Polonyum ve radyum",
+    "Uranyum ve toryum",
+    "Helyum ve neon",
+    "Radon ve radyum"
+   ],
+   "a": 0,
+   "why": "Polonyum ve radyum elementlerini keşfetmişti.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, finali yapıyoruz!",
+   "bubble_reveal": "Polonyum, Polonya'nın onuruna!"
+  }
+ ],
+ "reel_picks": [
+  3,
+  12,
+  25,
+  21
+ ],
+ "carousel_picks": [
+  0,
+  5,
+  13,
+  19,
+  24
+ ],
+ "story_pick": 4
+}

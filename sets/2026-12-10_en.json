@@ -1,0 +1,421 @@
+{
+ "screen_title": "THE NOBEL PRIZE",
+ "intro_bubble": "It's Nobel season, the podium is ours!",
+ "section_bubbles": {
+  "easy": "Warm-up round, medals ready!",
+  "medium": "Into the lab we go...",
+  "hard": "The committee is watching!",
+  "expert": "Made it here? You're a Nobel nominee!"
+ },
+ "score_labels": [
+  "Maybe next year!",
+  "Not bad, you're on the shortlist",
+  "Great, you're a finalist!",
+  "The Nobel is yours!"
+ ],
+ "youtube_title": "Nobel Prize Quiz: How Many Winners Do You Know? 🏅",
+ "youtube_intro": "December 10 is Nobel Prize day! From dynamite to Einstein, from Marie Curie to Mandela: a 30-question Nobel quiz. How many did you get? Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "Nobel Prize",
+  "Nobel",
+  "science",
+  "history",
+  "Marie Curie",
+  "Einstein",
+  "trivia questions"
+ ],
+ "thumb_top": "THE NOBEL PRIZE",
+ "thumb_badge": "DECEMBER 10 SPECIAL",
+ "reel_caption": "Nobel Prize special! Test yourself in 4 questions and drop the last answer below 🏅 #quiz #trivia #nobelprize #generalknowledge",
+ "carousel_caption": "Swipe, answer, check on the last page! 🏅 #quiz #trivia #nobelprize #generalknowledge",
+ "questions": [
+  {
+   "q": "Which country was Alfred Nobel from?",
+   "opts": [
+    "Norway",
+    "Sweden",
+    "Denmark",
+    "Finland"
+   ],
+   "a": 1,
+   "why": "Alfred Nobel was born in Stockholm, Sweden, in 1833.",
+   "lvl": "easy",
+   "bubble_ask": "First one, easy warm-up!",
+   "bubble_reveal": "And he invented dynamite!"
+  },
+  {
+   "q": "Which invention made Alfred Nobel rich?",
+   "opts": [
+    "Dynamite",
+    "Telephone",
+    "Light bulb",
+    "Gunpowder"
+   ],
+   "a": 0,
+   "why": "He patented dynamite in 1867 and built a fortune.",
+   "lvl": "easy"
+  },
+  {
+   "q": "In which city is the Nobel Peace Prize awarded?",
+   "opts": [
+    "Stockholm",
+    "Oslo",
+    "Geneva",
+    "Copenhagen"
+   ],
+   "a": 1,
+   "why": "As Nobel wished, the Peace Prize is presented in Oslo, Norway.",
+   "lvl": "easy"
+  },
+  {
+   "q": "On which date is the Nobel ceremony held each year?",
+   "opts": [
+    "January 1",
+    "December 10",
+    "March 21",
+    "July 4"
+   ],
+   "a": 1,
+   "why": "The ceremonies take place every year on December 10.",
+   "lvl": "easy",
+   "bubble_reveal": "Mark your calendar!",
+   "fact": "December 10 is the anniversary of Alfred Nobel's death in 1896."
+  },
+  {
+   "q": "In which field did Albert Einstein win his Nobel?",
+   "opts": [
+    "Physics",
+    "Chemistry",
+    "Mathematics",
+    "Peace"
+   ],
+   "a": 0,
+   "why": "Einstein received the 1921 Nobel Prize in Physics.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these is NOT a Nobel Prize category?",
+   "opts": [
+    "Literature",
+    "Mathematics",
+    "Physics",
+    "Peace"
+   ],
+   "a": 1,
+   "why": "Nobel's will did not include mathematics.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who won Nobels in both physics and chemistry?",
+   "opts": [
+    "Marie Curie",
+    "Lise Meitner",
+    "Rosalind Franklin",
+    "Ada Lovelace"
+   ],
+   "a": 0,
+   "why": "Marie Curie won physics in 1903 and chemistry in 1911.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Martin Luther King Jr. won which Nobel Prize?",
+   "opts": [
+    "Literature",
+    "Peace",
+    "Economics",
+    "Medicine"
+   ],
+   "a": 1,
+   "why": "He received the Nobel Peace Prize in 1964.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who is the youngest Nobel Peace Prize laureate?",
+   "opts": [
+    "Malala Yousafzai",
+    "Greta Thunberg",
+    "Nadia Murad",
+    "Rigoberta Menchú"
+   ],
+   "a": 0,
+   "why": "Malala won in 2014 at the age of 17.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Whose portrait is on the front of Nobel medals?",
+   "opts": [
+    "Alfred Nobel",
+    "The King of Sweden",
+    "Albert Einstein",
+    "Marie Curie"
+   ],
+   "a": 0,
+   "why": "The front shows Alfred Nobel's profile.",
+   "lvl": "easy"
+  },
+  {
+   "q": "In what year were the first Nobel Prizes awarded?",
+   "opts": [
+    "1895",
+    "1901",
+    "1910",
+    "1920"
+   ],
+   "a": 1,
+   "why": "The first prizes were handed out in 1901.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Einstein's Nobel was mainly for explaining what?",
+   "opts": [
+    "Relativity",
+    "Photoelectric effect",
+    "Black holes",
+    "The atomic bomb"
+   ],
+   "a": 1,
+   "why": "The prize cited his explanation of the photoelectric effect.",
+   "lvl": "medium",
+   "bubble_reveal": "Not relativity, surprised?"
+  },
+  {
+   "q": "Nelson Mandela shared the 1993 Peace Prize with…?",
+   "opts": [
+    "F. W. de Klerk",
+    "Desmond Tutu",
+    "Kofi Annan",
+    "Jimmy Carter"
+   ],
+   "a": 0,
+   "why": "They were honoured together for ending apartheid.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Bob Dylan won the 2016 Nobel Prize in…?",
+   "opts": [
+    "Literature",
+    "Peace",
+    "Music",
+    "Art"
+   ],
+   "a": 0,
+   "why": "He won Literature for his song lyrics.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which writer turned down the 1964 Literature Nobel?",
+   "opts": [
+    "Jean-Paul Sartre",
+    "Albert Camus",
+    "Ernest Hemingway",
+    "Samuel Beckett"
+   ],
+   "a": 0,
+   "why": "Sartre declined the prize on principle.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Watson and Crick won a Nobel for the structure of…?",
+   "opts": [
+    "DNA",
+    "Insulin",
+    "Hemoglobin",
+    "The atom"
+   ],
+   "a": 0,
+   "why": "They shared the 1962 Medicine prize with Maurice Wilkins.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Turkish scientist Aziz Sancar won the 2015 Nobel in…?",
+   "opts": [
+    "Physics",
+    "Chemistry",
+    "Medicine",
+    "Peace"
+   ],
+   "a": 1,
+   "why": "He was honoured for his work on DNA repair.",
+   "lvl": "medium"
+  },
+  {
+   "q": "The Economics prize was first awarded in which year?",
+   "opts": [
+    "1901",
+    "1945",
+    "1969",
+    "1990"
+   ],
+   "a": 2,
+   "why": "Sweden's central bank created it; first awarded in 1969.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who chooses the Nobel Peace Prize winner?",
+   "opts": [
+    "Norwegian Nobel Committee",
+    "Swedish Academy",
+    "UN Security Council",
+    "Swedish Parliament"
+   ],
+   "a": 0,
+   "why": "Its members are appointed by Norway's parliament.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which Nobel Prize does the Swedish Academy award?",
+   "opts": [
+    "Literature",
+    "Physics",
+    "Peace",
+    "Medicine"
+   ],
+   "a": 0,
+   "why": "The Swedish Academy selects the Literature laureate.",
+   "lvl": "medium",
+   "fact": "Physics and chemistry are chosen by the Royal Swedish Academy of Sciences."
+  },
+  {
+   "q": "Which organization won the Peace Prize three times?",
+   "opts": [
+    "Red Cross (ICRC)",
+    "United Nations",
+    "UNICEF",
+    "Doctors Without Borders"
+   ],
+   "a": 0,
+   "why": "The ICRC won in 1917, 1944 and 1963.",
+   "lvl": "hard",
+   "bubble_ask": "Now things get serious!"
+  },
+  {
+   "q": "Linus Pauling won unshared Nobels in which two fields?",
+   "opts": [
+    "Chemistry & Peace",
+    "Physics & Chemistry",
+    "Medicine & Peace",
+    "Physics & Peace"
+   ],
+   "a": 0,
+   "why": "Chemistry in 1954 and Peace in 1962.",
+   "lvl": "hard",
+   "fact": "Pauling is the only person to win two unshared Nobel Prizes."
+  },
+  {
+   "q": "Who shared the 1915 Physics Nobel with his father?",
+   "opts": [
+    "Lawrence Bragg",
+    "Aage Bohr",
+    "Max Planck",
+    "Enrico Fermi"
+   ],
+   "a": 0,
+   "why": "Lawrence Bragg shared it with his father, William Henry Bragg.",
+   "lvl": "hard"
+  },
+  {
+   "q": "In which town did Alfred Nobel die in 1896?",
+   "opts": [
+    "Stockholm",
+    "Paris",
+    "San Remo",
+    "Berlin"
+   ],
+   "a": 2,
+   "why": "He died at his villa in San Remo, Italy.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which liquid explosive did Nobel tame into dynamite?",
+   "opts": [
+    "Nitroglycerin",
+    "TNT",
+    "Gunpowder",
+    "Ammonium nitrate"
+   ],
+   "a": 0,
+   "why": "He mixed nitroglycerin with an absorbent earth.",
+   "lvl": "hard"
+  },
+  {
+   "q": "The 1923 Medicine Nobel honoured the discovery of…?",
+   "opts": [
+    "Insulin",
+    "Penicillin",
+    "X-rays",
+    "Vaccines"
+   ],
+   "a": 0,
+   "why": "Banting and Macleod were honoured for insulin.",
+   "lvl": "hard"
+  },
+  {
+   "q": "At 97, John Goodenough won chemistry for which tech?",
+   "opts": [
+    "Lithium-ion battery",
+    "Laser",
+    "Transistor",
+    "GPS"
+   ],
+   "a": 0,
+   "why": "He won in 2019 for lithium-ion battery research.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Boris Pasternak, forced to decline the prize, wrote…?",
+   "opts": [
+    "Doctor Zhivago",
+    "War and Peace",
+    "Lolita",
+    "The Master and Margarita"
+   ],
+   "a": 0,
+   "why": "Pasternak is the author of 'Doctor Zhivago'.",
+   "lvl": "expert",
+   "fact": "Chosen in 1958, Pasternak declined under pressure from Soviet authorities."
+  },
+  {
+   "q": "Marie Curie's 1911 Chemistry Nobel was for finding…?",
+   "opts": [
+    "Polonium and radium",
+    "Uranium and thorium",
+    "Helium and neon",
+    "Radon and radium"
+   ],
+   "a": 0,
+   "why": "She discovered the elements polonium and radium.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which Turkish author won the 2006 Literature Nobel?",
+   "opts": [
+    "Orhan Pamuk",
+    "Yaşar Kemal",
+    "Elif Shafak",
+    "Nazım Hikmet"
+   ],
+   "a": 0,
+   "why": "Orhan Pamuk is Turkey's first Nobel laureate.",
+   "lvl": "expert",
+   "bubble_ask": "Last one, here's the finale!",
+   "bubble_reveal": "Got this? Hats off to you!"
+  }
+ ],
+ "reel_picks": [
+  3,
+  11,
+  12,
+  21
+ ],
+ "carousel_picks": [
+  0,
+  6,
+  13,
+  18,
+  24
+ ],
+ "story_pick": 6
+}
