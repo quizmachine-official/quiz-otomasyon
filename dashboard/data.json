@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:43:18.850532+03:00",
+ "updated": "2026-12-09T23:16:16.783716+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -8,11 +8,89 @@
    "youtube": {
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
-    "subs": 0,
+    "subs": 1,
     "views": 0,
-    "videos": 1,
+    "videos": 2,
     "verified": true,
     "list": [
+     {
+      "id": "2Oc6kwPCFMY",
+      "title": "NOBEL ÖDÜLLERİ | Uzman Turu #shorts",
+      "published": "2026-12-09T19:36:06Z",
+      "publish_at": "2026-12-11T12:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=2Oc6kwPCFMY"
+     },
+     {
+      "id": "32wixQGqKdk",
+      "title": "NOBEL ÖDÜLLERİ | Zor Turu #shorts",
+      "published": "2026-12-09T19:36:04Z",
+      "publish_at": "2026-12-11T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=32wixQGqKdk"
+     },
+     {
+      "id": "wpxwOYlqr4Q",
+      "title": "NOBEL ÖDÜLLERİ | Orta Turu #shorts",
+      "published": "2026-12-09T19:36:02Z",
+      "publish_at": "2026-12-11T06:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=wpxwOYlqr4Q"
+     },
+     {
+      "id": "OZw1YUM_QuQ",
+      "title": "NOBEL ÖDÜLLERİ | Kolay Turu #shorts",
+      "published": "2026-12-09T19:35:59Z",
+      "publish_at": "2026-12-10T16:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=OZw1YUM_QuQ"
+     },
+     {
+      "id": "aB9I0myMq-g",
+      "title": "Nobel Ödülleri Testi: Kaç Kazananı Tanıyorsun? 🏅",
+      "published": "2026-12-09T19:35:52Z",
+      "publish_at": "2026-12-10T15:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=aB9I0myMq-g"
+     },
+     {
+      "id": "Q44hTQUcN24",
+      "title": "Kelimeler & Sayılar Testi: 30 Soruda Dil ve Matematik 🔢",
+      "published": "2026-12-09T17:00:30Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=Q44hTQUcN24"
+     },
      {
       "id": "KQtlRl3oi_s",
       "title": "Kelimeler & Sayılar Testi: 30 Soruda Dil ve Matematik 🔢 #shorts",
@@ -25,19 +103,6 @@
       "duration": 34,
       "short": true,
       "url": "https://www.youtube.com/watch?v=KQtlRl3oi_s"
-     },
-     {
-      "id": "Q44hTQUcN24",
-      "title": "Kelimeler & Sayılar Testi: 30 Soruda Dil ve Matematik 🔢",
-      "published": "2026-12-09T12:41:26Z",
-      "publish_at": "2026-12-09T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 389,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=Q44hTQUcN24"
      }
     ]
    },
@@ -45,8 +110,18 @@
     "username": "quizmakinesi",
     "followers": 0,
     "following": 0,
-    "posts": 0,
-    "list": []
+    "posts": 1,
+    "list": [
+     {
+      "id": "18384995059240233",
+      "type": "REELS",
+      "caption": "Kelimeler mi sayılar mı? 4 soruda kendini dene, cevabını yorumlara yaz! 🔢 #quiz #genelkült",
+      "time": "2026-12-09T17:19:24+0000",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgvGVtIBAX2/"
+     }
+    ]
    }
   },
   "en": {
@@ -56,17 +131,82 @@
    "youtube": {
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
-    "subs": 0,
+    "subs": 1,
     "views": 0,
-    "videos": 0,
+    "videos": 1,
     "verified": true,
     "list": [
      {
+      "id": "FU8D0RqD2OM",
+      "title": "THE NOBEL PRIZE | Expert Round #shorts",
+      "published": "2026-12-09T19:36:25Z",
+      "publish_at": "2026-12-11T18:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=FU8D0RqD2OM"
+     },
+     {
+      "id": "Ubw1lCEViuE",
+      "title": "THE NOBEL PRIZE | Hard Round #shorts",
+      "published": "2026-12-09T19:36:22Z",
+      "publish_at": "2026-12-11T16:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Ubw1lCEViuE"
+     },
+     {
+      "id": "h7-esOxJmts",
+      "title": "THE NOBEL PRIZE | Medium Round #shorts",
+      "published": "2026-12-09T19:36:19Z",
+      "publish_at": "2026-12-11T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=h7-esOxJmts"
+     },
+     {
+      "id": "akxETLMtPcE",
+      "title": "THE NOBEL PRIZE | Easy Round #shorts",
+      "published": "2026-12-09T19:36:17Z",
+      "publish_at": "2026-12-11T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=akxETLMtPcE"
+     },
+     {
+      "id": "FJhQjz2k5ag",
+      "title": "Nobel Prize Quiz: How Many Winners Do You Know? 🏅",
+      "published": "2026-12-09T19:36:09Z",
+      "publish_at": "2026-12-10T21:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=FJhQjz2k5ag"
+     },
+     {
       "id": "sRih0PPj0uM",
       "title": "Words & Numbers Quiz: 30 Questions on Language and Math 🔢 #shorts",
-      "published": "2026-12-09T12:41:33Z",
-      "publish_at": "2026-12-09T18:00:00Z",
-      "privacy": "private",
+      "published": "2026-12-09T18:00:17Z",
+      "publish_at": null,
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -102,13 +242,13 @@
  "history": [
   {
    "date": "2026-12-09",
-   "tr_yt_subs": 0,
+   "tr_yt_subs": 1,
    "tr_yt_views": 0,
    "tr_yt_short_views": 1,
    "tr_yt_long_views": 0,
    "tr_ig_followers": 0,
    "tr_ig_likes": 0,
-   "en_yt_subs": 0,
+   "en_yt_subs": 1,
    "en_yt_views": 0,
    "en_yt_short_views": 0,
    "en_yt_long_views": 0,
@@ -173,7 +313,7 @@
      "sub": null,
      "theme": "Kelimeler & Sayılar",
      "at": "2026-12-09T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "Q44hTQUcN24",
      "error": null
     },
@@ -184,8 +324,8 @@
      "sub": null,
      "theme": "Kelimeler & Sayılar",
      "at": "2026-12-09T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18384995059240233",
      "error": null
     },
     {
@@ -195,8 +335,8 @@
      "sub": "yeni video",
      "theme": "Kelimeler & Sayılar",
      "at": "2026-12-09T20:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18068872082528182",
      "error": null
     },
     {
@@ -206,7 +346,7 @@
      "sub": null,
      "theme": "Words & Numbers",
      "at": "2026-12-09T21:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "sRih0PPj0uM",
      "error": null
     },
@@ -217,8 +357,8 @@
      "sub": "cevap",
      "theme": "Words & Numbers",
      "at": "2026-12-09T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18114312365188367",
      "error": null
     }
    ]
@@ -301,8 +441,8 @@
      "sub": null,
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T18:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "aB9I0myMq-g",
      "error": null
     },
     {
@@ -312,8 +452,8 @@
      "sub": "Kolay",
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T19:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "OZw1YUM_QuQ",
      "error": null
     },
     {
@@ -501,25 +641,25 @@
  "system": {
   "sets_ready_until": "2026-12-13",
   "sets_ahead_days": 4,
-  "questions_used": 60,
+  "questions_used": 120,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-09T12:25:26Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48301428436"
+    "at": "2026-12-09T18:48:00Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48378196956"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-09T14:42:55Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48327231565"
+    "at": "2026-12-09T20:09:16Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48394309370"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-09T15:42:56Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48339808193"
+    "at": "2026-12-09T20:15:53Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48395617599"
    }
   ],
   "links": {
