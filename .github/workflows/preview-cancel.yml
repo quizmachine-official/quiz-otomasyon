@@ -1,0 +1,42 @@
+# Önizleme notuna "iptal" yazılırsa o günü durdurur.
+name: Önizlemeden iptal
+on:
+  issue_comment:
+    types: [created]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+jobs:
+  cancel:
+    if: >-
+      startsWith(github.event.issue.title, 'Önizleme ') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association) &&
+      contains(github.event.comment.body, 'iptal')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - name: Günü iptal et
+        env:
+          TITLE: ${{ github.event.issue.title }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+        run: |
+          D=$(echo "$TITLE" | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}')
+          echo "DAY=$D" >> $GITHUB_ENV
+          python -m quiz.publish.runner --cancel "$D"
+      - name: Kaydet ve bildir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"
+          git add state/ && git commit -m "İptal $DAY" || true
+          git pull --rebase -q && git push -q
+          gh issue close ${{ github.event.issue.number }} -c "✅ $DAY iptal edildi: YouTube'daki zamanlanmış videolar silindi, Instagram paylaşımları yapılmayacak."

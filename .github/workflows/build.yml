@@ -12,6 +12,7 @@ on:
 permissions:
   contents: write
   actions: read
+  issues: write
 concurrency:
   group: repo-writes
   cancel-in-progress: false
@@ -59,6 +60,16 @@ jobs:
             out/${{ steps.d.outputs.date }}/*_reel.mp4
             out/${{ steps.d.outputs.date }}/*_story*.mp4
             out/${{ steps.d.outputs.date }}/*_carousel/*.mp4
+      - name: Önizleme bildirimi (GitHub uygulamasına gelir)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D=${{ steps.d.outputs.date }}
+          for n in $(gh issue list --label onizleme --state open --json number --jq '.[].number'); do gh issue close $n -c "Yeni önizleme açıldı." >/dev/null; done
+          gh label create onizleme --color FF8C1A --description "Günlük önizleme" 2>/dev/null || true
+          python -m quiz.preview_issue $D > preview.md
+          gh issue create --title "Önizleme $D" --label onizleme --body-file preview.md
       - name: Özet e-postası
         if: always()
         env:
