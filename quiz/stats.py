@@ -1,0 +1,224 @@
+"""Kontrol paneli verisi: YouTube + Instagram istatistikleri, yayın planı ve durumu, takvim, sistem sağlığı.
+
+Çıktı: dashboard/data.json (panelin okuduğu tek dosya) ve dashboard/history.json (günlük anlık görüntüler).
+Kullanım (GitHub Actions): python -m quiz.stats
+Her bölüm ayrı denenir; biri hata verirse panel yine diğer verilerle üretilir.
+"""
+import csv, glob, json, os, re
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+import yaml
+
+TZ = ZoneInfo("Europe/Istanbul")
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(HERE, "..")
+OUT = os.path.join(ROOT, "dashboard")
+CH = {"tr": {"name": "Quiz Makinesi", "yt": "@QuizMakinesi", "ig": "quizmakinesi"},
+      "en": {"name": "Quiz Machine", "yt": "@QuizMachinee", "ig": "quizmachinee"}}
+LEVEL = {"easy": "Kolay", "medium": "Orta", "hard": "Zor", "expert": "Uzman"}
+
+
+def now():
+    return datetime.now(TZ)
+
+
+def iso_dur(s):
+    m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", s or "")
+    return sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
+
+
+def youtube_stats(ch, errors):
+    from quiz.publish import youtube
+    try:
+        yt = youtube.service(ch)
+        c = yt.channels().list(part="snippet,statistics,contentDetails,status", mine=True).execute()["items"][0]
+        st = c["statistics"]
+        up = c["contentDetails"]["relatedPlaylists"]["uploads"]
+        ids, tok = [], None
+        while len(ids) < 150:
+            r = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=tok).execute()
+            ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        vids = []
+        for k in range(0, len(ids), 50):
+            for v in yt.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(ids[k:k + 50])).execute()["items"]:
+                s, vs, stt = v["snippet"], v.get("statistics", {}), v["status"]
+                dur = iso_dur(v["contentDetails"].get("duration"))
+                vids.append({
+                    "id": v["id"], "title": s["title"], "published": s.get("publishedAt"),
+                    "publish_at": stt.get("publishAt"), "privacy": stt.get("privacyStatus"),
+                    "views": int(vs.get("viewCount", 0)), "likes": int(vs.get("likeCount", 0)),
+                    "comments": int(vs.get("commentCount", 0)), "duration": dur,
+                    "short": dur <= 180 or "#shorts" in s["title"].lower(),
+                    "url": f"https://www.youtube.com/watch?v={v['id']}",
+                })
+        return {"title": c["snippet"]["title"], "handle": c["snippet"].get("customUrl"),
+                "subs": int(st.get("subscriberCount", 0)), "views": int(st.get("viewCount", 0)),
+                "videos": int(st.get("videoCount", 0)), "verified": c["status"].get("longUploadsStatus") == "allowed",
+                "list": vids}
+    except Exception as e:
+        errors.append(f"YouTube {ch.upper()}: {e!s:.160}")
+        return None
+
+
+def instagram_stats(ch, errors):
+    import requests
+    from quiz.publish import instagram as ig
+    try:
+        uid, tok = ig._creds(ch)
+        base = f"{ig.HOST}/{ig.VER}"
+        a = requests.get(f"{base}/{uid}", params={"fields": "username,followers_count,follows_count,media_count",
+                                                  "access_token": tok}, timeout=60).json()
+        if "error" in a:
+            raise RuntimeError(a["error"].get("message"))
+        m = requests.get(f"{base}/{uid}/media", params={
+            "fields": "id,caption,media_type,media_product_type,timestamp,like_count,comments_count,permalink",
+            "limit": 50, "access_token": tok}, timeout=60).json().get("data", [])
+        posts = [{"id": p["id"], "type": p.get("media_product_type") or p.get("media_type"),
+                  "caption": (p.get("caption") or "")[:90], "time": p.get("timestamp"),
+                  "likes": p.get("like_count", 0), "comments": p.get("comments_count", 0),
+                  "url": p.get("permalink")} for p in m]
+        return {"username": a.get("username"), "followers": a.get("followers_count", 0),
+                "following": a.get("follows_count", 0), "posts": a.get("media_count", 0), "list": posts}
+    except Exception as e:
+        errors.append(f"Instagram {ch.upper()}: {e!s:.160}")
+        return None
+
+
+def calendar_rows():
+    with open(os.path.join(ROOT, "config", "calendar.csv"), encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def load_states():
+    done, errs, cancelled = {}, {}, set()
+    for p in glob.glob(os.path.join(ROOT, "state", "20*.json")):
+        st = json.load(open(p))
+        done.update(st.get("done", {}))
+        for e in st.get("errors", []):
+            k = e.split(": ", 1)[0]; errs[k] = e[len(k) + 2:][:160]
+        if st.get("cancelled"):
+            cancelled.add(st.get("date"))
+    return done, errs, cancelled
+
+
+def plan(day, cfg, cal, states):
+    """Bu takvim gününde (Türkiye saati) yayınlanacak paylaşımlar ve durumları.
+    Bir günün içeriği ertesi güne taşan saatler de içerdiği için dünkü ve bugünkü içerik birlikte taranır."""
+    from quiz.build_day import at
+    done, errs, cancelled = states
+    items = []
+    for cday in (day - timedelta(days=1), day):
+        if str(cday) < "2026-12-09":  # yayın 9 Aralık'ta başladı
+            continue
+        row = cal.get(str(cday), {})
+        carousel = "carousel" in (row.get("instagram") or "").lower()
+        for lang in ("tr", "en"):
+            y, i = cfg["channels"][lang]["youtube"], cfg["channels"][lang]["instagram"]
+            if str(cday) <= "2026-12-09":  # ilk gün eski saatlerle zamanlanmıştı
+                y = {"tr": {"video_time": "20:00", "shorts": [{"level": None, "time": "13:00"}]},
+                     "en": {"video_time": "02:00", "shorts": [{"level": None, "time": "21:00"}]}}[lang]
+            rows = [("youtube", "video", None, y["video_time"])]
+            rows += [("youtube", "short", s["level"], s["time"]) for s in y.get("shorts", [])]
+            rows += [("instagram", "story", "soru", i["story_question_time"]), ("instagram", "story", "cevap", i["story_answer_time"]),
+                     ("instagram", "reel", None, i["reel_time"]), ("instagram", "story", "yeni video", i["story_new_video_time"])]
+            if carousel:
+                rows.append(("instagram", "carousel", None, i["carousel_time"]))
+            for platform, kind, sub, t in rows:
+                when = at(cday, t)
+                wdt = datetime.fromisoformat(when)
+                if wdt.date() != day:
+                    continue
+                key = f"{platform}:{lang}:{kind}:{when}"
+                d = done.get(key)
+                if str(cday) in cancelled: status = "iptal"
+                elif key in errs: status = "hata"
+                elif d: status = "yayında" if (platform == "instagram" or wdt <= now()) else "zamanlandı"
+                else: status = "bekliyor" if wdt > now() else "kaçtı"
+                items.append({"lang": lang, "platform": platform, "kind": kind, "sub": LEVEL.get(sub, sub),
+                              "theme": row.get("tr_theme" if lang == "tr" else "en_theme"),
+                              "at": when, "status": status, "id": (d or {}).get("id"), "error": errs.get(key)})
+    items.sort(key=lambda x: x["at"])
+    row = cal.get(str(day), {})
+    return {"date": str(day), "theme_tr": row.get("tr_theme"), "theme_en": row.get("en_theme"), "items": items}
+
+
+def actions_health(errors):
+    import requests
+    repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not (repo and tok):
+        return []
+    out = []
+    for wf, name in (("build.yml", "Günlük üretim"), ("publish.yml", "Paylaşım"), ("stats.yml", "İstatistik")):
+        try:
+            r = requests.get(f"https://api.github.com/repos/{repo}/actions/workflows/{wf}/runs", params={"per_page": 1},
+                             headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+            run = (r.get("workflow_runs") or [None])[0]
+            if run:
+                out.append({"name": name, "status": run.get("conclusion") or run.get("status"),
+                            "at": run.get("created_at"), "url": run.get("html_url")})
+        except Exception as e:
+            errors.append(f"GitHub {wf}: {e!s:.100}")
+    return out
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    errors = []
+    cfg = yaml.safe_load(open(os.path.join(ROOT, "config", "channels.yaml"), encoding="utf-8"))
+    rows = calendar_rows()
+    cal = {r["date"]: r for r in rows}
+    today = now().date()
+
+    data = {"updated": now().isoformat(), "channels": {}, "errors": errors}
+    for lang in ("tr", "en"):
+        data["channels"][lang] = {**CH[lang], "youtube": youtube_stats(lang, errors), "instagram": instagram_stats(lang, errors)}
+
+    # günlük geçmiş (her gün tek satır, gün içinde güncellenir)
+    hp = os.path.join(OUT, "history.json")
+    hist = json.load(open(hp)) if os.path.exists(hp) else []
+    snap = {"date": str(today)}
+    for lang, c in data["channels"].items():
+        if c["youtube"]:
+            snap[f"{lang}_yt_subs"] = c["youtube"]["subs"]; snap[f"{lang}_yt_views"] = c["youtube"]["views"]
+            snap[f"{lang}_yt_short_views"] = sum(v["views"] for v in c["youtube"]["list"] if v["short"])
+            snap[f"{lang}_yt_long_views"] = sum(v["views"] for v in c["youtube"]["list"] if not v["short"])
+        if c["instagram"]:
+            snap[f"{lang}_ig_followers"] = c["instagram"]["followers"]
+            snap[f"{lang}_ig_likes"] = sum(p["likes"] or 0 for p in c["instagram"]["list"])
+    old = next((h for h in hist if h["date"] == snap["date"]), None)
+    if old:
+        old.update(snap)
+    else:
+        hist.append(snap)
+    hist = sorted(hist, key=lambda h: h["date"])[-400:]
+    json.dump(hist, open(hp, "w"), ensure_ascii=False, indent=0)
+    data["history"] = hist
+
+    states = load_states()
+    data["plan"] = [plan(today, cfg, cal, states), plan(today + timedelta(days=1), cfg, cal, states)]
+    data["calendar"] = [{"date": r["date"], "series": r["series"], "tr": r["tr_theme"], "en": r["en_theme"],
+                         "special": r.get("special"), "instagram": r.get("instagram")}
+                        for r in rows if str(today) <= r["date"] <= str(today + timedelta(days=13))]
+    sets = sorted(os.path.basename(p)[:10] for p in glob.glob(os.path.join(ROOT, "sets", "*_tr.json")))
+    ahead = [d for d in sets if d > str(today)]
+    up = os.path.join(ROOT, "data", "used_questions.jsonl")
+    data["system"] = {
+        "sets_ready_until": ahead[-1] if ahead else None, "sets_ahead_days": len(ahead),
+        "questions_used": sum(1 for _ in open(up, encoding="utf-8")) if os.path.exists(up) else 0,
+        "runs": actions_health(errors),
+        "links": {"repo": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}",
+                  "cancel": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/actions/workflows/cancel.yml",
+                  "previews": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/issues?q=label%3Aonizleme"},
+    }
+    data["goals"] = {"ypp_subs": 1000, "ypp_watch_hours": 4000, "ypp_short_views_90d": 10_000_000,
+                     "ig_milestones": [100, 1000, 10000]}
+    json.dump(data, open(os.path.join(OUT, "data.json"), "w"), ensure_ascii=False, indent=1)
+    print(f"panel verisi yazıldı; hatalar: {errors or 'yok'}")
+
+
+if __name__ == "__main__":
+    main()
