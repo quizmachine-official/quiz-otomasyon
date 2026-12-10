@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:08:43.482365+03:00",
+ "updated": "2026-12-10T10:17:03.880994+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -132,7 +132,7 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 1,
-    "views": 0,
+    "views": 8,
     "videos": 2,
     "verified": true,
     "list": [
@@ -274,7 +274,7 @@
    "tr_ig_followers": 0,
    "tr_ig_likes": 0,
    "en_yt_subs": 1,
-   "en_yt_views": 0,
+   "en_yt_views": 8,
    "en_yt_short_views": 8,
    "en_yt_long_views": 2,
    "en_ig_followers": 0,
@@ -327,7 +327,7 @@
      "sub": "soru",
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T10:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -812,8 +812,8 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-10T06:08:22Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48484929149"
+    "at": "2026-12-10T07:16:47Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48494282571"
    }
   ],
   "links": {
