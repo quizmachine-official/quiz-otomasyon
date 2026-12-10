@@ -6,7 +6,8 @@ Not: Google Cloud projesi YouTube denetiminden geçene kadar yüklenen videolar 
 """
 import os
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"]
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube",
+          "https://www.googleapis.com/auth/youtube.force-ssl"]
 
 def service(channel):
     from google.oauth2.credentials import Credentials
