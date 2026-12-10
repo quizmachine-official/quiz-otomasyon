@@ -83,6 +83,7 @@ def do_youtube(day):
         save_state(st)
         try:  # konu oynatma listesine ekle (başarısız olursa yükleme yine geçerli)
             add_to_playlist(e["channel"], st["done"][key(e)]["id"], theme_of(day, e["channel"]), e["kind"], log)
+            st["done"][key(e)]["playlisted"] = True; save_state(st)
         except Exception as ex:
             log("oynatma listesi hatası:", ex)
 

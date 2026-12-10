@@ -72,6 +72,9 @@ def add_to_playlist(channel, video_id, theme, kind, log=print):
         ids[name] = r["id"]
         json.dump(ids, open(p, "w"), ensure_ascii=False, indent=1)
         log(f"[youtube/{channel}] oynatma listesi açıldı: {name}")
+    have = yt.playlistItems().list(part="id", playlistId=ids[name], videoId=video_id).execute()
+    if have.get("items"):
+        return
     yt.playlistItems().insert(part="snippet", body={"snippet": {
         "playlistId": ids[name], "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
     log(f"[youtube/{channel}] '{name}' listesine eklendi: {video_id}")
@@ -87,8 +90,16 @@ def first_comments(log=print):
         if st.get("cancelled"):
             continue
         changed = False
+        day = os.path.basename(p)[:10]
         for k, v in st.get("done", {}).items():
             platform, ch, kind, when = k.split(":", 3)
+            if platform == "youtube" and v.get("id") and not v.get("deleted") and not v.get("playlisted"):
+                try:  # önceki yüklemeler için geriye dönük konu listesi
+                    from quiz.publish.runner import theme_of
+                    add_to_playlist(ch, v["id"], theme_of(day, ch), kind, log)
+                    v["playlisted"] = True; changed = True
+                except Exception as e:
+                    log(f"[youtube/{ch}] oynatma listesi hatası: {e}")
             if v.get("commented") or v.get("deleted") or not v.get("id") or (platform, kind) == ("instagram", "story"):
                 continue
             if datetime.fromisoformat(when) > now or now - datetime.fromisoformat(when) > timedelta(days=2):
