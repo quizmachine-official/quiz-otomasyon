@@ -1,5 +1,7 @@
 name: Seslendirme denemesi
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   demo:
     runs-on: ubuntu-latest
@@ -17,3 +19,9 @@ jobs:
           name: seslendirme-ornekleri
           retention-days: 3
           path: out/voice/*.mp4
+      - name: Örnekleri ayrı dala koy
+        run: |
+          mkdir -p /tmp/v && cp out/voice/*.mp4 /tmp/v/
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          git checkout --orphan voice-demo && git rm -rq --cached . && git clean -fdq -e out
+          cp /tmp/v/*.mp4 . && git add *.mp4 && git commit -qm "Seslendirme örnekleri" && git push -qf origin voice-demo
