@@ -29,7 +29,22 @@ def get_voices(cache):
     return out
 
 
+def gtts(voice, text, path, speed=1.0):
+    """Google Cloud Text-to-Speech (Chirp 3 HD). voice: 'tr-TR-Chirp3-HD-Charon' gibi."""
+    import base64, requests
+    r = requests.post("https://texttospeech.googleapis.com/v1/text:synthesize",
+                      params={"key": os.environ["GOOGLE_TTS_KEY"]}, timeout=60,
+                      json={"input": {"text": text}, "voice": {"languageCode": voice[:5], "name": voice},
+                            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": speed}})
+    r.raise_for_status()
+    open(path, "wb").write(base64.b64decode(r.json()["audioContent"]))
+    with wave.open(path) as w:
+        return np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+
+
 def tts(model, text, path, speed=1.0):
+    if model.startswith(("tr-TR-", "en-US-")):
+        return gtts(model, text, path, speed)
     from piper import PiperVoice
     v = PiperVoice.load(model)
     with wave.open(path, "wb") as w:
@@ -96,7 +111,11 @@ def clip(S, lang, model, idxs, out, tmp):
 
 def main(outdir):
     os.makedirs(outdir, exist_ok=True); tmp = os.path.join(outdir, "tmp"); os.makedirs(tmp, exist_ok=True)
-    V = get_voices(os.path.join(outdir, "voices"))
+    if os.environ.get("GOOGLE_TTS_KEY"):
+        V = {f"tr-TR-Chirp3-HD-{n}": f"tr-TR-Chirp3-HD-{n}" for n in ("Charon", "Fenrir", "Orus", "Kore", "Aoede", "Leda")}
+        V.update({f"en-US-Chirp3-HD-{n}": f"en-US-Chirp3-HD-{n}" for n in ("Charon", "Kore")})
+    else:
+        V = get_voices(os.path.join(outdir, "voices"))
     import datetime
     day = datetime.date(2026, 12, 11); row = B.calendar_row(day)
     for lang in ("tr", "en"):
