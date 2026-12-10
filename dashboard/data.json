@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:46:50.099172+03:00",
+ "updated": "2026-12-10T16:08:16.823862+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -349,7 +349,7 @@
      "sub": "soru",
      "theme": "The Nobel Prize",
      "at": "2026-12-10T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -856,22 +856,22 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-10T12:46:32Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48549094362"
+    "at": "2026-12-10T13:07:53Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48552876924"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 110,
+   "used": 111,
    "limit": 2000,
    "per_day": 65,
    "projected": 1501,
-   "per_month_at_pace": 2008,
+   "per_month_at_pace": 2009,
    "by_workflow": {
     "Günlük üretim": 66,
     "Instagram paylaşımları": 25,
+    "İstatistik": 7,
     "YouTube izni bağla": 6,
-    "İstatistik": 6,
     "YouTube bağlantı kontrolü": 4,
     "Kanal banner güncelle": 1,
     "Bildirim testi": 1,
