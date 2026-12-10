@@ -34,7 +34,8 @@
   "youtube:en:video:2026-12-12T00:00:00+03:00": {
    "id": "ED1CUkwY_u4",
    "channel": "en",
-   "at": "2026-12-10T22:17:05.387280+03:00"
+   "at": "2026-12-10T22:17:05.387280+03:00",
+   "playlisted": true
   },
   "youtube:en:short:2026-12-12T14:00:00+03:00": {
    "id": "w22cJB8DhTU",
