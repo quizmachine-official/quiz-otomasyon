@@ -75,9 +75,35 @@ def at(day, hhmm):
     plus = 0
     if hhmm.startswith("+"):
         p, hhmm = hhmm.split(None, 1); plus = int(p[1:])
-    h, m = map(int, hhmm.split(":"))
+    h, m, *sec = map(int, hhmm.split(":"))
     d = (day if h >= 6 else day + timedelta(days=1)) + timedelta(days=plus)
-    return datetime(d.year, d.month, d.day, h, m, tzinfo=TZ).isoformat()
+    return datetime(d.year, d.month, d.day, h, m, sec[0] if sec else 0, tzinfo=TZ).isoformat()
+
+LV_ORDER = ("easy", "medium", "hard", "expert")
+
+def story_picks(S, ch):
+    """Seri story soruları: kolaydan zora birer soru; Reel, carousel ve Shorts'ta kullanılmayanlardan."""
+    m = S["meta"]; n = int(ch["instagram"].get("story_questions", 1)); qs = S["questions"]
+    used = set(m.get("reel_picks") or []) | set(m.get("carousel_picks") or [])
+    for sh in ch["youtube"].get("shorts", []):  # reel.render_level_short ile aynı seçim
+        idx = [i for i, q in enumerate(qs) if q.get("lvl") == sh["level"]]
+        pick = [i for i in idx if i not in (m.get("reel_picks") or ())][:4]
+        used |= set(pick)
+    levels = [l for l in LV_ORDER if any(q.get("lvl") == l for q in qs)]
+    want = (levels[:n] if n <= len(levels) else levels + levels[:n - len(levels)])
+    out = []
+    for lv in want:
+        cand = [i for i, q in enumerate(qs) if q.get("lvl") == lv and i not in out]
+        free = [i for i in cand if i not in used]
+        out.append((free or cand or [i for i in range(len(qs)) if i not in out])[-1])
+    return out
+
+def story_slots(ig, n):
+    """(alt tür, saat) listesi: n soru hikâyesi aynı dakikada (1'er sn arayla, aynı yayın turunda sırayla çıkar),
+    tek cevap hikâyesi, yeni video hikâyesi."""
+    q = ig["story_question_time"]
+    slots = [(f"soru {k + 1}/{n}", f"{q}:{k:02d}") for k in range(n)]
+    return slots + [("cevaplar", ig["story_answer_time"]), ("yeni video", ig["story_new_video_time"])]
 
 def render_all(S, day, outdir, row, log=log):
     import quiz_long, reel, thumb, social
@@ -102,9 +128,15 @@ def render_all(S, day, outdir, row, log=log):
             reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=m.get("reel_picks") or ())
         files[f"short_{lv}"] = p(f"short_{lv}.mp4")
     log(f"[{lang}] story'ler")
-    social.story_q(S, m["story_pick"], p("story1.jpg")); social.story_answer(S, m["story_pick"], p("story2.jpg"))
-    social.story_new(S, files["thumbnail"], p("story3.jpg"))
-    for k in (1, 2, 3):
+    ig = ch["instagram"]; picks = story_picks(S, ch); n = len(picks)
+    qt, atime = ig["story_question_time"], ig["story_answer_time"]
+    gap = round(((int(atime[:2]) * 60 + int(atime[3:])) - (int(qt[:2]) * 60 + int(qt[3:]))) % 1440 / 60)
+    foot = social.T[lang]["foot_at"].format(t=atime, h=gap)
+    for k, i in enumerate(picks, 1):
+        social.story_q(S, i, p(f"story{k}.jpg"), num=k, total=n, foot=foot)
+    social.story_answers(S, picks, p(f"story{n + 1}.jpg"))
+    social.story_new(S, files["thumbnail"], p(f"story{n + 2}.jpg"))
+    for k in range(1, n + 3):
         social.image_to_video(p(f"story{k}.jpg"), p(f"story{k}.mp4"), dur=7, music_style=S.get("reel_music", "neseli"),
                              seed=(S.get("music_seed") or 0) + 100 + k)
         files[f"story{k}"] = p(f"story{k}.mp4")
@@ -142,8 +174,9 @@ def manifest_entries(S, files, day, row):
     if ig.get("enabled"):
         cap = (m.get("reel_caption") or "") + "\n" + s["reel_tail"]
         E.append(dict(platform="instagram", channel=lang, kind="reel", file=files["reel"], caption=cap, publish_at=at(day, ig["reel_time"])))
-        for k, key in ((1, "story_question_time"), (2, "story_answer_time"), (3, "story_new_video_time")):
-            E.append(dict(platform="instagram", channel=lang, kind="story", file=files[f"story{k}"], publish_at=at(day, ig[key])))
+        n = int(ig.get("story_questions", 1))
+        for k, (sub, t) in enumerate(story_slots(ig, n), 1):
+            E.append(dict(platform="instagram", channel=lang, kind="story", sub=sub, file=files[f"story{k}"], publish_at=at(day, t)))
         if files.get("carousel"):
             E.append(dict(platform="instagram", channel=lang, kind="carousel", files=files["carousel"],
                           caption=m.get("carousel_caption") or "", publish_at=at(day, ig["carousel_time"])))

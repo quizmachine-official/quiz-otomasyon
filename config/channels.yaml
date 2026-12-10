@@ -31,6 +31,7 @@ channels:
       enabled: true
       reel_time: "20:00"
       story_question_time: "10:00"
+      story_questions: 3            # arka arkaya soru hikâyesi (1 dk arayla); cevaplar tek hikâyede
       story_answer_time: "14:00"
       story_new_video_time: "20:30"
       carousel_time: "12:00"      # sadece takvimde carousel olan günler
@@ -51,6 +52,7 @@ channels:
       enabled: true
       reel_time: "02:00"
       story_question_time: "16:00"
+      story_questions: 3            # arka arkaya soru hikâyesi (1 dk arayla); cevaplar tek hikâyede
       story_answer_time: "22:00"
       story_new_video_time: "02:30"
       carousel_time: "19:00"

@@ -12,10 +12,10 @@ from quiz_long import font, wrap, F_BOLD, F_REG, ORANGE, WHITE, LETTERS
 T = {
  "tr": {"daily": "GÜNÜN SORUSU", "sticker": "Cevabını aşağıdan seç", "foot": "Cevap birkaç saat sonra story'de!", "new": "YENİ TEST YAYINDA!",
         "watch": "Profildeki linkten izle", "answer": "CEVAP", "today": "Bugünün testi YouTube'da!", "swipe": "Kaydır ve kendini test et", "q": "SORU", "ans": "CEVAPLAR",
-        "save": "Kaydet ve bir arkadaşını etiketle!", "full": "Tam test YouTube'da", "cover_n": "{n} SORU"},
+        "save": "Kaydet ve bir arkadaşını etiketle!", "full": "Tam test YouTube'da", "cover_n": "{n} SORU", "test": "GÜNÜN TESTİ", "foot_at": "Cevaplar {t}'te story'de!", "score": "{n}'te kaç yaptın?"},
  "en": {"daily": "QUESTION OF THE DAY", "sticker": "Pick your answer below", "foot": "Answer coming later today!", "new": "NEW QUIZ IS LIVE!",
         "watch": "Watch via the link in our bio", "answer": "ANSWER", "today": "Today's quiz is on YouTube!", "swipe": "Swipe and test yourself", "q": "QUESTION", "ans": "ANSWERS",
-        "save": "Save it and tag a friend!", "full": "Full quiz on YouTube", "cover_n": "{n} QUESTIONS"},
+        "save": "Save it and tag a friend!", "full": "Full quiz on YouTube", "cover_n": "{n} QUESTIONS", "test": "DAILY QUIZ", "foot_at": "Answers in {h} hours!", "score": "How many did you get out of {n}?"},
 }
 
 def bg(w, h):
@@ -37,6 +37,7 @@ def pill(d, cx, y, text, size=40, fill=ORANGE, tc=WHITE):
     ct(d, cx, y + 13, text, f, tc)
 
 def head(img, d, S, w, y=110):
+    if Q.MASCOT is None: Q.init()
     Q.paste_mascot(img, 80, 110, y + 30)
     Q.brand(d, 165, y + 4, 44, S)
 
@@ -46,12 +47,13 @@ def fit_lines(d, text, max_w, size, max_lines):
         if len(ls) <= max_lines or size <= 40: return f, ls
         size -= 4
 
-def story_q(S, i, out):
-    """Günün sorusu: çıkartmasız, şıklar görselde. API çıkartma desteklemiyor."""
+def story_q(S, i, out, num=None, total=None, foot=None):
+    """Günün sorusu: çıkartmasız, şıklar görselde. API çıkartma desteklemiyor.
+    num/total verilirse 'GÜNÜN TESTİ · 1/3' başlığıyla seri hikâye olur."""
     t = T[S["lang"]]; q = S["questions"][i]; w, h = 1080, 1920
     img = bg(w, h); d = ImageDraw.Draw(img)
     head(img, d, S, w)
-    pill(d, w / 2, 330, t["daily"], 42)
+    pill(d, w / 2, 330, f'{t["test"]}  ·  {num}/{total}' if num else t["daily"], 42)
     f, ls = fit_lines(d, q["q"], 900, 80, 4)
     y = 470
     for l in ls: ct(d, w / 2, y, l, f, WHITE); y += int(f.size * 1.22)
@@ -64,7 +66,38 @@ def story_q(S, i, out):
         while d.textlength(opt, font=fo) > 720 and fo.size > 30: fo = font(F_BOLD, fo.size - 2)
         d.text((236, yy + bh / 2 - fo.size * 0.62), opt, font=fo, fill=WHITE)
     yb = top + 4 * (bh + gap) + 40
-    ct(d, w / 2, yb, t["foot"], font(F_BOLD, 46), ORANGE)
+    ct(d, w / 2, yb, foot or t["foot"], font(F_BOLD, 46), ORANGE)
+    img.convert("RGB").save(out, quality=95)
+
+def story_answers(S, idxs, out):
+    """Seri soruların cevapları tek hikâyede: kısa soru + doğru şık, altta 'kaç yaptın?'."""
+    t = T[S["lang"]]; w, h = 1080, 1920; n = len(idxs)
+    img = bg(w, h); d = ImageDraw.Draw(img)
+    head(img, d, S, w)
+    pill(d, w / 2, 300, t["ans"], 46)
+    y = 430
+    for k, i in enumerate(idxs, 1):
+        q = S["questions"][i]
+        d.ellipse((90, y, 160, y + 70), fill=ORANGE); ct(d, 125, y + 9, str(k), font(F_BOLD, 44), WHITE)
+        f, ls = fit_lines(d, q["q"], 800, 44, 2)
+        if len(ls) > 2:
+            ls = ls[:2]; ls[1] = ls[1].rstrip(" ?.,") + "…"
+        yy = y + 6
+        for l in ls: d.text((185, yy), l, font=f, fill=(255, 255, 255, 215)); yy += int(f.size * 1.22)
+        yy = max(yy + 18, y + 90)
+        a = f'{LETTERS[q["a"]]}) {q["opts"][q["a"]]}'
+        fa = font(F_BOLD, 56)
+        while d.textlength(a, font=fa) > 780 and fa.size > 32: fa = font(F_BOLD, fa.size - 2)
+        d.rounded_rectangle((185, yy, 990, yy + 110), radius=32, fill=(34, 197, 94, 255))
+        d.text((220, yy + 55 - fa.size * 0.62), a, font=fa, fill=WHITE)
+        y = yy + 110 + 60
+    if Q.MASCOT is None: Q.init()
+    Q.paste_mascot(img, 200, w / 2, y + 110)
+    sf = font(F_BOLD, 64); st = t["score"].format(n=n)
+    while d.textlength(st, font=sf) > 960: sf = font(F_BOLD, sf.size - 2)
+    ct(d, w / 2, y + 240, st, sf, WHITE)
+    ct(d, w / 2, y + 340, t["today"], font(F_BOLD, 48), ORANGE)
+    ct(d, w / 2, y + 410, t["watch"], font(F_REG, 40), (255, 255, 255, 210))
     img.convert("RGB").save(out, quality=95)
 
 def story_answer(S, i, out):

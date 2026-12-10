@@ -123,8 +123,13 @@ def plan(day, cfg, cal, states):
                      "en": {"video_time": "02:00", "shorts": [{"level": None, "time": "21:00"}]}}[lang]
             rows = [("youtube", "video", None, y["video_time"])]
             rows += [("youtube", "short", s["level"], s["time"]) for s in y.get("shorts", [])]
-            rows += [("instagram", "story", "soru", i["story_question_time"]), ("instagram", "story", "cevap", i["story_answer_time"]),
-                     ("instagram", "reel", None, i["reel_time"]), ("instagram", "story", "yeni video", i["story_new_video_time"])]
+            if str(cday) <= "2026-12-10":  # 11 Aralık'tan önce tek soru + tek cevap
+                rows += [("instagram", "story", "soru", i["story_question_time"]), ("instagram", "story", "cevap", i["story_answer_time"]),
+                         ("instagram", "story", "yeni video", i["story_new_video_time"])]
+            else:
+                from quiz.build_day import story_slots
+                rows += [("instagram", "story", sub, t) for sub, t in story_slots(i, int(i.get("story_questions", 1)))]
+            rows.append(("instagram", "reel", None, i["reel_time"]))
             if carousel:
                 rows.append(("instagram", "carousel", None, i["carousel_time"]))
             for platform, kind, sub, t in rows:
