@@ -4,7 +4,8 @@
   "youtube:tr:video:2026-12-10T18:00:00+03:00": {
    "id": "aB9I0myMq-g",
    "channel": "tr",
-   "at": "2026-12-09T22:35:58.942317+03:00"
+   "at": "2026-12-09T22:35:58.942317+03:00",
+   "playlisted": true
   },
   "youtube:tr:short:2026-12-10T19:30:00+03:00": {
    "id": "OZw1YUM_QuQ",
@@ -33,7 +34,8 @@
   "youtube:en:video:2026-12-11T00:00:00+03:00": {
    "id": "FJhQjz2k5ag",
    "channel": "en",
-   "at": "2026-12-09T22:36:17.049021+03:00"
+   "at": "2026-12-09T22:36:17.049021+03:00",
+   "playlisted": true
   },
   "youtube:en:short:2026-12-11T14:00:00+03:00": {
    "id": "akxETLMtPcE",

@@ -6,28 +6,32 @@
    "channel": "tr",
    "at": "2026-12-09T15:41:29.058492+03:00",
    "comment_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insuff",
-   "commented": "2026-12-10T14:38:54.532824+03:00"
+   "commented": "2026-12-10T14:38:54.532824+03:00",
+   "playlisted": true
   },
   "youtube:tr:short:2026-12-09T13:00:00+03:00": {
    "id": "KQtlRl3oi_s",
    "channel": "tr",
    "at": "2026-12-09T15:41:31.032110+03:00",
    "comment_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insuff",
-   "commented": "2026-12-10T14:38:54.532824+03:00"
+   "commented": "2026-12-10T14:38:54.532824+03:00",
+   "playlisted": true
   },
   "youtube:en:video:2026-12-10T02:00:00+03:00": {
    "id": "907D8dW-P4I",
    "channel": "en",
    "at": "2026-12-09T15:41:33.737304+03:00",
    "comment_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insuff",
-   "commented": "2026-12-10T14:38:54.532824+03:00"
+   "commented": "2026-12-10T14:38:54.532824+03:00",
+   "playlisted": true
   },
   "youtube:en:short:2026-12-09T21:00:00+03:00": {
    "id": "sRih0PPj0uM",
    "channel": "en",
    "at": "2026-12-09T15:41:35.693768+03:00",
    "comment_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insuff",
-   "commented": "2026-12-10T14:38:54.532824+03:00"
+   "commented": "2026-12-10T14:38:54.532824+03:00",
+   "playlisted": true
   },
   "instagram:tr:story:2026-12-09T10:00:00+03:00": {
    "id": "18456499312130178",
