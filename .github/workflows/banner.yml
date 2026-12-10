@@ -1,0 +1,22 @@
+name: Kanal banner güncelle
+on:
+  workflow_dispatch:
+    inputs:
+      channel: {description: "tr veya en", required: true, default: "tr"}
+      file: {description: "Banner dosyası", required: true, default: "assets/brand/banner_tr.png"}
+jobs:
+  banner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Banner
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+        run: python -m quiz.banner "${{ inputs.channel }}" "${{ inputs.file }}"
