@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:21:52.853535+03:00",
+ "updated": "2026-12-10T23:08:12.540027+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,10 +9,101 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 1,
-    "views": 13,
-    "videos": 2,
+    "views": 16,
+    "videos": 4,
     "verified": true,
     "list": [
+     {
+      "id": "EVIjRZaqePE",
+      "title": "DAĞLAR | Uzman Turu #shorts",
+      "published": "2026-12-10T19:16:57Z",
+      "publish_at": "2026-12-12T12:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=EVIjRZaqePE"
+     },
+     {
+      "id": "s1fsY4S9x-A",
+      "title": "DAĞLAR | Zor Turu #shorts",
+      "published": "2026-12-10T19:16:54Z",
+      "publish_at": "2026-12-12T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=s1fsY4S9x-A"
+     },
+     {
+      "id": "eCy_cuna68k",
+      "title": "DAĞLAR | Orta Turu #shorts",
+      "published": "2026-12-10T19:16:51Z",
+      "publish_at": "2026-12-12T06:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=eCy_cuna68k"
+     },
+     {
+      "id": "v0y0W-WrgcA",
+      "title": "DAĞLAR | Kolay Turu #shorts",
+      "published": "2026-12-10T19:16:47Z",
+      "publish_at": "2026-12-11T16:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=v0y0W-WrgcA"
+     },
+     {
+      "id": "nOrnANe6vBU",
+      "title": "Dünya Dağ Günü Özel: Dağlar ve Zirveler Testi ⛰️",
+      "published": "2026-12-10T19:16:41Z",
+      "publish_at": "2026-12-11T15:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=nOrnANe6vBU"
+     },
+     {
+      "id": "OZw1YUM_QuQ",
+      "title": "NOBEL ÖDÜLLERİ | Kolay Turu #shorts",
+      "published": "2026-12-10T16:30:04Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=OZw1YUM_QuQ"
+     },
+     {
+      "id": "aB9I0myMq-g",
+      "title": "Nobel Ödülleri Testi: Kaç Kazananı Tanıyorsun? 🏅",
+      "published": "2026-12-10T15:00:29Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=aB9I0myMq-g"
+     },
      {
       "id": "2Oc6kwPCFMY",
       "title": "NOBEL ÖDÜLLERİ | Uzman Turu #shorts",
@@ -53,32 +144,6 @@
       "url": "https://www.youtube.com/watch?v=wpxwOYlqr4Q"
      },
      {
-      "id": "OZw1YUM_QuQ",
-      "title": "NOBEL ÖDÜLLERİ | Kolay Turu #shorts",
-      "published": "2026-12-09T19:35:59Z",
-      "publish_at": "2026-12-10T16:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=OZw1YUM_QuQ"
-     },
-     {
-      "id": "aB9I0myMq-g",
-      "title": "Nobel Ödülleri Testi: Kaç Kazananı Tanıyorsun? 🏅",
-      "published": "2026-12-09T19:35:52Z",
-      "publish_at": "2026-12-10T15:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 389,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=aB9I0myMq-g"
-     },
-     {
       "id": "Q44hTQUcN24",
       "title": "Kelimeler & Sayılar Testi: 30 Soruda Dil ve Matematik 🔢",
       "published": "2026-12-09T17:00:30Z",
@@ -97,7 +162,7 @@
       "published": "2026-12-09T12:41:56Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "duration": 34,
@@ -110,8 +175,17 @@
     "username": "quizmakinesi",
     "followers": 0,
     "following": 0,
-    "posts": 1,
+    "posts": 2,
     "list": [
+     {
+      "id": "18343811347275789",
+      "type": "REELS",
+      "caption": "Nobel günü özel! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🏅 #quiz #genelk",
+      "time": "2026-12-10T17:18:44+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DgxrDfVNIEk/"
+     },
      {
       "id": "18384995059240233",
       "type": "REELS",
@@ -132,17 +206,82 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 1,
-    "views": 8,
+    "views": 11,
     "videos": 2,
     "verified": true,
     "list": [
+     {
+      "id": "TS_yD88h4OE",
+      "title": "MOUNTAINS | Expert Round #shorts",
+      "published": "2026-12-10T19:17:16Z",
+      "publish_at": "2026-12-12T18:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=TS_yD88h4OE"
+     },
+     {
+      "id": "7S07JcWPzWU",
+      "title": "MOUNTAINS | Hard Round #shorts",
+      "published": "2026-12-10T19:17:13Z",
+      "publish_at": "2026-12-12T16:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=7S07JcWPzWU"
+     },
+     {
+      "id": "3Aakt2LItGk",
+      "title": "MOUNTAINS | Medium Round #shorts",
+      "published": "2026-12-10T19:17:10Z",
+      "publish_at": "2026-12-12T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=3Aakt2LItGk"
+     },
+     {
+      "id": "w22cJB8DhTU",
+      "title": "MOUNTAINS | Easy Round #shorts",
+      "published": "2026-12-10T19:17:07Z",
+      "publish_at": "2026-12-12T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=w22cJB8DhTU"
+     },
+     {
+      "id": "ED1CUkwY_u4",
+      "title": "International Mountain Day: Mountains Quiz ⛰️",
+      "published": "2026-12-10T19:17:00Z",
+      "publish_at": "2026-12-11T21:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=ED1CUkwY_u4"
+     },
      {
       "id": "907D8dW-P4I",
       "title": "Words & Numbers Quiz: 30 Questions on Language and Math 🔢",
       "published": "2026-12-09T23:00:37Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -268,15 +407,15 @@
   {
    "date": "2026-12-10",
    "tr_yt_subs": 1,
-   "tr_yt_views": 13,
-   "tr_yt_short_views": 7,
-   "tr_yt_long_views": 9,
+   "tr_yt_views": 16,
+   "tr_yt_short_views": 12,
+   "tr_yt_long_views": 10,
    "tr_ig_followers": 0,
    "tr_ig_likes": 0,
    "en_yt_subs": 1,
-   "en_yt_views": 8,
+   "en_yt_views": 11,
    "en_yt_short_views": 11,
-   "en_yt_long_views": 2,
+   "en_yt_long_views": 3,
    "en_ig_followers": 0,
    "en_ig_likes": 0
   }
@@ -349,8 +488,8 @@
      "sub": "soru",
      "theme": "The Nobel Prize",
      "at": "2026-12-10T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18146900380615843",
      "error": null
     },
     {
@@ -360,7 +499,7 @@
      "sub": null,
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T18:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "aB9I0myMq-g",
      "error": null
     },
@@ -371,7 +510,7 @@
      "sub": "Kolay",
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T19:30:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "OZw1YUM_QuQ",
      "error": null
     },
@@ -382,8 +521,8 @@
      "sub": null,
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18343811347275789",
      "error": null
     },
     {
@@ -393,8 +532,8 @@
      "sub": "yeni video",
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T20:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18031005872939051",
      "error": null
     },
     {
@@ -404,7 +543,7 @@
      "sub": "cevap",
      "theme": "The Nobel Prize",
      "at": "2026-12-10T22:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     }
@@ -598,8 +737,8 @@
      "sub": null,
      "theme": "Dağlar ve Zirveler",
      "at": "2026-12-11T18:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "nOrnANe6vBU",
      "error": null
     },
     {
@@ -631,8 +770,8 @@
      "sub": "Kolay",
      "theme": "Dağlar ve Zirveler",
      "at": "2026-12-11T19:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "v0y0W-WrgcA",
      "error": null
     },
     {
@@ -839,38 +978,38 @@
  "system": {
   "sets_ready_until": "2026-12-13",
   "sets_ahead_days": 3,
-  "questions_used": 120,
+  "questions_used": 180,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-09T18:48:00Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48378196956"
+    "at": "2026-12-10T19:02:13Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48623325584"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-10T12:25:12Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48545370793"
+    "at": "2026-12-10T18:48:32Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48620585154"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-10T14:21:32Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48566796217"
+    "at": "2026-12-10T20:07:51Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48636289102"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 112,
+   "used": 135,
    "limit": 2000,
-   "per_day": 63,
-   "projected": 1471,
-   "per_month_at_pace": 1968,
+   "per_day": 67,
+   "projected": 1560,
+   "per_month_at_pace": 2088,
    "by_workflow": {
-    "Günlük üretim": 66,
-    "Instagram paylaşımları": 25,
-    "İstatistik": 8,
+    "Günlük üretim": 82,
+    "Instagram paylaşımları": 31,
+    "İstatistik": 9,
     "YouTube izni bağla": 6,
     "YouTube bağlantı kontrolü": 4,
     "Kanal banner güncelle": 1,
