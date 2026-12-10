@@ -5,7 +5,7 @@ Kullanım (GitHub Actions): python -m quiz.stats
 Her bölüm ayrı denenir; biri hata verirse panel yine diğer verilerle üretilir.
 """
 import csv, glob, json, os, re
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import yaml
@@ -170,6 +170,66 @@ def actions_health(errors):
     return out
 
 
+ACTIONS_FREE_MIN = 2000  # GitHub Free, gizli depo: ayda 2.000 dk (Linux)
+
+
+def actions_usage(errors):
+    """Bu takvim ayında (UTC) GitHub Actions dakika kullanımı. GitHub her işi yukarı yuvarlanmış dakikayla sayar.
+    Biten çalıştırmalar dashboard/actions_usage.json'da önbelleklenir; her seferinde yalnız yeniler sorulur."""
+    import math, requests
+    repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not (repo and tok):
+        return None
+    H = {"Authorization": f"Bearer {tok}"}
+    utc = datetime.now(timezone.utc); month = utc.strftime("%Y-%m")
+    cp = os.path.join(OUT, "actions_usage.json")
+    cache = json.load(open(cp)) if os.path.exists(cp) else {}
+    if cache.get("month") != month:
+        cache = {"month": month, "runs": {}}
+    try:
+        page = 1
+        while True:
+            r = requests.get(f"https://api.github.com/repos/{repo}/actions/runs", headers=H, timeout=30,
+                             params={"per_page": 100, "page": page, "created": f">={month}-01"}).json()
+            runs = r.get("workflow_runs") or []
+            for run in runs:
+                rid = str(run["id"])
+                if rid in cache["runs"] or run.get("status") != "completed":
+                    continue
+                jobs = requests.get(f"https://api.github.com/repos/{repo}/actions/runs/{rid}/jobs", headers=H,
+                                    timeout=30).json().get("jobs", [])
+                mins = 0
+                for j in jobs:
+                    if j.get("started_at") and j.get("completed_at"):
+                        sec = (datetime.fromisoformat(j["completed_at"].replace("Z", "+00:00"))
+                               - datetime.fromisoformat(j["started_at"].replace("Z", "+00:00"))).total_seconds()
+                        mins += max(1, math.ceil(sec / 60)) if sec > 0 else 0
+                cache["runs"][rid] = {"wf": run.get("name"), "min": mins, "at": run.get("created_at")}
+            if len(runs) < 100:
+                break
+            page += 1
+    except Exception as e:
+        errors.append(f"GitHub dakika: {e!s:.100}")
+    json.dump(cache, open(cp, "w"), ensure_ascii=False)
+    used = sum(v["min"] for v in cache["runs"].values())
+    by = {}
+    for v in cache["runs"].values():
+        by[v["wf"]] = by.get(v["wf"], 0) + v["min"]
+    # tahmin: son 7 günün (ya da ilk çalıştırmadan bu yana geçen sürenin) günlük ortalaması
+    ats = [datetime.fromisoformat(v["at"].replace("Z", "+00:00")) for v in cache["runs"].values() if v.get("at")]
+    start = max(min(ats), utc - timedelta(days=7)) if ats else utc
+    span = max(1.0, (utc - start).total_seconds() / 86400)
+    per_day = sum(v["min"] for v, a in zip(cache["runs"].values(), ats) if a >= start) / span if ats else 0
+    import calendar as _c
+    days_in = _c.monthrange(utc.year, utc.month)[1]
+    left_days = days_in - utc.day + (1 - (utc.hour * 60 + utc.minute) / 1440)
+    return {"month": month, "used": used, "limit": ACTIONS_FREE_MIN, "per_day": round(per_day),
+            "projected": round(used + per_day * left_days), "per_month_at_pace": round(per_day * days_in),
+            "by_workflow": dict(sorted(by.items(), key=lambda x: -x[1])),
+            "resets": f"{utc.year + (utc.month == 12)}-{(utc.month % 12) + 1:02d}-01",
+            "billing_url": "https://github.com/settings/billing/usage"}
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     errors = []
@@ -217,6 +277,7 @@ def main():
         "sets_ready_until": ahead[-1] if ahead else None, "sets_ahead_days": len(ahead),
         "questions_used": sum(1 for _ in open(up, encoding="utf-8")) if os.path.exists(up) else 0,
         "runs": actions_health(errors),
+        "actions_usage": actions_usage(errors),
         "links": {"repo": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}",
                   "cancel": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/actions/workflows/cancel.yml",
                   "previews": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/issues?q=label%3Aonizleme"},
