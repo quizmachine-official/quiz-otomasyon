@@ -1,0 +1,113 @@
+"""Seslendirme denemesi: Piper sesleriyle 2 soruluk ~30 sn örnek klipler üretir.
+python -m quiz.voice_demo out/voice  (GitHub Actions'ta çalışır; sesleri Hugging Face'ten indirir)"""
+import json, os, subprocess, sys, wave, urllib.request
+import numpy as np
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "render"))
+from quiz import build_day as B, generate
+import social, music2
+
+BASE = "https://huggingface.co/rhasspy/piper-voices/resolve/main/"
+SR = music2.SR
+LET = "ABCD"
+
+
+def get_voices(cache):
+    os.makedirs(cache, exist_ok=True)
+    meta = json.load(urllib.request.urlopen(BASE + "voices.json"))
+    tr = sorted(k for k in meta if k.startswith("tr_TR"))
+    en = [k for k in ("en_US-ryan-high", "en_US-amy-medium") if k in meta]
+    print("Türkçe sesler:", tr)
+    out = {}
+    for k in tr + en:
+        for f in meta[k]["files"]:
+            if f.endswith((".onnx", ".onnx.json")):
+                dst = os.path.join(cache, os.path.basename(f))
+                if not os.path.exists(dst):
+                    urllib.request.urlretrieve(BASE + f, dst)
+        out[k] = os.path.join(cache, k + ".onnx")
+    return out
+
+
+def tts(model, text, path, speed=1.0):
+    from piper import PiperVoice
+    v = PiperVoice.load(model)
+    with wave.open(path, "wb") as w:
+        try:
+            from piper import SynthesisConfig
+            v.synthesize_wav(text, w, syn_config=SynthesisConfig(length_scale=1 / speed))
+        except ImportError:
+            v.synthesize(text, w, length_scale=1 / speed)
+    with wave.open(path) as w:
+        sr, x = w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    t = np.arange(int(len(x) * SR / sr)) / SR
+    return np.interp(t, np.arange(len(x)) / sr, x)
+
+
+def beep(f=880, d=0.07, v=0.25):
+    t = np.arange(int(d * SR)) / SR
+    return np.sin(2 * np.pi * f * t) * np.exp(-t * 30) * v
+
+
+def clip(S, lang, model, idxs, out, tmp):
+    W = {"tr": dict(n=["bir", "iki", "üç"], soru="Soru {n}.", dogru="Doğru cevap: {l}, {o}!", say="Süreniz başladı!"),
+         "en": dict(n=["one", "two", "three"], soru="Question {n}.", dogru="The answer is {l}: {o}!", say="Your time starts now!")}[lang]
+    segs, voice = [], []  # (görsel, süre), (başlangıç, ses)
+    t = 0.0
+    for k, i in enumerate(idxs):
+        q = S["questions"][i]
+        qi, ai = f"{tmp}/q{k}.jpg", f"{tmp}/a{k}.jpg"
+        social.story_q(S, i, qi, num=k + 1, total=len(idxs), foot=" ")
+        social.story_answer(S, i, ai)
+        txt = W["soru"].format(n=W["n"][k]) + " " + q["q"] + " " + " ".join(f"{LET[j]}: {o}." for j, o in enumerate(q["opts"]))
+        a = tts(model, txt, f"{tmp}/v.wav"); voice.append((t + 0.3, a))
+        b = tts(model, W["say"], f"{tmp}/v.wav"); tb = t + 0.3 + len(a) / SR + 0.3; voice.append((tb, b))
+        cd = tb + len(b) / SR + 0.2
+        for s in range(5):
+            voice.append((cd + s, beep(1320 if s == 4 else 880)))
+        qdur = cd + 5.2 - t
+        segs.append((qi, qdur)); t += qdur
+        c = tts(model, W["dogru"].format(l=LET[q["a"]], o=q["opts"][q["a"]]) + " " + q.get("why", ""), f"{tmp}/v.wav")
+        voice.append((t + 0.2, c))
+        adur = 0.2 + len(c) / SR + 1.0
+        segs.append((ai, adur)); t += adur
+    total = t
+    vo = np.zeros(int((total + 1) * SR)); duck = np.zeros_like(vo)
+    for st, x in voice:
+        s = int(st * SR); vo[s:s + len(x)] += x[:len(vo) - s]
+        if len(x) > SR * 0.3: duck[s:s + len(x)] = 1
+    k = int(0.25 * SR); duck = np.convolve(duck, np.ones(k) / k, mode="same")  # yumuşak kısma
+    mus = music2.render(S.get("music", "neseli"), total + 0.5, seed=20261211)[:len(vo)]
+    mus = np.pad(mus, (0, len(vo) - len(mus)))
+    mix = vo * 1.0 + mus * (0.55 - 0.38 * duck)
+    mix /= max(1.0, np.abs(mix).max() / 0.95)
+    with wave.open(f"{tmp}/mix.wav", "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
+    lst = f"{tmp}/list.txt"
+    with open(lst, "w") as f:
+        for img, d in segs:
+            f.write(f"file '{os.path.abspath(img)}'\nduration {d:.3f}\n")
+        f.write(f"file '{os.path.abspath(segs[-1][0])}'\n")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", f"{tmp}/mix.wav",
+                    "-vf", "scale=720:1280,format=yuv420p", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+                    "-c:a", "aac", "-b:a", "128k", "-shortest", out], check=True)
+    print(f"{out}: {total:.1f} sn")
+
+
+def main(outdir):
+    os.makedirs(outdir, exist_ok=True); tmp = os.path.join(outdir, "tmp"); os.makedirs(tmp, exist_ok=True)
+    V = get_voices(os.path.join(outdir, "voices"))
+    import datetime
+    day = datetime.date(2026, 12, 11); row = B.calendar_row(day)
+    for lang in ("tr", "en"):
+        S = B.assemble(generate.normalize(json.load(open(f"sets/2026-12-11_{lang}.json", encoding="utf-8"))),
+                       lang, row["series"], row[f"{lang}_theme"])
+        idxs = B.story_picks(S, B.CFG["channels"][lang])[:2]
+        for name, model in V.items():
+            if name[:2] != lang:
+                continue
+            clip(S, lang, model, idxs, os.path.join(outdir, f"ornek_{name}.mp4"), tmp)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else "out/voice")
