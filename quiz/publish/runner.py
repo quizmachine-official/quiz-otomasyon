@@ -54,8 +54,17 @@ def entries(day, base):
         if "files" in e: e["files"] = [os.path.join(base, f) for f in e["files"]]
     return m["entries"]
 
+def theme_of(day, lang):
+    import csv
+    with open(os.path.join(ROOT, "config", "calendar.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["date"] == str(day):
+                return r["tr_theme" if lang == "tr" else "en_theme"]
+    return ""
+
 def do_youtube(day):
     from . import youtube
+    from quiz.engage import add_to_playlist
     base = os.path.join(ROOT, "out", day)
     st = load_state(day)
     vids = {v["channel"]: v["id"] for k, v in st["done"].items() if k.startswith("youtube:") and ":video" in k}
@@ -70,7 +79,12 @@ def do_youtube(day):
             if e["kind"] == "video": vids[e["channel"]] = st["done"][key(e)]["id"]
         except Exception as ex:
             st["errors"].append(f"{key(e)}: {ex}"); log("HATA", key(e), ex)
+            save_state(st); continue
         save_state(st)
+        try:  # konu oynatma listesine ekle (başarısız olursa yükleme yine geçerli)
+            add_to_playlist(e["channel"], st["done"][key(e)]["id"], theme_of(day, e["channel"]), e["kind"], log)
+        except Exception as ex:
+            log("oynatma listesi hatası:", ex)
 
 def do_due():
     from . import instagram

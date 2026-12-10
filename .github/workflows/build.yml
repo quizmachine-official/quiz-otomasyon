@@ -64,11 +64,18 @@ jobs:
         if: success()
         env:
           GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+          IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
+          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
         run: |
           D=${{ steps.d.outputs.date }}
           for n in $(gh issue list --label onizleme --state open --json number --jq '.[].number'); do gh issue close $n -c "Yeni önizleme açıldı." >/dev/null; done
           gh label create onizleme --color FF8C1A --description "Günlük önizleme" 2>/dev/null || true
           python -m quiz.preview_issue $D > preview.md
+          python -m quiz.engage --digest >> preview.md || echo "Yorum özeti alınamadı." >> preview.md
           gh issue create --title "Önizleme $D" --label onizleme --body-file preview.md
       - name: Özet e-postası
         if: always()

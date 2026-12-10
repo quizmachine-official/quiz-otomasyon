@@ -33,7 +33,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q requests pyyaml
+      - run: pip install -q requests pyyaml google-api-python-client google-auth cryptography
       - name: Dünün raporu
         if: github.event.schedule == '0 4 * * *'
         env:
@@ -52,6 +52,17 @@ jobs:
           IG_USER_ID_EN: ${{ secrets.IG_USER_ID_EN }}
           QUIZ_MAX_LATE_HOURS: ${{ inputs.max_late_hours }}
         run: python -m quiz.publish.runner --due
+      - name: İlk yorumlar (yayına giren içeriklere)
+        if: github.event.schedule != '0 4 * * *'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+          IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
+          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
+        run: python -m quiz.engage --first-comments
       - name: Kayıtları depoya yaz
         if: always()
         run: |
