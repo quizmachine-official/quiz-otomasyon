@@ -72,9 +72,11 @@ def add_to_playlist(channel, video_id, theme, kind, log=print):
         ids[name] = r["id"]
         json.dump(ids, open(p, "w"), ensure_ascii=False, indent=1)
         log(f"[youtube/{channel}] oynatma listesi açıldı: {name}")
-    have = yt.playlistItems().list(part="id", playlistId=ids[name], videoId=video_id).execute()
-    if have.get("items"):
-        return
+    try:  # yeni açılan liste birkaç saniye görünmeyebilir; o durumda doğrudan ekle
+        if yt.playlistItems().list(part="id", playlistId=ids[name], videoId=video_id).execute().get("items"):
+            return
+    except Exception:
+        pass
     yt.playlistItems().insert(part="snippet", body={"snippet": {
         "playlistId": ids[name], "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
     log(f"[youtube/{channel}] '{name}' listesine eklendi: {video_id}")
