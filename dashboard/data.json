@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:17:03.880994+03:00",
+ "updated": "2026-12-10T15:46:50.099172+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,7 +9,7 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 1,
-    "views": 0,
+    "views": 13,
     "videos": 2,
     "verified": true,
     "list": [
@@ -86,7 +86,7 @@
       "privacy": "public",
       "views": 9,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 389,
       "short": false,
       "url": "https://www.youtube.com/watch?v=Q44hTQUcN24"
@@ -99,7 +99,7 @@
       "privacy": "public",
       "views": 7,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 34,
       "short": true,
       "url": "https://www.youtube.com/watch?v=KQtlRl3oi_s"
@@ -118,7 +118,7 @@
       "caption": "Kelimeler mi sayılar mı? 4 soruda kendini dene, cevabını yorumlara yaz! 🔢 #quiz #genelkült",
       "time": "2026-12-09T17:19:24+0000",
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://www.instagram.com/reel/DgvGVtIBAX2/"
      }
     ]
@@ -144,7 +144,7 @@
       "privacy": "public",
       "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 389,
       "short": false,
       "url": "https://www.youtube.com/watch?v=907D8dW-P4I"
@@ -220,9 +220,9 @@
       "published": "2026-12-09T18:00:17Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 10,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 34,
       "short": true,
       "url": "https://www.youtube.com/watch?v=sRih0PPj0uM"
@@ -241,7 +241,7 @@
       "caption": "Words or numbers? Test yourself in 4 questions and drop your answer below! 🔢 #quiz #trivia",
       "time": "2026-12-09T23:48:06+0000",
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://www.instagram.com/reel/Dgvy0tmM-x5/"
      }
     ]
@@ -268,14 +268,14 @@
   {
    "date": "2026-12-10",
    "tr_yt_subs": 1,
-   "tr_yt_views": 0,
+   "tr_yt_views": 13,
    "tr_yt_short_views": 7,
    "tr_yt_long_views": 9,
    "tr_ig_followers": 0,
    "tr_ig_likes": 0,
    "en_yt_subs": 1,
    "en_yt_views": 8,
-   "en_yt_short_views": 8,
+   "en_yt_short_views": 10,
    "en_yt_long_views": 2,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -327,8 +327,8 @@
      "sub": "soru",
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T10:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18113560454209323",
      "error": null
     },
     {
@@ -338,8 +338,8 @@
      "sub": "cevap",
      "theme": "Nobel Ödülleri",
      "at": "2026-12-10T14:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17919149703472304",
      "error": null
     },
     {
@@ -463,9 +463,31 @@
      "lang": "tr",
      "platform": "instagram",
      "kind": "story",
-     "sub": "soru",
+     "sub": "soru 1/3",
      "theme": "Dağlar ve Zirveler",
      "at": "2026-12-11T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Dağlar ve Zirveler",
+     "at": "2026-12-11T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Dağlar ve Zirveler",
+     "at": "2026-12-11T10:00:02+03:00",
      "status": "bekliyor",
      "id": null,
      "error": null
@@ -507,7 +529,7 @@
      "lang": "tr",
      "platform": "instagram",
      "kind": "story",
-     "sub": "cevap",
+     "sub": "cevaplar",
      "theme": "Dağlar ve Zirveler",
      "at": "2026-12-11T14:00:00+03:00",
      "status": "bekliyor",
@@ -529,9 +551,31 @@
      "lang": "en",
      "platform": "instagram",
      "kind": "story",
-     "sub": "soru",
+     "sub": "soru 1/3",
      "theme": "Mountains & Peaks",
      "at": "2026-12-11T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Mountains & Peaks",
+     "at": "2026-12-11T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Mountains & Peaks",
+     "at": "2026-12-11T16:00:02+03:00",
      "status": "bekliyor",
      "id": null,
      "error": null
@@ -628,7 +672,7 @@
      "lang": "en",
      "platform": "instagram",
      "kind": "story",
-     "sub": "cevap",
+     "sub": "cevaplar",
      "theme": "Mountains & Peaks",
      "at": "2026-12-11T22:00:00+03:00",
      "status": "bekliyor",
@@ -806,16 +850,36 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-10T05:30:56Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48480124933"
+    "at": "2026-12-10T12:25:12Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48545370793"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-10T07:16:47Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48494282571"
+    "at": "2026-12-10T12:46:32Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48549094362"
    }
   ],
+  "actions_usage": {
+   "month": "2026-12",
+   "used": 110,
+   "limit": 2000,
+   "per_day": 65,
+   "projected": 1501,
+   "per_month_at_pace": 2008,
+   "by_workflow": {
+    "Günlük üretim": 66,
+    "Instagram paylaşımları": 25,
+    "YouTube izni bağla": 6,
+    "İstatistik": 6,
+    "YouTube bağlantı kontrolü": 4,
+    "Kanal banner güncelle": 1,
+    "Bildirim testi": 1,
+    "Instagram bağlantı kontrolü": 1
+   },
+   "resets": "2027-01-01",
+   "billing_url": "https://github.com/settings/billing/usage"
+  },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
    "cancel": "https://github.com/quizmachine-official/quiz-otomasyon/actions/workflows/cancel.yml",
