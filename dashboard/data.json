@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:08:17.947380+03:00",
+ "updated": "2026-12-11T17:07:48.946591+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -21,7 +21,7 @@
       "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=2Oc6kwPCFMY"
@@ -32,7 +32,7 @@
       "published": "2026-12-11T09:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 21,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -45,7 +45,7 @@
       "published": "2026-12-11T06:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 40,
+      "views": 41,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -216,9 +216,22 @@
     "handle": "@quizmachinee",
     "subs": 1,
     "views": 14,
-    "videos": 4,
+    "videos": 5,
     "verified": true,
     "list": [
+     {
+      "id": "h7-esOxJmts",
+      "title": "THE NOBEL PRIZE | Medium Round #shorts",
+      "published": "2026-12-11T14:00:02Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=h7-esOxJmts"
+     },
      {
       "id": "akxETLMtPcE",
       "title": "THE NOBEL PRIZE | Easy Round #shorts",
@@ -350,19 +363,6 @@
       "url": "https://www.youtube.com/watch?v=Ubw1lCEViuE"
      },
      {
-      "id": "h7-esOxJmts",
-      "title": "THE NOBEL PRIZE | Medium Round #shorts",
-      "published": "2026-12-09T19:36:19Z",
-      "publish_at": "2026-12-11T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=h7-esOxJmts"
-     },
-     {
       "id": "sRih0PPj0uM",
       "title": "Words & Numbers Quiz: 30 Questions on Language and Math 🔢 #shorts",
       "published": "2026-12-09T18:00:17Z",
@@ -441,7 +441,7 @@
    "date": "2026-12-11",
    "tr_yt_subs": 1,
    "tr_yt_views": 26,
-   "tr_yt_short_views": 77,
+   "tr_yt_short_views": 69,
    "tr_yt_long_views": 10,
    "tr_ig_followers": 0,
    "tr_ig_likes": 0,
@@ -631,7 +631,7 @@
      "sub": "Orta",
      "theme": "The Nobel Prize",
      "at": "2026-12-11T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "h7-esOxJmts",
      "error": null
     },
@@ -1157,21 +1157,21 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-11T13:07:58Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48788983076"
+    "at": "2026-12-11T14:07:28Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48798976381"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 157,
+   "used": 158,
    "limit": 2000,
-   "per_day": 58,
-   "projected": 1341,
-   "per_month_at_pace": 1794,
+   "per_day": 57,
+   "projected": 1329,
+   "per_month_at_pace": 1778,
    "by_workflow": {
     "Günlük üretim": 82,
     "Instagram paylaşımları": 44,
-    "İstatistik": 13,
+    "İstatistik": 14,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
