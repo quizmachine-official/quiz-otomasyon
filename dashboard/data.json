@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:08:20.430331+03:00",
+ "updated": "2026-12-11T23:45:44.349175+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -110,7 +110,7 @@
       "published": "2026-12-11T12:00:04Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 101,
+      "views": 102,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -136,7 +136,7 @@
       "published": "2026-12-11T06:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 41,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -589,7 +589,7 @@
    "date": "2026-12-11",
    "tr_yt_subs": 1,
    "tr_yt_views": 66,
-   "tr_yt_short_views": 207,
+   "tr_yt_short_views": 204,
    "tr_yt_long_views": 11,
    "tr_ig_followers": 0,
    "tr_ig_likes": 1,
@@ -867,8 +867,8 @@
      "sub": "cevaplar",
      "theme": "Mountains & Peaks",
      "at": "2026-12-11T22:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17949266670379953",
      "error": null
     }
    ]
@@ -1299,27 +1299,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-11T18:42:21Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48850218769"
+    "at": "2026-12-11T20:19:51Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48867646004"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-11T20:07:56Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48865539167"
+    "at": "2026-12-11T20:45:23Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48872127203"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 191,
+   "used": 193,
    "limit": 2000,
    "per_day": 64,
-   "projected": 1473,
-   "per_month_at_pace": 1971,
+   "projected": 1475,
+   "per_month_at_pace": 1974,
    "by_workflow": {
     "Günlük üretim": 105,
-    "Instagram paylaşımları": 53,
-    "İstatistik": 15,
+    "Instagram paylaşımları": 54,
+    "İstatistik": 16,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
