@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:08:13.899307+03:00",
+ "updated": "2026-12-12T16:50:17.370532+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -290,7 +290,7 @@
     "handle": "@quizmachinee",
     "subs": 1,
     "views": 76,
-    "videos": 9,
+    "videos": 8,
     "verified": true,
     "list": [
      {
@@ -1315,21 +1315,21 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-12T13:07:52Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48977921033"
+    "at": "2026-12-12T13:49:57Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48981875237"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 204,
+   "used": 205,
    "limit": 2000,
    "per_day": 55,
-   "projected": 1273,
-   "per_month_at_pace": 1703,
+   "projected": 1269,
+   "per_month_at_pace": 1698,
    "by_workflow": {
     "Günlük üretim": 105,
     "Instagram paylaşımları": 62,
-    "İstatistik": 19,
+    "İstatistik": 20,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
