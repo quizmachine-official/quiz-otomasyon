@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:50:17.370532+03:00",
+ "updated": "2026-12-12T23:08:10.415078+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,10 +9,101 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 1,
-    "views": 221,
-    "videos": 12,
+    "views": 290,
+    "videos": 14,
     "verified": true,
     "list": [
+     {
+      "id": "U3OXvAjtf7g",
+      "title": "HAYVANLAR | Uzman Turu #shorts",
+      "published": "2026-12-12T19:13:42Z",
+      "publish_at": "2026-12-14T12:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=U3OXvAjtf7g"
+     },
+     {
+      "id": "UAuUZVnpCwQ",
+      "title": "HAYVANLAR | Zor Turu #shorts",
+      "published": "2026-12-12T19:13:39Z",
+      "publish_at": "2026-12-14T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=UAuUZVnpCwQ"
+     },
+     {
+      "id": "tPzh-lRK_B8",
+      "title": "HAYVANLAR | Orta Turu #shorts",
+      "published": "2026-12-12T19:13:36Z",
+      "publish_at": "2026-12-14T06:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=tPzh-lRK_B8"
+     },
+     {
+      "id": "n5n_Qfya6Jo",
+      "title": "HAYVANLAR | Kolay Turu #shorts",
+      "published": "2026-12-12T19:13:33Z",
+      "publish_at": "2026-12-13T16:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=n5n_Qfya6Jo"
+     },
+     {
+      "id": "tLorMEtasQw",
+      "title": "Hayvanlar Alemi Testi: Şaşırtıcı Canlılar 🐾",
+      "published": "2026-12-12T19:13:26Z",
+      "publish_at": "2026-12-13T15:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=tLorMEtasQw"
+     },
+     {
+      "id": "8_EHY0gb_1w",
+      "title": "OLİMPİYATLAR | Kolay Turu #shorts",
+      "published": "2026-12-12T16:30:20Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=8_EHY0gb_1w"
+     },
+     {
+      "id": "m8QUNDunIR0",
+      "title": "Olimpiyat Testi: Antik Yunan'dan Bugüne 🥇",
+      "published": "2026-12-12T15:00:17Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=m8QUNDunIR0"
+     },
      {
       "id": "EVIjRZaqePE",
       "title": "DAĞLAR | Uzman Turu #shorts",
@@ -21,7 +112,7 @@
       "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=EVIjRZaqePE"
@@ -45,7 +136,7 @@
       "published": "2026-12-12T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 64,
+      "views": 60,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -92,32 +183,6 @@
       "url": "https://www.youtube.com/watch?v=kvVTqt_V4QE"
      },
      {
-      "id": "8_EHY0gb_1w",
-      "title": "OLİMPİYATLAR | Kolay Turu #shorts",
-      "published": "2026-12-11T19:20:48Z",
-      "publish_at": "2026-12-12T16:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=8_EHY0gb_1w"
-     },
-     {
-      "id": "m8QUNDunIR0",
-      "title": "Olimpiyat Testi: Antik Yunan'dan Bugüne 🥇",
-      "published": "2026-12-11T19:20:45Z",
-      "publish_at": "2026-12-12T15:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 389,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=m8QUNDunIR0"
-     },
-     {
       "id": "v0y0W-WrgcA",
       "title": "DAĞLAR | Kolay Turu #shorts",
       "published": "2026-12-11T16:30:26Z",
@@ -149,7 +214,7 @@
       "published": "2026-12-11T12:00:04Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 104,
+      "views": 103,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -201,7 +266,7 @@
       "published": "2026-12-10T15:00:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -240,8 +305,17 @@
     "username": "quizmakinesi",
     "followers": 0,
     "following": 0,
-    "posts": 4,
+    "posts": 5,
     "list": [
+     {
+      "id": "18137067001687039",
+      "type": "REELS",
+      "caption": "Olimpiyat testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🥇 #quiz #genelk",
+      "time": "2026-12-12T17:51:14+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dg24WkvqcLr/"
+     },
      {
       "id": "18080036936780680",
       "type": "REELS",
@@ -289,17 +363,121 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 1,
-    "views": 76,
-    "videos": 8,
+    "views": 79,
+    "videos": 12,
     "verified": true,
     "list": [
+     {
+      "id": "Ptg6zquicEs",
+      "title": "ANIMALS | Expert Round #shorts",
+      "published": "2026-12-12T19:13:58Z",
+      "publish_at": "2026-12-14T18:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Ptg6zquicEs"
+     },
+     {
+      "id": "DLHXLRlxoTQ",
+      "title": "ANIMALS | Hard Round #shorts",
+      "published": "2026-12-12T19:13:55Z",
+      "publish_at": "2026-12-14T16:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=DLHXLRlxoTQ"
+     },
+     {
+      "id": "gZ1qnBxeAkE",
+      "title": "ANIMALS | Medium Round #shorts",
+      "published": "2026-12-12T19:13:53Z",
+      "publish_at": "2026-12-14T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=gZ1qnBxeAkE"
+     },
+     {
+      "id": "pAo_N0FvlQU",
+      "title": "ANIMALS | Easy Round #shorts",
+      "published": "2026-12-12T19:13:50Z",
+      "publish_at": "2026-12-14T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=pAo_N0FvlQU"
+     },
+     {
+      "id": "Lteryvu63Nc",
+      "title": "Animal Kingdom Quiz: Amazing Creatures 🐾",
+      "published": "2026-12-12T19:13:45Z",
+      "publish_at": "2026-12-13T21:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=Lteryvu63Nc"
+     },
+     {
+      "id": "TS_yD88h4OE",
+      "title": "MOUNTAINS | Expert Round #shorts",
+      "published": "2026-12-12T18:00:28Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=TS_yD88h4OE"
+     },
+     {
+      "id": "7S07JcWPzWU",
+      "title": "MOUNTAINS | Hard Round #shorts",
+      "published": "2026-12-12T16:00:34Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=7S07JcWPzWU"
+     },
+     {
+      "id": "3Aakt2LItGk",
+      "title": "MOUNTAINS | Medium Round #shorts",
+      "published": "2026-12-12T14:00:19Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=3Aakt2LItGk"
+     },
      {
       "id": "w22cJB8DhTU",
       "title": "MOUNTAINS | Easy Round #shorts",
       "published": "2026-12-12T11:00:20Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -390,7 +568,7 @@
       "published": "2026-12-11T18:00:21Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -416,7 +594,7 @@
       "published": "2026-12-11T14:00:02Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -429,7 +607,7 @@
       "published": "2026-12-11T11:00:24Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 60,
+      "views": 55,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -448,45 +626,6 @@
       "duration": 389,
       "short": false,
       "url": "https://www.youtube.com/watch?v=FJhQjz2k5ag"
-     },
-     {
-      "id": "TS_yD88h4OE",
-      "title": "MOUNTAINS | Expert Round #shorts",
-      "published": "2026-12-10T19:17:16Z",
-      "publish_at": "2026-12-12T18:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=TS_yD88h4OE"
-     },
-     {
-      "id": "7S07JcWPzWU",
-      "title": "MOUNTAINS | Hard Round #shorts",
-      "published": "2026-12-10T19:17:13Z",
-      "publish_at": "2026-12-12T16:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=7S07JcWPzWU"
-     },
-     {
-      "id": "3Aakt2LItGk",
-      "title": "MOUNTAINS | Medium Round #shorts",
-      "published": "2026-12-10T19:17:10Z",
-      "publish_at": "2026-12-12T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=3Aakt2LItGk"
      },
      {
       "id": "907D8dW-P4I",
@@ -612,14 +751,14 @@
   {
    "date": "2026-12-12",
    "tr_yt_subs": 1,
-   "tr_yt_views": 221,
-   "tr_yt_short_views": 279,
-   "tr_yt_long_views": 11,
+   "tr_yt_views": 290,
+   "tr_yt_short_views": 274,
+   "tr_yt_long_views": 12,
    "tr_ig_followers": 0,
    "tr_ig_likes": 1,
    "en_yt_subs": 1,
-   "en_yt_views": 76,
-   "en_yt_short_views": 74,
+   "en_yt_views": 79,
+   "en_yt_short_views": 76,
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -759,8 +898,8 @@
      "sub": "soru 1/3",
      "theme": "Sports: The Olympics",
      "at": "2026-12-12T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18355781296248696",
      "error": null
     },
     {
@@ -770,8 +909,8 @@
      "sub": "soru 2/3",
      "theme": "Sports: The Olympics",
      "at": "2026-12-12T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18075344684795539",
      "error": null
     },
     {
@@ -781,8 +920,8 @@
      "sub": "soru 3/3",
      "theme": "Sports: The Olympics",
      "at": "2026-12-12T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18344319625278117",
      "error": null
     },
     {
@@ -792,7 +931,7 @@
      "sub": "Orta",
      "theme": "Mountains & Peaks",
      "at": "2026-12-12T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "3Aakt2LItGk",
      "error": null
     },
@@ -803,7 +942,7 @@
      "sub": null,
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-12T18:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "m8QUNDunIR0",
      "error": null
     },
@@ -814,7 +953,7 @@
      "sub": "Zor",
      "theme": "Mountains & Peaks",
      "at": "2026-12-12T19:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "7S07JcWPzWU",
      "error": null
     },
@@ -825,7 +964,7 @@
      "sub": "Kolay",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-12T19:30:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "8_EHY0gb_1w",
      "error": null
     },
@@ -836,8 +975,8 @@
      "sub": null,
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-12T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18137067001687039",
      "error": null
     },
     {
@@ -847,8 +986,8 @@
      "sub": "yeni video",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-12T20:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18117596072268694",
      "error": null
     },
     {
@@ -858,7 +997,7 @@
      "sub": "Uzman",
      "theme": "Mountains & Peaks",
      "at": "2026-12-12T21:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "TS_yD88h4OE",
      "error": null
     },
@@ -869,7 +1008,7 @@
      "sub": "cevaplar",
      "theme": "Sports: The Olympics",
      "at": "2026-12-12T22:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     }
@@ -1052,8 +1191,8 @@
      "sub": null,
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T18:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "tLorMEtasQw",
      "error": null
     },
     {
@@ -1074,8 +1213,8 @@
      "sub": "Kolay",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T19:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "n5n_Qfya6Jo",
      "error": null
     },
     {
@@ -1298,38 +1437,38 @@
  "system": {
   "sets_ready_until": "2026-12-13",
   "sets_ahead_days": 1,
-  "questions_used": 240,
+  "questions_used": 300,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-11T18:58:47Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48853198135"
+    "at": "2026-12-12T18:52:25Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49012627687"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-12T11:55:28Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48971213320"
+    "at": "2026-12-12T18:19:41Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49009222029"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-12T13:49:57Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48981875237"
+    "at": "2026-12-12T20:07:52Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49020334810"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 205,
+   "used": 234,
    "limit": 2000,
-   "per_day": 55,
-   "projected": 1269,
-   "per_month_at_pace": 1698,
+   "per_day": 58,
+   "projected": 1354,
+   "per_month_at_pace": 1811,
    "by_workflow": {
-    "Günlük üretim": 105,
-    "Instagram paylaşımları": 62,
-    "İstatistik": 20,
+    "Günlük üretim": 127,
+    "Instagram paylaşımları": 68,
+    "İstatistik": 21,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
