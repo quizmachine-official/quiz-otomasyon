@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:54:55.494770+03:00",
+ "updated": "2026-12-12T16:08:13.899307+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -10,18 +10,44 @@
     "handle": "@quizmakinesi",
     "subs": 1,
     "views": 221,
-    "videos": 10,
+    "videos": 12,
     "verified": true,
     "list": [
+     {
+      "id": "EVIjRZaqePE",
+      "title": "DAĞLAR | Uzman Turu #shorts",
+      "published": "2026-12-12T12:00:31Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=EVIjRZaqePE"
+     },
+     {
+      "id": "s1fsY4S9x-A",
+      "title": "DAĞLAR | Zor Turu #shorts",
+      "published": "2026-12-12T09:00:33Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=s1fsY4S9x-A"
+     },
      {
       "id": "eCy_cuna68k",
       "title": "DAĞLAR | Orta Turu #shorts",
       "published": "2026-12-12T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 64,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=eCy_cuna68k"
@@ -123,7 +149,7 @@
       "published": "2026-12-11T12:00:04Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 103,
+      "views": 104,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -155,32 +181,6 @@
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=wpxwOYlqr4Q"
-     },
-     {
-      "id": "EVIjRZaqePE",
-      "title": "DAĞLAR | Uzman Turu #shorts",
-      "published": "2026-12-10T19:16:57Z",
-      "publish_at": "2026-12-12T12:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=EVIjRZaqePE"
-     },
-     {
-      "id": "s1fsY4S9x-A",
-      "title": "DAĞLAR | Zor Turu #shorts",
-      "published": "2026-12-10T19:16:54Z",
-      "publish_at": "2026-12-12T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=s1fsY4S9x-A"
      },
      {
       "id": "OZw1YUM_QuQ",
@@ -289,10 +289,23 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 1,
-    "views": 16,
-    "videos": 8,
+    "views": 76,
+    "videos": 9,
     "verified": true,
     "list": [
+     {
+      "id": "w22cJB8DhTU",
+      "title": "MOUNTAINS | Easy Round #shorts",
+      "published": "2026-12-12T11:00:20Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=w22cJB8DhTU"
+     },
      {
       "id": "ED1CUkwY_u4",
       "title": "International Mountain Day: Mountains Quiz ⛰️",
@@ -476,19 +489,6 @@
       "url": "https://www.youtube.com/watch?v=3Aakt2LItGk"
      },
      {
-      "id": "w22cJB8DhTU",
-      "title": "MOUNTAINS | Easy Round #shorts",
-      "published": "2026-12-10T19:17:07Z",
-      "publish_at": "2026-12-12T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=w22cJB8DhTU"
-     },
-     {
       "id": "907D8dW-P4I",
       "title": "Words & Numbers Quiz: 30 Questions on Language and Math 🔢",
       "published": "2026-12-09T23:00:37Z",
@@ -613,12 +613,12 @@
    "date": "2026-12-12",
    "tr_yt_subs": 1,
    "tr_yt_views": 221,
-   "tr_yt_short_views": 215,
+   "tr_yt_short_views": 279,
    "tr_yt_long_views": 11,
    "tr_ig_followers": 0,
    "tr_ig_likes": 1,
    "en_yt_subs": 1,
-   "en_yt_views": 16,
+   "en_yt_views": 76,
    "en_yt_short_views": 74,
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
@@ -682,8 +682,8 @@
      "sub": "soru 1/3",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-12T10:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17946205002388700",
      "error": null
     },
     {
@@ -693,8 +693,8 @@
      "sub": "soru 2/3",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-12T10:00:01+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17972871606217728",
      "error": null
     },
     {
@@ -704,8 +704,8 @@
      "sub": "soru 3/3",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-12T10:00:02+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18118152173624621",
      "error": null
     },
     {
@@ -715,7 +715,7 @@
      "sub": "Zor",
      "theme": "Dağlar ve Zirveler",
      "at": "2026-12-12T12:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "s1fsY4S9x-A",
      "error": null
     },
@@ -726,7 +726,7 @@
      "sub": "Kolay",
      "theme": "Mountains & Peaks",
      "at": "2026-12-12T14:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "w22cJB8DhTU",
      "error": null
     },
@@ -737,8 +737,8 @@
      "sub": "cevaplar",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-12T14:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18118853033128546",
      "error": null
     },
     {
@@ -748,7 +748,7 @@
      "sub": "Uzman",
      "theme": "Dağlar ve Zirveler",
      "at": "2026-12-12T15:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "EVIjRZaqePE",
      "error": null
     },
@@ -759,7 +759,7 @@
      "sub": "soru 1/3",
      "theme": "Sports: The Olympics",
      "at": "2026-12-12T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -770,7 +770,7 @@
      "sub": "soru 2/3",
      "theme": "Sports: The Olympics",
      "at": "2026-12-12T16:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -781,7 +781,7 @@
      "sub": "soru 3/3",
      "theme": "Sports: The Olympics",
      "at": "2026-12-12T16:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1309,27 +1309,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-12T05:08:03Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48934535350"
+    "at": "2026-12-12T11:55:28Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48971213320"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-12T06:54:39Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48944082004"
+    "at": "2026-12-12T13:07:52Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/48977921033"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 199,
+   "used": 204,
    "limit": 2000,
-   "per_day": 58,
-   "projected": 1335,
-   "per_month_at_pace": 1786,
+   "per_day": 55,
+   "projected": 1273,
+   "per_month_at_pace": 1703,
    "by_workflow": {
     "Günlük üretim": 105,
-    "Instagram paylaşımları": 58,
-    "İstatistik": 18,
+    "Instagram paylaşımları": 62,
+    "İstatistik": 19,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
