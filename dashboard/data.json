@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:08:10.415078+03:00",
+ "updated": "2026-12-12T23:41:13.288571+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -477,7 +477,7 @@
       "published": "2026-12-12T11:00:20Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -758,7 +758,7 @@
    "tr_ig_likes": 1,
    "en_yt_subs": 1,
    "en_yt_views": 79,
-   "en_yt_short_views": 76,
+   "en_yt_short_views": 75,
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -1008,8 +1008,8 @@
      "sub": "cevaplar",
      "theme": "Sports: The Olympics",
      "at": "2026-12-12T22:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18151744891577492",
      "error": null
     }
    ]
@@ -1448,27 +1448,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-12T18:19:41Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49009222029"
+    "at": "2026-12-12T20:16:29Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49021222977"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-12T20:07:52Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49020334810"
+    "at": "2026-12-12T20:40:51Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49023696728"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 234,
+   "used": 236,
    "limit": 2000,
-   "per_day": 58,
-   "projected": 1354,
-   "per_month_at_pace": 1811,
+   "per_day": 59,
+   "projected": 1357,
+   "per_month_at_pace": 1816,
    "by_workflow": {
     "Günlük üretim": 127,
-    "Instagram paylaşımları": 68,
-    "İstatistik": 21,
+    "Instagram paylaşımları": 69,
+    "İstatistik": 22,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
