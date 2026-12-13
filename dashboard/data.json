@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:53:03.973562+03:00",
+ "updated": "2026-12-13T23:08:13.750641+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,19 +9,110 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 1,
-    "views": 288,
-    "videos": 17,
+    "views": 308,
+    "videos": 19,
     "verified": true,
     "list": [
+     {
+      "id": "dTLOt8Y3OJo",
+      "title": "İNSAN VÜCUDU | Uzman Turu #shorts",
+      "published": "2026-12-13T19:17:27Z",
+      "publish_at": "2026-12-15T12:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=dTLOt8Y3OJo"
+     },
+     {
+      "id": "ltydHM6Rz3U",
+      "title": "İNSAN VÜCUDU | Zor Turu #shorts",
+      "published": "2026-12-13T19:17:24Z",
+      "publish_at": "2026-12-15T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=ltydHM6Rz3U"
+     },
+     {
+      "id": "o-6xqo2T98s",
+      "title": "İNSAN VÜCUDU | Orta Turu #shorts",
+      "published": "2026-12-13T19:17:20Z",
+      "publish_at": "2026-12-15T06:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=o-6xqo2T98s"
+     },
+     {
+      "id": "j0aazNxN6cA",
+      "title": "İNSAN VÜCUDU | Kolay Turu #shorts",
+      "published": "2026-12-13T19:17:17Z",
+      "publish_at": "2026-12-14T16:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=j0aazNxN6cA"
+     },
+     {
+      "id": "JFDUnOfH5Rk",
+      "title": "İnsan Vücudu Testi: Kendini Ne Kadar Tanıyorsun? 🫀",
+      "published": "2026-12-13T19:17:10Z",
+      "publish_at": "2026-12-14T15:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=JFDUnOfH5Rk"
+     },
+     {
+      "id": "n5n_Qfya6Jo",
+      "title": "HAYVANLAR | Kolay Turu #shorts",
+      "published": "2026-12-13T16:30:31Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 28,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=n5n_Qfya6Jo"
+     },
+     {
+      "id": "tLorMEtasQw",
+      "title": "Hayvanlar Alemi Testi: Şaşırtıcı Canlılar 🐾",
+      "published": "2026-12-13T15:00:35Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=tLorMEtasQw"
+     },
      {
       "id": "6E_6alb7Qhs",
       "title": "OLİMPİYATLAR | Uzman Turu #shorts",
       "published": "2026-12-13T12:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 37,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=6E_6alb7Qhs"
@@ -32,7 +123,7 @@
       "published": "2026-12-13T09:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 34,
+      "views": 50,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -90,32 +181,6 @@
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=tPzh-lRK_B8"
-     },
-     {
-      "id": "n5n_Qfya6Jo",
-      "title": "HAYVANLAR | Kolay Turu #shorts",
-      "published": "2026-12-12T19:13:33Z",
-      "publish_at": "2026-12-13T16:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=n5n_Qfya6Jo"
-     },
-     {
-      "id": "tLorMEtasQw",
-      "title": "Hayvanlar Alemi Testi: Şaşırtıcı Canlılar 🐾",
-      "published": "2026-12-12T19:13:26Z",
-      "publish_at": "2026-12-13T15:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 389,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=tLorMEtasQw"
      },
      {
       "id": "8_EHY0gb_1w",
@@ -305,8 +370,17 @@
     "username": "quizmakinesi",
     "followers": 0,
     "following": 0,
-    "posts": 5,
+    "posts": 6,
     "list": [
+     {
+      "id": "18105606008430895",
+      "type": "REELS",
+      "caption": "Hayvanlar alemi testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🐾 #quiz #",
+      "time": "2026-12-13T18:19:48+0000",
+      "likes": 1,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dg5gbetgmbZ/"
+     },
      {
       "id": "18137067001687039",
       "type": "REELS",
@@ -363,17 +437,121 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 1,
-    "views": 84,
-    "videos": 14,
+    "views": 86,
+    "videos": 17,
     "verified": true,
     "list": [
+     {
+      "id": "uKVFfh6k1tg",
+      "title": "HUMAN BODY | Expert Round #shorts",
+      "published": "2026-12-13T19:17:48Z",
+      "publish_at": "2026-12-15T18:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=uKVFfh6k1tg"
+     },
+     {
+      "id": "FpISPR9XBG4",
+      "title": "HUMAN BODY | Hard Round #shorts",
+      "published": "2026-12-13T19:17:45Z",
+      "publish_at": "2026-12-15T16:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=FpISPR9XBG4"
+     },
+     {
+      "id": "QWwgj9HsuwE",
+      "title": "HUMAN BODY | Medium Round #shorts",
+      "published": "2026-12-13T19:17:41Z",
+      "publish_at": "2026-12-15T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=QWwgj9HsuwE"
+     },
+     {
+      "id": "wJIJm8U1Z90",
+      "title": "HUMAN BODY | Easy Round #shorts",
+      "published": "2026-12-13T19:17:37Z",
+      "publish_at": "2026-12-15T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=wJIJm8U1Z90"
+     },
+     {
+      "id": "EeK-0vuZAsI",
+      "title": "Human Body Quiz: How Well Do You Know Yourself? 🫀",
+      "published": "2026-12-13T19:17:31Z",
+      "publish_at": "2026-12-14T21:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=EeK-0vuZAsI"
+     },
+     {
+      "id": "hKlVIMvmyZ4",
+      "title": "THE OLYMPICS | Expert Round #shorts",
+      "published": "2026-12-13T18:00:08Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=hKlVIMvmyZ4"
+     },
+     {
+      "id": "dngbm1eU1zg",
+      "title": "THE OLYMPICS | Hard Round #shorts",
+      "published": "2026-12-13T16:00:40Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=dngbm1eU1zg"
+     },
+     {
+      "id": "NCKFWpTMBY4",
+      "title": "THE OLYMPICS | Medium Round #shorts",
+      "published": "2026-12-13T14:00:15Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=NCKFWpTMBY4"
+     },
      {
       "id": "fllbODA_M54",
       "title": "THE OLYMPICS | Easy Round #shorts",
       "published": "2026-12-13T11:00:27Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -477,7 +655,7 @@
       "published": "2026-12-12T16:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 36,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -503,7 +681,7 @@
       "published": "2026-12-12T11:00:20Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 1,
       "comments": 1,
       "duration": 37,
@@ -524,45 +702,6 @@
       "url": "https://www.youtube.com/watch?v=ED1CUkwY_u4"
      },
      {
-      "id": "hKlVIMvmyZ4",
-      "title": "THE OLYMPICS | Expert Round #shorts",
-      "published": "2026-12-11T19:21:16Z",
-      "publish_at": "2026-12-13T18:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=hKlVIMvmyZ4"
-     },
-     {
-      "id": "dngbm1eU1zg",
-      "title": "THE OLYMPICS | Hard Round #shorts",
-      "published": "2026-12-11T19:21:14Z",
-      "publish_at": "2026-12-13T16:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=dngbm1eU1zg"
-     },
-     {
-      "id": "NCKFWpTMBY4",
-      "title": "THE OLYMPICS | Medium Round #shorts",
-      "published": "2026-12-11T19:21:10Z",
-      "publish_at": "2026-12-13T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=NCKFWpTMBY4"
-     },
-     {
       "id": "FU8D0RqD2OM",
       "title": "THE NOBEL PRIZE | Expert Round #shorts",
       "published": "2026-12-11T18:00:21Z",
@@ -581,7 +720,7 @@
       "published": "2026-12-11T16:00:12Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -775,14 +914,14 @@
   {
    "date": "2026-12-13",
    "tr_yt_subs": 1,
-   "tr_yt_views": 288,
-   "tr_yt_short_views": 329,
+   "tr_yt_views": 308,
+   "tr_yt_short_views": 410,
    "tr_yt_long_views": 13,
    "tr_ig_followers": 0,
-   "tr_ig_likes": 1,
+   "tr_ig_likes": 2,
    "en_yt_subs": 1,
-   "en_yt_views": 84,
-   "en_yt_short_views": 82,
+   "en_yt_views": 86,
+   "en_yt_short_views": 128,
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -922,8 +1061,8 @@
      "sub": "soru 1/3",
      "theme": "Animal Kingdom",
      "at": "2026-12-13T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18168377326494341",
      "error": null
     },
     {
@@ -933,8 +1072,8 @@
      "sub": "soru 2/3",
      "theme": "Animal Kingdom",
      "at": "2026-12-13T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18140628928643951",
      "error": null
     },
     {
@@ -944,8 +1083,8 @@
      "sub": "soru 3/3",
      "theme": "Animal Kingdom",
      "at": "2026-12-13T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18105660245407837",
      "error": null
     },
     {
@@ -955,7 +1094,7 @@
      "sub": "Orta",
      "theme": "Sports: The Olympics",
      "at": "2026-12-13T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "NCKFWpTMBY4",
      "error": null
     },
@@ -966,7 +1105,7 @@
      "sub": null,
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T18:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "tLorMEtasQw",
      "error": null
     },
@@ -977,7 +1116,7 @@
      "sub": "Zor",
      "theme": "Sports: The Olympics",
      "at": "2026-12-13T19:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "dngbm1eU1zg",
      "error": null
     },
@@ -988,7 +1127,7 @@
      "sub": "Kolay",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T19:30:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "n5n_Qfya6Jo",
      "error": null
     },
@@ -999,9 +1138,9 @@
      "sub": null,
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
-     "error": null
+     "status": "hata",
+     "id": "18105606008430895",
+     "error": "Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
      "lang": "tr",
@@ -1010,8 +1149,8 @@
      "sub": "yeni video",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T20:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17930260113202736",
      "error": null
     },
     {
@@ -1021,7 +1160,7 @@
      "sub": "Uzman",
      "theme": "Sports: The Olympics",
      "at": "2026-12-13T21:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "hKlVIMvmyZ4",
      "error": null
     },
@@ -1032,7 +1171,7 @@
      "sub": "cevaplar",
      "theme": "Animal Kingdom",
      "at": "2026-12-13T22:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     }
@@ -1215,8 +1354,8 @@
      "sub": null,
      "theme": "Bilim: İnsan Vücudu",
      "at": "2026-12-14T18:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "JFDUnOfH5Rk",
      "error": null
     },
     {
@@ -1237,8 +1376,8 @@
      "sub": "Kolay",
      "theme": "Bilim: İnsan Vücudu",
      "at": "2026-12-14T19:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "j0aazNxN6cA",
      "error": null
     },
     {
@@ -1469,38 +1608,38 @@
  "system": {
   "sets_ready_until": "2026-12-20",
   "sets_ahead_days": 7,
-  "questions_used": 300,
+  "questions_used": 360,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-12T18:52:25Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49012627687"
+    "at": "2026-12-13T18:55:15Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49149840585"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-13T11:56:43Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49106543957"
+    "at": "2026-12-13T18:19:08Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49146028047"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-13T13:52:45Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49117925271"
+    "at": "2026-12-13T20:07:52Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49157592910"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 248,
+   "used": 279,
    "limit": 2000,
-   "per_day": 52,
-   "projected": 1211,
-   "per_month_at_pace": 1621,
+   "per_day": 56,
+   "projected": 1291,
+   "per_month_at_pace": 1728,
    "by_workflow": {
-    "Günlük üretim": 127,
-    "Instagram paylaşımları": 77,
-    "İstatistik": 26,
+    "Günlük üretim": 150,
+    "Instagram paylaşımları": 84,
+    "İstatistik": 27,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
