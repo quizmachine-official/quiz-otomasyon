@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-14",
+ "done": {
+  "youtube:tr:video:2026-12-14T18:00:00+03:00": {
+   "id": "JFDUnOfH5Rk",
+   "channel": "tr",
+   "at": "2026-12-13T22:17:15.871136+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-14T19:30:00+03:00": {
+   "id": "j0aazNxN6cA",
+   "channel": "tr",
+   "at": "2026-12-13T22:17:19.537305+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-15T09:00:00+03:00": {
+   "id": "o-6xqo2T98s",
+   "channel": "tr",
+   "at": "2026-12-13T22:17:22.962120+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-15T12:00:00+03:00": {
+   "id": "ltydHM6Rz3U",
+   "channel": "tr",
+   "at": "2026-12-13T22:17:26.524731+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-15T15:00:00+03:00": {
+   "id": "dTLOt8Y3OJo",
+   "channel": "tr",
+   "at": "2026-12-13T22:17:29.918429+03:00",
+   "playlisted": true
+  },
+  "youtube:en:video:2026-12-15T00:00:00+03:00": {
+   "id": "EeK-0vuZAsI",
+   "channel": "en",
+   "at": "2026-12-13T22:17:36.365157+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-15T14:00:00+03:00": {
+   "id": "wJIJm8U1Z90",
+   "channel": "en",
+   "at": "2026-12-13T22:17:40.156024+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-15T17:00:00+03:00": {
+   "id": "QWwgj9HsuwE",
+   "channel": "en",
+   "at": "2026-12-13T22:17:43.837131+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-15T19:00:00+03:00": {
+   "id": "FpISPR9XBG4",
+   "channel": "en",
+   "at": "2026-12-13T22:17:47.377884+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-15T21:00:00+03:00": {
+   "id": "uKVFfh6k1tg",
+   "channel": "en",
+   "at": "2026-12-13T22:17:51.169496+03:00",
+   "playlisted": true
+  }
+ },
+ "errors": [],
+ "cancelled": false
+}
