@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:08:12.403408+03:00",
+ "updated": "2026-12-13T10:26:18.254873+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -227,7 +227,7 @@
       "published": "2026-12-11T09:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 57,
+      "views": 59,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -776,7 +776,7 @@
    "date": "2026-12-13",
    "tr_yt_subs": 1,
    "tr_yt_views": 288,
-   "tr_yt_short_views": 277,
+   "tr_yt_short_views": 279,
    "tr_yt_long_views": 13,
    "tr_ig_followers": 0,
    "tr_ig_likes": 1,
@@ -845,7 +845,7 @@
      "sub": "soru 1/3",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T10:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -856,7 +856,7 @@
      "sub": "soru 2/3",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T10:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -867,7 +867,7 @@
      "sub": "soru 3/3",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T10:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1486,21 +1486,21 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-13T06:07:51Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49075074239"
+    "at": "2026-12-13T07:26:01Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49081757314"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 241,
+   "used": 242,
    "limit": 2000,
-   "per_day": 55,
-   "projected": 1263,
-   "per_month_at_pace": 1690,
+   "per_day": 54,
+   "projected": 1253,
+   "per_month_at_pace": 1676,
    "by_workflow": {
     "Günlük üretim": 127,
     "Instagram paylaşımları": 73,
-    "İstatistik": 23,
+    "İstatistik": 24,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
