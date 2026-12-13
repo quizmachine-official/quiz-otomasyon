@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:26:18.254873+03:00",
+ "updated": "2026-12-13T16:08:24.068603+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -10,18 +10,44 @@
     "handle": "@quizmakinesi",
     "subs": 1,
     "views": 288,
-    "videos": 15,
+    "videos": 17,
     "verified": true,
     "list": [
+     {
+      "id": "6E_6alb7Qhs",
+      "title": "OLİMPİYATLAR | Uzman Turu #shorts",
+      "published": "2026-12-13T12:00:14Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=6E_6alb7Qhs"
+     },
+     {
+      "id": "UBYoc90VVUk",
+      "title": "OLİMPİYATLAR | Zor Turu #shorts",
+      "published": "2026-12-13T09:00:36Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 34,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=UBYoc90VVUk"
+     },
      {
       "id": "kvVTqt_V4QE",
       "title": "OLİMPİYATLAR | Orta Turu #shorts",
       "published": "2026-12-13T06:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=kvVTqt_V4QE"
@@ -149,38 +175,12 @@
       "published": "2026-12-12T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 62,
+      "views": 63,
       "likes": 0,
       "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=eCy_cuna68k"
-     },
-     {
-      "id": "6E_6alb7Qhs",
-      "title": "OLİMPİYATLAR | Uzman Turu #shorts",
-      "published": "2026-12-11T19:20:58Z",
-      "publish_at": "2026-12-13T12:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=6E_6alb7Qhs"
-     },
-     {
-      "id": "UBYoc90VVUk",
-      "title": "OLİMPİYATLAR | Zor Turu #shorts",
-      "published": "2026-12-11T19:20:55Z",
-      "publish_at": "2026-12-13T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=UBYoc90VVUk"
      },
      {
       "id": "v0y0W-WrgcA",
@@ -227,7 +227,7 @@
       "published": "2026-12-11T09:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 59,
+      "views": 73,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -364,9 +364,22 @@
     "handle": "@quizmachinee",
     "subs": 1,
     "views": 84,
-    "videos": 13,
+    "videos": 14,
     "verified": true,
     "list": [
+     {
+      "id": "fllbODA_M54",
+      "title": "THE OLYMPICS | Easy Round #shorts",
+      "published": "2026-12-13T11:00:27Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=fllbODA_M54"
+     },
      {
       "id": "UzKfN3YCS1E",
       "title": "Olympics Quiz: From Ancient Greece to Today 🥇",
@@ -548,19 +561,6 @@
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=NCKFWpTMBY4"
-     },
-     {
-      "id": "fllbODA_M54",
-      "title": "THE OLYMPICS | Easy Round #shorts",
-      "published": "2026-12-11T19:21:08Z",
-      "publish_at": "2026-12-13T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=fllbODA_M54"
      },
      {
       "id": "FU8D0RqD2OM",
@@ -776,7 +776,7 @@
    "date": "2026-12-13",
    "tr_yt_subs": 1,
    "tr_yt_views": 288,
-   "tr_yt_short_views": 279,
+   "tr_yt_short_views": 329,
    "tr_yt_long_views": 13,
    "tr_ig_followers": 0,
    "tr_ig_likes": 1,
@@ -845,8 +845,8 @@
      "sub": "soru 1/3",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T10:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17909904090352470",
      "error": null
     },
     {
@@ -856,8 +856,8 @@
      "sub": "soru 2/3",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T10:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18089195993323925",
      "error": null
     },
     {
@@ -867,8 +867,8 @@
      "sub": "soru 3/3",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T10:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18123633904974591",
      "error": null
     },
     {
@@ -878,7 +878,7 @@
      "sub": "Zor",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-13T12:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "UBYoc90VVUk",
      "error": null
     },
@@ -889,7 +889,7 @@
      "sub": "Kolay",
      "theme": "Sports: The Olympics",
      "at": "2026-12-13T14:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "fllbODA_M54",
      "error": null
     },
@@ -900,8 +900,8 @@
      "sub": "cevaplar",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-13T14:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18109450943201420",
      "error": null
     },
     {
@@ -911,7 +911,7 @@
      "sub": "Uzman",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-13T15:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "6E_6alb7Qhs",
      "error": null
     },
@@ -922,7 +922,7 @@
      "sub": "soru 1/3",
      "theme": "Animal Kingdom",
      "at": "2026-12-13T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -933,7 +933,7 @@
      "sub": "soru 2/3",
      "theme": "Animal Kingdom",
      "at": "2026-12-13T16:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -944,7 +944,7 @@
      "sub": "soru 3/3",
      "theme": "Animal Kingdom",
      "at": "2026-12-13T16:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1467,8 +1467,8 @@
   }
  ],
  "system": {
-  "sets_ready_until": null,
-  "sets_ahead_days": 0,
+  "sets_ready_until": "2026-12-20",
+  "sets_ahead_days": 7,
   "questions_used": 300,
   "runs": [
    {
@@ -1480,27 +1480,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-13T05:51:53Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49073735374"
+    "at": "2026-12-13T11:56:43Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49106543957"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-13T07:26:01Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49081757314"
+    "at": "2026-12-13T13:08:03Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49113416446"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 242,
+   "used": 247,
    "limit": 2000,
-   "per_day": 54,
-   "projected": 1253,
-   "per_month_at_pace": 1676,
+   "per_day": 52,
+   "projected": 1214,
+   "per_month_at_pace": 1625,
    "by_workflow": {
     "Günlük üretim": 127,
-    "Instagram paylaşımları": 73,
-    "İstatistik": 24,
+    "Instagram paylaşımları": 77,
+    "İstatistik": 25,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
