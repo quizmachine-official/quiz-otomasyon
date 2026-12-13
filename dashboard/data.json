@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:08:13.750641+03:00",
+ "updated": "2026-12-13T23:31:41.798772+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -655,7 +655,7 @@
       "published": "2026-12-12T16:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 36,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -921,7 +921,7 @@
    "tr_ig_likes": 2,
    "en_yt_subs": 1,
    "en_yt_views": 86,
-   "en_yt_short_views": 128,
+   "en_yt_short_views": 116,
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -1171,8 +1171,8 @@
      "sub": "cevaplar",
      "theme": "Animal Kingdom",
      "at": "2026-12-13T22:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17919829506508398",
      "error": null
     }
    ]
@@ -1619,27 +1619,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-13T18:19:08Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49146028047"
+    "at": "2026-12-13T20:15:42Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49158420802"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-13T20:07:52Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49157592910"
+    "at": "2026-12-13T20:31:24Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49160119327"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 279,
+   "used": 281,
    "limit": 2000,
    "per_day": 56,
-   "projected": 1291,
-   "per_month_at_pace": 1728,
+   "projected": 1297,
+   "per_month_at_pace": 1735,
    "by_workflow": {
     "Günlük üretim": 150,
-    "Instagram paylaşımları": 84,
-    "İstatistik": 27,
+    "Instagram paylaşımları": 85,
+    "İstatistik": 28,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
