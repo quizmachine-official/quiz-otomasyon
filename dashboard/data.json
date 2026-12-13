@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:41:13.288571+03:00",
+ "updated": "2026-12-13T09:08:12.403408+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,10 +9,23 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 1,
-    "views": 290,
-    "videos": 14,
+    "views": 288,
+    "videos": 15,
     "verified": true,
     "list": [
+     {
+      "id": "kvVTqt_V4QE",
+      "title": "OLİMPİYATLAR | Orta Turu #shorts",
+      "published": "2026-12-13T06:00:36Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=kvVTqt_V4QE"
+     },
      {
       "id": "U3OXvAjtf7g",
       "title": "HAYVANLAR | Uzman Turu #shorts",
@@ -136,7 +149,7 @@
       "published": "2026-12-12T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 60,
+      "views": 62,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -170,19 +183,6 @@
       "url": "https://www.youtube.com/watch?v=UBYoc90VVUk"
      },
      {
-      "id": "kvVTqt_V4QE",
-      "title": "OLİMPİYATLAR | Orta Turu #shorts",
-      "published": "2026-12-11T19:20:52Z",
-      "publish_at": "2026-12-13T06:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=kvVTqt_V4QE"
-     },
-     {
       "id": "v0y0W-WrgcA",
       "title": "DAĞLAR | Kolay Turu #shorts",
       "published": "2026-12-11T16:30:26Z",
@@ -201,7 +201,7 @@
       "published": "2026-12-11T15:00:07Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -214,7 +214,7 @@
       "published": "2026-12-11T12:00:04Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 103,
+      "views": 104,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -363,10 +363,23 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 1,
-    "views": 79,
-    "videos": 12,
+    "views": 84,
+    "videos": 13,
     "verified": true,
     "list": [
+     {
+      "id": "UzKfN3YCS1E",
+      "title": "Olympics Quiz: From Ancient Greece to Today 🥇",
+      "published": "2026-12-12T21:00:29Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=UzKfN3YCS1E"
+     },
      {
       "id": "Ptg6zquicEs",
       "title": "ANIMALS | Expert Round #shorts",
@@ -438,7 +451,7 @@
       "published": "2026-12-12T18:00:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -451,7 +464,7 @@
       "published": "2026-12-12T16:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -477,7 +490,7 @@
       "published": "2026-12-12T11:00:20Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -550,25 +563,12 @@
       "url": "https://www.youtube.com/watch?v=fllbODA_M54"
      },
      {
-      "id": "UzKfN3YCS1E",
-      "title": "Olympics Quiz: From Ancient Greece to Today 🥇",
-      "published": "2026-12-11T19:21:01Z",
-      "publish_at": "2026-12-12T21:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 389,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=UzKfN3YCS1E"
-     },
-     {
       "id": "FU8D0RqD2OM",
       "title": "THE NOBEL PRIZE | Expert Round #shorts",
       "published": "2026-12-11T18:00:21Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -659,8 +659,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 4,
+    "posts": 5,
     "list": [
+     {
+      "id": "17951858229368677",
+      "type": "REELS",
+      "caption": "Olympics quiz! Test yourself in 4 questions and drop the last answer below 🥇 #quiz #trivia",
+      "time": "2026-12-12T23:49:40+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dg3hYcUoqfh/"
+     },
      {
       "id": "17902573437405976",
       "type": "REELS",
@@ -762,258 +771,24 @@
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-13",
+   "tr_yt_subs": 1,
+   "tr_yt_views": 288,
+   "tr_yt_short_views": 277,
+   "tr_yt_long_views": 13,
+   "tr_ig_followers": 0,
+   "tr_ig_likes": 1,
+   "en_yt_subs": 1,
+   "en_yt_views": 84,
+   "en_yt_short_views": 81,
+   "en_yt_long_views": 5,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-12",
-   "theme_tr": "Spor: Olimpiyatlar",
-   "theme_en": "Sports: The Olympics",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Mountains & Peaks",
-     "at": "2026-12-12T00:00:00+03:00",
-     "status": "yayında",
-     "id": "ED1CUkwY_u4",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Mountains & Peaks",
-     "at": "2026-12-12T02:00:00+03:00",
-     "status": "yayında",
-     "id": "17902573437405976",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Mountains & Peaks",
-     "at": "2026-12-12T02:30:00+03:00",
-     "status": "yayında",
-     "id": "18018228338760786",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Dağlar ve Zirveler",
-     "at": "2026-12-12T09:00:00+03:00",
-     "status": "yayında",
-     "id": "eCy_cuna68k",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-12T10:00:00+03:00",
-     "status": "yayında",
-     "id": "17946205002388700",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-12T10:00:01+03:00",
-     "status": "yayında",
-     "id": "17972871606217728",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-12T10:00:02+03:00",
-     "status": "yayında",
-     "id": "18118152173624621",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Dağlar ve Zirveler",
-     "at": "2026-12-12T12:00:00+03:00",
-     "status": "yayında",
-     "id": "s1fsY4S9x-A",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Mountains & Peaks",
-     "at": "2026-12-12T14:00:00+03:00",
-     "status": "yayında",
-     "id": "w22cJB8DhTU",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-12T14:00:00+03:00",
-     "status": "yayında",
-     "id": "18118853033128546",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Dağlar ve Zirveler",
-     "at": "2026-12-12T15:00:00+03:00",
-     "status": "yayında",
-     "id": "EVIjRZaqePE",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-12T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18355781296248696",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-12T16:00:01+03:00",
-     "status": "yayında",
-     "id": "18075344684795539",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-12T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18344319625278117",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Mountains & Peaks",
-     "at": "2026-12-12T17:00:00+03:00",
-     "status": "yayında",
-     "id": "3Aakt2LItGk",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-12T18:00:00+03:00",
-     "status": "yayında",
-     "id": "m8QUNDunIR0",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Mountains & Peaks",
-     "at": "2026-12-12T19:00:00+03:00",
-     "status": "yayında",
-     "id": "7S07JcWPzWU",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-12T19:30:00+03:00",
-     "status": "yayında",
-     "id": "8_EHY0gb_1w",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-12T20:00:00+03:00",
-     "status": "yayında",
-     "id": "18137067001687039",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-12T20:30:00+03:00",
-     "status": "yayında",
-     "id": "18117596072268694",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Mountains & Peaks",
-     "at": "2026-12-12T21:00:00+03:00",
-     "status": "yayında",
-     "id": "TS_yD88h4OE",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-12T22:00:00+03:00",
-     "status": "yayında",
-     "id": "18151744891577492",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-13",
    "theme_tr": "Hayvanlar Alemi",
@@ -1026,7 +801,7 @@
      "sub": null,
      "theme": "Sports: The Olympics",
      "at": "2026-12-13T00:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "UzKfN3YCS1E",
      "error": null
     },
@@ -1037,8 +812,8 @@
      "sub": null,
      "theme": "Sports: The Olympics",
      "at": "2026-12-13T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17951858229368677",
      "error": null
     },
     {
@@ -1048,8 +823,8 @@
      "sub": "yeni video",
      "theme": "Sports: The Olympics",
      "at": "2026-12-13T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18136671739769418",
      "error": null
     },
     {
@@ -1059,7 +834,7 @@
      "sub": "Orta",
      "theme": "Spor: Olimpiyatlar",
      "at": "2026-12-13T09:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "kvVTqt_V4QE",
      "error": null
     },
@@ -1262,6 +1037,255 @@
      "error": null
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "theme_tr": "Bilim: İnsan Vücudu",
+   "theme_en": "Science: The Human Body",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Animal Kingdom",
+     "at": "2026-12-14T00:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "Lteryvu63Nc",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Animal Kingdom",
+     "at": "2026-12-14T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Animal Kingdom",
+     "at": "2026-12-14T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Hayvanlar Alemi",
+     "at": "2026-12-14T09:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "tPzh-lRK_B8",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-14T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-14T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-14T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Hayvanlar Alemi",
+     "at": "2026-12-14T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "UAuUZVnpCwQ",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Animal Kingdom",
+     "at": "2026-12-14T14:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "pAo_N0FvlQU",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-14T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Hayvanlar Alemi",
+     "at": "2026-12-14T15:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "U3OXvAjtf7g",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-14T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-14T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-14T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Animal Kingdom",
+     "at": "2026-12-14T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "gZ1qnBxeAkE",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-14T18:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Animal Kingdom",
+     "at": "2026-12-14T19:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "DLHXLRlxoTQ",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-14T19:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-14T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-14T20:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Animal Kingdom",
+     "at": "2026-12-14T21:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "Ptg6zquicEs",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-14T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
   }
  ],
  "calendar": [
@@ -1400,6 +1424,14 @@
    "en": "Christmas Around the World",
    "special": "Global: Noel. TR'de dini gün olarak işlenmiyor",
    "instagram": "Reel + Carousel"
+  },
+  {
+   "date": "2026-12-26",
+   "series": "Zihinden Hesapla",
+   "tr": "Matematik: giderek zorlaşan işlemler",
+   "en": "Mental Math Challenge",
+   "special": "",
+   "instagram": "Reel + Story"
   }
  ],
  "todos": [
@@ -1435,8 +1467,8 @@
   }
  ],
  "system": {
-  "sets_ready_until": "2026-12-13",
-  "sets_ahead_days": 1,
+  "sets_ready_until": null,
+  "sets_ahead_days": 0,
   "questions_used": 300,
   "runs": [
    {
@@ -1448,27 +1480,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-12T20:16:29Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49021222977"
+    "at": "2026-12-13T05:51:53Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49073735374"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-12T20:40:51Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49023696728"
+    "at": "2026-12-13T06:07:51Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49075074239"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 236,
+   "used": 241,
    "limit": 2000,
-   "per_day": 59,
-   "projected": 1357,
-   "per_month_at_pace": 1816,
+   "per_day": 55,
+   "projected": 1263,
+   "per_month_at_pace": 1690,
    "by_workflow": {
     "Günlük üretim": 127,
-    "Instagram paylaşımları": 69,
-    "İstatistik": 22,
+    "Instagram paylaşımları": 73,
+    "İstatistik": 23,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
