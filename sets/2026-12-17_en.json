@@ -1,0 +1,422 @@
+{
+ "screen_title": "AVIATION & INVENTIONS",
+ "intro_bubble": "Happy First Flight Day, let's take off!",
+ "section_bubbles": {
+  "easy": "Warm-up round, fasten your seatbelts!",
+  "medium": "Climbing to cruising altitude...",
+  "hard": "Turbulence ahead, hold on!",
+  "expert": "Made it here? You've earned your wings!"
+ },
+ "score_labels": [
+  "Still on the runway",
+  "Frequent flyer",
+  "Ace pilot",
+  "Aviation legend!"
+ ],
+ "youtube_title": "First Flight Day: Aviation & Inventions Quiz ✈️",
+ "youtube_intro": "On 17 December 1903 the Wright brothers made history. Celebrate with 30 questions on aviation pioneers and great inventions. Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "aviation quiz",
+  "inventions",
+  "wright brothers",
+  "first flight",
+  "history of flight",
+  "science quiz",
+  "trivia questions"
+ ],
+ "thumb_top": "AVIATION",
+ "thumb_badge": "FIRST FLIGHT DAY SPECIAL",
+ "reel_caption": "First Flight Day quiz! Test yourself in 4 questions and drop the last answer below ✈️ #quiz #trivia #aviation #inventions",
+ "carousel_caption": "Swipe, answer, check on the last page! ✈️ #quiz #trivia #aviation #history",
+ "questions": [
+  {
+   "q": "Which brothers made the first powered aeroplane flight?",
+   "opts": [
+    "Wright brothers",
+    "Lumière brothers",
+    "Grimm brothers",
+    "Marx brothers"
+   ],
+   "a": 0,
+   "why": "Orville and Wilbur Wright flew their powered aircraft in 1903.",
+   "lvl": "easy",
+   "bubble_ask": "First one, cleared for take-off!",
+   "bubble_reveal": "We have lift-off!"
+  },
+  {
+   "q": "In which year did the Wright brothers first fly?",
+   "opts": [
+    "1869",
+    "1903",
+    "1927",
+    "1945"
+   ],
+   "a": 1,
+   "why": "The first powered flight took place in December 1903.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which instrument uses Earth's magnetism to show direction?",
+   "opts": [
+    "Compass",
+    "Barometer",
+    "Thermometer",
+    "Sextant"
+   ],
+   "a": 0,
+   "why": "A compass needle lines up with Earth's magnetic field.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who invented the World Wide Web?",
+   "opts": [
+    "Tim Berners-Lee",
+    "Bill Gates",
+    "Steve Jobs",
+    "Alan Turing"
+   ],
+   "a": 0,
+   "why": "Tim Berners-Lee created the Web at CERN in 1989.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which aircraft uses spinning rotor blades to hover?",
+   "opts": [
+    "Helicopter",
+    "Glider",
+    "Jet airliner",
+    "Hot-air balloon"
+   ],
+   "a": 0,
+   "why": "A helicopter's rotor gives lift even when it isn't moving forward.",
+   "lvl": "easy",
+   "bubble_reveal": "Whirlybird for the win!"
+  },
+  {
+   "q": "Who built Europe's first movable-type printing press?",
+   "opts": [
+    "Johannes Gutenberg",
+    "Isaac Newton",
+    "Galileo Galilei",
+    "James Watt"
+   ],
+   "a": 0,
+   "why": "Gutenberg's press in Mainz dates to around 1440.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What does an aircraft's 'black box' record?",
+   "opts": [
+    "Flight data and voices",
+    "Passenger names",
+    "Weather forecasts",
+    "Fuel prices"
+   ],
+   "a": 0,
+   "why": "Flight recorders store flight data and cockpit sounds.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which gas lifts modern airships and blimps?",
+   "opts": [
+    "Helium",
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide"
+   ],
+   "a": 0,
+   "why": "Helium is lighter than air and does not burn.",
+   "lvl": "easy"
+  },
+  {
+   "q": "In which country did the Wright brothers' first flight happen?",
+   "opts": [
+    "USA",
+    "France",
+    "UK",
+    "Germany"
+   ],
+   "a": 0,
+   "why": "They flew in North Carolina, in the United States.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which invention lets us see distant stars and planets?",
+   "opts": [
+    "Telescope",
+    "Microscope",
+    "Periscope",
+    "Stethoscope"
+   ],
+   "a": 0,
+   "why": "A telescope gathers light from faraway objects.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Near which town did the Wright brothers first fly?",
+   "opts": [
+    "Kitty Hawk",
+    "Dayton",
+    "Detroit",
+    "Chicago"
+   ],
+   "a": 0,
+   "why": "They flew at Kill Devil Hills, near Kitty Hawk, North Carolina.",
+   "lvl": "medium",
+   "fact": "The first flight lasted just 12 seconds and covered about 37 metres."
+  },
+  {
+   "q": "Who made the first solo non-stop flight across the Atlantic?",
+   "opts": [
+    "Charles Lindbergh",
+    "Amelia Earhart",
+    "Louis Blériot",
+    "Howard Hughes"
+   ],
+   "a": 0,
+   "why": "Lindbergh flew from New York to Paris in 1927.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Amelia Earhart was the first woman to fly solo across the…?",
+   "opts": [
+    "Atlantic Ocean",
+    "Pacific Ocean",
+    "Indian Ocean",
+    "Arctic Ocean"
+   ],
+   "a": 0,
+   "why": "Earhart flew solo across the Atlantic in 1932.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who first flew an aeroplane across the English Channel?",
+   "opts": [
+    "Louis Blériot",
+    "Charles Lindbergh",
+    "Orville Wright",
+    "Igor Sikorsky"
+   ],
+   "a": 0,
+   "why": "Blériot crossed from France to England in 1909.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which Renaissance artist sketched designs for flying machines?",
+   "opts": [
+    "Leonardo da Vinci",
+    "Michelangelo",
+    "Raphael",
+    "Donatello"
+   ],
+   "a": 0,
+   "why": "Leonardo's notebooks include ornithopters and a 'helical screw'.",
+   "lvl": "medium",
+   "bubble_reveal": "Painter, inventor... total overachiever!"
+  },
+  {
+   "q": "Which British engineer pioneered the jet engine?",
+   "opts": [
+    "Frank Whittle",
+    "James Watt",
+    "George Stephenson",
+    "Isambard Brunel"
+   ],
+   "a": 0,
+   "why": "Frank Whittle patented a turbojet design in the early 1930s.",
+   "lvl": "medium"
+  },
+  {
+   "q": "The Montgolfier brothers flew what kind of aircraft?",
+   "opts": [
+    "Hot-air balloon",
+    "Glider",
+    "Biplane",
+    "Airship"
+   ],
+   "a": 0,
+   "why": "Their hot-air balloons first carried people in 1783.",
+   "lvl": "medium",
+   "fact": "A Montgolfier balloon's first passengers were a sheep, a duck and a rooster."
+  },
+  {
+   "q": "Which Scottish inventor first demonstrated television in 1926?",
+   "opts": [
+    "John Logie Baird",
+    "Alexander Fleming",
+    "James Watt",
+    "Lord Kelvin"
+   ],
+   "a": 0,
+   "why": "Baird showed moving television images in London in 1926.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which scientist invented the first electric battery?",
+   "opts": [
+    "Alessandro Volta",
+    "Michael Faraday",
+    "André-Marie Ampère",
+    "Georg Ohm"
+   ],
+   "a": 0,
+   "why": "Volta built the 'voltaic pile' around 1800.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What does an altimeter measure?",
+   "opts": [
+    "Altitude",
+    "Speed",
+    "Fuel level",
+    "Direction"
+   ],
+   "a": 0,
+   "why": "An altimeter shows how high an aircraft is flying.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who built the VS-300, a pioneering practical helicopter?",
+   "opts": [
+    "Igor Sikorsky",
+    "Frank Whittle",
+    "Glenn Curtiss",
+    "Howard Hughes"
+   ],
+   "a": 0,
+   "why": "Igor Sikorsky's VS-300 first flew in 1939.",
+   "lvl": "hard",
+   "bubble_ask": "Hard round, buckle up!"
+  },
+  {
+   "q": "What business did the Wright brothers run before flying?",
+   "opts": [
+    "Bicycle shop",
+    "Bakery",
+    "Bank",
+    "Printing school"
+   ],
+   "a": 0,
+   "why": "The Wrights built and sold bicycles in Dayton, Ohio.",
+   "lvl": "hard",
+   "bubble_reveal": "From pedals to propellers!"
+  },
+  {
+   "q": "Which supersonic airliner did Britain and France build together?",
+   "opts": [
+    "Concorde",
+    "Boeing 747",
+    "Airbus A380",
+    "Tupolev Tu-144"
+   ],
+   "a": 0,
+   "why": "Concorde carried passengers from 1976 to 2003.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Who first broke the sound barrier in level flight, in 1947?",
+   "opts": [
+    "Chuck Yeager",
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "Charles Lindbergh"
+   ],
+   "a": 0,
+   "why": "Yeager flew the Bell X-1 faster than sound in 1947.",
+   "lvl": "hard",
+   "fact": "Yeager's Bell X-1 was named 'Glamorous Glennis' after his wife."
+  },
+  {
+   "q": "Who developed the AC induction motor in the 1880s?",
+   "opts": [
+    "Nikola Tesla",
+    "Thomas Edison",
+    "Samuel Morse",
+    "Guglielmo Marconi"
+   ],
+   "a": 0,
+   "why": "Tesla's induction motor helped alternating current spread.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What was the Wright brothers' 1903 aircraft called?",
+   "opts": [
+    "Wright Flyer",
+    "Spirit of St. Louis",
+    "Bell X-1",
+    "Blériot XI"
+   ],
+   "a": 0,
+   "why": "The Wright Flyer made the first powered, controlled flights.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which German pioneer made over 2,000 glider flights in the 1890s?",
+   "opts": [
+    "Otto Lilienthal",
+    "Ferdinand von Zeppelin",
+    "Karl Benz",
+    "Gottlieb Daimler"
+   ],
+   "a": 0,
+   "why": "Lilienthal, the 'Glider King', inspired the Wright brothers.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which Brazilian aviator flew the 14-bis in Paris in 1906?",
+   "opts": [
+    "Alberto Santos-Dumont",
+    "Louis Blériot",
+    "Henri Farman",
+    "Gabriel Voisin"
+   ],
+   "a": 0,
+   "why": "Santos-Dumont's 14-bis flight was a landmark in Europe.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Who launched the first liquid-fuelled rocket, in 1926?",
+   "opts": [
+    "Robert Goddard",
+    "Wernher von Braun",
+    "Sergei Korolev",
+    "Konstantin Tsiolkovsky"
+   ],
+   "a": 0,
+   "why": "Goddard's rocket flew in Auburn, Massachusetts, in 1926.",
+   "lvl": "expert"
+  },
+  {
+   "q": "On what date in 1903 did the Wrights make their first flight?",
+   "opts": [
+    "1 January",
+    "4 July",
+    "17 December",
+    "25 December"
+   ],
+   "a": 2,
+   "why": "The historic flights happened on 17 December 1903.",
+   "lvl": "expert",
+   "fact": "Orville flew first; Wilbur made the day's longest flight, 59 seconds.",
+   "bubble_ask": "Last one, all about this date!",
+   "bubble_reveal": "Happy First Flight Day, legend!"
+  }
+ ],
+ "reel_picks": [
+  4,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  1,
+  10,
+  16,
+  23,
+  29
+ ],
+ "story_pick": 3
+}

@@ -1,0 +1,421 @@
+{
+ "screen_title": "İNSAN VÜCUDU",
+ "intro_bubble": "Bugün kendi içimize yolculuk yapıyoruz!",
+ "section_bubbles": {
+  "easy": "Isınma turu, nabızlar yükseliyor!",
+  "medium": "Organların arasında geziniyoruz...",
+  "hard": "Şimdi işin tıbbi kısmı başlıyor!",
+  "expert": "Buraya geldiysen doktor önlüğünü hak ettin!"
+ },
+ "score_labels": [
+  "Biyoloji dersine tekrar",
+  "Sağlık meraklısı",
+  "Anatomi ustası",
+  "Gerçek bir hekim!"
+ ],
+ "youtube_title": "İnsan Vücudu Testi: Kendini Ne Kadar Tanıyorsun? 🫀",
+ "youtube_intro": "Kalpten beyne, kemiklerden sinirlere 30 soruluk insan vücudu testi. Kendini ne kadar tanıyorsun? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "insan vücudu",
+  "anatomi",
+  "biyoloji",
+  "sağlık",
+  "fen bilimleri",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "İNSAN VÜCUDU",
+ "thumb_badge": "KENDİNİ NE KADAR TANIYORSUN?",
+ "reel_caption": "İnsan vücudu testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🫀 #quiz #genelkültür #insanvücudu #bilgiyarışması",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🫀 #quiz #genelkültür #anatomi #biyoloji",
+ "questions": [
+  {
+   "q": "Kalbimiz damarlar yoluyla vücuda ne pompalar?",
+   "opts": [
+    "Kan",
+    "Hava",
+    "Lenf",
+    "Safra"
+   ],
+   "a": 0,
+   "why": "Kalp, kanı atardamarlar yoluyla tüm vücuda pompalar.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, kalbinin ritmini dinle!",
+   "bubble_reveal": "Pıt pıt, doğru cevap!"
+  },
+  {
+   "q": "Hangi organımızla nefes alırız?",
+   "opts": [
+    "Akciğer",
+    "Karaciğer",
+    "Böbrek",
+    "Mide"
+   ],
+   "a": 0,
+   "why": "Akciğerler havadaki oksijeni kana geçirir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Vücudumuzun en büyük organı hangisidir?",
+   "opts": [
+    "Deri",
+    "Karaciğer",
+    "Beyin",
+    "Bağırsak"
+   ],
+   "a": 0,
+   "why": "Deri, vücudu baştan ayağa saran en büyük organdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kemiklerin sağlamlığı için en önemli mineral hangisidir?",
+   "opts": [
+    "Kalsiyum",
+    "Demir",
+    "Sodyum",
+    "İyot"
+   ],
+   "a": 0,
+   "why": "Kemik dokusunun temel minerali kalsiyumdur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bir yetişkinin ağzında kaç kalıcı diş bulunur?",
+   "opts": [
+    "20",
+    "28",
+    "32",
+    "36"
+   ],
+   "a": 2,
+   "why": "Yirmi yaş dişleriyle birlikte yetişkinde 32 kalıcı diş olur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Gözümüze rengini veren bölüm hangisidir?",
+   "opts": [
+    "İris",
+    "Retina",
+    "Kornea",
+    "Göz bebeği"
+   ],
+   "a": 0,
+   "why": "Göze rengini, göz bebeğini çevreleyen iris verir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Tat alma duyusunun organı hangisidir?",
+   "opts": [
+    "Dil",
+    "Burun",
+    "Kulak",
+    "Deri"
+   ],
+   "a": 0,
+   "why": "Dilin üzerindeki tat tomurcukları tatları algılar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kandaki hangi hücreler mikroplarla savaşır?",
+   "opts": [
+    "Akyuvarlar",
+    "Alyuvarlar",
+    "Kan pulcukları",
+    "Sinir hücreleri"
+   ],
+   "a": 0,
+   "why": "Akyuvarlar bağışıklık sisteminin savaşçı hücreleridir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Vücudumuzda en çok bulunan madde hangisidir?",
+   "opts": [
+    "Su",
+    "Yağ",
+    "Protein",
+    "Kalsiyum"
+   ],
+   "a": 0,
+   "why": "Yetişkin vücudunun yarıdan fazlası sudur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Yutulan lokma mideye hangi borudan geçer?",
+   "opts": [
+    "Yemek borusu",
+    "Soluk borusu",
+    "Safra kanalı",
+    "Kalın bağırsak"
+   ],
+   "a": 0,
+   "why": "Yemek borusu, ağız ile mideyi birbirine bağlar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Vücudumuzun en uzun kemiği hangisidir?",
+   "opts": [
+    "Uyluk kemiği (femur)",
+    "Kaval kemiği",
+    "Pazı kemiği",
+    "Köprücük kemiği"
+   ],
+   "a": 0,
+   "why": "Uyluk kemiği, kalçadan dize uzanan en uzun kemiğimizdir.",
+   "lvl": "medium",
+   "fact": "Uyluk kemiğinin uzunluğu, bir insanın boyunun yaklaşık dörtte biri kadardır."
+  },
+  {
+   "q": "Vücudumuzun en küçük kemiği nerededir?",
+   "opts": [
+    "Kulakta",
+    "Burunda",
+    "Parmakta",
+    "Ayak bileğinde"
+   ],
+   "a": 0,
+   "why": "En küçük kemik, orta kulaktaki üzengi kemiğidir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Kana kırmızı rengini veren protein hangisidir?",
+   "opts": [
+    "Hemoglobin",
+    "Keratin",
+    "Kolajen",
+    "İnsülin"
+   ],
+   "a": 0,
+   "why": "Alyuvarlardaki hemoglobin oksijen taşır ve kana renk verir.",
+   "lvl": "medium",
+   "fact": "Hemoglobin demir içerir; demir eksikliğinin kansızlığa yol açması bu yüzdendir."
+  },
+  {
+   "q": "Kan şekerini düşüren insülini hangi organ salgılar?",
+   "opts": [
+    "Pankreas",
+    "Karaciğer",
+    "Böbrek",
+    "Tiroit"
+   ],
+   "a": 0,
+   "why": "İnsülin, pankreastaki özel hücrelerden salgılanır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Safra hangi organda üretilir?",
+   "opts": [
+    "Karaciğer",
+    "Safra kesesi",
+    "Pankreas",
+    "Dalak"
+   ],
+   "a": 0,
+   "why": "Safrayı karaciğer üretir, safra kesesi ise depolar.",
+   "lvl": "medium",
+   "bubble_reveal": "Karaciğer üretir, kese saklar!"
+  },
+  {
+   "q": "Böbreklerin temel görevi nedir?",
+   "opts": [
+    "Kanı süzüp idrar yapmak",
+    "Besinleri sindirmek",
+    "Oksijen taşımak",
+    "Hormon depolamak"
+   ],
+   "a": 0,
+   "why": "Böbrekler kandaki atıkları süzerek idrar oluşturur.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Kan hücrelerinin çoğu nerede üretilir?",
+   "opts": [
+    "Kemik iliği",
+    "Dalak",
+    "Kalp",
+    "Akciğer"
+   ],
+   "a": 0,
+   "why": "Kan hücreleri büyük ölçüde kemiklerin içindeki ilikte üretilir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Kasları kemiklere bağlayan yapıya ne ad verilir?",
+   "opts": [
+    "Tendon (kiriş)",
+    "Bağ (ligament)",
+    "Kıkırdak",
+    "Menisküs"
+   ],
+   "a": 0,
+   "why": "Tendon kası kemiğe, ligament ise kemiği kemiğe bağlar.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Beynin denge ve koordinasyonu sağlayan bölümü hangisidir?",
+   "opts": [
+    "Beyincik",
+    "Hipotalamus",
+    "Alın lobu",
+    "Hipofiz"
+   ],
+   "a": 0,
+   "why": "Beyincik hareketlerin dengeli ve uyumlu olmasını sağlar.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Güneş ışığı sayesinde derimizde hangi vitamin üretilir?",
+   "opts": [
+    "D vitamini",
+    "C vitamini",
+    "A vitamini",
+    "K vitamini"
+   ],
+   "a": 0,
+   "why": "Deri, güneşin UV ışınlarıyla D vitamini üretir.",
+   "lvl": "medium",
+   "bubble_reveal": "Güneş vitamini, kemik dostu!"
+  },
+  {
+   "q": "Midede sindirime yardım eden güçlü asit hangisidir?",
+   "opts": [
+    "Hidroklorik asit",
+    "Sülfürik asit",
+    "Sitrik asit",
+    "Nitrik asit"
+   ],
+   "a": 0,
+   "why": "Mide özsuyundaki hidroklorik asit sindirime yardım eder.",
+   "lvl": "hard",
+   "bubble_ask": "Midemiz adeta bir kimya laboratuvarı!"
+  },
+  {
+   "q": "Akciğerlerde gaz alışverişinin yapıldığı keseciklere ne denir?",
+   "opts": [
+    "Alveol",
+    "Bronş",
+    "Nefron",
+    "Villus"
+   ],
+   "a": 0,
+   "why": "Oksijen ve karbondioksit alveollerde yer değiştirir.",
+   "lvl": "hard",
+   "fact": "İki akciğerde yüz milyonlarca alveol bulunur; bu da çok geniş bir yüzey sağlar."
+  },
+  {
+   "q": "Kalbin doğal 'pili' sayılan bölge hangisidir?",
+   "opts": [
+    "Sinoatriyal (SA) düğüm",
+    "Aort kapakçığı",
+    "Sol karıncık",
+    "Akciğer atardamarı"
+   ],
+   "a": 0,
+   "why": "SA düğüm, kalp atışını başlatan elektrik sinyalini üretir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Hangi kan grubu 'genel verici' olarak bilinir?",
+   "opts": [
+    "0 Rh negatif",
+    "AB Rh pozitif",
+    "A Rh negatif",
+    "B Rh pozitif"
+   ],
+   "a": 0,
+   "why": "0 Rh negatif alyuvarları acil durumlarda çoğu kişiye verilebilir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "İnce bağırsakta emilimi artıran parmaksı çıkıntılar?",
+   "opts": [
+    "Villus",
+    "Alveol",
+    "Nefron",
+    "Sinaps"
+   ],
+   "a": 0,
+   "why": "Villuslar bağırsak yüzeyini büyüterek emilimi artırır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Vücudumuzdaki en büyük kas hangisidir?",
+   "opts": [
+    "Büyük kalça kası",
+    "Pazı kası",
+    "Deltoid kası",
+    "Baldır kası"
+   ],
+   "a": 0,
+   "why": "Büyük kalça kası (gluteus maximus) en büyük kasımızdır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Bir alyuvar ortalama kaç gün yaşar?",
+   "opts": [
+    "30",
+    "60",
+    "120",
+    "365"
+   ],
+   "a": 2,
+   "why": "Alyuvarlar yaklaşık 120 gün yaşar, ardından yıkılıp yenilenir.",
+   "lvl": "expert",
+   "fact": "Vücudumuz her saniye milyonlarca yeni alyuvar üretir."
+  },
+  {
+   "q": "Vücudumuzdaki en uzun sinir hangisidir?",
+   "opts": [
+    "Siyatik sinir",
+    "Vagus siniri",
+    "Görme siniri",
+    "Yüz siniri"
+   ],
+   "a": 0,
+   "why": "Siyatik sinir belden başlayıp bacak boyunca ayağa uzanır.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Tükürükte nişastayı sindirmeye başlayan enzim hangisidir?",
+   "opts": [
+    "Amilaz",
+    "Pepsin",
+    "Lipaz",
+    "Tripsin"
+   ],
+   "a": 0,
+   "why": "Tükürükteki amilaz, nişastayı ağızda parçalamaya başlar.",
+   "lvl": "expert"
+  },
+  {
+   "q": "İki sinir hücresi arasındaki iletişim noktasına ne denir?",
+   "opts": [
+    "Sinaps",
+    "Akson",
+    "Dendrit",
+    "Miyelin"
+   ],
+   "a": 0,
+   "why": "Sinir hücreleri sinapslarda kimyasal sinyallerle haberleşir.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, sinirlerine hâkim ol!",
+   "bubble_reveal": "Tebrikler, beynin şimşek gibi çalışıyor!"
+  }
+ ],
+ "reel_picks": [
+  5,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  2,
+  10,
+  12,
+  19,
+  27
+ ],
+ "story_pick": 8
+}

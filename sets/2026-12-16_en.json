@@ -1,0 +1,422 @@
+{
+ "screen_title": "WHICH IS BIGGER?",
+ "intro_bubble": "Today we're putting countries on the scales!",
+ "section_bubbles": {
+  "easy": "Warm-up round, easy comparisons!",
+  "medium": "The gaps are getting smaller...",
+  "hard": "Your instincts might fool you here!",
+  "expert": "Made it here? You've got a world map in your head!"
+ },
+ "score_labels": [
+  "Open the atlas again",
+  "Map fan",
+  "World traveller",
+  "Walking atlas!"
+ ],
+ "youtube_title": "Which Is Bigger? Country Comparison Quiz ⚖️",
+ "youtube_intro": "Which country is bigger, which has more people, which became independent first? A 30-question country comparison quiz. Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "geography quiz",
+  "countries",
+  "which is bigger",
+  "comparison quiz",
+  "world",
+  "trivia questions",
+  "maps"
+ ],
+ "thumb_top": "WHICH IS BIGGER?",
+ "thumb_badge": "COUNTRY COMPARISON",
+ "reel_caption": "Which is bigger? Test yourself in 4 questions and drop the last answer below ⚖️ #quiz #trivia #geography #countries",
+ "carousel_caption": "Swipe, compare, check on the last page! ⚖️ #quiz #trivia #countries #world",
+ "questions": [
+  {
+   "q": "Which of these countries is the largest by area?",
+   "opts": [
+    "Canada",
+    "Mexico",
+    "Spain",
+    "Japan"
+   ],
+   "a": 0,
+   "why": "Canada covers almost 10 million km².",
+   "lvl": "easy",
+   "bubble_ask": "First one, let's set up the scales!",
+   "bubble_reveal": "That one tips the scales!"
+  },
+  {
+   "q": "Which country has the most people?",
+   "opts": [
+    "China",
+    "Canada",
+    "Australia",
+    "Argentina"
+   ],
+   "a": 0,
+   "why": "China's population is well over a billion.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which country is larger than the United Kingdom?",
+   "opts": [
+    "France",
+    "Ireland",
+    "Belgium",
+    "Portugal"
+   ],
+   "a": 0,
+   "why": "France is more than twice the size of the UK.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which country has a bigger population than the UK?",
+   "opts": [
+    "Germany",
+    "Ireland",
+    "Norway",
+    "Greece"
+   ],
+   "a": 0,
+   "why": "Germany has over 80 million people.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which is the smallest of these countries?",
+   "opts": [
+    "Belgium",
+    "Germany",
+    "Poland",
+    "Sweden"
+   ],
+   "a": 0,
+   "why": "Belgium covers about 30,000 km².",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which nation gained independence first?",
+   "opts": [
+    "USA",
+    "India",
+    "Kenya",
+    "Singapore"
+   ],
+   "a": 0,
+   "why": "The USA declared independence in 1776.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these countries lies furthest north?",
+   "opts": [
+    "Iceland",
+    "Spain",
+    "Egypt",
+    "Brazil"
+   ],
+   "a": 0,
+   "why": "Iceland sits just south of the Arctic Circle.",
+   "lvl": "easy",
+   "bubble_reveal": "Brrr, bring a scarf!"
+  },
+  {
+   "q": "Which West African country is the most populous?",
+   "opts": [
+    "Nigeria",
+    "Ghana",
+    "Togo",
+    "Benin"
+   ],
+   "a": 0,
+   "why": "Nigeria is the most populous country in Africa.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which country is bigger than Brazil?",
+   "opts": [
+    "Russia",
+    "India",
+    "Argentina",
+    "Mexico"
+   ],
+   "a": 0,
+   "why": "Russia is about twice the size of Brazil.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which country has more people than Australia?",
+   "opts": [
+    "Mexico",
+    "New Zealand",
+    "Ireland",
+    "Norway"
+   ],
+   "a": 0,
+   "why": "Mexico's population is several times Australia's.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these Asian countries covers the most area?",
+   "opts": [
+    "Kazakhstan",
+    "Mongolia",
+    "Iran",
+    "Saudi Arabia"
+   ],
+   "a": 0,
+   "why": "Kazakhstan covers about 2.7 million km².",
+   "lvl": "medium",
+   "fact": "Kazakhstan is the world's largest landlocked country."
+  },
+  {
+   "q": "Bangladesh, Russia, Japan, Mexico: which is most populous?",
+   "opts": [
+    "Bangladesh",
+    "Russia",
+    "Japan",
+    "Mexico"
+   ],
+   "a": 0,
+   "why": "Small Bangladesh has more people than giant Russia.",
+   "lvl": "medium",
+   "bubble_reveal": "Surprising but true!"
+  },
+  {
+   "q": "Which is Africa's largest country by area?",
+   "opts": [
+    "Algeria",
+    "Libya",
+    "Egypt",
+    "Nigeria"
+   ],
+   "a": 0,
+   "why": "Algeria covers about 2.4 million km².",
+   "lvl": "medium",
+   "fact": "Algeria became Africa's largest country when South Sudan split from Sudan in 2011."
+  },
+  {
+   "q": "Which country became independent most recently?",
+   "opts": [
+    "South Sudan",
+    "Montenegro",
+    "Namibia",
+    "Bangladesh"
+   ],
+   "a": 0,
+   "why": "South Sudan became independent in 2011.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which capital city lies furthest north?",
+   "opts": [
+    "Reykjavik",
+    "Oslo",
+    "Helsinki",
+    "Stockholm"
+   ],
+   "a": 0,
+   "why": "Reykjavik lies at about 64° north.",
+   "lvl": "medium",
+   "fact": "Reykjavik is the northernmost capital of a sovereign state."
+  },
+  {
+   "q": "Which of these European nations is the biggest?",
+   "opts": [
+    "Germany",
+    "Italy",
+    "United Kingdom",
+    "Greece"
+   ],
+   "a": 0,
+   "why": "Germany covers about 357,000 km².",
+   "lvl": "medium"
+  },
+  {
+   "q": "Egypt, Saudi Arabia, Jordan, Lebanon: which has most people?",
+   "opts": [
+    "Egypt",
+    "Saudi Arabia",
+    "Jordan",
+    "Lebanon"
+   ],
+   "a": 0,
+   "why": "Egypt's population is over 100 million.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which of these became an independent state earliest?",
+   "opts": [
+    "Belgium",
+    "Finland",
+    "Ireland",
+    "Iceland"
+   ],
+   "a": 0,
+   "why": "Belgium became independent in 1830.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which capital city lies furthest south?",
+   "opts": [
+    "Wellington",
+    "Buenos Aires",
+    "Santiago",
+    "Montevideo"
+   ],
+   "a": 0,
+   "why": "Wellington lies at about 41° south.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which is the biggest country in South America?",
+   "opts": [
+    "Brazil",
+    "Argentina",
+    "Peru",
+    "Colombia"
+   ],
+   "a": 0,
+   "why": "Brazil covers nearly half of South America.",
+   "lvl": "medium"
+  },
+  {
+   "q": "India, Saudi Arabia, Mexico, Indonesia: which is largest?",
+   "opts": [
+    "India",
+    "Saudi Arabia",
+    "Mexico",
+    "Indonesia"
+   ],
+   "a": 0,
+   "why": "India covers about 3.3 million km².",
+   "lvl": "hard",
+   "bubble_ask": "Trickier now, trust your map!"
+  },
+  {
+   "q": "Pakistan, Russia, Japan, Germany: which has more people?",
+   "opts": [
+    "Pakistan",
+    "Russia",
+    "Japan",
+    "Germany"
+   ],
+   "a": 0,
+   "why": "Pakistan has far more people than Russia.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Mongolia, Peru, Egypt, Turkey: which covers most ground?",
+   "opts": [
+    "Mongolia",
+    "Peru",
+    "Egypt",
+    "Turkey"
+   ],
+   "a": 0,
+   "why": "Mongolia covers about 1.56 million km².",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which was the first Latin American country to win independence?",
+   "opts": [
+    "Haiti",
+    "Brazil",
+    "Argentina",
+    "Mexico"
+   ],
+   "a": 0,
+   "why": "Haiti declared independence from France in 1804.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Kenya, Canada, Australia, Netherlands: who has most people?",
+   "opts": [
+    "Kenya",
+    "Canada",
+    "Australia",
+    "Netherlands"
+   ],
+   "a": 0,
+   "why": "Kenya's population is larger than Canada's.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which country is even smaller than Luxembourg?",
+   "opts": [
+    "Malta",
+    "Belgium",
+    "Cyprus",
+    "Slovenia"
+   ],
+   "a": 0,
+   "why": "Malta covers about 316 km²; Luxembourg about 2,586 km².",
+   "lvl": "hard",
+   "bubble_reveal": "Tiny but mighty!"
+  },
+  {
+   "q": "Ethiopia, Germany, Turkey, France: which is most populous?",
+   "opts": [
+    "Ethiopia",
+    "Germany",
+    "Turkey",
+    "France"
+   ],
+   "a": 0,
+   "why": "Ethiopia's population is over 100 million.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which of these nations covers the most area?",
+   "opts": [
+    "Indonesia",
+    "Pakistan",
+    "Turkey",
+    "France"
+   ],
+   "a": 0,
+   "why": "Indonesia, spread over thousands of islands, covers about 1.9 million km².",
+   "lvl": "expert"
+  },
+  {
+   "q": "Tanzania, Spain, Canada, Poland: which has the largest population?",
+   "opts": [
+    "Tanzania",
+    "Spain",
+    "Canada",
+    "Poland"
+   ],
+   "a": 0,
+   "why": "Tanzania's population is over 60 million.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which country is regarded as the oldest surviving republic?",
+   "opts": [
+    "San Marino",
+    "Switzerland",
+    "Iceland",
+    "Netherlands"
+   ],
+   "a": 0,
+   "why": "By tradition, San Marino was founded in AD 301.",
+   "lvl": "expert",
+   "fact": "San Marino is completely surrounded by Italy.",
+   "bubble_ask": "Last one, the oldest of them all!",
+   "bubble_reveal": "Congrats, you're a walking atlas!"
+  }
+ ],
+ "reel_picks": [
+  2,
+  11,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  6,
+  14,
+  23,
+  29
+ ],
+ "story_pick": 5
+}

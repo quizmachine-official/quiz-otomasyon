@@ -1,0 +1,422 @@
+{
+ "screen_title": "MİTOLOJİ TESTİ",
+ "intro_bubble": "Bugün tanrıların ve kahramanların dünyasındayız!",
+ "section_bubbles": {
+  "easy": "Isınma turu, efsaneler başlıyor!",
+  "medium": "Kahramanların yolculuğuna çıkıyoruz...",
+  "hard": "Şimdi destanların derinliklerine!",
+  "expert": "Buraya geldiysen efsanelere yazılmayı hak ettin!"
+ },
+ "score_labels": [
+  "Ölümlü bir yolcu",
+  "Destan dinleyicisi",
+  "Efsane kahraman",
+  "Mitoloji ustası!"
+ ],
+ "youtube_title": "Mitoloji Testi: Yunan'dan Türk Mitolojisine ⚡",
+ "youtube_intro": "Zeus'tan Umay'a, Herakles'ten Deli Dumrul'a; Yunan, Türk, İskandinav ve Mısır mitolojisinden 30 soru. Kaçını bildin? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "mitoloji",
+  "yunan mitolojisi",
+  "türk mitolojisi",
+  "efsaneler",
+  "destanlar",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "MİTOLOJİ",
+ "thumb_badge": "TANRILAR VE KAHRAMANLAR",
+ "reel_caption": "Mitoloji testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz ⚡ #quiz #genelkültür #mitoloji #efsaneler",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! ⚡ #quiz #genelkültür #mitoloji #destanlar",
+ "questions": [
+  {
+   "q": "Yunan mitolojisinde tanrıların kralı kimdir?",
+   "opts": [
+    "Zeus",
+    "Hermes",
+    "Apollon",
+    "Ares"
+   ],
+   "a": 0,
+   "why": "Zeus, gök ve şimşek tanrısı, tanrıların kralıdır.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, şimşekler çakıyor!",
+   "bubble_reveal": "Şimşek gibi bir başlangıç!"
+  },
+  {
+   "q": "Yunan mitolojisinde denizlerin tanrısı kimdir?",
+   "opts": [
+    "Poseidon",
+    "Hades",
+    "Apollon",
+    "Hermes"
+   ],
+   "a": 0,
+   "why": "Poseidon, üç dişli mızrağıyla denizlere hükmeder.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Yunan mitolojisindeki kanatlı atın adı nedir?",
+   "opts": [
+    "Pegasus",
+    "Kentaur",
+    "Kerberos",
+    "Minotor"
+   ],
+   "a": 0,
+   "why": "Pegasus, efsanelerdeki ünlü kanatlı attır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Saçları yılan olan, bakanı taşa çeviren yaratık kimdir?",
+   "opts": [
+    "Medusa",
+    "Sfenks",
+    "Kimera",
+    "Harpi"
+   ],
+   "a": 0,
+   "why": "Medusa'nın gözlerine bakan taşa dönüşürdü.",
+   "lvl": "easy",
+   "bubble_reveal": "Sakın gözlerine bakma!"
+  },
+  {
+   "q": "Kahraman Akhilleus'un tek zayıf noktası neresiydi?",
+   "opts": [
+    "Topuğu",
+    "Boynu",
+    "Sırtı",
+    "Kalbi"
+   ],
+   "a": 0,
+   "why": "Annesi onu ölümsüzlük suyuna topuğundan tutarak batırmıştı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Yunan mitolojisinde yer altı dünyasının tanrısı kimdir?",
+   "opts": [
+    "Hades",
+    "Ares",
+    "Hefaistos",
+    "Dionysos"
+   ],
+   "a": 0,
+   "why": "Hades, ölüler diyarının hükümdarıdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Herakles kaç büyük görevi (iş) yerine getirdi?",
+   "opts": [
+    "3",
+    "7",
+    "12",
+    "40"
+   ],
+   "a": 2,
+   "why": "Herakles'in ünlü on iki görevi vardır.",
+   "lvl": "easy",
+   "bubble_reveal": "12 görev, sıfır tatil!"
+  },
+  {
+   "q": "Türklerin demir dağı eriterek çıktığı anlatılan destan hangisi?",
+   "opts": [
+    "Ergenekon",
+    "Manas",
+    "Oğuz Kağan",
+    "Köroğlu"
+   ],
+   "a": 0,
+   "why": "Ergenekon Destanı'nda Türkler demir dağı eritip yurtlarından çıkar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Yunan mitolojisinde aşk ve güzellik tanrıçası kimdir?",
+   "opts": [
+    "Afrodit",
+    "Athena",
+    "Hera",
+    "Artemis"
+   ],
+   "a": 0,
+   "why": "Afrodit, aşkın ve güzelliğin tanrıçasıdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Dede Korkut hikâyelerinde Azrail'e meydan okuyan kahraman?",
+   "opts": [
+    "Deli Dumrul",
+    "Bamsı Beyrek",
+    "Basat",
+    "Kan Turalı"
+   ],
+   "a": 0,
+   "why": "Deli Dumrul, Azrail'le güreşmeye kalkan gözü kara bir kahramandır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Zeus'un başından doğduğu anlatılan bilgelik tanrıçası kimdir?",
+   "opts": [
+    "Athena",
+    "Hera",
+    "Afrodit",
+    "Demeter"
+   ],
+   "a": 0,
+   "why": "Athena, Zeus'un başından silahlarıyla doğmuştur.",
+   "lvl": "medium",
+   "fact": "Efsaneye göre Atina kenti adını, kentin koruyucusu Athena'dan alır."
+  },
+  {
+   "q": "Ateşi tanrılardan çalıp insanlara veren Titan kimdir?",
+   "opts": [
+    "Prometheus",
+    "Atlas",
+    "Kronos",
+    "Hyperion"
+   ],
+   "a": 0,
+   "why": "Prometheus bu yüzden Zeus tarafından cezalandırıldı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Türk mitolojisinde yer altının ve kötü ruhların başı kimdir?",
+   "opts": [
+    "Erlik Han",
+    "Ülgen",
+    "Umay",
+    "Kayra Han"
+   ],
+   "a": 0,
+   "why": "Erlik Han, Türk mitolojisinde yer altının hükümdarıdır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Türk mitolojisinde çocukları ve anneleri koruyan tanrıça?",
+   "opts": [
+    "Umay",
+    "Ay Ata",
+    "Erlik",
+    "Yer Su"
+   ],
+   "a": 0,
+   "why": "Umay, Türk mitolojisinde bereketin ve annelerin koruyucusudur.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Labirentteki Minotor'u öldüren kahraman kimdir?",
+   "opts": [
+    "Theseus",
+    "Perseus",
+    "Herakles",
+    "Iason"
+   ],
+   "a": 0,
+   "why": "Theseus, Ariadne'nin ipi sayesinde labirentten çıkabildi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Mısır mitolojisinde güneş tanrısı kimdir?",
+   "opts": [
+    "Ra",
+    "Osiris",
+    "Anubis",
+    "Set"
+   ],
+   "a": 0,
+   "why": "Ra, Mısırlıların en önemli güneş tanrısıdır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "İskandinav mitolojisinde çekiç taşıyan gök gürültüsü tanrısı?",
+   "opts": [
+    "Thor",
+    "Loki",
+    "Odin",
+    "Baldur"
+   ],
+   "a": 0,
+   "why": "Thor'un çekicinin adı Mjölnir'dir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Altın Post'u bulmak için yola çıkan kahraman kimdir?",
+   "opts": [
+    "Iason",
+    "Perseus",
+    "Odysseus",
+    "Akhilleus"
+   ],
+   "a": 0,
+   "why": "Iason, Argo gemisiyle Altın Post'un peşine düştü.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Odysseus'un uzun yolculuktan sonra döndüğü ada?",
+   "opts": [
+    "İthaka",
+    "Girit",
+    "Rodos",
+    "Sicilya"
+   ],
+   "a": 0,
+   "why": "Odysseus'un krallığı İthaka adasıydı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Medusa'nın başını kesen kahraman kimdir?",
+   "opts": [
+    "Perseus",
+    "Theseus",
+    "Herakles",
+    "Akhilleus"
+   ],
+   "a": 0,
+   "why": "Perseus, Medusa'ya parlak kalkanındaki yansımadan baktı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Balmumu kanatları eriyince denize düşen genç kimdir?",
+   "opts": [
+    "İkaros",
+    "Narkissos",
+    "Orfeus",
+    "Adonis"
+   ],
+   "a": 0,
+   "why": "İkaros, babasının uyarısına rağmen Güneş'e fazla yaklaştı.",
+   "lvl": "hard",
+   "bubble_ask": "Zor tura hoş geldin, Güneş'e çok yaklaşma!",
+   "fact": "İkaros'un babası Daidalos, Minotor'un labirentini de tasarlamıştı."
+  },
+  {
+   "q": "Truva'yı kuşatan Akha ordusunun başkomutanı kimdir?",
+   "opts": [
+    "Agamemnon",
+    "Menelaos",
+    "Hektor",
+    "Priamos"
+   ],
+   "a": 0,
+   "why": "Miken kralı Agamemnon, Akha ordularına komuta etti.",
+   "lvl": "hard"
+  },
+  {
+   "q": "İskandinav mitolojisinde tanrıların babası sayılan baş tanrı?",
+   "opts": [
+    "Odin",
+    "Thor",
+    "Freyr",
+    "Tyr"
+   ],
+   "a": 0,
+   "why": "Odin, bilgelik uğruna bir gözünü feda eden baş tanrıdır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Pandora'nın küpü açıldığında içinde ne kalmıştı?",
+   "opts": [
+    "Umut",
+    "Altın",
+    "Bilgelik",
+    "Ateş"
+   ],
+   "a": 0,
+   "why": "Bütün kötülükler dünyaya yayıldı, içeride yalnızca umut kaldı.",
+   "lvl": "hard",
+   "fact": "'Pandora'nın kutusu' sözü, büyük dertlerin kaynağı anlamında kullanılır."
+  },
+  {
+   "q": "Mısır mitolojisinde ölüleri tartan çakal başlı tanrı?",
+   "opts": [
+    "Anubis",
+    "Horus",
+    "Ra",
+    "Thoth"
+   ],
+   "a": 0,
+   "why": "Anubis, ölülerin kalbini bir tüyle tartardı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Göktürk efsanesinde Türklerin atası sayılan dişi kurt?",
+   "opts": [
+    "Asena",
+    "Umay",
+    "Ayzıt",
+    "Ak Ana"
+   ],
+   "a": 0,
+   "why": "Göktürk soy efsanesinde Asena, Türklerin atası olan dişi kurttur.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Truva Atı hilesini tasarlayan kahraman kimdir?",
+   "opts": [
+    "Odysseus",
+    "Akhilleus",
+    "Agamemnon",
+    "Aias"
+   ],
+   "a": 0,
+   "why": "Kurnaz Odysseus, tahta at fikriyle Truva'yı düşürdü.",
+   "lvl": "expert",
+   "bubble_reveal": "Kurnazlık her zaman kazanır!"
+  },
+  {
+   "q": "Türk mitolojisinde hayat ağacına ne ad verilir?",
+   "opts": [
+    "Bayterek",
+    "Yggdrasil",
+    "Ötüken",
+    "Ergenekon"
+   ],
+   "a": 0,
+   "why": "Bayterek, yeri göğe bağlayan kutsal ağaçtır.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Herakles'in ilk görevi neydi?",
+   "opts": [
+    "Nemea aslanını öldürmek",
+    "Hidra'yı yenmek",
+    "Kerberos'u getirmek",
+    "Ahırları temizlemek"
+   ],
+   "a": 0,
+   "why": "Herakles ilk görevinde derisi delinmez Nemea aslanını yendi.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Gılgamış Destanı hangi bölgenin uygarlıklarına aittir?",
+   "opts": [
+    "Mezopotamya",
+    "Mısır",
+    "Yunanistan",
+    "Çin"
+   ],
+   "a": 0,
+   "why": "Gılgamış, Mezopotamya'da Uruk kentinin efsanevi kralıdır.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, en eski destanlardan biri!",
+   "bubble_reveal": "Tebrikler, adın efsanelere yazıldı!",
+   "fact": "Destanın en eski bölümleri yaklaşık 4.000 yıl öncesine, Sümer dönemine uzanır."
+  }
+ ],
+ "reel_picks": [
+  3,
+  14,
+  20,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  7,
+  11,
+  23,
+  29
+ ],
+ "story_pick": 6
+}

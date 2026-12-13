@@ -1,0 +1,422 @@
+{
+ "screen_title": "MYTHOLOGY QUIZ",
+ "intro_bubble": "Today we enter the world of gods and heroes!",
+ "section_bubbles": {
+  "easy": "Warm-up round, the legends begin!",
+  "medium": "Setting off on a hero's journey...",
+  "hard": "Into the depths of the epics!",
+  "expert": "Made it here? You belong in the legends!"
+ },
+ "score_labels": [
+  "Mere mortal",
+  "Myth listener",
+  "Legendary hero",
+  "Master of myth!"
+ ],
+ "youtube_title": "Mythology Quiz: Gods & Heroes ⚡",
+ "youtube_intro": "From Zeus to Thor, from Ra to Gilgamesh: 30 questions on Greek, Norse, Egyptian, Mesopotamian and Turkic myths. How many did you get? Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "mythology quiz",
+  "greek mythology",
+  "norse mythology",
+  "egyptian mythology",
+  "gods and heroes",
+  "legends",
+  "trivia questions"
+ ],
+ "thumb_top": "MYTHOLOGY",
+ "thumb_badge": "GODS & HEROES",
+ "reel_caption": "Mythology quiz! Test yourself in 4 questions and drop the last answer below ⚡ #quiz #trivia #mythology #legends",
+ "carousel_caption": "Swipe, answer, check on the last page! ⚡ #quiz #trivia #mythology #greekmythology",
+ "questions": [
+  {
+   "q": "Who is the king of the gods in Greek mythology?",
+   "opts": [
+    "Zeus",
+    "Hermes",
+    "Apollo",
+    "Ares"
+   ],
+   "a": 0,
+   "why": "Zeus, god of the sky and thunder, rules the gods.",
+   "lvl": "easy",
+   "bubble_ask": "First one, thunder is rumbling!",
+   "bubble_reveal": "A lightning-fast start!"
+  },
+  {
+   "q": "Who is the Roman god of war?",
+   "opts": [
+    "Mars",
+    "Neptune",
+    "Mercury",
+    "Vulcan"
+   ],
+   "a": 0,
+   "why": "Mars was the Roman god of war, like the Greek Ares.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which Norse god wields a mighty hammer?",
+   "opts": [
+    "Thor",
+    "Loki",
+    "Odin",
+    "Baldur"
+   ],
+   "a": 0,
+   "why": "Thor's hammer is called Mjölnir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is the name of the winged horse of Greek myth?",
+   "opts": [
+    "Pegasus",
+    "Centaur",
+    "Cerberus",
+    "Minotaur"
+   ],
+   "a": 0,
+   "why": "Pegasus is the famous winged horse of legend.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Where was the hero Achilles vulnerable?",
+   "opts": [
+    "His heel",
+    "His neck",
+    "His back",
+    "His heart"
+   ],
+   "a": 0,
+   "why": "His mother dipped him in the River Styx holding him by the heel.",
+   "lvl": "easy",
+   "bubble_reveal": "Hence the 'Achilles heel'!"
+  },
+  {
+   "q": "Who is the Greek goddess of love and beauty?",
+   "opts": [
+    "Aphrodite",
+    "Athena",
+    "Hera",
+    "Artemis"
+   ],
+   "a": 0,
+   "why": "Aphrodite is the goddess of love and beauty.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How many labours did Hercules complete?",
+   "opts": [
+    "3",
+    "7",
+    "12",
+    "40"
+   ],
+   "a": 2,
+   "why": "Hercules (Heracles) completed twelve famous labours.",
+   "lvl": "easy",
+   "bubble_reveal": "12 labours, zero holidays!"
+  },
+  {
+   "q": "Which hero cut off Medusa's head?",
+   "opts": [
+    "Perseus",
+    "Theseus",
+    "Hercules",
+    "Achilles"
+   ],
+   "a": 0,
+   "why": "Perseus looked at her reflection in his polished shield.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who was the ancient Egyptian sun god?",
+   "opts": [
+    "Ra",
+    "Osiris",
+    "Anubis",
+    "Set"
+   ],
+   "a": 0,
+   "why": "Ra was one of Egypt's most important gods.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who is the Greek god of the sea?",
+   "opts": [
+    "Poseidon",
+    "Hades",
+    "Apollo",
+    "Hermes"
+   ],
+   "a": 0,
+   "why": "Poseidon rules the seas with his trident.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which goddess of wisdom sprang from Zeus's head?",
+   "opts": [
+    "Athena",
+    "Hera",
+    "Aphrodite",
+    "Demeter"
+   ],
+   "a": 0,
+   "why": "Athena was born fully armed from Zeus's head.",
+   "lvl": "medium",
+   "fact": "Legend says Athens is named after its protector, the goddess Athena."
+  },
+  {
+   "q": "Which Titan stole fire from the gods for humans?",
+   "opts": [
+    "Prometheus",
+    "Atlas",
+    "Cronus",
+    "Hyperion"
+   ],
+   "a": 0,
+   "why": "Zeus punished Prometheus for giving fire to humans.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which hero killed the Minotaur in the labyrinth?",
+   "opts": [
+    "Theseus",
+    "Perseus",
+    "Jason",
+    "Odysseus"
+   ],
+   "a": 0,
+   "why": "Theseus escaped the labyrinth thanks to Ariadne's thread.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is the name of Odin's eight-legged horse?",
+   "opts": [
+    "Sleipnir",
+    "Pegasus",
+    "Bucephalus",
+    "Fenrir"
+   ],
+   "a": 0,
+   "why": "Sleipnir is the swift eight-legged horse of Odin.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which island was home to Odysseus?",
+   "opts": [
+    "Ithaca",
+    "Crete",
+    "Rhodes",
+    "Sicily"
+   ],
+   "a": 0,
+   "why": "Odysseus spent ten years trying to get home to Ithaca.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which hero led the Argonauts to find the Golden Fleece?",
+   "opts": [
+    "Jason",
+    "Perseus",
+    "Odysseus",
+    "Achilles"
+   ],
+   "a": 0,
+   "why": "Jason sailed on the ship Argo to find the Golden Fleece.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What was the Roman name for Zeus?",
+   "opts": [
+    "Jupiter",
+    "Saturn",
+    "Mercury",
+    "Pluto"
+   ],
+   "a": 0,
+   "why": "The Romans identified Zeus with their chief god Jupiter.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which jackal-headed Egyptian god guided the dead?",
+   "opts": [
+    "Anubis",
+    "Horus",
+    "Thoth",
+    "Ra"
+   ],
+   "a": 0,
+   "why": "Anubis was the god of embalming and the afterlife.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who flew too close to the sun on wings of wax?",
+   "opts": [
+    "Icarus",
+    "Narcissus",
+    "Orpheus",
+    "Adonis"
+   ],
+   "a": 0,
+   "why": "Icarus ignored his father's warning and fell into the sea.",
+   "lvl": "medium",
+   "bubble_ask": "Careful, don't fly too high!",
+   "fact": "Icarus's father Daedalus also designed the Minotaur's labyrinth."
+  },
+  {
+   "q": "Which mythical bird is reborn from its own ashes?",
+   "opts": [
+    "Phoenix",
+    "Griffin",
+    "Roc",
+    "Harpy"
+   ],
+   "a": 0,
+   "why": "The phoenix bursts into flame and rises again from the ashes.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which king led the Greek army at Troy?",
+   "opts": [
+    "Agamemnon",
+    "Menelaus",
+    "Hector",
+    "Priam"
+   ],
+   "a": 0,
+   "why": "Agamemnon, king of Mycenae, commanded the Greeks.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What is the great world tree of Norse myth called?",
+   "opts": [
+    "Yggdrasil",
+    "Valhalla",
+    "Bifröst",
+    "Midgard"
+   ],
+   "a": 0,
+   "why": "Yggdrasil is the immense ash tree at the centre of the cosmos.",
+   "lvl": "hard",
+   "fact": "Yggdrasil links the nine worlds of Norse mythology."
+  },
+  {
+   "q": "Whose idea was the Trojan Horse?",
+   "opts": [
+    "Odysseus",
+    "Achilles",
+    "Agamemnon",
+    "Ajax"
+   ],
+   "a": 0,
+   "why": "Cunning Odysseus came up with the wooden horse trick.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What was left inside Pandora's jar?",
+   "opts": [
+    "Hope",
+    "Gold",
+    "Wisdom",
+    "Fire"
+   ],
+   "a": 0,
+   "why": "All evils escaped, but hope remained inside.",
+   "lvl": "hard",
+   "bubble_reveal": "Never lose hope!"
+  },
+  {
+   "q": "In Göktürk legend, the she-wolf ancestor of the Turks is…?",
+   "opts": [
+    "Asena",
+    "Umay",
+    "Fenrir",
+    "Lupa"
+   ],
+   "a": 0,
+   "why": "Asena is the she-wolf ancestor in Göktürk origin myths.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Where did fallen Norse warriors go after death?",
+   "opts": [
+    "Valhalla",
+    "Olympus",
+    "Elysium",
+    "Duat"
+   ],
+   "a": 0,
+   "why": "Valkyries carried chosen fallen warriors to Odin's hall, Valhalla.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What was Hercules' first labour?",
+   "opts": [
+    "Slay the Nemean lion",
+    "Kill the Hydra",
+    "Capture Cerberus",
+    "Clean the stables"
+   ],
+   "a": 0,
+   "why": "He strangled the Nemean lion, whose hide no weapon could pierce.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which Mesopotamian king is the hero of the oldest great epic?",
+   "opts": [
+    "Gilgamesh",
+    "Hammurabi",
+    "Sargon",
+    "Nebuchadnezzar"
+   ],
+   "a": 0,
+   "why": "The Epic of Gilgamesh tells of the king of Uruk.",
+   "lvl": "expert",
+   "fact": "The Epic of Gilgamesh was written in cuneiform on clay tablets."
+  },
+  {
+   "q": "Charon ferries souls across which river of the underworld?",
+   "opts": [
+    "Styx",
+    "Nile",
+    "Tiber",
+    "Danube"
+   ],
+   "a": 0,
+   "why": "Charon carried the dead across the Styx for a coin.",
+   "lvl": "expert"
+  },
+  {
+   "q": "In Turkic myth, who is the protective goddess of mothers?",
+   "opts": [
+    "Umay",
+    "Freya",
+    "Isis",
+    "Hera"
+   ],
+   "a": 0,
+   "why": "Umay protects mothers, children and fertility in Turkic myth.",
+   "lvl": "expert",
+   "bubble_ask": "Last one, a Turkic legend!",
+   "bubble_reveal": "Bravo, you belong in the legends!"
+  }
+ ],
+ "reel_picks": [
+  4,
+  13,
+  22,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  7,
+  18,
+  23,
+  29
+ ],
+ "story_pick": 2
+}

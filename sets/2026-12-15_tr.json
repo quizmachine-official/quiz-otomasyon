@@ -1,0 +1,422 @@
+{
+ "screen_title": "TÜRKİYE'NİN ŞEHİRLERİ",
+ "intro_bubble": "Bugün 81 ilde tura çıkıyoruz!",
+ "section_bubbles": {
+  "easy": "Isınma turu, bavullar hazır!",
+  "medium": "Anadolu'nun derinliklerine iniyoruz...",
+  "hard": "Haritayı iyi biliyorsan şimdi göster!",
+  "expert": "Buraya geldiysen gerçek bir gezginsin!"
+ },
+ "score_labels": [
+  "Haritaya biraz daha bak",
+  "Hafta sonu gezgini",
+  "Anadolu kaşifi",
+  "81 ilin ustası!"
+ ],
+ "youtube_title": "Türkiye'nin Şehirleri Testi: 81 İli Ne Kadar Biliyorsun? 🇹🇷",
+ "youtube_intro": "Peribacalarından Nemrut'a, plaka kodlarından antik kentlere 30 soruluk Türkiye'nin şehirleri testi. Kaçını bildin? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "türkiye",
+  "şehirler",
+  "81 il",
+  "coğrafya",
+  "plaka kodları",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "TÜRKİYE'NİN ŞEHİRLERİ",
+ "thumb_badge": "81 İLİ NE KADAR BİLİYORSUN?",
+ "reel_caption": "Türkiye'nin şehirleri testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🇹🇷 #quiz #genelkültür #türkiye #bilgiyarışması",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🇹🇷 #quiz #genelkültür #türkiye #şehirler",
+ "questions": [
+  {
+   "q": "Göreme'nin ünlü peribacaları hangi ilimizdedir?",
+   "opts": [
+    "Nevşehir",
+    "Konya",
+    "Erzurum",
+    "Eskişehir"
+   ],
+   "a": 0,
+   "why": "Göreme, Kapadokya bölgesinde Nevşehir'e bağlıdır.",
+   "lvl": "easy",
+   "bubble_ask": "İlk durak Kapadokya, balonlar havada!",
+   "bubble_reveal": "Peribacaları selam söylüyor!"
+  },
+  {
+   "q": "Pamukkale travertenleri hangi ilimizdedir?",
+   "opts": [
+    "Denizli",
+    "Muğla",
+    "Aydın",
+    "Isparta"
+   ],
+   "a": 0,
+   "why": "Bembeyaz travertenler Denizli'nin simgesidir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Plaka kodu 35 olan il hangisidir?",
+   "opts": [
+    "İzmir",
+    "Adana",
+    "Bursa",
+    "Antalya"
+   ],
+   "a": 0,
+   "why": "35, İzmir'in plaka kodudur.",
+   "lvl": "easy",
+   "bubble_reveal": "Plaka bilmek de genel kültürdür!"
+  },
+  {
+   "q": "Sümela Manastırı hangi ilimizdedir?",
+   "opts": [
+    "Trabzon",
+    "Rize",
+    "Artvin",
+    "Giresun"
+   ],
+   "a": 0,
+   "why": "Sümela, Trabzon'un Maçka ilçesinde sarp bir kayalıktadır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Antep fıstığı adını hangi ilimizden alır?",
+   "opts": [
+    "Gaziantep",
+    "Şanlıurfa",
+    "Adana",
+    "Hatay"
+   ],
+   "a": 0,
+   "why": "Fıstık, Gaziantep'in eski adı Antep'ten adını alır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Taş evleriyle ünlü Mardin hangi bölgemizdedir?",
+   "opts": [
+    "Güneydoğu Anadolu",
+    "Doğu Anadolu",
+    "İç Anadolu",
+    "Akdeniz"
+   ],
+   "a": 0,
+   "why": "Mardin, Güneydoğu Anadolu Bölgesi'nde yer alır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Anıtkabir hangi şehrimizdedir?",
+   "opts": [
+    "Ankara",
+    "İstanbul",
+    "Samsun",
+    "İzmir"
+   ],
+   "a": 0,
+   "why": "Atatürk'ün anıt mezarı Anıtkabir, Ankara'dadır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "İskender kebabıyla ünlü şehrimiz hangisidir?",
+   "opts": [
+    "Bursa",
+    "Adana",
+    "Tokat",
+    "Kayseri"
+   ],
+   "a": 0,
+   "why": "İskender kebabı Bursa mutfağıyla özdeşleşmiştir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Antalya hangi denizin kıyısındadır?",
+   "opts": [
+    "Akdeniz",
+    "Ege Denizi",
+    "Karadeniz",
+    "Marmara Denizi"
+   ],
+   "a": 0,
+   "why": "Antalya, Türkiye'nin Akdeniz kıyısındaki büyük şehridir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Rize hangi tarım ürünüyle özdeşleşmiştir?",
+   "opts": [
+    "Çay",
+    "Pamuk",
+    "Zeytin",
+    "Üzüm"
+   ],
+   "a": 0,
+   "why": "Rize, Türkiye'de çay tarımının merkezidir.",
+   "lvl": "easy",
+   "bubble_reveal": "Bir çay molası hak ettin!"
+  },
+  {
+   "q": "Nemrut Dağı'ndaki dev heykeller hangi ilimizdedir?",
+   "opts": [
+    "Adıyaman",
+    "Malatya",
+    "Batman",
+    "Elazığ"
+   ],
+   "a": 0,
+   "why": "Nemrut Dağı ören yeri Adıyaman sınırları içindedir.",
+   "lvl": "medium",
+   "fact": "Nemrut'taki anıt mezar, Kommagene Kralı I. Antiokhos için yapılmıştır."
+  },
+  {
+   "q": "Göbeklitepe hangi ilimizdedir?",
+   "opts": [
+    "Şanlıurfa",
+    "Diyarbakır",
+    "Mardin",
+    "Kahramanmaraş"
+   ],
+   "a": 0,
+   "why": "Göbeklitepe, Şanlıurfa yakınlarındaki bir tepededir.",
+   "lvl": "medium",
+   "fact": "Göbeklitepe yaklaşık 11.000 yıldan eskidir; Stonehenge'den binlerce yıl önce yapılmıştır."
+  },
+  {
+   "q": "Tarihi Safranbolu evleri hangi ilimizdedir?",
+   "opts": [
+    "Karabük",
+    "Kastamonu",
+    "Bolu",
+    "Bartın"
+   ],
+   "a": 0,
+   "why": "Safranbolu, Karabük'e bağlı bir ilçedir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Plaka kodu 01 olan il hangisidir?",
+   "opts": [
+    "Adana",
+    "Adıyaman",
+    "Afyonkarahisar",
+    "Ağrı"
+   ],
+   "a": 0,
+   "why": "Plaka sırası Adana (01) ile başlar.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Antik Troya (Truva) kenti hangi ilimizdedir?",
+   "opts": [
+    "Çanakkale",
+    "Balıkesir",
+    "İzmir",
+    "Tekirdağ"
+   ],
+   "a": 0,
+   "why": "Troya ören yeri Çanakkale'nin güneyindedir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Divriği Ulu Camii ve Darüşşifası hangi ilimizdedir?",
+   "opts": [
+    "Sivas",
+    "Tokat",
+    "Amasya",
+    "Malatya"
+   ],
+   "a": 0,
+   "why": "Divriği, Sivas'a bağlıdır ve yapı UNESCO listesindedir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hititlerin başkenti Hattuşa hangi ilimizdedir?",
+   "opts": [
+    "Çorum",
+    "Yozgat",
+    "Kırşehir",
+    "Kayseri"
+   ],
+   "a": 0,
+   "why": "Hattuşa, Çorum'un Boğazkale ilçesindedir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Plaka kodu 26 olan il hangisidir?",
+   "opts": [
+    "Eskişehir",
+    "Erzurum",
+    "Elazığ",
+    "Edirne"
+   ],
+   "a": 0,
+   "why": "26, Eskişehir'in plaka kodudur.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Ani Ören Yeri hangi ilimizdedir?",
+   "opts": [
+    "Kars",
+    "Erzincan",
+    "Bayburt",
+    "Muş"
+   ],
+   "a": 0,
+   "why": "'Bin bir kilise kenti' Ani, Kars'ın doğusundadır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "İshak Paşa Sarayı hangi ilimizdedir?",
+   "opts": [
+    "Ağrı",
+    "Van",
+    "Bitlis",
+    "Hakkari"
+   ],
+   "a": 0,
+   "why": "Saray, Ağrı'nın Doğubayazıt ilçesindedir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Zeugma Mozaik Müzesi hangi ilimizdedir?",
+   "opts": [
+    "Gaziantep",
+    "Hatay",
+    "Adana",
+    "Şanlıurfa"
+   ],
+   "a": 0,
+   "why": "Zeugma antik kentinin mozaikleri Gaziantep'teki müzede sergilenir.",
+   "lvl": "hard",
+   "bubble_ask": "Mozaikler seni bekliyor!"
+  },
+  {
+   "q": "Plaka kodu 81 olan il hangisidir?",
+   "opts": [
+    "Düzce",
+    "Kilis",
+    "Osmaniye",
+    "Karabük"
+   ],
+   "a": 0,
+   "why": "En son kurulan il olan Düzce'nin plakası 81'dir.",
+   "lvl": "hard",
+   "fact": "İlk 67 ilin plaka kodu alfabetik sıradadır; sonradan kurulan iller 68'den başlar."
+  },
+  {
+   "q": "Çatalhöyük Neolitik kenti hangi ilimizdedir?",
+   "opts": [
+    "Konya",
+    "Aksaray",
+    "Karaman",
+    "Niğde"
+   ],
+   "a": 0,
+   "why": "Çatalhöyük, Konya'nın Çumra ilçesindedir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Hasankeyf hangi ilimizdedir?",
+   "opts": [
+    "Batman",
+    "Siirt",
+    "Mardin",
+    "Diyarbakır"
+   ],
+   "a": 0,
+   "why": "Dicle kıyısındaki tarihi Hasankeyf, Batman'a bağlıdır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Antik adı Hadrianopolis olan şehrimiz hangisidir?",
+   "opts": [
+    "Edirne",
+    "Bursa",
+    "İznik",
+    "Kütahya"
+   ],
+   "a": 0,
+   "why": "Edirne'nin adı, Roma imparatoru Hadrianus'tan gelir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Ahlat Selçuklu Meydan Mezarlığı hangi ilimizdedir?",
+   "opts": [
+    "Bitlis",
+    "Van",
+    "Muş",
+    "Ağrı"
+   ],
+   "a": 0,
+   "why": "Ahlat, Van Gölü kıyısında Bitlis'e bağlı bir ilçedir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Kaç ilimizin adında 'Gazi', 'Kahraman' veya 'Şanlı' unvanı var?",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "why": "Gaziantep, Kahramanmaraş ve Şanlıurfa unvanlı illerimizdir.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Yüzölçümü en küçük ilimiz hangisidir?",
+   "opts": [
+    "Yalova",
+    "Kilis",
+    "Bartın",
+    "Bayburt"
+   ],
+   "a": 0,
+   "why": "Marmara kıyısındaki Yalova, en küçük yüzölçümlü ilimizdir.",
+   "lvl": "expert",
+   "bubble_reveal": "Küçük ama çok güzel!"
+  },
+  {
+   "q": "Akdamar Adası hangi göldedir?",
+   "opts": [
+    "Van Gölü",
+    "Tuz Gölü",
+    "Eğirdir Gölü",
+    "Beyşehir Gölü"
+   ],
+   "a": 0,
+   "why": "Akdamar, Van Gölü'ndeki tarihi kilisesiyle bilinir.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Lidya'nın başkenti Sardes hangi ilimizdedir?",
+   "opts": [
+    "Manisa",
+    "Uşak",
+    "Denizli",
+    "Aydın"
+   ],
+   "a": 0,
+   "why": "Sardes, Manisa'nın Salihli ilçesi yakınındadır.",
+   "lvl": "expert",
+   "fact": "Lidyalılar, madeni parayı ilk kullanan uygarlıklar arasında gösterilir.",
+   "bubble_ask": "Son durak, antik bir başkent!",
+   "bubble_reveal": "Tebrikler, gerçek bir Anadolu gezginisin!"
+  }
+ ],
+ "reel_picks": [
+  2,
+  11,
+  20,
+  26
+ ],
+ "carousel_picks": [
+  1,
+  10,
+  15,
+  21,
+  28
+ ],
+ "story_pick": 4
+}

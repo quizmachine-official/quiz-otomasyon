@@ -1,0 +1,422 @@
+{
+ "screen_title": "MEVLÂNA TESTİ",
+ "intro_bubble": "Bugün Şeb-i Arus'ta Konya'dayız!",
+ "section_bubbles": {
+  "easy": "Isınma turu, ney sesiyle başlıyoruz!",
+  "medium": "Mesnevî'nin sayfalarında geziniyoruz...",
+  "hard": "Şimdi Mevlevî kültürünün inceliklerine!",
+  "expert": "Buraya geldiysen gerçek bir Mevlâna okurusun!"
+ },
+ "score_labels": [
+  "Konya'ya bir yolculuk şart",
+  "Meraklı bir okur",
+  "Mesnevî dostu",
+  "Gerçek bir Mevlâna uzmanı!"
+ ],
+ "youtube_title": "Mevlâna Testi: Şeb-i Arus Özel 🌙",
+ "youtube_intro": "17 Aralık Şeb-i Arus'a özel: Mesnevî'den semaya, Şems'ten Mevlevihanelere 30 soruluk Mevlâna ve tasavvuf kültürü testi. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "mevlana",
+  "şeb-i arus",
+  "mesnevi",
+  "sema",
+  "konya",
+  "kültür tarihi",
+  "test"
+ ],
+ "thumb_top": "MEVLÂNA",
+ "thumb_badge": "ŞEB-İ ARUS ÖZEL",
+ "reel_caption": "Şeb-i Arus'a özel Mevlâna testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🌙 #quiz #genelkültür #mevlana #şebiarus",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🌙 #quiz #genelkültür #mevlana #konya",
+ "questions": [
+  {
+   "q": "Mevlâna Celâleddîn-i Rûmî'nin türbesi hangi şehirdedir?",
+   "opts": [
+    "Konya",
+    "Bursa",
+    "Kayseri",
+    "Sivas"
+   ],
+   "a": 0,
+   "why": "Mevlâna'nın türbesi bugün Konya'daki Mevlâna Müzesi'ndedir.",
+   "lvl": "easy",
+   "bubble_ask": "Şeb-i Arus gecesi, yolumuz Konya'ya!",
+   "bubble_reveal": "Konya'dan selamlar!"
+  },
+  {
+   "q": "Şeb-i Arus her yıl hangi tarihte anılır?",
+   "opts": [
+    "10 Kasım",
+    "17 Aralık",
+    "21 Mart",
+    "29 Ekim"
+   ],
+   "a": 1,
+   "why": "Mevlâna'nın vefat yıl dönümü 17 Aralık'ta anılır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Mevlevîlerin dönerek yaptığı törene ne ad verilir?",
+   "opts": [
+    "Sema",
+    "Halay",
+    "Zeybek",
+    "Horon"
+   ],
+   "a": 0,
+   "why": "Sema, Mevlevîlikte dönerek yapılan zikir törenidir.",
+   "lvl": "easy",
+   "bubble_reveal": "Etekler dönüyor, cevap doğru!"
+  },
+  {
+   "q": "Mevlâna'nın en ünlü eseri hangisidir?",
+   "opts": [
+    "Mesnevî",
+    "Kutadgu Bilig",
+    "Dede Korkut",
+    "Divanü Lügati't-Türk"
+   ],
+   "a": 0,
+   "why": "Mesnevî, Mevlâna'nın hikâyelerle örülü büyük eseridir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Semazenlerin başlarına giydikleri uzun külaha ne denir?",
+   "opts": [
+    "Sikke",
+    "Fes",
+    "Sarık",
+    "Kalpak"
+   ],
+   "a": 0,
+   "why": "Sikke, keçeden yapılan uzun Mevlevî külahıdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Mevlâna'nın türbesinin ünlü kubbesi hangi renktedir?",
+   "opts": [
+    "Yeşil",
+    "Mavi",
+    "Kırmızı",
+    "Altın sarısı"
+   ],
+   "a": 0,
+   "why": "Türbenin kubbesine 'Kubbe-i Hadrâ', yani yeşil kubbe denir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Mevlâna'nın hayatını değiştiren dostu kimdir?",
+   "opts": [
+    "Şems-i Tebrîzî",
+    "Yunus Emre",
+    "Hacı Bektaş-ı Velî",
+    "Nasreddin Hoca"
+   ],
+   "a": 0,
+   "why": "Mevlâna, Şems-i Tebrîzî ile Konya'da tanıştı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Mevlevî dergâhlarına ne ad verilir?",
+   "opts": [
+    "Mevlevîhane",
+    "Kervansaray",
+    "Bedesten",
+    "Darphane"
+   ],
+   "a": 0,
+   "why": "Mevlevîlerin eğitim ve sema yaptığı yerlere Mevlevîhane denir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Mevlâna'ya 'Rûmî' denmesinin sebebi nedir?",
+   "opts": [
+    "Anadolu'da yaşaması",
+    "Roma'da doğması",
+    "Bir kitabının adı",
+    "Babasının lakabı"
+   ],
+   "a": 0,
+   "why": "O dönemde Anadolu 'Diyâr-ı Rûm' diye anılırdı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Mevlâna eserlerini çoğunlukla hangi dilde yazdı?",
+   "opts": [
+    "Farsça",
+    "Arapça",
+    "Latince",
+    "Yunanca"
+   ],
+   "a": 0,
+   "why": "Mesnevî ve Divân-ı Kebîr büyük ölçüde Farsça yazılmıştır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Mesnevî kaç ciltten oluşur?",
+   "opts": [
+    "3",
+    "4",
+    "6",
+    "9"
+   ],
+   "a": 2,
+   "why": "Mesnevî altı cilt (defter) hâlinde düzenlenmiştir.",
+   "lvl": "medium",
+   "fact": "Mesnevî yaklaşık 25.000 beyitten oluşan dev bir eserdir."
+  },
+  {
+   "q": "Mesnevî hangi çalgının hikâyesiyle başlar?",
+   "opts": [
+    "Ney",
+    "Ud",
+    "Kanun",
+    "Kudüm"
+   ],
+   "a": 0,
+   "why": "Mesnevî, 'Dinle neyden' diye başlayan beyitlerle açılır.",
+   "lvl": "medium",
+   "bubble_reveal": "Dinle neyden, neler anlatır!"
+  },
+  {
+   "q": "Mevlevîliği tarikat olarak düzenleyen Mevlâna'nın oğlu?",
+   "opts": [
+    "Sultan Veled",
+    "Şems-i Tebrîzî",
+    "Ahmed Eflâkî",
+    "Hüsâmeddin Çelebi"
+   ],
+   "a": 0,
+   "why": "Sultan Veled, babasının yolunu bir tarikat düzenine kavuşturdu.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Mevlâna'nın 'Sultânü'l-Ulemâ' denen babası kimdir?",
+   "opts": [
+    "Bahâeddin Veled",
+    "Sultan Veled",
+    "Şems-i Tebrîzî",
+    "Seyyid Burhâneddin"
+   ],
+   "a": 0,
+   "why": "Babası Bahâeddin Veled, 'âlimlerin sultanı' diye anılırdı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Semazenin dönerken sağ eli hangi yöne açıktır?",
+   "opts": [
+    "Göğe",
+    "Yere",
+    "Göğsüne",
+    "Arkaya"
+   ],
+   "a": 0,
+   "why": "Semada sağ el göğe açık, sol el yere dönüktür.",
+   "lvl": "medium",
+   "fact": "Bu duruş, Hak'tan alınanın halka verilmesi olarak yorumlanır."
+  },
+  {
+   "q": "Mesnevî'yi Mevlâna'nın söylediklerinden yazıya geçiren müridi?",
+   "opts": [
+    "Hüsâmeddin Çelebi",
+    "Sultan Veled",
+    "Ahmed Eflâkî",
+    "Bahâeddin Veled"
+   ],
+   "a": 0,
+   "why": "Mesnevî, Hüsâmeddin Çelebi'nin isteği ve kâtipliğiyle yazıldı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Mevlâna hangi yıl vefat etmiştir?",
+   "opts": [
+    "1071",
+    "1273",
+    "1453",
+    "1517"
+   ],
+   "a": 1,
+   "why": "Mevlâna 17 Aralık 1273'te Konya'da vefat etti.",
+   "lvl": "medium",
+   "fact": "Mevlâna ölümü 'düğün gecesi' saydığı için bu geceye Şeb-i Arus denir."
+  },
+  {
+   "q": "Mevlâna'nın gazel ve rubailerini toplayan eseri hangisidir?",
+   "opts": [
+    "Divân-ı Kebîr",
+    "Mesnevî",
+    "Fîhi Mâfîh",
+    "Mektûbât"
+   ],
+   "a": 0,
+   "why": "Divân-ı Kebîr, Mevlâna'nın lirik şiirlerinin büyük toplamıdır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Mevlâna'nın türbesi bugün nasıl kullanılmaktadır?",
+   "opts": [
+    "Müze",
+    "Kütüphane",
+    "Okul",
+    "Han"
+   ],
+   "a": 0,
+   "why": "Mevlâna Dergâhı, Cumhuriyet döneminde müzeye dönüştürüldü.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Mevlâna'nın ailesini Konya'ya davet eden Selçuklu sultanı?",
+   "opts": [
+    "I. Alâeddin Keykubad",
+    "Alparslan",
+    "I. Kılıçarslan",
+    "Tuğrul Bey"
+   ],
+   "a": 0,
+   "why": "Aile, Sultan I. Alâeddin Keykubad'ın daveti üzerine Konya'ya yerleşti.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Mevlâna'nın 'Fîhi Mâfîh' adlı eseri nedir?",
+   "opts": [
+    "Sohbetlerinin derlemesi",
+    "Bir gazel divanı",
+    "Rubai kitabı",
+    "Bir seyahatname"
+   ],
+   "a": 0,
+   "why": "Fîhi Mâfîh, Mevlâna'nın sohbetlerinden derlenen düz yazı eserdir.",
+   "lvl": "hard",
+   "bubble_ask": "Zor tura hoş geldin, sayfalar derinleşiyor!"
+  },
+  {
+   "q": "Mevlevî adayının dergâhta geçirdiği 1001 günlük eğitime ne denir?",
+   "opts": [
+    "Çile",
+    "Sema",
+    "Mukabele",
+    "İcazet"
+   ],
+   "a": 0,
+   "why": "Mevlevî adayı, hizmet ederek 1001 gün süren çileden geçerdi.",
+   "lvl": "hard"
+  },
+  {
+   "q": "İstanbul'da kurulan ilk Mevlevîhane hangisidir?",
+   "opts": [
+    "Galata Mevlevîhanesi",
+    "Yenikapı Mevlevîhanesi",
+    "Kasımpaşa Mevlevîhanesi",
+    "Beşiktaş Mevlevîhanesi"
+   ],
+   "a": 0,
+   "why": "Galata Mevlevîhanesi, İstanbul'daki ilk Mevlevîhanedir.",
+   "lvl": "hard",
+   "fact": "Galata Mevlevîhanesi 1491'de kurulmuştur."
+  },
+  {
+   "q": "Mevlevî musikisindeki kudüm nasıl bir çalgıdır?",
+   "opts": [
+    "Vurmalı",
+    "Telli",
+    "Nefesli",
+    "Yaylı"
+   ],
+   "a": 0,
+   "why": "Kudüm, küçük bir çift davuldan oluşan vurmalı çalgıdır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Semazenler hangi yöne doğru döner?",
+   "opts": [
+    "Saat yönünün tersine",
+    "Saat yönünde",
+    "Önce sağa, sonra sola",
+    "Yerinde, dönmeden"
+   ],
+   "a": 0,
+   "why": "Semazenler kalbin etrafında, saat yönünün tersine döner.",
+   "lvl": "hard",
+   "bubble_reveal": "Kalbin etrafında bir tur daha!"
+  },
+  {
+   "q": "Divân-ı Kebîr'in diğer bilinen adı nedir?",
+   "opts": [
+    "Dîvân-ı Şems",
+    "Dîvân-ı Hikmet",
+    "Garîbnâme",
+    "Muhakemetü'l-Lügateyn"
+   ],
+   "a": 0,
+   "why": "Mevlâna şiirlerinde Şems'in adını kullandığı için bu ad verilir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Mesnevî şerhiyle ünlü 17. yüzyıl Mevlevî âlimi kimdir?",
+   "opts": [
+    "İsmail Ankaravî",
+    "Kâtip Çelebi",
+    "Evliya Çelebi",
+    "Nâbî"
+   ],
+   "a": 0,
+   "why": "İsmail Rusûhî Ankaravî'nin Mesnevî şerhi çok ünlüdür.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Mevlâna, Şems-i Tebrîzî ile hangi yıl tanıştı?",
+   "opts": [
+    "1207",
+    "1244",
+    "1273",
+    "1299"
+   ],
+   "a": 1,
+   "why": "Mevlâna ile Şems 1244'te Konya'da karşılaştı.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Mevlâna'nın 'Mecâlis-i Seb'a' adlı eseri neyi içerir?",
+   "opts": [
+    "Yedi vaazını",
+    "Yedi gazelini",
+    "Yedi mektubunu",
+    "Yedi hikâyesini"
+   ],
+   "a": 0,
+   "why": "Mecâlis-i Seb'a, Mevlâna'nın yedi vaazından oluşur.",
+   "lvl": "expert"
+  },
+  {
+   "q": "'Mevlâna' unvanının anlamı nedir?",
+   "opts": [
+    "Efendimiz",
+    "Konyalı",
+    "Şair",
+    "Gezgin"
+   ],
+   "a": 0,
+   "why": "Arapça 'Mevlâ-nâ', 'efendimiz' anlamına gelir.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, bir unvanın anlamı!",
+   "bubble_reveal": "Tebrikler, gerçek bir Mevlâna okurusun!"
+  }
+ ],
+ "reel_picks": [
+  4,
+  11,
+  21,
+  25
+ ],
+ "carousel_picks": [
+  1,
+  9,
+  16,
+  22,
+  29
+ ],
+ "story_pick": 6
+}

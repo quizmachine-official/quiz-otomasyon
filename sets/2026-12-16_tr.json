@@ -1,0 +1,422 @@
+{
+ "screen_title": "HANGİSİ DAHA BÜYÜK?",
+ "intro_bubble": "Bugün ülkeleri teraziye koyuyoruz!",
+ "section_bubbles": {
+  "easy": "Isınma turu, fark bariz!",
+  "medium": "Farklar azalıyor, dikkat...",
+  "hard": "Burada sezgiler yanıltabilir!",
+  "expert": "Buraya geldiysen dünya haritası kafanda!"
+ },
+ "score_labels": [
+  "Atlası tekrar aç",
+  "Harita meraklısı",
+  "Dünya gezgini",
+  "Canlı bir atlas!"
+ ],
+ "youtube_title": "Hangisi Daha Büyük? Ülkeler Karşılaştırma Testi ⚖️",
+ "youtube_intro": "Hangi ülke daha büyük, hangisi daha kalabalık, hangisi daha önce bağımsız oldu? 30 soruluk ülke karşılaştırma testi. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "ülkeler",
+  "coğrafya",
+  "hangisi daha büyük",
+  "karşılaştırma",
+  "dünya",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "HANGİSİ DAHA BÜYÜK?",
+ "thumb_badge": "ÜLKELER KARŞILAŞTIRMA",
+ "reel_caption": "Hangisi daha büyük? 4 soruda kendini dene, son sorunun cevabını yorumlara yaz ⚖️ #quiz #genelkültür #ülkeler #coğrafya",
+ "carousel_caption": "Kaydır, karşılaştır, son sayfada kontrol et! ⚖️ #quiz #genelkültür #ülkeler #dünya",
+ "questions": [
+  {
+   "q": "Yüzölçümü bakımından hangisi daha büyüktür?",
+   "opts": [
+    "Rusya",
+    "Fransa",
+    "Mısır",
+    "Japonya"
+   ],
+   "a": 0,
+   "why": "Rusya, yüzölçümüyle dünyanın en büyük ülkesidir.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, teraziyi kuruyoruz!",
+   "bubble_reveal": "Bu terazi bile zor taşır!"
+  },
+  {
+   "q": "Bu ülkelerden hangisinin nüfusu daha fazladır?",
+   "opts": [
+    "Hindistan",
+    "Kanada",
+    "Avustralya",
+    "İsveç"
+   ],
+   "a": 0,
+   "why": "Hindistan'ın nüfusu bir milyarı çok aşar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangi ülke Türkiye'den daha büyüktür?",
+   "opts": [
+    "Brezilya",
+    "Yunanistan",
+    "İtalya",
+    "Almanya"
+   ],
+   "a": 0,
+   "why": "Brezilya, Türkiye'nin on katından daha büyüktür.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangi ülkenin nüfusu Türkiye'ninkinden fazladır?",
+   "opts": [
+    "Endonezya",
+    "Yunanistan",
+    "Hollanda",
+    "Portekiz"
+   ],
+   "a": 0,
+   "why": "Endonezya'nın nüfusu Türkiye'nin üç katından fazladır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Yüzölçümü en küçük olan hangisidir?",
+   "opts": [
+    "Malta",
+    "İspanya",
+    "Polonya",
+    "İsveç"
+   ],
+   "a": 0,
+   "why": "Malta, Akdeniz'de küçük bir ada ülkesidir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bu Afrika ülkelerinden hangisi en kalabalıktır?",
+   "opts": [
+    "Nijerya",
+    "Fas",
+    "Gana",
+    "Tunus"
+   ],
+   "a": 0,
+   "why": "Nijerya, Afrika'nın en kalabalık ülkesidir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangisi bağımsızlığını en önce kazanmıştır?",
+   "opts": [
+    "ABD",
+    "Hindistan",
+    "Gana",
+    "Singapur"
+   ],
+   "a": 0,
+   "why": "ABD 1776'da bağımsızlık ilan etti; diğerleri 1947 sonrası.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hangi ülke diğerlerinden daha kuzeydedir?",
+   "opts": [
+    "Norveç",
+    "İtalya",
+    "Mısır",
+    "Yunanistan"
+   ],
+   "a": 0,
+   "why": "Norveç, İskandinavya'da Kuzey Kutbu'na yakındır.",
+   "lvl": "easy",
+   "bubble_reveal": "Kuzeye selam, atkını unutma!"
+  },
+  {
+   "q": "Hangi ülke Avustralya'dan daha büyüktür?",
+   "opts": [
+    "Kanada",
+    "Hindistan",
+    "Arjantin",
+    "Meksika"
+   ],
+   "a": 0,
+   "why": "Kanada, Avustralya'dan yaklaşık 2 milyon km² daha büyüktür.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bu ülkelerden hangisi en kalabalıktır?",
+   "opts": [
+    "Japonya",
+    "Norveç",
+    "İsviçre",
+    "Danimarka"
+   ],
+   "a": 0,
+   "why": "Japonya'nın nüfusu 100 milyonun üzerindedir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bu Asya ülkelerinden hangisi en büyüktür?",
+   "opts": [
+    "Kazakistan",
+    "Moğolistan",
+    "İran",
+    "Suudi Arabistan"
+   ],
+   "a": 0,
+   "why": "Kazakistan 2,7 milyon km² ile listedeki en büyük ülkedir.",
+   "lvl": "medium",
+   "fact": "Kazakistan, denize kıyısı olmayan ülkelerin en büyüğüdür."
+  },
+  {
+   "q": "Hangisi daha kalabalıktır: Bangladeş, Rusya, Japonya, Meksika?",
+   "opts": [
+    "Bangladeş",
+    "Rusya",
+    "Japonya",
+    "Meksika"
+   ],
+   "a": 0,
+   "why": "Küçük yüzölçümüne rağmen Bangladeş, Rusya'dan kalabalıktır.",
+   "lvl": "medium",
+   "bubble_reveal": "Şaşırtıcı ama gerçek!"
+  },
+  {
+   "q": "Hangi Afrika ülkesinin yüzölçümü en büyüktür?",
+   "opts": [
+    "Cezayir",
+    "Libya",
+    "Mısır",
+    "Nijerya"
+   ],
+   "a": 0,
+   "why": "Cezayir, Afrika'nın yüzölçümü en büyük ülkesidir.",
+   "lvl": "medium",
+   "fact": "Cezayir, 2011'de Sudan'ın bölünmesiyle Afrika'nın en büyük ülkesi oldu."
+  },
+  {
+   "q": "Hangisi bağımsızlığını en son kazanmıştır?",
+   "opts": [
+    "Güney Sudan",
+    "Karadağ",
+    "Namibya",
+    "Bangladeş"
+   ],
+   "a": 0,
+   "why": "Güney Sudan 2011'de, Karadağ 2006'da bağımsız oldu.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangi başkent daha kuzeyde yer alır?",
+   "opts": [
+    "Reykjavik",
+    "Oslo",
+    "Helsinki",
+    "Stockholm"
+   ],
+   "a": 0,
+   "why": "İzlanda'nın başkenti Reykjavik yaklaşık 64° kuzeydedir.",
+   "lvl": "medium",
+   "fact": "Reykjavik, bağımsız ülkelerin en kuzeydeki başkenti olarak bilinir."
+  },
+  {
+   "q": "Hangi ülke Birleşik Krallık'tan daha küçüktür?",
+   "opts": [
+    "Yunanistan",
+    "Fransa",
+    "İspanya",
+    "İsveç"
+   ],
+   "a": 0,
+   "why": "Yunanistan yaklaşık 132 bin km², BK ise 243 bin km²'dir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Bu Orta Doğu ülkelerinden hangisi en kalabalıktır?",
+   "opts": [
+    "Mısır",
+    "Suudi Arabistan",
+    "Ürdün",
+    "Lübnan"
+   ],
+   "a": 0,
+   "why": "Mısır'ın nüfusu 100 milyonu aşar.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangisi daha önce bağımsız bir devlet oldu?",
+   "opts": [
+    "Belçika",
+    "Finlandiya",
+    "İrlanda",
+    "İzlanda"
+   ],
+   "a": 0,
+   "why": "Belçika 1830'da, Finlandiya 1917'de bağımsız oldu.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangi başkent daha güneyde yer alır?",
+   "opts": [
+    "Wellington",
+    "Buenos Aires",
+    "Santiago",
+    "Montevideo"
+   ],
+   "a": 0,
+   "why": "Yeni Zelanda'nın başkenti Wellington yaklaşık 41° güneydedir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Bu Avrupa ülkelerinden hangisi en büyüktür?",
+   "opts": [
+    "Almanya",
+    "Birleşik Krallık",
+    "İtalya",
+    "Yunanistan"
+   ],
+   "a": 0,
+   "why": "Almanya yaklaşık 357 bin km² ile listede ilk sıradadır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hangisinin yüzölçümü daha geniştir?",
+   "opts": [
+    "Hindistan",
+    "Suudi Arabistan",
+    "Meksika",
+    "Endonezya"
+   ],
+   "a": 0,
+   "why": "Hindistan yaklaşık 3,3 milyon km² ile listede en büyüğüdür.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Pakistan, Rusya, Japonya, Almanya: en kalabalık hangisi?",
+   "opts": [
+    "Pakistan",
+    "Rusya",
+    "Japonya",
+    "Almanya"
+   ],
+   "a": 0,
+   "why": "Pakistan'ın nüfusu Rusya'nınkinden belirgin biçimde fazladır.",
+   "lvl": "hard",
+   "bubble_ask": "Bu soru biraz şaşırtabilir!"
+  },
+  {
+   "q": "Hangisi daha büyüktür: Moğolistan, Peru, Mısır, Türkiye?",
+   "opts": [
+    "Moğolistan",
+    "Peru",
+    "Mısır",
+    "Türkiye"
+   ],
+   "a": 0,
+   "why": "Moğolistan yaklaşık 1,56 milyon km² ile en büyüğüdür.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Latin Amerika'da bağımsızlığını ilk kazanan ülke hangisidir?",
+   "opts": [
+    "Haiti",
+    "Brezilya",
+    "Arjantin",
+    "Meksika"
+   ],
+   "a": 0,
+   "why": "Haiti 1804'te Fransa'dan bağımsızlığını ilan etti.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Bu dört ülkeden hangisinin nüfusu en fazladır?",
+   "opts": [
+    "Kenya",
+    "Kanada",
+    "Avustralya",
+    "Hollanda"
+   ],
+   "a": 0,
+   "why": "Kenya'nın nüfusu Kanada ve Avustralya'dan fazladır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Hangisi Lüksemburg'dan bile küçüktür?",
+   "opts": [
+    "Malta",
+    "Belçika",
+    "Kıbrıs",
+    "Slovenya"
+   ],
+   "a": 0,
+   "why": "Malta yaklaşık 316 km², Lüksemburg ise 2.586 km²'dir.",
+   "lvl": "hard",
+   "bubble_reveal": "Minik ama haritada yerini alır!"
+  },
+  {
+   "q": "Hangisi daha kalabalıktır: Etiyopya, Almanya, Türkiye, Fransa?",
+   "opts": [
+    "Etiyopya",
+    "Almanya",
+    "Türkiye",
+    "Fransa"
+   ],
+   "a": 0,
+   "why": "Etiyopya'nın nüfusu 100 milyonu aşar.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Endonezya, Pakistan, Türkiye, Fransa: hangisi en geniştir?",
+   "opts": [
+    "Endonezya",
+    "Pakistan",
+    "Türkiye",
+    "Fransa"
+   ],
+   "a": 0,
+   "why": "Binlerce adadan oluşan Endonezya yaklaşık 1,9 milyon km²'dir.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Tanzanya, İspanya, Kanada, Polonya: en kalabalık hangisi?",
+   "opts": [
+    "Tanzanya",
+    "İspanya",
+    "Kanada",
+    "Polonya"
+   ],
+   "a": 0,
+   "why": "Tanzanya'nın nüfusu 60 milyonu aşar.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Dünyanın hâlâ var olan en eski cumhuriyeti sayılan ülke?",
+   "opts": [
+    "San Marino",
+    "İsviçre",
+    "İzlanda",
+    "Hollanda"
+   ],
+   "a": 0,
+   "why": "San Marino, geleneğe göre MS 301'de kurulmuştur.",
+   "lvl": "expert",
+   "fact": "San Marino'nun çevresi tamamen İtalya topraklarıyla çevrilidir.",
+   "bubble_ask": "Son soru, sıra en eskide!",
+   "bubble_reveal": "Tebrikler, sen canlı bir atlassın!"
+  }
+ ],
+ "reel_picks": [
+  2,
+  11,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  7,
+  14,
+  23,
+  29
+ ],
+ "story_pick": 5
+}
