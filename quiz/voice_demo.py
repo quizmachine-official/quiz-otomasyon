@@ -33,6 +33,39 @@ STYLE = {"tr": "Enerjik, samimi ve heyecanlı bir bilgi yarışması sunucusu gi
          "en": "Read like an energetic, warm and excited game-show host. Natural intonation, a smiling voice, lively and fluent pace."}
 
 
+STYLE2 = {"tr": "Bir TV bilgi yarışması sunucusu gibi, doğal, samimi ve enerjik ama abartısız konuş. Kelimeleri uzatma, yapay vurgu yapma; normal bir insan gibi akıcı oku:",
+          "en": "Speak like a TV quiz-show host: natural, warm and energetic but not over the top. Don't stretch words; read fluently like a real person:"}
+
+
+def vertex_tts(voice, text, path):
+    """Gemini TTS, Vertex AI üzerinden (hesaba bağlı anahtar). voice: 'vertex:tr:Achird'."""
+    import base64, requests
+    _, lang, name = voice.split(":")
+    body = {"contents": [{"role": "user", "parts": [{"text": f"{STYLE2[lang]} {text}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": name}}}}}
+    last = None
+    for model in ("gemini-2.5-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-tts"):
+        r = requests.post(f"https://aiplatform.googleapis.com/v1/publishers/google/models/{model}:generateContent",
+                          params={"key": os.environ["GEMINI_TTS_KEY"]}, json=body, timeout=180)
+        if r.ok:
+            part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+            pcm = np.frombuffer(base64.b64decode(part["data"]), np.int16).astype(np.float32) / 32768
+            sr = 24000
+            if "rate=" in part.get("mimeType", ""):
+                sr = int(part["mimeType"].split("rate=")[1].split(";")[0])
+            t = np.arange(int(len(pcm) * SR / sr)) / SR
+            return np.interp(t, np.arange(len(pcm)) / sr, pcm)
+        last = f"{model}: {r.status_code} {r.text[:200]}"
+        print("Vertex TTS hata:", last)
+    raise RuntimeError(last)
+
+
+def calm(text):
+    """Chirp için: ünlem ve üç noktayı yumuşat (abartılı uzatmaları azaltır)."""
+    return text.replace("...", ",").replace("!", ".")
+
+
 def gtts(voice, text, path, speed=1.0):
     """Google Cloud Text-to-Speech. voice: 'tr-TR-Chirp3-HD-Charon' (Chirp 3 HD) ya da 'gemini:tr-TR:Charon' (Gemini TTS)."""
     import base64, requests
@@ -55,6 +88,10 @@ def gtts(voice, text, path, speed=1.0):
 
 
 def tts(model, text, path, speed=1.0):
+    if model.startswith("vertex:"):
+        return vertex_tts(model, text, path)
+    if model.startswith("calm:"):
+        return gtts(model[5:], calm(text), path, speed)
     if model.startswith(("tr-TR-", "en-US-", "gemini:")):
         return gtts(model, text, path, speed)
     from piper import PiperVoice
@@ -164,7 +201,10 @@ def main(outdir):
     os.makedirs(outdir, exist_ok=True); tmp = os.path.join(outdir, "tmp"); os.makedirs(tmp, exist_ok=True)
     if os.environ.get("GOOGLE_TTS_KEY"):
         # (ad, model, hız): enerjik metin; Chirp 3 HD biraz hızlı + Gemini TTS sunucu üslubuyla
-        V = {"tr_erkek_Puck": ("tr-TR-Chirp3-HD-Puck", 1.12), "tr_erkek_Sadachbia": ("tr-TR-Chirp3-HD-Sadachbia", 1.12), "tr_erkek_Achird": ("tr-TR-Chirp3-HD-Achird", 1.12), "tr_erkek_Zubenelgenubi": ("tr-TR-Chirp3-HD-Zubenelgenubi", 1.12), "tr_erkek_Fenrir": ("tr-TR-Chirp3-HD-Fenrir", 1.12), "tr_kadin_Laomedeia": ("tr-TR-Chirp3-HD-Laomedeia", 1.12), "tr_kadin_Autonoe": ("tr-TR-Chirp3-HD-Autonoe", 1.12), "tr_kadin_Zephyr": ("tr-TR-Chirp3-HD-Zephyr", 1.12), "tr_kadin_Pulcherrima": ("tr-TR-Chirp3-HD-Pulcherrima", 1.12), "tr_kadin_Aoede": ("tr-TR-Chirp3-HD-Aoede", 1.12)}
+        V = {"tr_dogal_erkek_Achird": ("calm:tr-TR-Chirp3-HD-Achird", 1.06), "tr_dogal_kadin_Aoede": ("calm:tr-TR-Chirp3-HD-Aoede", 1.06)}
+        if os.environ.get("GEMINI_TTS_KEY"):
+            V.update({"tr_gemini_erkek_Achird": ("vertex:tr:Achird", 1.0), "tr_gemini_kadin_Aoede": ("vertex:tr:Aoede", 1.0),
+                      "tr_gemini_erkek_Puck": ("vertex:tr:Puck", 1.0), "tr_gemini_kadin_Laomedeia": ("vertex:tr:Laomedeia", 1.0)})
     else:
         V = get_voices(os.path.join(outdir, "voices"))
     import datetime
