@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:05:30.933452+03:00",
+ "updated": "2026-12-14T16:08:07.705498+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -19,9 +19,9 @@
       "published": "2026-12-14T12:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 11,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=U3OXvAjtf7g"
@@ -32,7 +32,7 @@
       "published": "2026-12-14T09:00:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 6,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -45,7 +45,7 @@
       "published": "2026-12-14T06:00:16Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 363,
+      "views": 399,
       "likes": 1,
       "comments": 1,
       "duration": 37,
@@ -447,9 +447,9 @@
       "published": "2026-12-14T11:00:33Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
-      "likes": 0,
-      "comments": 0,
+      "views": 41,
+      "likes": 1,
+      "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=pAo_N0FvlQU"
@@ -939,13 +939,13 @@
    "date": "2026-12-14",
    "tr_yt_subs": 2,
    "tr_yt_views": 429,
-   "tr_yt_short_views": 794,
+   "tr_yt_short_views": 848,
    "tr_yt_long_views": 17,
    "tr_ig_followers": 0,
    "tr_ig_likes": 2,
    "en_yt_subs": 1,
    "en_yt_views": 160,
-   "en_yt_short_views": 165,
+   "en_yt_short_views": 203,
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -1063,8 +1063,8 @@
      "sub": "cevaplar",
      "theme": "Bilim: İnsan Vücudu",
      "at": "2026-12-14T14:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18096954746289254",
      "error": null
     },
     {
@@ -1085,7 +1085,7 @@
      "sub": "soru 1/3",
      "theme": "Science: The Human Body",
      "at": "2026-12-14T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1096,7 +1096,7 @@
      "sub": "soru 2/3",
      "theme": "Science: The Human Body",
      "at": "2026-12-14T16:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1107,7 +1107,7 @@
      "sub": "soru 3/3",
      "theme": "Science: The Human Body",
      "at": "2026-12-14T16:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1673,28 +1673,29 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-14T10:50:13Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49269109167"
+    "at": "2026-12-14T12:26:29Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49285920484"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-14T12:05:07Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49282082725"
+    "at": "2026-12-14T13:07:50Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49293397401"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 309,
+   "used": 331,
    "limit": 2000,
-   "per_day": 55,
-   "projected": 1263,
-   "per_month_at_pace": 1690,
+   "per_day": 58,
+   "projected": 1342,
+   "per_month_at_pace": 1796,
    "by_workflow": {
     "Günlük üretim": 150,
-    "Instagram paylaşımları": 92,
-    "İstatistik": 31,
-    "Seslendirme denemesi": 23,
+    "Instagram paylaşımları": 93,
+    "İstatistik": 32,
+    "Seslendirme denemesi": 28,
+    "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
     "YouTube bağlantı kontrolü": 4,
     "Kanal banner güncelle": 1,
