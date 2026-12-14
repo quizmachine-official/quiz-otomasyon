@@ -34,7 +34,7 @@ STYLE = {"tr": "Enerjik, samimi ve heyecanlı bir bilgi yarışması sunucusu gi
 
 
 STYLE2 = {"tr": "Bir TV bilgi yarışması sunucusu gibi, doğal, samimi ve enerjik ama abartısız konuş. Kelimeleri uzatma, yapay vurgu yapma; normal bir insan gibi akıcı oku:",
-          "en": "Speak like a TV quiz-show host: natural, warm and energetic but not over the top. Don't stretch words; read fluently like a real person:"}
+          "en": "Say in a natural, warm, energetic TV quiz-show host voice:"}
 
 
 def vertex_tts(voice, text, path):

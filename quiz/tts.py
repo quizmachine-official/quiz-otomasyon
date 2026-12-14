@@ -19,7 +19,7 @@ TRIAL_CREDIT_USD = 300
 VOICES = {"tr": {"gemini": "Achird", "chirp": "tr-TR-Chirp3-HD-Achird"},
           "en": {"gemini": "Achird", "chirp": "en-US-Chirp3-HD-Achird"}}
 STYLE = {"tr": "Bir TV bilgi yarışması sunucusu gibi, doğal, samimi ve enerjik ama abartısız konuş. Kelimeleri uzatma, yapay vurgu yapma; normal bir insan gibi akıcı oku:",
-         "en": "Speak like a TV quiz-show host: natural, warm and energetic but not over the top. Don't stretch words; read fluently like a real person:"}
+         "en": "Say in a natural, warm, energetic TV quiz-show host voice:"}
 
 
 def _month():
