@@ -6,6 +6,19 @@ from quiz.narrate import narrate
 import quiz_long
 
 
+def shorts(day, lang, out):
+    import reel
+    from quiz.narrate import narrate_short
+    d = datetime.date.fromisoformat(day); row = B.calendar_row(d)
+    S = B.assemble(generate.normalize(json.load(open(f"sets/{day}_{lang}.json", encoding="utf-8"))),
+                   lang, row["series"], row[f"{lang}_theme"])
+    S["music_seed"] = int(day.replace("-", "")) * 10
+    t0 = time.time()
+    a = reel.render_level_short(S, "medium", out.replace(".mp4", "_short.mp4"), avoid=S["meta"].get("reel_picks") or (), voice=narrate_short)
+    b = reel.render_reel(S, S["meta"]["reel_picks"], out.replace(".mp4", "_reel.mp4"), voice=narrate_short)
+    print(f"SONUC shorts {a:.0f} sn, reel {b:.0f} sn, süre {time.time()-t0:.0f} sn")
+
+
 def main(day, lang, n, out):
     d = datetime.date.fromisoformat(day); row = B.calendar_row(d)
     S = B.assemble(generate.normalize(json.load(open(f"sets/{day}_{lang}.json", encoding="utf-8"))),
@@ -22,4 +35,7 @@ def main(day, lang, n, out):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4])
+    if sys.argv[3] == "0":
+        shorts(sys.argv[1], sys.argv[2], sys.argv[4])
+    else:
+        main(sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4])

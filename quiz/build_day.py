@@ -135,13 +135,16 @@ def render_all(S, day, outdir, row, log=log):
     thumb.main(m.get("thumb_top") or S["title"], s["thumb_n"].format(n=len(S["questions"])),
                m.get("thumb_badge") or s["thumb_badge_default"], p("thumbnail.png")); files["thumbnail"] = p("thumbnail.png")
     log(f"[{lang}] reel/shorts")
+    voice = None
+    if CFG.get("voiceover", {}).get("enabled"):
+        from quiz.narrate import narrate_short as voice
     if not (reuse and os.path.exists(p("reel.mp4"))):
-        reel.render_reel(S, m["reel_picks"], p("reel.mp4"))
+        reel.render_reel(S, m["reel_picks"], p("reel.mp4"), voice=voice)
     files["reel"] = p("reel.mp4")
     for sh in ch["youtube"].get("shorts", []):
         lv = sh["level"]; log(f"[{lang}] shorts: {lv}")
         if not (reuse and os.path.exists(p(f"short_{lv}.mp4"))):
-            reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=m.get("reel_picks") or ())
+            reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=m.get("reel_picks") or (), voice=voice)
         files[f"short_{lv}"] = p(f"short_{lv}.mp4")
     log(f"[{lang}] story'ler")
     ig = ch["instagram"]; picks = story_picks(S, ch); n = len(picks)

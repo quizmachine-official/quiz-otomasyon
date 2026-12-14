@@ -6,6 +6,15 @@ from concurrent.futures import ThreadPoolExecutor
 from quiz import tts
 
 L = "ABCD"
+SHORT = {
+    "tr": dict(hook_lv="{lv} turu! {n} soru, bakalım kaçını bileceksin?", hook="{n} soru geliyor! Sonuncusu çok zor, hazır mısın?",
+               ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!",
+               end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!"),
+    "en": dict(hook_lv="{lv} round! {n} questions, how many can you get?", hook="{n} questions coming up! The last one is tough, ready?",
+               ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!",
+               end="All {total} questions are on the channel! Drop your score in the comments!"),
+}
+
 TXT = {
     "tr": dict(first="Hadi başlıyoruz! Soru {n}.", q="Soru {n}.", ans="Ve doğru cevap... {l}, {o}!",
                intro="{bubble} Bugünün konusu: {title}. Her soruda beş saniyen var, hazırsan başlıyoruz!",
@@ -61,3 +70,30 @@ def narrate(S, workers=4, log=print):
     vod = {k: round(len(x) / tts.SR, 3) for k, x in vo.items()}
     log(f"[ses] {len(vo)} parça, toplam {sum(vod.values()) / 60:.1f} dk")
     return vo, vod
+
+
+def short_script(S, picks, level=None):
+    """Dikey video (Shorts/Reel) için kısa ve hızlı metin. Anahtarlar reel.py ile uyumlu: h, q{j}, a{j}, end."""
+    lang = S["lang"]; T = SHORT[lang]; n = len(picks); out = []
+    lv = (S.get("levels") or {}).get(level, level or "") if level else ""
+    out.append(("h", "co", T["hook_lv"].format(lv=lv.capitalize(), n=n) if level else T["hook"].format(n=n)))
+    for j, qi in enumerate(picks):
+        q = S["questions"][qi]
+        opts = " ".join(f"{L[k]}, {o}." for k, o in enumerate(q["opts"]))
+        out.append((f"q{j}", "host", f'{q["q"]} {opts}'))
+        final = (j == n - 1) and not level
+        out.append((f"a{j}", "co", T["fin"] if final else T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])))
+    if level:
+        out.append(("end", "co", T["end"].format(total=len(S["questions"]))))
+    return out
+
+
+def narrate_short(S, picks, level=None, workers=4):
+    """reel.render_reel için: (vo, vod) ya da hata fırlatır."""
+    if not (os.environ.get("GEMINI_TTS_KEY") or os.environ.get("GOOGLE_TTS_KEY")):
+        return None, None
+    items = short_script(S, picks, level)
+    with ThreadPoolExecutor(workers) as ex:
+        res = list(ex.map(lambda it: tts.speak(it[2], S["lang"], it[1]), items))
+    vo = {k: x for (k, _, _), x in zip(items, res)}
+    return vo, {k: round(len(x) / tts.SR, 3) for k, x in vo.items()}

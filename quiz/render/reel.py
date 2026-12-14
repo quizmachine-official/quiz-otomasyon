@@ -68,7 +68,8 @@ def frame_hook(t, S, T, n):
     img.alpha_composite(ov)
     return img
 
-def frame_q(t, S, T, q, idx, n, reveal, final):
+def frame_q(t, S, T, q, idx, n, reveal, final, R=0.0):
+    t_anim = t; t = t - R  # R: seslendirmede soru okunurken sayaç bekler
     img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     header(img, d, S)
     # soru etiketi
@@ -80,14 +81,14 @@ def frame_q(t, S, T, q, idx, n, reveal, final):
     # soru
     fq = font(F_BOLD, 70)
     lines = wrap(d, q["q"], fq, 900)
-    k = ease(t / 0.35)
+    k = ease(t_anim / 0.35)
     y = 420
     for ln in lines:
         ct(d, W / 2, y + (1 - k) * 25, ln, fq, with_alpha(WHITE, 255 * k)); y += 88
     cy = max(y + 110, 760)
     asking = t < T_ASK or final
     if t < T_ASK:
-        remain = T_ASK - t; r = 74
+        remain = min(T_ASK, T_ASK - t); r = 74
         d.ellipse((W / 2 - r, cy - r, W / 2 + r, cy + r), fill=(0, 0, 0, 70))
         d.arc((W / 2 - r, cy - r, W / 2 + r, cy + r), 0, 360, fill=(255, 255, 255, 50), width=13)
         d.arc((W / 2 - r, cy - r, W / 2 + r, cy + r), -90, -90 + 360 * remain / T_ASK, fill=RED if remain <= 2 else ORANGE, width=13)
@@ -103,7 +104,7 @@ def frame_q(t, S, T, q, idx, n, reveal, final):
     top = cy + 130; bh, gap, x0, x1 = 128, 26, 90, 990
     fo = font(F_BOLD, 50)
     for i, opt in enumerate(q["opts"]):
-        ap = ease((t - 0.3 - i * 0.09) / 0.3)
+        ap = ease((t_anim - 0.3 - i * 0.09) / 0.3)
         if ap <= 0: continue
         yy = top + i * (bh + gap); xo = (1 - ap) * 60
         card, txt, lf, edge = (20, 14, 12, int(230 * ap)), with_alpha(WHITE, 255 * ap), ORANGE, with_alpha(ORANGE, 255 * ap)
@@ -140,63 +141,99 @@ def frame_end(t, S, T):
     img.alpha_composite(ov)
     return img
 
-def scenes(S, picks):
-    n = len(picks); out = [("hook", T_HOOK, {})]
+def scenes(S, picks, vod=None):
+    v = vod or {}
+    n = len(picks); out = [("hook", max(T_HOOK, v.get("h", 0) + 0.8), {})]
     lvl = MODE["level"]
     for j, qi in enumerate(picks):
         final = (j == n - 1) and not lvl
-        out.append(("q", T_ASK + (T_END if final else T_REV), {"qi": qi, "idx": j, "final": final}))
-    if lvl: out.append(("end", 3.5, {}))
+        R = v[f"q{j}"] + 0.5 if f"q{j}" in v else 0.0
+        tail = max(T_END if final else T_REV, v.get(f"a{j}", 0) + 0.8)
+        out.append(("q", R + T_ASK + tail, {"qi": qi, "idx": j, "final": final, "R": R}))
+    if lvl: out.append(("end", max(3.5, v.get("end", 0) + 0.8), {}))
     return out
+
+def static_window(kind, dur, kw):
+    if kind == "q":
+        R = kw.get("R", 0.0)
+        return ([(1.0, R)] if R > 1.2 else []) + [(R + T_ASK + 0.6, dur)]
+    return [(1.6, dur)]
 
 def draw(kind, t, S, T, kw, n):
     if kind == "hook": return frame_hook(t, S, T, n)
     if kind == "end": return frame_end(t, S, T)
-    return frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, t >= T_ASK, kw["final"])
+    R = kw.get("R", 0.0)
+    return frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, t - R >= T_ASK, kw["final"], R)
 
-def audio(sc, path):
+def audio(sc, path, vo=None):
+    vo = vo or {}
     SR = Q.SR; total = sum(d for _, d, _ in sc)
-    buf = np.zeros(int(SR * (total + 0.3)))
+    buf = np.zeros(int(SR * (total + 0.3))); voice = np.zeros_like(buf)
     def add(x, at):
         i = int(at * SR); buf[i:i + len(x)] += x[:len(buf) - i]
+    def say(key, at):
+        x = vo.get(key)
+        if x is not None:
+            i = int(at * SR); voice[i:i + len(x)] += x[:len(voice) - i]
     t0 = 0
     for kind, dur, kw in sc:
         if kind == "hook":
             for k, f in enumerate([523.25, 659.25, 783.99]): add(Q.tone(f, 0.5, 0.2), t0 + 0.1 + k * 0.1)
+            say("h", t0 + 0.4)
         elif kind == "end":
             for k, f in enumerate([783.99, 659.25, 783.99, 1046.5]): add(Q.tone(f, 0.4, 0.18), t0 + 0.1 + k * 0.12)
+            say("end", t0 + 0.4)
         else:
+            R = kw.get("R", 0.0); j = kw["idx"]
+            say(f"q{j}", t0 + 0.2)
             for s in range(int(T_ASK)):
                 hi = T_ASK - s <= 2
-                add(Q.tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + s + 0.02)
+                add(Q.tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + R + s + 0.02)
             if kw["final"]:
-                add(Q.tone(392, 0.6, 0.2), t0 + T_ASK); add(Q.tone(523.25, 0.9, 0.2), t0 + T_ASK + 0.15)
+                add(Q.tone(392, 0.6, 0.2), t0 + R + T_ASK); add(Q.tone(523.25, 0.9, 0.2), t0 + R + T_ASK + 0.15)
             else:
-                add(Q.tone(659.25, 0.5, 0.2), t0 + T_ASK); add(Q.tone(987.77, 0.8, 0.2), t0 + T_ASK + 0.12)
+                add(Q.tone(659.25, 0.5, 0.2), t0 + R + T_ASK); add(Q.tone(987.77, 0.8, 0.2), t0 + R + T_ASK + 0.12)
+            say(f"a{j}", t0 + R + T_ASK + 0.5)
         t0 += dur
+    env = None
+    if vo:
+        pk = np.abs(voice).max() or 1.0
+        voice *= 0.85 / pk
+        buf = buf * 0.7 + voice
+        k = int(0.3 * SR)
+        act = np.convolve((np.abs(voice) > 0.02).astype(float), np.ones(k) / k, mode="same")
+        env = np.clip(act * 3, 0, 1)
     with wave.open(path, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.clip(buf, -1, 1) * 32767).astype(np.int16).tobytes())
+    return env
 
 def main():
     src, out, picks = sys.argv[1], sys.argv[2], [int(x) for x in sys.argv[3].split(",")]
     S = json.load(open(src, encoding="utf-8"))
     render_reel(S, picks, out, frames="--frames" in sys.argv)
 
-def render_level_short(S, level, out, n=4, avoid=(), frames=False):
+def render_level_short(S, level, out, n=4, avoid=(), frames=False, voice=None):
     """Uzun videonun bir zorluk bölümünden dikey Shorts: '<SEVİYE> TUR', n soru (hepsi cevaplı), sonda 'tamamı kanalda' kartı."""
     idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == level]
     pick = [i for i in idx if i not in avoid][:n]
     if len(pick) < n: pick += [i for i in idx if i not in pick][:n - len(pick)]
     MODE["level"] = level
     try:
-        return render_reel(S, pick, out, frames=frames)
+        return render_reel(S, pick, out, frames=frames, voice=voice)
     finally:
         MODE["level"] = None
 
-def render_reel(S, picks, out, frames=False):
+def render_reel(S, picks, out, frames=False, voice=None):
+    """voice: (S, picks, level) -> (vo, vod) veren fonksiyon; hata ya da None olursa seslendirmesiz üretilir."""
     T = TXT[S.get("lang", "tr")]
-    init(); sc = scenes(S, picks); n = len(picks)
+    vo = vod = None
+    if voice and not frames:
+        try:
+            vo, vod = voice(S, picks, MODE["level"])
+        except Exception as e:
+            print(f"[reel] seslendirme yok: {e!s:.150}"); vo = vod = None
+    init(); sc = scenes(S, picks, vod); n = len(picks)
     if frames:
         last = sc[-1]
         fr = [draw("hook", 1.5, S, T, {}, n), draw("q", 3.0, S, T, sc[1][2], n), draw("q", 6.5, S, T, sc[1][2], n),
@@ -208,15 +245,25 @@ def render_reel(S, picks, out, frames=False):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     for kind, dur, kw in sc:
+        wins = static_window(kind, dur, kw); cache = {}
         for f in range(int(round(dur * FPS))):
-            p.stdin.write(draw(kind, f / FPS, S, T, kw, n).convert("RGB").tobytes())
+            t = f / FPS
+            w = next((i for i, (a, b) in enumerate(wins) if a <= t < b), None)
+            if w is not None and w in cache:
+                p.stdin.write(cache[w]); continue
+            fr = draw(kind, t, S, T, kw, n).convert("RGB").tobytes()
+            if w is not None: cache[w] = fr
+            p.stdin.write(fr)
     p.stdin.close(); p.wait()
-    wav = out + ".wav"; audio(sc, wav)
+    wav = out + ".wav"; env = audio(sc, wav, vo)
     import music2
     total = sum(d for _, d, _ in sc); mus = out + ".m.wav"
     ms = S.get("music_seed")
     if ms is not None: ms = ms + 1 + 10 * (["easy", "medium", "hard", "expert"].index(MODE["level"]) + 1 if MODE["level"] else 0)
     x = music2.render(S.get("reel_music", S.get("music", "neseli")), total + 0.5, seed=ms)
+    if env is not None:
+        e = np.interp(np.arange(len(x)) / music2.SR, np.arange(len(env)) / Q.SR, env)
+        x = x * (1 - 0.65 * e)
     st = np.stack([x, np.roll(x, int(0.012 * music2.SR))], axis=1)
     with wave.open(mus, "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR); w.writeframes((st * 32767).astype(np.int16).tobytes())
