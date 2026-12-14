@@ -5,13 +5,15 @@
    "id": "JFDUnOfH5Rk",
    "channel": "tr",
    "at": "2026-12-13T22:17:15.871136+03:00",
-   "playlisted": true
+   "playlisted": true,
+   "commented": "2026-12-14T20:22:22.196274+03:00"
   },
   "youtube:tr:short:2026-12-14T19:30:00+03:00": {
    "id": "j0aazNxN6cA",
    "channel": "tr",
    "at": "2026-12-13T22:17:19.537305+03:00",
-   "playlisted": true
+   "playlisted": true,
+   "commented": "2026-12-14T20:22:22.196274+03:00"
   },
   "youtube:tr:short:2026-12-15T09:00:00+03:00": {
    "id": "o-6xqo2T98s",
@@ -95,6 +97,12 @@
    "id": "17942180496405415",
    "channel": "en",
    "at": "2026-12-14T17:44:55.528480+03:00"
+  },
+  "instagram:tr:reel:2026-12-14T20:00:00+03:00": {
+   "id": "18165906253503224",
+   "channel": "tr",
+   "at": "2026-12-14T20:21:46.509747+03:00",
+   "commented": "2026-12-14T20:22:22.196274+03:00"
   }
  },
  "errors": [],
