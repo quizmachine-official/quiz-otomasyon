@@ -86,18 +86,29 @@ def mi(word):
     return "mi"
 
 
-def lively(q, lang, k):
-    """Konuşma diline uygun, enerjik metin: şıklar 'X mi, Y mi, yoksa Z mi?' diye okunur."""
-    o = q["opts"]
+def lively(q, lang, k, S=None, prev_lvl=None):
+    """Konuşma diline uygun, enerjik metin. Eski videodaki robotun konuşma balonları da spikere okutulur."""
+    o = q["opts"]; L = "ABCD"
+    pre = []
+    if S is not None:
+        if k == 0 and S.get("intro_bubble"):
+            pre.append(S["intro_bubble"])
+        sb = (S.get("section_bubbles") or {}).get(q.get("lvl"))
+        if sb and q.get("lvl") != prev_lvl:
+            pre.append(sb)
     if lang == "tr":
-        intro = ["Hadi başlıyoruz! İlk soru:", "Sıradaki soru geliyor!", "Bakalım bunu bilecek misin?"][k % 3]
-        if any(ch.isdigit() for x in o for ch in x):
-            opts = ", ".join(o[:-1]) + ", yoksa " + o[-1] + "?"
-        else:
-            opts = ", ".join(f"{x} {mi(x)}" for x in o[:-1]) + ", yoksa " + o[-1] + " " + mi(o[-1]) + "?"
-        return f"{intro} {q['q']} {opts}", "Beş saniyen var!", f"Ve doğru cevap... {o[q['a']]}!"
-    intro = ["Let's go! First question:", "Here comes the next one!", "Let's see if you know this one!"][k % 3]
-    return f"{intro} {q['q']} Is it {', '.join(o[:-1])}, or {o[-1]}?", "You've got five seconds!", f"And the answer is... {o[q['a']]}!"
+        intro = q.get("bubble_ask") or ["Hadi başlıyoruz! İlk soru:", "Sıradaki soru geliyor!", "Bakalım bunu bilecek misin?"][k % 3]
+        opts = " ".join(f"{L[j]}, {x}." for j, x in enumerate(o))
+        ans = f"Ve doğru cevap... {L[q['a']]}, {o[q['a']]}!"
+        say = "Beş saniyen var!"
+    else:
+        intro = q.get("bubble_ask") or ["Let's go! First question:", "Here comes the next one!", "Let's see if you know this one!"][k % 3]
+        opts = " ".join(f"{L[j]}, {x}." for j, x in enumerate(o))
+        ans = f"And the answer is... {L[q['a']]}, {o[q['a']]}!"
+        say = "You've got five seconds!"
+    if q.get("bubble_reveal"):
+        ans += " " + q["bubble_reveal"]
+    return " ".join(pre + [intro, q["q"], opts]), say, ans
 
 
 def clip(S, lang, model, idxs, out, tmp, style="lively", speed=1.0):
@@ -111,7 +122,7 @@ def clip(S, lang, model, idxs, out, tmp, style="lively", speed=1.0):
         social.story_q(S, i, qi, num=k + 1, total=len(idxs), foot=" ")
         social.story_answer(S, i, ai)
         if style == "lively":
-            txt, say, dog = lively(q, lang, k)
+            txt, say, dog = lively(q, lang, k, S, S["questions"][idxs[k - 1]].get("lvl") if k else None)
         else:
             txt = W["soru"].format(n=W["n"][k]) + " " + q["q"] + " " + " ".join(f"{LET[j]}: {o}." for j, o in enumerate(q["opts"]))
             say, dog = W["say"], W["dogru"].format(l=LET[q["a"]], o=q["opts"][q["a"]])
@@ -153,10 +164,7 @@ def main(outdir):
     os.makedirs(outdir, exist_ok=True); tmp = os.path.join(outdir, "tmp"); os.makedirs(tmp, exist_ok=True)
     if os.environ.get("GOOGLE_TTS_KEY"):
         # (ad, model, hız): enerjik metin; Chirp 3 HD biraz hızlı + Gemini TTS sunucu üslubuyla
-        V = {"tr_chirp_Charon": ("tr-TR-Chirp3-HD-Charon", 1.12), "tr_chirp_Kore": ("tr-TR-Chirp3-HD-Kore", 1.12),
-             "tr_gemini_Charon": ("gemini:tr-TR:Charon", 1.0), "tr_gemini_Puck": ("gemini:tr-TR:Puck", 1.0),
-             "tr_gemini_Kore": ("gemini:tr-TR:Kore", 1.0), "tr_gemini_Zephyr": ("gemini:tr-TR:Zephyr", 1.0),
-             "en_gemini_Puck": ("gemini:en-US:Puck", 1.0), "en_gemini_Kore": ("gemini:en-US:Kore", 1.0)}
+        V = {"tr_erkek_Puck": ("tr-TR-Chirp3-HD-Puck", 1.12), "tr_erkek_Sadachbia": ("tr-TR-Chirp3-HD-Sadachbia", 1.12), "tr_erkek_Achird": ("tr-TR-Chirp3-HD-Achird", 1.12), "tr_erkek_Zubenelgenubi": ("tr-TR-Chirp3-HD-Zubenelgenubi", 1.12), "tr_erkek_Fenrir": ("tr-TR-Chirp3-HD-Fenrir", 1.12), "tr_kadin_Laomedeia": ("tr-TR-Chirp3-HD-Laomedeia", 1.12), "tr_kadin_Autonoe": ("tr-TR-Chirp3-HD-Autonoe", 1.12), "tr_kadin_Zephyr": ("tr-TR-Chirp3-HD-Zephyr", 1.12), "tr_kadin_Pulcherrima": ("tr-TR-Chirp3-HD-Pulcherrima", 1.12), "tr_kadin_Aoede": ("tr-TR-Chirp3-HD-Aoede", 1.12)}
     else:
         V = get_voices(os.path.join(outdir, "voices"))
     import datetime
