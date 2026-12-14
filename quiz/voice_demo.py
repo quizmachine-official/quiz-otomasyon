@@ -29,13 +29,25 @@ def get_voices(cache):
     return out
 
 
+STYLE = {"tr": "Enerjik, samimi ve heyecanlı bir bilgi yarışması sunucusu gibi oku. Doğal tonlama, gülümseyen bir ses, akıcı ve canlı bir tempo.",
+         "en": "Read like an energetic, warm and excited game-show host. Natural intonation, a smiling voice, lively and fluent pace."}
+
+
 def gtts(voice, text, path, speed=1.0):
-    """Google Cloud Text-to-Speech (Chirp 3 HD). voice: 'tr-TR-Chirp3-HD-Charon' gibi."""
+    """Google Cloud Text-to-Speech. voice: 'tr-TR-Chirp3-HD-Charon' (Chirp 3 HD) ya da 'gemini:tr-TR:Charon' (Gemini TTS)."""
     import base64, requests
+    if voice.startswith("gemini:"):
+        _, lc, name = voice.split(":")
+        body = {"input": {"text": text, "prompt": STYLE[lc[:2]]},
+                "voice": {"languageCode": lc, "name": name, "modelName": "gemini-2.5-flash-tts"},
+                "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR}}
+    else:
+        body = {"input": {"text": text}, "voice": {"languageCode": voice[:5], "name": voice},
+                "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": speed}}
     r = requests.post("https://texttospeech.googleapis.com/v1/text:synthesize",
-                      params={"key": os.environ["GOOGLE_TTS_KEY"]}, timeout=60,
-                      json={"input": {"text": text}, "voice": {"languageCode": voice[:5], "name": voice},
-                            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR, "speakingRate": speed}})
+                      params={"key": os.environ["GOOGLE_TTS_KEY"]}, timeout=120, json=body)
+    if r.status_code >= 400:
+        print("TTS hata:", r.status_code, r.text[:300])
     r.raise_for_status()
     open(path, "wb").write(base64.b64decode(r.json()["audioContent"]))
     with wave.open(path) as w:
@@ -43,7 +55,7 @@ def gtts(voice, text, path, speed=1.0):
 
 
 def tts(model, text, path, speed=1.0):
-    if model.startswith(("tr-TR-", "en-US-")):
+    if model.startswith(("tr-TR-", "en-US-", "gemini:")):
         return gtts(model, text, path, speed)
     from piper import PiperVoice
     v = PiperVoice.load(model)
@@ -64,7 +76,31 @@ def beep(f=880, d=0.07, v=0.25):
     return np.sin(2 * np.pi * f * t) * np.exp(-t * 30) * v
 
 
-def clip(S, lang, model, idxs, out, tmp):
+def mi(word):
+    """Türkçe soru eki: ünlü uyumuna göre mı/mi/mu/mü."""
+    for ch in reversed(word.lower()):
+        if ch in "aı": return "mı"
+        if ch in "ei": return "mi"
+        if ch in "ou": return "mu"
+        if ch in "öü": return "mü"
+    return "mi"
+
+
+def lively(q, lang, k):
+    """Konuşma diline uygun, enerjik metin: şıklar 'X mi, Y mi, yoksa Z mi?' diye okunur."""
+    o = q["opts"]
+    if lang == "tr":
+        intro = ["Hadi başlıyoruz! İlk soru:", "Sıradaki soru geliyor!", "Bakalım bunu bilecek misin?"][k % 3]
+        if any(ch.isdigit() for x in o for ch in x):
+            opts = ", ".join(o[:-1]) + ", yoksa " + o[-1] + "?"
+        else:
+            opts = ", ".join(f"{x} {mi(x)}" for x in o[:-1]) + ", yoksa " + o[-1] + " " + mi(o[-1]) + "?"
+        return f"{intro} {q['q']} {opts}", "Beş saniyen var!", f"Ve doğru cevap... {o[q['a']]}!"
+    intro = ["Let's go! First question:", "Here comes the next one!", "Let's see if you know this one!"][k % 3]
+    return f"{intro} {q['q']} Is it {', '.join(o[:-1])}, or {o[-1]}?", "You've got five seconds!", f"And the answer is... {o[q['a']]}!"
+
+
+def clip(S, lang, model, idxs, out, tmp, style="lively", speed=1.0):
     W = {"tr": dict(n=["bir", "iki", "üç"], soru="Soru {n}.", dogru="Doğru cevap: {l}, {o}!", say="Süreniz başladı!"),
          "en": dict(n=["one", "two", "three"], soru="Question {n}.", dogru="The answer is {l}: {o}!", say="Your time starts now!")}[lang]
     segs, voice = [], []  # (görsel, süre), (başlangıç, ses)
@@ -74,15 +110,19 @@ def clip(S, lang, model, idxs, out, tmp):
         qi, ai = f"{tmp}/q{k}.jpg", f"{tmp}/a{k}.jpg"
         social.story_q(S, i, qi, num=k + 1, total=len(idxs), foot=" ")
         social.story_answer(S, i, ai)
-        txt = W["soru"].format(n=W["n"][k]) + " " + q["q"] + " " + " ".join(f"{LET[j]}: {o}." for j, o in enumerate(q["opts"]))
-        a = tts(model, txt, f"{tmp}/v.wav"); voice.append((t + 0.3, a))
-        b = tts(model, W["say"], f"{tmp}/v.wav"); tb = t + 0.3 + len(a) / SR + 0.3; voice.append((tb, b))
+        if style == "lively":
+            txt, say, dog = lively(q, lang, k)
+        else:
+            txt = W["soru"].format(n=W["n"][k]) + " " + q["q"] + " " + " ".join(f"{LET[j]}: {o}." for j, o in enumerate(q["opts"]))
+            say, dog = W["say"], W["dogru"].format(l=LET[q["a"]], o=q["opts"][q["a"]])
+        a = tts(model, txt, f"{tmp}/v.wav", speed); voice.append((t + 0.3, a))
+        b = tts(model, say, f"{tmp}/v.wav", speed); tb = t + 0.3 + len(a) / SR + 0.3; voice.append((tb, b))
         cd = tb + len(b) / SR + 0.2
         for s in range(5):
             voice.append((cd + s, beep(1320 if s == 4 else 880)))
         qdur = cd + 5.2 - t
         segs.append((qi, qdur)); t += qdur
-        c = tts(model, W["dogru"].format(l=LET[q["a"]], o=q["opts"][q["a"]]) + " " + q.get("why", ""), f"{tmp}/v.wav")
+        c = tts(model, dog + " " + q.get("why", ""), f"{tmp}/v.wav", speed)
         voice.append((t + 0.2, c))
         adur = 0.2 + len(c) / SR + 1.0
         segs.append((ai, adur)); t += adur
@@ -112,8 +152,11 @@ def clip(S, lang, model, idxs, out, tmp):
 def main(outdir):
     os.makedirs(outdir, exist_ok=True); tmp = os.path.join(outdir, "tmp"); os.makedirs(tmp, exist_ok=True)
     if os.environ.get("GOOGLE_TTS_KEY"):
-        V = {f"tr-TR-Chirp3-HD-{n}": f"tr-TR-Chirp3-HD-{n}" for n in ("Charon", "Fenrir", "Orus", "Kore", "Aoede", "Leda")}
-        V.update({f"en-US-Chirp3-HD-{n}": f"en-US-Chirp3-HD-{n}" for n in ("Charon", "Kore")})
+        # (ad, model, hız): enerjik metin; Chirp 3 HD biraz hızlı + Gemini TTS sunucu üslubuyla
+        V = {"tr_chirp_Charon": ("tr-TR-Chirp3-HD-Charon", 1.12), "tr_chirp_Kore": ("tr-TR-Chirp3-HD-Kore", 1.12),
+             "tr_gemini_Charon": ("gemini:tr-TR:Charon", 1.0), "tr_gemini_Puck": ("gemini:tr-TR:Puck", 1.0),
+             "tr_gemini_Kore": ("gemini:tr-TR:Kore", 1.0), "tr_gemini_Zephyr": ("gemini:tr-TR:Zephyr", 1.0),
+             "en_gemini_Puck": ("gemini:en-US:Puck", 1.0), "en_gemini_Kore": ("gemini:en-US:Kore", 1.0)}
     else:
         V = get_voices(os.path.join(outdir, "voices"))
     import datetime
@@ -125,7 +168,13 @@ def main(outdir):
         for name, model in V.items():
             if name[:2] != lang:
                 continue
-            clip(S, lang, model, idxs, os.path.join(outdir, f"ornek_{name}.mp4"), tmp)
+            spd = 1.0
+            if isinstance(model, tuple):
+                model, spd = model
+            try:
+                clip(S, lang, model, idxs, os.path.join(outdir, f"ornek_{name}.mp4"), tmp, speed=spd)
+            except Exception as e:
+                print(f"{name} başarısız: {e}")
 
 
 if __name__ == "__main__":
