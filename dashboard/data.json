@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:08:20.114522+03:00",
+ "updated": "2026-12-14T23:49:56.651601+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -586,7 +586,7 @@
       "published": "2026-12-14T18:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -612,7 +612,7 @@
       "published": "2026-12-14T14:00:26Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -1084,7 +1084,7 @@
    "tr_ig_likes": 2,
    "en_yt_subs": 2,
    "en_yt_views": 167,
-   "en_yt_short_views": 258,
+   "en_yt_short_views": 260,
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -1334,8 +1334,8 @@
      "sub": "cevaplar",
      "theme": "Science: The Human Body",
      "at": "2026-12-14T22:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18109784831376386",
      "error": null
     }
    ]
@@ -1812,27 +1812,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-14T18:50:25Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49365092885"
+    "at": "2026-12-14T20:12:12Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49381862856"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-14T20:07:58Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49380990865"
+    "at": "2026-12-14T20:49:36Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49389438316"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 384,
+   "used": 386,
    "limit": 2000,
    "per_day": 64,
-   "projected": 1481,
-   "per_month_at_pace": 1982,
+   "projected": 1482,
+   "per_month_at_pace": 1983,
    "by_workflow": {
     "Günlük üretim": 196,
-    "Instagram paylaşımları": 98,
-    "İstatistik": 34,
+    "Instagram paylaşımları": 99,
+    "İstatistik": 35,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
@@ -1847,7 +1847,7 @@
   "tts": {
    "month": "2026-12",
    "gemini_usd": 0.47,
-   "cap_usd": 15.0,
+   "cap_usd": 20.0,
    "gemini_min": 30.9,
    "chirp_chars": 0,
    "chirp_free": 1000000,
