@@ -119,15 +119,17 @@ def render_all(S, day, outdir, row, log=log):
             vo, vod = narrate(S, log=log)
             if vod:
                 S["_vod"] = vod
+                S["_note0"] = S["intro_note"]
+                S["intro_note"] = S["intro_note"].replace("7", "5")  # sesliyse okunduktan sonra 5 sn
         try:
             quiz_long.render_video(S, p("video.mp4"), workers=4, vo=vo)
         except Exception as e:
             if not vo:
                 raise
             log(f"[{lang}] seslendirmeli video başarısız ({e!s:.120}), seslendirmesiz yeniden üretiliyor")
-            S.pop("_vod", None)
+            S.pop("_vod", None); S["intro_note"] = S.get("_note0", S["intro_note"])
             quiz_long.render_video(S, p("video.mp4"), workers=4)
-        S.pop("_vod", None)  # Shorts/Reel şimdilik eski (seslendirmesiz) zamanlamayla
+        S.pop("_vod", None); S["intro_note"] = S.pop("_note0", S["intro_note"])  # Shorts/Reel şimdilik eski (seslendirmesiz) zamanlamayla
     files["video"] = p("video.mp4")
     log(f"[{lang}] kapak")
     thumb.main(m.get("thumb_top") or S["title"], s["thumb_n"].format(n=len(S["questions"])),

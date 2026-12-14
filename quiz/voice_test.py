@@ -13,7 +13,7 @@ def main(day, lang, n, out):
     S["questions"] = S["questions"][:n]
     S["music_seed"] = int(day.replace("-", "")) * 10
     t0 = time.time(); vo, vod = narrate(S); t1 = time.time()
-    if vod: S["_vod"] = vod
+    if vod: S["_vod"] = vod; S["intro_note"] = S["intro_note"].replace("7", "5")
     dur = quiz_long.render_video(S, out, workers=4, vo=vo); t2 = time.time()
     print(f"SONUC ses {t1-t0:.0f} sn, çizim {t2-t1:.0f} sn, video {dur:.0f} sn")
 
