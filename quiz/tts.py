@@ -8,7 +8,7 @@ import numpy as np
 SR = 44100
 USAGE = os.path.join(os.path.dirname(__file__), "..", "state", "tts_usage.json")
 
-MONTHLY_CAP_USD = float(os.environ.get("TTS_MONTHLY_CAP_USD", "15"))  # aşılırsa ay sonuna kadar Chirp
+MONTHLY_CAP_USD = float(os.environ.get("TTS_MONTHLY_CAP_USD", "20"))  # aşılırsa ay sonuna kadar Chirp
 PRICE_AUDIO_PER_M = 10.0   # Gemini 2.5 Flash TTS: 1M ses jetonu (25 jeton/sn) başına $
 PRICE_TEXT_PER_M = 0.50    # 1M metin jetonu başına $
 TOKENS_PER_SEC = 25
