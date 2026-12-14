@@ -13,6 +13,9 @@ def main(day, lang, n, out):
     S["questions"] = S["questions"][:n]
     S["music_seed"] = int(day.replace("-", "")) * 10
     t0 = time.time(); vo, vod = narrate(S); t1 = time.time()
+    from quiz.narrate import script
+    for k, role, txt in script(S):
+        if vod and k in vod: print(f"PARCA {k} {role} {len(txt)} kr {vod[k]:.1f} sn {len(txt)/max(vod[k],0.1):.1f} kr/sn | {txt[:60]}")
     if vod: S["_vod"] = vod; S["intro_note"] = S["intro_note"].replace("7", "5")
     dur = quiz_long.render_video(S, out, workers=4, vo=vo); t2 = time.time()
     print(f"SONUC ses {t1-t0:.0f} sn, çizim {t2-t1:.0f} sn, video {dur:.0f} sn")
