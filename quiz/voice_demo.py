@@ -123,7 +123,7 @@ def mi(word):
     return "mi"
 
 
-def lively(q, lang, k, S=None, prev_lvl=None):
+def lively(q, lang, k, S=None, prev_lvl=None, duo=False):
     """Konuşma diline uygun, enerjik metin. Eski videodaki robotun konuşma balonları da spikere okutulur."""
     o = q["opts"]; L = "ABCD"
     pre = []
@@ -145,6 +145,8 @@ def lively(q, lang, k, S=None, prev_lvl=None):
         say = "You've got five seconds!"
     if q.get("bubble_reveal"):
         ans += " " + q["bubble_reveal"]
+    if duo:
+        return " ".join(pre), " ".join([intro, q["q"], opts]), say, ans
     return " ".join(pre + [intro, q["q"], opts]), say, ans
 
 
@@ -158,19 +160,28 @@ def clip(S, lang, model, idxs, out, tmp, style="lively", speed=1.0):
         qi, ai = f"{tmp}/q{k}.jpg", f"{tmp}/a{k}.jpg"
         social.story_q(S, i, qi, num=k + 1, total=len(idxs), foot=" ")
         social.story_answer(S, i, ai)
-        if style == "lively":
-            txt, say, dog = lively(q, lang, k, S, S["questions"][idxs[k - 1]].get("lvl") if k else None)
+        seg0 = t
+        host = co = model
+        if isinstance(model, (list, tuple)):
+            host, co = model
+        prev = S["questions"][idxs[k - 1]].get("lvl") if k else None
+        if host != co:  # iki sunucu: kadın açılış/yorum + cevap, erkek soru
+            pre, txt, say, dog = lively(q, lang, k, S, prev, duo=True)
+            if pre:
+                p0 = tts(co, pre, f"{tmp}/v.wav", speed); voice.append((t + 0.3, p0)); t += 0.3 + len(p0) / SR + 0.2
+        elif style == "lively":
+            txt, say, dog = lively(q, lang, k, S, prev)
         else:
             txt = W["soru"].format(n=W["n"][k]) + " " + q["q"] + " " + " ".join(f"{LET[j]}: {o}." for j, o in enumerate(q["opts"]))
             say, dog = W["say"], W["dogru"].format(l=LET[q["a"]], o=q["opts"][q["a"]])
-        a = tts(model, txt, f"{tmp}/v.wav", speed); voice.append((t + 0.3, a))
-        b = tts(model, say, f"{tmp}/v.wav", speed); tb = t + 0.3 + len(a) / SR + 0.3; voice.append((tb, b))
+        a = tts(host, txt, f"{tmp}/v.wav", speed); voice.append((t + 0.3, a))
+        b = tts(host, say, f"{tmp}/v.wav", speed); tb = t + 0.3 + len(a) / SR + 0.3; voice.append((tb, b))
         cd = tb + len(b) / SR + 0.2
         for s in range(5):
             voice.append((cd + s, beep(1320 if s == 4 else 880)))
-        qdur = cd + 5.2 - t
-        segs.append((qi, qdur)); t += qdur
-        c = tts(model, dog + " " + q.get("why", ""), f"{tmp}/v.wav", speed)
+        qdur = cd + 5.2 - seg0
+        segs.append((qi, qdur)); t = seg0 + qdur
+        c = tts(co, dog + " " + q.get("why", ""), f"{tmp}/v.wav", speed)
         voice.append((t + 0.2, c))
         adur = 0.2 + len(c) / SR + 1.0
         segs.append((ai, adur)); t += adur
@@ -201,10 +212,8 @@ def main(outdir):
     os.makedirs(outdir, exist_ok=True); tmp = os.path.join(outdir, "tmp"); os.makedirs(tmp, exist_ok=True)
     if os.environ.get("GOOGLE_TTS_KEY"):
         # (ad, model, hız): enerjik metin; Chirp 3 HD biraz hızlı + Gemini TTS sunucu üslubuyla
-        V = {"tr_dogal_erkek_Achird": ("calm:tr-TR-Chirp3-HD-Achird", 1.06), "tr_dogal_kadin_Aoede": ("calm:tr-TR-Chirp3-HD-Aoede", 1.06)}
-        if os.environ.get("GEMINI_TTS_KEY"):
-            V.update({"tr_gemini_erkek_Achird": ("vertex:tr:Achird", 1.0), "tr_gemini_kadin_Aoede": ("vertex:tr:Aoede", 1.0),
-                      "tr_gemini_erkek_Puck": ("vertex:tr:Puck", 1.0), "tr_gemini_kadin_Laomedeia": ("vertex:tr:Laomedeia", 1.0)})
+        V = {"tr_ikili_Achird_Aoede": (("vertex:tr:Achird", "vertex:tr:Aoede"), 1.0),
+             "en_ikili_Achird_Aoede": (("vertex:en:Achird", "vertex:en:Aoede"), 1.0)}
     else:
         V = get_voices(os.path.join(outdir, "voices"))
     import datetime
