@@ -113,7 +113,21 @@ def render_all(S, day, outdir, row, log=log):
     reuse = os.environ.get("QUIZ_REUSE") == "1"  # geliştirme: var olan videoyu yeniden üretme
     log(f"[{lang}] uzun video")
     if not (reuse and os.path.exists(p("video.mp4"))):
-        quiz_long.render_video(S, p("video.mp4"), workers=4)
+        vo = None
+        if CFG.get("voiceover", {}).get("enabled"):
+            from quiz.narrate import narrate
+            vo, vod = narrate(S, log=log)
+            if vod:
+                S["_vod"] = vod
+        try:
+            quiz_long.render_video(S, p("video.mp4"), workers=4, vo=vo)
+        except Exception as e:
+            if not vo:
+                raise
+            log(f"[{lang}] seslendirmeli video başarısız ({e!s:.120}), seslendirmesiz yeniden üretiliyor")
+            S.pop("_vod", None)
+            quiz_long.render_video(S, p("video.mp4"), workers=4)
+        S.pop("_vod", None)  # Shorts/Reel şimdilik eski (seslendirmesiz) zamanlamayla
     files["video"] = p("video.mp4")
     log(f"[{lang}] kapak")
     thumb.main(m.get("thumb_top") or S["title"], s["thumb_n"].format(n=len(S["questions"])),

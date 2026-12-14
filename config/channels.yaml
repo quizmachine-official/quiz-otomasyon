@@ -1,6 +1,10 @@
 # Kanal ayarları. Saatler Türkiye saatidir (Europe/Istanbul).
 timezone: Europe/Istanbul
 
+# İki sunuculu seslendirme (uzun video). Kapatmak için enabled: false
+voiceover:
+  enabled: true
+
 models:
   generate: claude-sonnet-5-5     # soruları yazan model
   verify: claude-sonnet-5-5       # cevapları ayrıca kontrol eden model

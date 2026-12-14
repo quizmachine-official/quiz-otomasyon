@@ -38,6 +38,8 @@ jobs:
       - name: İçeriği üret
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
         run: python -m quiz.build_day --date ${{ steps.d.outputs.date }}
       - name: YouTube'a zamanlanmış yükle
         if: env.HAS_YT == 'true'

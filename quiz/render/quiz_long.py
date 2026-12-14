@@ -177,7 +177,7 @@ def frame_intro(t, S):
     while d.textlength(note, font=fn) > W - x - 70 and fn.size > 26:
         fn = font(F_REG, fn.size - 1)
     d.text((x + (1 - a3) * 40, 670), note, font=fn, fill=with_alpha(SOFT, 255 * a3))
-    if S.get("intro_bubble"):
+    if S.get("intro_bubble") and not S.get("_vod"):
         bubble(d, 560, 820, S["intro_bubble"], ease((t - 1.3) / 0.4), max_w=560, size=36, tail="left") if False else None
         ab = ease((t - 1.3) / 0.4)
         if ab > 0:
@@ -190,17 +190,17 @@ def brand_ov(img, S):
     d = ImageDraw.Draw(img)
     brand(d, 70, H - 90, 36, S)
 
-def frame_section(t, S, lvl, a, b):
+def frame_section(t, S, lvl, a, b, dur=None):
     img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     k = pop(t / 0.5)
-    fade = 1 - ease((t - (T_SECTION - 0.35)) / 0.35)
+    fade = 1 - ease((t - ((dur or T_SECTION) - 0.35)) / 0.35)
     paste_mascot(img, 220, W / 2, 380, scale=max(0.01, k), alpha=fade)
     f = font(F_BOLD, 170)
     txt = S["levels"][lvl]
     ctext(d, W / 2, 530 + (1 - ease(t / 0.5)) * 30, txt, f, with_alpha(WHITE, 255 * ease(t / 0.4) * fade))
     ctext(d, W / 2, 740, S["section_range"].format(a=a, b=b), font(F_REG, 48), with_alpha(ORANGE, 255 * ease((t - 0.3) / 0.4) * fade))
     sb = S.get("section_bubbles", {}).get(lvl)
-    if sb:
+    if sb and not S.get("_vod"):
         bubble(d, W / 2 + 130, 380, sb, ease((t - 0.5) / 0.3) * fade, max_w=520, size=34)
     img.alpha_composite(ov)
     return img
@@ -228,12 +228,15 @@ def glow_layer(qi, revealed, gx0, gy0, bw, bh, gx, gy):
 
 CUR_Q = None
 GLOW_PENDING = []
-def frame_question(t, S, qi):
+def frame_question(t, S, qi, R=0.0, TA=None):
+    """R: seslendirmeli videoda soru okunurken geçen süre (sayaç bekler); TA: cevap süresi."""
     global CUR_Q
     q = S["questions"][qi]; CUR_Q = q
+    TA = TA or T_ASK; tm = t - R
+    voiced = bool(S.get("_vod"))
     img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     top_bar(img, d, S, qi, q["lvl"])
-    asking = t < T_ASK
+    asking = tm < TA
 
     # soru
     fq = font(F_BOLD, 66)
@@ -248,11 +251,11 @@ def frame_question(t, S, qi):
     # sayaç / onay
     cx, cy, r = W / 2, qb + 105, 66
     if asking:
-        remain = T_ASK - t
+        remain = min(TA, TA - tm)
         col = RED if remain <= 3 else ORANGE
-        ring(d, cx, cy, r, remain / T_ASK, col, str(max(1, math.ceil(remain))))
+        ring(d, cx, cy, r, remain / TA, col, str(max(1, math.ceil(remain))))
     else:
-        s = pop((t - T_ASK) / 0.35)
+        s = pop((tm - TA) / 0.35)
         rr = r * max(0.01, s)
         d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=GREEN)
         if s > 0.5:
@@ -260,14 +263,16 @@ def frame_question(t, S, qi):
             d.line(pts, fill=WHITE, width=13, joint="curve")
 
     # Q-Bot ve konuşma balonu (sayacın sağında)
-    has_b = bool(q.get("bubble_ask") or q.get("bubble_reveal"))
+    has_b = bool(q.get("bubble_ask") or q.get("bubble_reveal")) and not voiced  # sesliyse yorumları sunucu söyler
     mb = pop((t - 0.5) / 0.5) if has_b else 0
     if mb > 0:
         paste_mascot(img, 120, 1150, cy, scale=max(0.01, mb))
-    if asking:
+    if voiced:
+        pass
+    elif asking:
         bubble(d, 1215, cy, q.get("bubble_ask", ""), ease((t - 0.8) / 0.3), max_w=520)
     else:
-        bubble(d, 1215, cy, q.get("bubble_reveal", ""), ease((t - T_ASK - 0.4) / 0.3), max_w=520)
+        bubble(d, 1215, cy, q.get("bubble_reveal", ""), ease((tm - TA - 0.4) / 0.3), max_w=520)
 
     # şıklar (2x2)
     fo, fl = font(F_BOLD, 46), font(F_BOLD, 40)
@@ -282,7 +287,7 @@ def frame_question(t, S, qi):
         y0 = gy0 + row_i * (bh + gy)
         card, txt, lfill, ltxt, edge = (20, 14, 12, int(230 * ap)), with_alpha(WHITE, 255 * ap), ORANGE, WHITE, with_alpha(ORANGE, 255 * ap)
         if not asking:
-            rp = ease((t - T_ASK) / 0.3)
+            rp = ease((tm - TA) / 0.3)
             if i == q["a"]:
                 card, txt, lfill, edge = GREEN + (255,), WHITE, GREEN_D, GREEN
             else:
@@ -307,7 +312,7 @@ def frame_question(t, S, qi):
 
     # açıklama
     if not asking:
-        a = ease((t - T_ASK - 0.35) / 0.4)
+        a = ease((tm - TA - 0.35) / 0.4)
         fw = font(F_REG, 40)
         while d.textlength(q["why"], font=fw) > 1660 and fw.size > 26:
             fw = font(F_REG, fw.size - 2)
@@ -321,11 +326,11 @@ def frame_question(t, S, qi):
     img.alpha_composite(ov)
     return img
 
-def frame_fact(t, S, qi):
+def frame_fact(t, S, qi, dur=None):
     q = S["questions"][qi]
     img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     top_bar(img, d, S, qi, q["lvl"])
-    fade = 1 - ease((t - (T_FACT - 0.35)) / 0.35)
+    fade = 1 - ease((t - ((dur or T_FACT) - 0.35)) / 0.35)
     k = pop(t / 0.5)
     paste_mascot(img, 300, 400, 560, scale=max(0.01, k), alpha=fade)
     a = ease((t - 0.25) / 0.4) * fade
@@ -382,28 +387,52 @@ def frame_outro(t, S):
     return img
 
 # ---------- zaman çizelgesi ----------
+T_ASK_VOICED = 5.0   # seslendirmeli videoda soru okunduktan sonraki düşünme süresi
+
 def timeline(S):
-    scenes = [("intro", T_INTRO, {})]
+    v = S.get("_vod") or {}
+    scenes = [("intro", max(T_INTRO, v.get("intro", 0) + 1.2), {})]
     qs = S["questions"]; prev = None
     for i, q in enumerate(qs):
         if q["lvl"] != prev:
             j = i
             while j + 1 < len(qs) and qs[j + 1]["lvl"] == q["lvl"]: j += 1
-            scenes.append(("section", T_SECTION, {"lvl": q["lvl"], "a": i + 1, "b": j + 1}))
+            d = max(T_SECTION, v.get(f"sec_{q['lvl']}", 0) + 0.9)
+            scenes.append(("section", d, {"lvl": q["lvl"], "a": i + 1, "b": j + 1, "dur": d}))
             prev = q["lvl"]
-        scenes.append(("question", T_ASK + T_REVEAL, {"qi": i}))
+        if f"q{i}" in v:
+            R = v[f"q{i}"] + 0.6
+            scenes.append(("question", R + T_ASK_VOICED + max(T_REVEAL, v.get(f"a{i}", 0) + 1.2),
+                           {"qi": i, "R": R, "TA": T_ASK_VOICED}))
+        else:
+            scenes.append(("question", T_ASK + T_REVEAL, {"qi": i}))
         if q.get("fact"):
-            scenes.append(("fact", T_FACT, {"qi": i}))
+            d = max(T_FACT, v.get(f"f{i}", 0) + 1.2)
+            scenes.append(("fact", d, {"qi": i, "dur": d}))
     scenes.append(("score", T_SCORE, {}))
-    scenes.append(("outro", T_OUTRO, {}))
+    scenes.append(("outro", max(T_OUTRO, v.get("outro", 0) + 1.5), {}))
     return scenes
+
+def static_window(kind, dur, kw):
+    """Görüntünün değişmediği aralık (çizim önbelleği için)."""
+    if kind == "question":
+        R, TA = kw.get("R", 0.0), kw.get("TA", T_ASK)
+        w = [(1.4, R)] if R > 1.6 else []
+        return w + [(R + TA + 1.0, dur)]
+    if kind in ("section", "fact"):
+        return [(1.2, dur - 0.4)]
+    if kind in ("intro", "outro"):
+        return [(2.2, dur)]
+    if kind == "score":
+        return [(2.4, dur)]
+    return []
 
 def draw(kind, t, S, kw):
     if kind == "intro": return frame_intro(t, S)
     if kind == "section": return frame_section(t, S, **kw)
-    if kind == "question": return frame_question(t, S, kw["qi"])
+    if kind == "question": return frame_question(t, S, kw["qi"], kw.get("R", 0.0), kw.get("TA"))
     if kind == "score": return frame_score(t, S)
-    if kind == "fact": return frame_fact(t, S, kw["qi"])
+    if kind == "fact": return frame_fact(t, S, kw["qi"], kw.get("dur"))
     return frame_outro(t, S)
 
 def render_scene(args):
@@ -414,8 +443,16 @@ def render_scene(args):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
                           "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
+    wins = static_window(kind, dur, kw); cache = {}
     for f in range(n):
-        p.stdin.write(draw(kind, f / FPS, S, kw).convert("RGB").tobytes())
+        t = f / FPS
+        w = next((i for i, (a, b) in enumerate(wins) if a <= t < b), None)
+        if w is not None and w in cache:
+            p.stdin.write(cache[w]); continue
+        fr = draw(kind, t, S, kw).convert("RGB").tobytes()
+        if w is not None:
+            cache[w] = fr
+        p.stdin.write(fr)
     p.stdin.close()
     if p.wait() == 0: os.replace(tmp, path)
     return path
@@ -427,9 +464,15 @@ def tone(freq, dur, vol=0.3, decay=6.0, harm=(1.0, 0.3)):
     w = sum(a * np.sin(2 * np.pi * freq * (i + 1) * t) for i, a in enumerate(harm))
     return vol * w * np.exp(-decay * t) * np.minimum(1, t * 400)
 
-def build_audio(S, scenes, path):
+def build_audio(S, scenes, path, vo=None):
+    """Efektler + (varsa) sunucu sesleri. Ses izinin zarfını müziği kısmak için döndürür."""
+    vo = vo or {}
     total = sum(d for _, d, _ in scenes)
-    buf = np.zeros(int(SR * (total + 0.5)))
+    buf = np.zeros(int(SR * (total + 0.5))); voice = np.zeros_like(buf)
+    def say(key, at):
+        x = vo.get(key)
+        if x is not None:
+            i = int(at * SR); voice[i:i + len(x)] += x[:len(voice) - i]
     def add(x, at):
         i = int(at * SR); buf[i:i + len(x)] += x[:len(buf) - i]
     t0 = 0.0
@@ -437,18 +480,24 @@ def build_audio(S, scenes, path):
         if kind == "intro":
             for k, f in enumerate([523.25, 659.25, 783.99, 1046.5]):
                 add(tone(f, 0.6, 0.22), t0 + 0.15 + k * 0.12)
+            say("intro", t0 + 0.9)
         elif kind == "section":
+            say(f"sec_{kw['lvl']}", t0 + 0.4)
             n = np.random.default_rng(1).standard_normal(int(SR * 0.5))
             env = np.sin(np.linspace(0, np.pi, len(n))) ** 2
             add(0.05 * n * env, t0)
             add(tone(880, 0.4, 0.15), t0 + 0.25)
         elif kind == "question":
-            for s in range(int(T_ASK)):
-                hi = T_ASK - s <= 3
-                add(tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + s + 0.02)
-            add(tone(659.25, 0.5, 0.2), t0 + T_ASK)
-            add(tone(987.77, 0.8, 0.2), t0 + T_ASK + 0.12)
+            R, TA = kw.get("R", 0.0), kw.get("TA") or T_ASK
+            say(f"q{kw['qi']}", t0 + 0.3)
+            for s in range(int(TA)):
+                hi = TA - s <= 3
+                add(tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + R + s + 0.02)
+            add(tone(659.25, 0.5, 0.2), t0 + R + TA)
+            add(tone(987.77, 0.8, 0.2), t0 + R + TA + 0.12)
+            say(f"a{kw['qi']}", t0 + R + TA + 0.6)
         elif kind == "fact":
+            say(f"f{kw['qi']}", t0 + 0.5)
             for k, f in enumerate([1046.5, 1318.5, 1568.0]):
                 add(tone(f, 0.5, 0.13), t0 + 0.2 + k * 0.08)
         elif kind == "score":
@@ -456,11 +505,23 @@ def build_audio(S, scenes, path):
                 add(tone(f, 0.5, 0.18), t0 + 0.4 + k * 0.25)
         elif kind == "outro":
             add(tone(783.99, 0.7, 0.2), t0 + 0.8); add(tone(1046.5, 1.0, 0.2), t0 + 0.95)
+            say("outro", t0 + 1.2)
         t0 += dur
+    if vo:
+        pk = np.abs(voice).max() or 1.0
+        voice *= 0.85 / pk  # sunucu sesi efektlerin üstünde, net
+        buf = buf * 0.7 + voice
     buf = np.clip(buf, -1, 1)
+    env = None
+    if vo:  # müziği konuşma sırasında kıs (yumuşak geçişli)
+        k = int(0.3 * SR)
+        act = (np.abs(voice) > 0.02).astype(float)
+        act = np.convolve(act, np.ones(k) / k, mode="same")
+        env = np.clip(act * 3, 0, 1)
     with wave.open(path, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((buf * 32767).astype(np.int16).tobytes())
+    return env
 
 # ---------- ana ----------
 def main():
@@ -481,7 +542,7 @@ def render_frames(S, out):
         draw(k, t, S, kw).convert("RGB").save(os.path.join(work, f"f{i}_{k}.png"))
     return work
 
-def render_video(S, out, workers=None):
+def render_video(S, out, workers=None, vo=None):
     import shutil
     scenes = timeline(S)
     work = os.path.splitext(out)[0] + "_parts"; os.makedirs(work, exist_ok=True)
@@ -493,7 +554,7 @@ def render_video(S, out, workers=None):
     vid = os.path.join(work, "video.mp4"); wav = os.path.join(work, "audio.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
                     os.path.join(work, "list.txt"), "-c", "copy", vid], check=True)
-    build_audio(S, scenes, wav)
+    env = build_audio(S, scenes, wav, vo)
     tmp = out + ".tmp.mp4"
     total = sum(d for _, d, _ in scenes)
     style = S.get("music")
@@ -501,6 +562,9 @@ def render_video(S, out, workers=None):
         import music2
         mus = os.path.join(work, "music.wav")
         x = music2.render(style, total + 0.5, seed=S.get("music_seed"))
+        if env is not None:
+            e = np.interp(np.arange(len(x)) / music2.SR, np.arange(len(env)) / SR, env)
+            x = x * (1 - 0.65 * e)
         st = np.stack([x, np.roll(x, int(0.012 * music2.SR))], axis=1)
         with wave.open(mus, "wb") as w:
             w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR)

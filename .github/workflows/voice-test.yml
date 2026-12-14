@@ -1,0 +1,30 @@
+name: Seslendirmeli video testi
+on:
+  workflow_dispatch:
+    inputs:
+      date: {description: "Set tarihi", required: true, default: "2026-12-15"}
+      lang: {description: "tr / en", required: true, default: "tr"}
+      n: {description: "Soru sayısı", required: true, default: "6"}
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+      - run: mkdir -p out/vt && python -m quiz.voice_test ${{ inputs.date }} ${{ inputs.lang }} ${{ inputs.n }} out/vt/test_${{ inputs.lang }}.mp4
+        env:
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      - name: Sonucu ayrı dala koy
+        run: |
+          cp out/vt/*.mp4 /tmp/
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          git checkout --orphan voice-test && git rm -rq --cached . && git clean -fdq -e out
+          cp /tmp/test_*.mp4 . && git add test_*.mp4 && git commit -qm "Test" && git push -qf origin voice-test

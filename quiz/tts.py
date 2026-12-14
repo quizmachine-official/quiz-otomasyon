@@ -16,8 +16,11 @@ CHIRP_FREE_CHARS = 1_000_000
 TRIAL_END = "2027-03-14"   # Google Cloud ücretsiz deneme (300 $) bitişi
 TRIAL_CREDIT_USD = 300
 
-VOICES = {"tr": {"gemini": "Achird", "chirp": "tr-TR-Chirp3-HD-Achird"},
-          "en": {"gemini": "Achird", "chirp": "en-US-Chirp3-HD-Achird"}}
+# iki sunucu: host (erkek) soruyu sorar, co (kadın) açılış, yorum ve cevabı söyler
+VOICES = {"tr": {"host": ("Achird", "tr-TR-Chirp3-HD-Achird"), "co": ("Aoede", "tr-TR-Chirp3-HD-Aoede")},
+          "en": {"host": ("Achird", "en-US-Chirp3-HD-Achird"), "co": ("Aoede", "en-US-Chirp3-HD-Aoede")}}
+import threading
+_LOCK = threading.Lock()
 STYLE = {"tr": "Bir TV bilgi yarışması sunucusu gibi, doğal, samimi ve enerjik ama abartısız konuş. Kelimeleri uzatma, yapay vurgu yapma; normal bir insan gibi akıcı oku:",
          "en": "Say in a natural, warm, energetic TV quiz-show host voice:"}
 
@@ -34,6 +37,7 @@ def load_usage():
 
 
 def _record(engine, **kw):
+  with _LOCK:
     u = load_usage(); m = u.setdefault(_month(), {"gemini_sec": 0.0, "gemini_usd": 0.0, "chirp_chars": 0, "calls": 0, "fallbacks": 0})
     m["calls"] += 1
     for k, v in kw.items():
@@ -82,16 +86,19 @@ def _chirp(text, lang, voice, speed=1.06):
     return x
 
 
-def speak(text, lang):
-    """Metni seslendirir, 44.1 kHz mono float dizi döndürür."""
-    v = VOICES[lang]
+def speak(text, lang, role="host"):
+    """Metni seslendirir, 44.1 kHz mono float dizi döndürür. Gemini iki kez denenir, olmazsa Chirp."""
+    g, c = VOICES[lang][role]
     if os.environ.get("GEMINI_TTS_KEY") and month_spend() < MONTHLY_CAP_USD:
-        try:
-            return _gemini(text, lang, v["gemini"])
-        except Exception as e:
-            print(f"[tts] Gemini hatası, Chirp'e geçiliyor: {e!s:.150}")
-            _record("chirp", fallbacks=1)
-    return _chirp(text, lang, v["chirp"])
+        for attempt in range(2):
+            try:
+                return _gemini(text, lang, g)
+            except Exception as e:
+                err = e
+                import time; time.sleep(3 + attempt * 5)
+        print(f"[tts] Gemini hatası, Chirp'e geçiliyor: {err!s:.150}")
+        _record("chirp", fallbacks=1)
+    return _chirp(text, lang, c)
 
 
 def summary():
