@@ -278,6 +278,7 @@ def main():
         "questions_used": sum(1 for _ in open(up, encoding="utf-8")) if os.path.exists(up) else 0,
         "runs": actions_health(errors),
         "actions_usage": actions_usage(errors),
+        "tts": __import__("quiz.tts", fromlist=["summary"]).summary(),
         "links": {"repo": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}",
                   "cancel": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/actions/workflows/cancel.yml",
                   "previews": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/issues?q=label%3Aonizleme"},
