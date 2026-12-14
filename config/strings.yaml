@@ -16,7 +16,7 @@ tr:
   hashtags: ["#genelkültür", "#quiz", "#bilgiyarışması"]
   description_tail: "Kaç tanesini bildin? Skorunu yorumlara yaz 👇\nYeni testler için abone olmayı unutma!"
   reel_tail: "Tam test YouTube'da: Quiz Makinesi"
-  short_round: "{lv} Turu"
+  short_round: "{lv} Seviye Turu"
   short_desc: "Bu testin 30 sorusunun tamamı burada 👇"
 en:
   intro_big: "{n} QUESTIONS"
@@ -35,5 +35,5 @@ en:
   hashtags: ["#trivia", "#quiz", "#generalknowledge"]
   description_tail: "How many did you get right? Drop your score in the comments 👇\nSubscribe so you never miss a new quiz!"
   reel_tail: "Full quiz on YouTube: Quiz Machine"
-  short_round: "{lv} Round"
+  short_round: "{lv} Level Round"
   short_desc: "All 30 questions of this quiz are here 👇"

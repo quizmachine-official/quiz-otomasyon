@@ -15,11 +15,11 @@ T_HOOK, T_ASK, T_REV, T_END = 2.2, 5.0, 2.6, 3.8
 TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
            "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",
-           "lv_big": "{lv} TURU", "lv_sub": "{n} soru · kaçını bilirsin?", "lv_end1": "{total} sorunun tamamı kanalda!",
+           "lv_big": "{lv} SEVİYE", "lv_sub": "{n} soru · kaçını bilirsin?", "lv_end1": "{total} sorunun tamamı kanalda!",
            "lv_end2": "Skorunu yorumlara yaz!"},
     "en": {"hook_big": "{n} QUESTIONS", "hook_sub": "Can you get them all?", "q": "QUESTION", "end1": "Drop your answer below!",
            "end2": "Full quiz on YouTube", "bubble": "The last one is tough!",
-           "lv_big": "{lv} ROUND", "lv_sub": "{n} questions · how many can you get?", "lv_end1": "All {total} questions on the channel!",
+           "lv_big": "{lv} LEVEL", "lv_sub": "{n} questions · how many can you get?", "lv_end1": "All {total} questions on the channel!",
            "lv_end2": "Drop your score below!"},
 }
 

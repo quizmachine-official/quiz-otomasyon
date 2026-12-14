@@ -68,6 +68,10 @@ def _gemini(text, lang, voice):
     sr = int(part.get("mimeType", "rate=24000").split("rate=")[-1].split(";")[0] or 24000)
     x = np.frombuffer(base64.b64decode(part["data"]), np.int16).astype(np.float32) / 32768
     sec = len(x) / sr
+    n = len(text)
+    if sec > 2.5 and n / sec < 6.5:  # olağandışı uzun: model cümleyi tekrarlamış olabilir
+        _record("gemini", gemini_sec=sec, gemini_usd=sec * TOKENS_PER_SEC * PRICE_AUDIO_PER_M / 1e6)
+        raise RuntimeError(f"şüpheli uzunluk {sec:.1f} sn / {n} karakter")
     usd = sec * TOKENS_PER_SEC * PRICE_AUDIO_PER_M / 1e6 + (len(body["contents"][0]["parts"][0]["text"]) / 4) * PRICE_TEXT_PER_M / 1e6
     _record("gemini", gemini_sec=sec, gemini_usd=usd)
     return _resample(x, sr)

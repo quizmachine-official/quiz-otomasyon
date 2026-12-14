@@ -7,10 +7,10 @@ from quiz import tts
 
 L = "ABCD"
 SHORT = {
-    "tr": dict(hook_lv="{lv} turu! {n} soru, bakalım kaçını bileceksin?", hook="{n} soru geliyor! Sonuncusu çok zor, hazır mısın?",
+    "tr": dict(hook_lv="{lv} seviye turu! {n} soru geliyor.", hook="{n} soru geliyor! Sonuncusu çok zor, hazır mısın?",
                ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!",
                end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!"),
-    "en": dict(hook_lv="{lv} round! {n} questions, how many can you get?", hook="{n} questions coming up! The last one is tough, ready?",
+    "en": dict(hook_lv="{lv} level round! {n} questions coming up.", hook="{n} questions coming up! The last one is tough, ready?",
                ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!",
                end="All {total} questions are on the channel! Drop your score in the comments!"),
 }
