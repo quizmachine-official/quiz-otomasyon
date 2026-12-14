@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:34:08.164036+03:00",
+ "updated": "2026-12-14T15:05:30.933452+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -8,20 +8,46 @@
    "youtube": {
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
-    "subs": 1,
+    "subs": 2,
     "views": 429,
-    "videos": 20,
+    "videos": 22,
     "verified": true,
     "list": [
+     {
+      "id": "U3OXvAjtf7g",
+      "title": "HAYVANLAR | Uzman Turu #shorts",
+      "published": "2026-12-14T12:00:39Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=U3OXvAjtf7g"
+     },
+     {
+      "id": "UAuUZVnpCwQ",
+      "title": "HAYVANLAR | Zor Turu #shorts",
+      "published": "2026-12-14T09:00:29Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 6,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=UAuUZVnpCwQ"
+     },
      {
       "id": "tPzh-lRK_B8",
       "title": "HAYVANLAR | Orta Turu #shorts",
       "published": "2026-12-14T06:00:16Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 363,
+      "likes": 1,
+      "comments": 1,
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=tPzh-lRK_B8"
@@ -110,7 +136,7 @@
       "published": "2026-12-13T15:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -157,32 +183,6 @@
       "url": "https://www.youtube.com/watch?v=kvVTqt_V4QE"
      },
      {
-      "id": "U3OXvAjtf7g",
-      "title": "HAYVANLAR | Uzman Turu #shorts",
-      "published": "2026-12-12T19:13:42Z",
-      "publish_at": "2026-12-14T12:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=U3OXvAjtf7g"
-     },
-     {
-      "id": "UAuUZVnpCwQ",
-      "title": "HAYVANLAR | Zor Turu #shorts",
-      "published": "2026-12-12T19:13:39Z",
-      "publish_at": "2026-12-14T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=UAuUZVnpCwQ"
-     },
-     {
       "id": "8_EHY0gb_1w",
       "title": "OLİMPİYATLAR | Kolay Turu #shorts",
       "published": "2026-12-12T16:30:20Z",
@@ -214,7 +214,7 @@
       "published": "2026-12-12T12:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -240,7 +240,7 @@
       "published": "2026-12-12T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 63,
+      "views": 67,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -438,9 +438,22 @@
     "handle": "@quizmachinee",
     "subs": 1,
     "views": 160,
-    "videos": 18,
+    "videos": 19,
     "verified": true,
     "list": [
+     {
+      "id": "pAo_N0FvlQU",
+      "title": "ANIMALS | Easy Round #shorts",
+      "published": "2026-12-14T11:00:33Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=pAo_N0FvlQU"
+     },
      {
       "id": "Lteryvu63Nc",
       "title": "Animal Kingdom Quiz: Amazing Creatures 🐾",
@@ -525,7 +538,7 @@
       "published": "2026-12-13T18:00:08Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 23,
+      "views": 24,
       "likes": 1,
       "comments": 1,
       "duration": 37,
@@ -551,7 +564,7 @@
       "published": "2026-12-13T14:00:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -622,19 +635,6 @@
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=gZ1qnBxeAkE"
-     },
-     {
-      "id": "pAo_N0FvlQU",
-      "title": "ANIMALS | Easy Round #shorts",
-      "published": "2026-12-12T19:13:50Z",
-      "publish_at": "2026-12-14T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=pAo_N0FvlQU"
      },
      {
       "id": "TS_yD88h4OE",
@@ -937,15 +937,15 @@
   },
   {
    "date": "2026-12-14",
-   "tr_yt_subs": 1,
+   "tr_yt_subs": 2,
    "tr_yt_views": 429,
-   "tr_yt_short_views": 419,
-   "tr_yt_long_views": 13,
+   "tr_yt_short_views": 794,
+   "tr_yt_long_views": 17,
    "tr_ig_followers": 0,
    "tr_ig_likes": 2,
    "en_yt_subs": 1,
    "en_yt_views": 160,
-   "en_yt_short_views": 159,
+   "en_yt_short_views": 165,
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -1008,8 +1008,8 @@
      "sub": "soru 1/3",
      "theme": "Bilim: İnsan Vücudu",
      "at": "2026-12-14T10:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18019707179975375",
      "error": null
     },
     {
@@ -1019,8 +1019,8 @@
      "sub": "soru 2/3",
      "theme": "Bilim: İnsan Vücudu",
      "at": "2026-12-14T10:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17943585435403976",
      "error": null
     },
     {
@@ -1030,8 +1030,8 @@
      "sub": "soru 3/3",
      "theme": "Bilim: İnsan Vücudu",
      "at": "2026-12-14T10:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18136167694762599",
      "error": null
     },
     {
@@ -1041,7 +1041,7 @@
      "sub": "Zor",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-14T12:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "UAuUZVnpCwQ",
      "error": null
     },
@@ -1052,7 +1052,7 @@
      "sub": "Kolay",
      "theme": "Animal Kingdom",
      "at": "2026-12-14T14:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "pAo_N0FvlQU",
      "error": null
     },
@@ -1063,7 +1063,7 @@
      "sub": "cevaplar",
      "theme": "Bilim: İnsan Vücudu",
      "at": "2026-12-14T14:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1074,7 +1074,7 @@
      "sub": "Uzman",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-14T15:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "U3OXvAjtf7g",
      "error": null
     },
@@ -1673,29 +1673,29 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-14T05:33:55Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49220354410"
+    "at": "2026-12-14T10:50:13Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49269109167"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-14T07:33:52Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49236276329"
+    "at": "2026-12-14T12:05:07Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49282082725"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 287,
+   "used": 309,
    "limit": 2000,
-   "per_day": 52,
-   "projected": 1213,
-   "per_month_at_pace": 1623,
+   "per_day": 55,
+   "projected": 1263,
+   "per_month_at_pace": 1690,
    "by_workflow": {
     "Günlük üretim": 150,
-    "Instagram paylaşımları": 89,
-    "İstatistik": 30,
+    "Instagram paylaşımları": 92,
+    "İstatistik": 31,
+    "Seslendirme denemesi": 23,
     "YouTube izni bağla": 6,
-    "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
     "Kanal banner güncelle": 1,
     "Bildirim testi": 1,
@@ -1703,6 +1703,19 @@
    },
    "resets": "2027-01-01",
    "billing_url": "https://github.com/settings/billing/usage"
+  },
+  "tts": {
+   "month": "2026-12",
+   "gemini_usd": 0,
+   "cap_usd": 15.0,
+   "gemini_min": 0.0,
+   "chirp_chars": 0,
+   "chirp_free": 1000000,
+   "fallbacks": 0,
+   "engine": "—",
+   "trial_end": "2027-03-14",
+   "trial_active": true,
+   "trial_credit_left_est": 300
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
