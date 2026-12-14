@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:31:41.798772+03:00",
+ "updated": "2026-12-14T09:08:16.899421+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,10 +9,23 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 1,
-    "views": 308,
-    "videos": 19,
+    "views": 429,
+    "videos": 20,
     "verified": true,
     "list": [
+     {
+      "id": "tPzh-lRK_B8",
+      "title": "HAYVANLAR | Orta Turu #shorts",
+      "published": "2026-12-14T06:00:16Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=tPzh-lRK_B8"
+     },
      {
       "id": "dTLOt8Y3OJo",
       "title": "İNSAN VÜCUDU | Uzman Turu #shorts",
@@ -84,7 +97,7 @@
       "published": "2026-12-13T16:30:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 28,
+      "views": 33,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -110,7 +123,7 @@
       "published": "2026-12-13T12:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 37,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -168,19 +181,6 @@
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=UAuUZVnpCwQ"
-     },
-     {
-      "id": "tPzh-lRK_B8",
-      "title": "HAYVANLAR | Orta Turu #shorts",
-      "published": "2026-12-12T19:13:36Z",
-      "publish_at": "2026-12-14T06:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=tPzh-lRK_B8"
      },
      {
       "id": "8_EHY0gb_1w",
@@ -437,10 +437,23 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 1,
-    "views": 86,
-    "videos": 17,
+    "views": 160,
+    "videos": 18,
     "verified": true,
     "list": [
+     {
+      "id": "Lteryvu63Nc",
+      "title": "Animal Kingdom Quiz: Amazing Creatures 🐾",
+      "published": "2026-12-13T21:00:20Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=Lteryvu63Nc"
+     },
      {
       "id": "uKVFfh6k1tg",
       "title": "HUMAN BODY | Expert Round #shorts",
@@ -512,8 +525,8 @@
       "published": "2026-12-13T18:00:08Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
-      "likes": 0,
+      "views": 23,
+      "likes": 1,
       "comments": 1,
       "duration": 37,
       "short": true,
@@ -538,7 +551,7 @@
       "published": "2026-12-13T14:00:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -624,19 +637,6 @@
       "url": "https://www.youtube.com/watch?v=pAo_N0FvlQU"
      },
      {
-      "id": "Lteryvu63Nc",
-      "title": "Animal Kingdom Quiz: Amazing Creatures 🐾",
-      "published": "2026-12-12T19:13:45Z",
-      "publish_at": "2026-12-13T21:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 389,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=Lteryvu63Nc"
-     },
-     {
       "id": "TS_yD88h4OE",
       "title": "MOUNTAINS | Expert Round #shorts",
       "published": "2026-12-12T18:00:28Z",
@@ -655,7 +655,7 @@
       "published": "2026-12-12T16:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 24,
+      "views": 42,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -785,7 +785,7 @@
       "published": "2026-12-09T18:00:17Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "duration": 34,
@@ -798,8 +798,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 5,
+    "posts": 6,
     "list": [
+     {
+      "id": "18128249992937486",
+      "type": "REELS",
+      "caption": "Animal kingdom quiz! Test yourself in 4 questions and drop the last answer below 🐾 #quiz #",
+      "time": "2026-12-13T23:45:41+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dg6Fua8vV2C/"
+     },
      {
       "id": "17951858229368677",
       "type": "REELS",
@@ -925,258 +934,24 @@
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-14",
+   "tr_yt_subs": 1,
+   "tr_yt_views": 429,
+   "tr_yt_short_views": 416,
+   "tr_yt_long_views": 13,
+   "tr_ig_followers": 0,
+   "tr_ig_likes": 2,
+   "en_yt_subs": 1,
+   "en_yt_views": 160,
+   "en_yt_short_views": 158,
+   "en_yt_long_views": 5,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-13",
-   "theme_tr": "Hayvanlar Alemi",
-   "theme_en": "Animal Kingdom",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-13T00:00:00+03:00",
-     "status": "yayında",
-     "id": "UzKfN3YCS1E",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-13T02:00:00+03:00",
-     "status": "yayında",
-     "id": "17951858229368677",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-13T02:30:00+03:00",
-     "status": "yayında",
-     "id": "18136671739769418",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-13T09:00:00+03:00",
-     "status": "yayında",
-     "id": "kvVTqt_V4QE",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-13T10:00:00+03:00",
-     "status": "yayında",
-     "id": "17909904090352470",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-13T10:00:01+03:00",
-     "status": "yayında",
-     "id": "18089195993323925",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-13T10:00:02+03:00",
-     "status": "yayında",
-     "id": "18123633904974591",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-13T12:00:00+03:00",
-     "status": "yayında",
-     "id": "UBYoc90VVUk",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-13T14:00:00+03:00",
-     "status": "yayında",
-     "id": "fllbODA_M54",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-13T14:00:00+03:00",
-     "status": "yayında",
-     "id": "18109450943201420",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Spor: Olimpiyatlar",
-     "at": "2026-12-13T15:00:00+03:00",
-     "status": "yayında",
-     "id": "6E_6alb7Qhs",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-13T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18168377326494341",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-13T16:00:01+03:00",
-     "status": "yayında",
-     "id": "18140628928643951",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-13T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18105660245407837",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-13T17:00:00+03:00",
-     "status": "yayında",
-     "id": "NCKFWpTMBY4",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-13T18:00:00+03:00",
-     "status": "yayında",
-     "id": "tLorMEtasQw",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-13T19:00:00+03:00",
-     "status": "yayında",
-     "id": "dngbm1eU1zg",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-13T19:30:00+03:00",
-     "status": "yayında",
-     "id": "n5n_Qfya6Jo",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-13T20:00:00+03:00",
-     "status": "hata",
-     "id": "18105606008430895",
-     "error": "Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-13T20:30:00+03:00",
-     "status": "yayında",
-     "id": "17930260113202736",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Sports: The Olympics",
-     "at": "2026-12-13T21:00:00+03:00",
-     "status": "yayında",
-     "id": "hKlVIMvmyZ4",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-13T22:00:00+03:00",
-     "status": "yayında",
-     "id": "17919829506508398",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-14",
    "theme_tr": "Bilim: İnsan Vücudu",
@@ -1189,7 +964,7 @@
      "sub": null,
      "theme": "Animal Kingdom",
      "at": "2026-12-14T00:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "Lteryvu63Nc",
      "error": null
     },
@@ -1200,8 +975,8 @@
      "sub": null,
      "theme": "Animal Kingdom",
      "at": "2026-12-14T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18128249992937486",
      "error": null
     },
     {
@@ -1211,8 +986,8 @@
      "sub": "yeni video",
      "theme": "Animal Kingdom",
      "at": "2026-12-14T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18118871753031569",
      "error": null
     },
     {
@@ -1222,7 +997,7 @@
      "sub": "Orta",
      "theme": "Hayvanlar Alemi",
      "at": "2026-12-14T09:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "tPzh-lRK_B8",
      "error": null
     },
@@ -1425,6 +1200,277 @@
      "error": null
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "theme_tr": "Türkiye'nin Şehirleri",
+   "theme_en": "Cities of Europe",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Science: The Human Body",
+     "at": "2026-12-15T00:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "EeK-0vuZAsI",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Science: The Human Body",
+     "at": "2026-12-15T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-15T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-15T09:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "o-6xqo2T98s",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-15T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "ltydHM6Rz3U",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "carousel",
+     "sub": null,
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T12:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-15T14:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "wJIJm8U1Z90",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Bilim: İnsan Vücudu",
+     "at": "2026-12-15T15:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "dTLOt8Y3OJo",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Cities of Europe",
+     "at": "2026-12-15T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Cities of Europe",
+     "at": "2026-12-15T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Cities of Europe",
+     "at": "2026-12-15T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-15T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "QWwgj9HsuwE",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T18:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-15T19:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "FpISPR9XBG4",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "carousel",
+     "sub": null,
+     "theme": "Cities of Europe",
+     "at": "2026-12-15T19:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T19:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-15T20:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Science: The Human Body",
+     "at": "2026-12-15T21:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "uKVFfh6k1tg",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Cities of Europe",
+     "at": "2026-12-15T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
   }
  ],
  "calendar": [
@@ -1571,6 +1617,14 @@
    "en": "Mental Math Challenge",
    "special": "",
    "instagram": "Reel + Story"
+  },
+  {
+   "date": "2026-12-27",
+   "series": "Temalı Test",
+   "tr": "Spor: Futbol Tarihi",
+   "en": "Sports: Football History",
+   "special": "",
+   "instagram": "Reel + Story"
   }
  ],
  "todos": [
@@ -1607,7 +1661,7 @@
  ],
  "system": {
   "sets_ready_until": "2026-12-20",
-  "sets_ahead_days": 7,
+  "sets_ahead_days": 6,
   "questions_used": 360,
   "runs": [
    {
@@ -1619,27 +1673,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-13T20:15:42Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49158420802"
+    "at": "2026-12-14T05:33:55Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49220354410"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-13T20:31:24Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49160119327"
+    "at": "2026-12-14T06:07:55Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49224614276"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 281,
+   "used": 286,
    "limit": 2000,
-   "per_day": 56,
-   "projected": 1297,
-   "per_month_at_pace": 1735,
+   "per_day": 53,
+   "projected": 1222,
+   "per_month_at_pace": 1635,
    "by_workflow": {
     "Günlük üretim": 150,
-    "Instagram paylaşımları": 85,
-    "İstatistik": 28,
+    "Instagram paylaşımları": 89,
+    "İstatistik": 29,
     "YouTube izni bağla": 6,
     "Seslendirme denemesi": 5,
     "YouTube bağlantı kontrolü": 4,
