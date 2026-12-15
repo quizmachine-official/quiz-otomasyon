@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08:16.303634+03:00",
+ "updated": "2026-12-15T23:44:18.481175+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -10,7 +10,7 @@
     "handle": "@quizmakinesi",
     "subs": 3,
     "views": 1002,
-    "videos": 29,
+    "videos": 27,
     "verified": true,
     "list": [
      {
@@ -136,7 +136,7 @@
       "published": "2026-12-15T06:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 68,
+      "views": 65,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -660,7 +660,7 @@
       "published": "2026-12-15T18:00:30Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -1250,13 +1250,13 @@
    "date": "2026-12-15",
    "tr_yt_subs": 3,
    "tr_yt_views": 1002,
-   "tr_yt_short_views": 1914,
+   "tr_yt_short_views": 1911,
    "tr_yt_long_views": 22,
    "tr_ig_followers": 0,
    "tr_ig_likes": 2,
    "en_yt_subs": 2,
    "en_yt_views": 303,
-   "en_yt_short_views": 332,
+   "en_yt_short_views": 331,
    "en_yt_long_views": 7,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -1528,8 +1528,8 @@
      "sub": "cevaplar",
      "theme": "Cities of Europe",
      "at": "2026-12-15T22:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18122129105091430",
      "error": null
     }
    ]
@@ -1992,27 +1992,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-15T18:39:24Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49617536964"
+    "at": "2026-12-15T20:12:42Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49636664077"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-15T20:07:53Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49635674535"
+    "at": "2026-12-15T20:44:02Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49642984420"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 449,
+   "used": 452,
    "limit": 2000,
    "per_day": 64,
-   "projected": 1483,
-   "per_month_at_pace": 1984,
+   "projected": 1492,
+   "per_month_at_pace": 1997,
    "by_workflow": {
     "Günlük üretim": 234,
-    "Instagram paylaşımları": 119,
-    "İstatistik": 40,
+    "Instagram paylaşımları": 121,
+    "İstatistik": 41,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
