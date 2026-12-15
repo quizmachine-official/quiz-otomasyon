@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:08:15.244694+03:00",
+ "updated": "2026-12-15T17:12:54.617225+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -521,9 +521,22 @@
     "handle": "@quizmachinee",
     "subs": 2,
     "views": 293,
-    "videos": 24,
+    "videos": 25,
     "verified": true,
     "list": [
+     {
+      "id": "QWwgj9HsuwE",
+      "title": "HUMAN BODY | Medium Round #shorts",
+      "published": "2026-12-15T14:00:01Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=QWwgj9HsuwE"
+     },
      {
       "id": "wJIJm8U1Z90",
       "title": "HUMAN BODY | Easy Round #shorts",
@@ -647,7 +660,7 @@
       "published": "2026-12-14T14:00:26Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -705,19 +718,6 @@
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=FpISPR9XBG4"
-     },
-     {
-      "id": "QWwgj9HsuwE",
-      "title": "HUMAN BODY | Medium Round #shorts",
-      "published": "2026-12-13T19:17:41Z",
-      "publish_at": "2026-12-15T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=QWwgj9HsuwE"
      },
      {
       "id": "hKlVIMvmyZ4",
@@ -1117,7 +1117,7 @@
    "tr_ig_likes": 2,
    "en_yt_subs": 2,
    "en_yt_views": 293,
-   "en_yt_short_views": 295,
+   "en_yt_short_views": 296,
    "en_yt_long_views": 7,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -1301,7 +1301,7 @@
      "sub": "Orta",
      "theme": "Science: The Human Body",
      "at": "2026-12-15T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "QWwgj9HsuwE",
      "error": null
     },
@@ -1859,21 +1859,21 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-15T13:07:57Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49547276020"
+    "at": "2026-12-15T14:12:34Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49559935398"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 400,
+   "used": 401,
    "limit": 2000,
-   "per_day": 60,
-   "projected": 1380,
-   "per_month_at_pace": 1847,
+   "per_day": 59,
+   "projected": 1375,
+   "per_month_at_pace": 1839,
    "by_workflow": {
     "Günlük üretim": 196,
     "Instagram paylaşımları": 110,
-    "İstatistik": 38,
+    "İstatistik": 39,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
