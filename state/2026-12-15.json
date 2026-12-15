@@ -109,9 +109,15 @@
    "channel": "en",
    "at": "2026-12-15T20:09:59.520806+03:00",
    "commented": "2026-12-15T20:13:35.107749+03:00"
+  },
+  "instagram:tr:story:2026-12-15T20:30:00+03:00": {
+   "id": "18134420227944029",
+   "channel": "tr",
+   "at": "2026-12-15T21:07:57.598719+03:00"
   }
  },
  "errors": [
+  "instagram:tr:reel:2026-12-15T20:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "instagram:tr:reel:2026-12-15T20:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  ],
  "cancelled": false
