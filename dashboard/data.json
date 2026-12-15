@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:49:56.651601+03:00",
+ "updated": "2026-12-15T09:08:19.118810+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -10,9 +10,22 @@
     "handle": "@quizmakinesi",
     "subs": 3,
     "views": 758,
-    "videos": 24,
+    "videos": 25,
     "verified": true,
     "list": [
+     {
+      "id": "o-6xqo2T98s",
+      "title": "İNSAN VÜCUDU | Orta Turu #shorts",
+      "published": "2026-12-15T06:00:36Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=o-6xqo2T98s"
+     },
      {
       "id": "QEwy0Fe_98U",
       "title": "TÜRKİYE'NİN ŞEHİRLERİ | Uzman Seviye Turu #shorts",
@@ -84,7 +97,7 @@
       "published": "2026-12-14T16:30:27Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 32,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -110,7 +123,7 @@
       "published": "2026-12-14T12:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 59,
+      "views": 60,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -136,7 +149,7 @@
       "published": "2026-12-14T06:00:16Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 406,
+      "views": 407,
       "likes": 1,
       "comments": 1,
       "duration": 37,
@@ -168,19 +181,6 @@
       "duration": 37,
       "short": true,
       "url": "https://www.youtube.com/watch?v=ltydHM6Rz3U"
-     },
-     {
-      "id": "o-6xqo2T98s",
-      "title": "İNSAN VÜCUDU | Orta Turu #shorts",
-      "published": "2026-12-13T19:17:20Z",
-      "publish_at": "2026-12-15T06:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=o-6xqo2T98s"
      },
      {
       "id": "n5n_Qfya6Jo",
@@ -227,7 +227,7 @@
       "published": "2026-12-13T09:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 56,
+      "views": 57,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -305,7 +305,7 @@
       "published": "2026-12-12T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 68,
+      "views": 67,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -512,9 +512,22 @@
     "handle": "@quizmachinee",
     "subs": 2,
     "views": 167,
-    "videos": 22,
+    "videos": 23,
     "verified": true,
     "list": [
+     {
+      "id": "EeK-0vuZAsI",
+      "title": "Human Body Quiz: How Well Do You Know Yourself? 🫀",
+      "published": "2026-12-14T21:00:22Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "duration": 389,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=EeK-0vuZAsI"
+     },
      {
       "id": "4ihnucfJYms",
       "title": "EUROPEAN CITIES | Expert Level Round #shorts",
@@ -586,7 +599,7 @@
       "published": "2026-12-14T18:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 30,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -599,7 +612,7 @@
       "published": "2026-12-14T16:00:13Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -612,7 +625,7 @@
       "published": "2026-12-14T14:00:26Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -625,7 +638,7 @@
       "published": "2026-12-14T11:00:33Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 72,
+      "views": 73,
       "likes": 1,
       "comments": 1,
       "duration": 37,
@@ -698,26 +711,13 @@
       "url": "https://www.youtube.com/watch?v=wJIJm8U1Z90"
      },
      {
-      "id": "EeK-0vuZAsI",
-      "title": "Human Body Quiz: How Well Do You Know Yourself? 🫀",
-      "published": "2026-12-13T19:17:31Z",
-      "publish_at": "2026-12-14T21:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 389,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=EeK-0vuZAsI"
-     },
-     {
       "id": "hKlVIMvmyZ4",
       "title": "THE OLYMPICS | Expert Round #shorts",
       "published": "2026-12-13T18:00:08Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 26,
-      "likes": 1,
+      "views": 28,
+      "likes": 2,
       "comments": 1,
       "duration": 37,
       "short": true,
@@ -937,8 +937,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 6,
+    "posts": 7,
     "list": [
+     {
+      "id": "18007345910808817",
+      "type": "REELS",
+      "caption": "Human body quiz! Test yourself in 4 questions and drop the last answer below 🫀 #quiz #triv",
+      "time": "2026-12-14T23:58:00+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dg8r7UQAuPr/"
+     },
      {
       "id": "18128249992937486",
       "type": "REELS",
@@ -1088,258 +1097,24 @@
    "en_yt_long_views": 5,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-15",
+   "tr_yt_subs": 3,
+   "tr_yt_views": 758,
+   "tr_yt_short_views": 982,
+   "tr_yt_long_views": 20,
+   "tr_ig_followers": 0,
+   "tr_ig_likes": 2,
+   "en_yt_subs": 2,
+   "en_yt_views": 167,
+   "en_yt_short_views": 294,
+   "en_yt_long_views": 7,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-14",
-   "theme_tr": "Bilim: İnsan Vücudu",
-   "theme_en": "Science: The Human Body",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Animal Kingdom",
-     "at": "2026-12-14T00:00:00+03:00",
-     "status": "yayında",
-     "id": "Lteryvu63Nc",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Animal Kingdom",
-     "at": "2026-12-14T02:00:00+03:00",
-     "status": "yayında",
-     "id": "18128249992937486",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-14T02:30:00+03:00",
-     "status": "yayında",
-     "id": "18118871753031569",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-14T09:00:00+03:00",
-     "status": "yayında",
-     "id": "tPzh-lRK_B8",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Bilim: İnsan Vücudu",
-     "at": "2026-12-14T10:00:00+03:00",
-     "status": "yayında",
-     "id": "18019707179975375",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Bilim: İnsan Vücudu",
-     "at": "2026-12-14T10:00:01+03:00",
-     "status": "yayında",
-     "id": "17943585435403976",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Bilim: İnsan Vücudu",
-     "at": "2026-12-14T10:00:02+03:00",
-     "status": "yayında",
-     "id": "18136167694762599",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-14T12:00:00+03:00",
-     "status": "yayında",
-     "id": "UAuUZVnpCwQ",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-14T14:00:00+03:00",
-     "status": "yayında",
-     "id": "pAo_N0FvlQU",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Bilim: İnsan Vücudu",
-     "at": "2026-12-14T14:00:00+03:00",
-     "status": "yayında",
-     "id": "18096954746289254",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Hayvanlar Alemi",
-     "at": "2026-12-14T15:00:00+03:00",
-     "status": "yayında",
-     "id": "U3OXvAjtf7g",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Science: The Human Body",
-     "at": "2026-12-14T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18119966597604478",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Science: The Human Body",
-     "at": "2026-12-14T16:00:01+03:00",
-     "status": "yayında",
-     "id": "18083413064752618",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Science: The Human Body",
-     "at": "2026-12-14T16:00:02+03:00",
-     "status": "yayında",
-     "id": "17942180496405415",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-14T17:00:00+03:00",
-     "status": "yayında",
-     "id": "gZ1qnBxeAkE",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Bilim: İnsan Vücudu",
-     "at": "2026-12-14T18:00:00+03:00",
-     "status": "yayında",
-     "id": "JFDUnOfH5Rk",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-14T19:00:00+03:00",
-     "status": "yayında",
-     "id": "DLHXLRlxoTQ",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Bilim: İnsan Vücudu",
-     "at": "2026-12-14T19:30:00+03:00",
-     "status": "yayında",
-     "id": "j0aazNxN6cA",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Bilim: İnsan Vücudu",
-     "at": "2026-12-14T20:00:00+03:00",
-     "status": "yayında",
-     "id": "18165906253503224",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Bilim: İnsan Vücudu",
-     "at": "2026-12-14T20:30:00+03:00",
-     "status": "yayında",
-     "id": "18024662063956836",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Animal Kingdom",
-     "at": "2026-12-14T21:00:00+03:00",
-     "status": "yayında",
-     "id": "Ptg6zquicEs",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Science: The Human Body",
-     "at": "2026-12-14T22:00:00+03:00",
-     "status": "yayında",
-     "id": "18109784831376386",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-15",
    "theme_tr": "Türkiye'nin Şehirleri",
@@ -1352,7 +1127,7 @@
      "sub": null,
      "theme": "Science: The Human Body",
      "at": "2026-12-15T00:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "EeK-0vuZAsI",
      "error": null
     },
@@ -1363,8 +1138,8 @@
      "sub": null,
      "theme": "Science: The Human Body",
      "at": "2026-12-15T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18007345910808817",
      "error": null
     },
     {
@@ -1374,8 +1149,8 @@
      "sub": "yeni video",
      "theme": "Science: The Human Body",
      "at": "2026-12-15T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18653552893055672",
      "error": null
     },
     {
@@ -1385,7 +1160,7 @@
      "sub": "Orta",
      "theme": "Bilim: İnsan Vücudu",
      "at": "2026-12-15T09:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "o-6xqo2T98s",
      "error": null
     },
@@ -1610,6 +1385,255 @@
      "error": null
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "theme_tr": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+   "theme_en": "Countries: Which is bigger, older, more populous?",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Cities of Europe",
+     "at": "2026-12-16T00:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "vn687t_CFo0",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Cities of Europe",
+     "at": "2026-12-16T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Cities of Europe",
+     "at": "2026-12-16T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-16T09:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "qVM6VhgIbcs",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+     "at": "2026-12-16T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+     "at": "2026-12-16T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+     "at": "2026-12-16T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-16T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "umF7xVJO6V0",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Cities of Europe",
+     "at": "2026-12-16T14:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "E_SIqx6d09w",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+     "at": "2026-12-16T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Türkiye'nin Şehirleri",
+     "at": "2026-12-16T15:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "QEwy0Fe_98U",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Countries: Which is bigger, older, more populous?",
+     "at": "2026-12-16T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Countries: Which is bigger, older, more populous?",
+     "at": "2026-12-16T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Countries: Which is bigger, older, more populous?",
+     "at": "2026-12-16T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Cities of Europe",
+     "at": "2026-12-16T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "UaVeuFySSdU",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+     "at": "2026-12-16T18:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Cities of Europe",
+     "at": "2026-12-16T19:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "F4H5s3zspbw",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+     "at": "2026-12-16T19:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+     "at": "2026-12-16T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
+     "at": "2026-12-16T20:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Cities of Europe",
+     "at": "2026-12-16T21:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "4ihnucfJYms",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Countries: Which is bigger, older, more populous?",
+     "at": "2026-12-16T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
   }
  ],
  "calendar": [
@@ -1764,6 +1788,14 @@
    "en": "Sports: Football History",
    "special": "",
    "instagram": "Reel + Story"
+  },
+  {
+   "date": "2026-12-28",
+   "series": "Kolaydan Zora",
+   "tr": "Genel Kültür (karışık)",
+   "en": "General Knowledge (mixed)",
+   "special": "",
+   "instagram": "Reel + Story"
   }
  ],
  "todos": [
@@ -1800,7 +1832,7 @@
  ],
  "system": {
   "sets_ready_until": "2026-12-20",
-  "sets_ahead_days": 6,
+  "sets_ahead_days": 5,
   "questions_used": 420,
   "runs": [
    {
@@ -1812,27 +1844,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-14T20:12:12Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49381862856"
+    "at": "2026-12-15T05:27:17Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49471108085"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-14T20:49:36Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49389438316"
+    "at": "2026-12-15T06:08:02Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49476654245"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 386,
+   "used": 391,
    "limit": 2000,
-   "per_day": 64,
-   "projected": 1482,
-   "per_month_at_pace": 1983,
+   "per_day": 61,
+   "projected": 1411,
+   "per_month_at_pace": 1888,
    "by_workflow": {
     "Günlük üretim": 196,
-    "Instagram paylaşımları": 99,
-    "İstatistik": 35,
+    "Instagram paylaşımları": 103,
+    "İstatistik": 36,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
