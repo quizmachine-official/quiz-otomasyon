@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:08:19.118810+03:00",
+ "updated": "2026-12-15T10:14:58.159324+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -511,7 +511,7 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 2,
-    "views": 167,
+    "views": 293,
     "videos": 23,
     "verified": true,
     "list": [
@@ -1107,7 +1107,7 @@
    "tr_ig_followers": 0,
    "tr_ig_likes": 2,
    "en_yt_subs": 2,
-   "en_yt_views": 167,
+   "en_yt_views": 293,
    "en_yt_short_views": 294,
    "en_yt_long_views": 7,
    "en_ig_followers": 0,
@@ -1171,7 +1171,7 @@
      "sub": "soru 1/3",
      "theme": "Türkiye'nin Şehirleri",
      "at": "2026-12-15T10:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1182,7 +1182,7 @@
      "sub": "soru 2/3",
      "theme": "Türkiye'nin Şehirleri",
      "at": "2026-12-15T10:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1193,7 +1193,7 @@
      "sub": "soru 3/3",
      "theme": "Türkiye'nin Şehirleri",
      "at": "2026-12-15T10:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1850,21 +1850,21 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-15T06:08:02Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49476654245"
+    "at": "2026-12-15T07:14:41Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49486229084"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 391,
+   "used": 392,
    "limit": 2000,
    "per_day": 61,
-   "projected": 1411,
-   "per_month_at_pace": 1888,
+   "projected": 1404,
+   "per_month_at_pace": 1879,
    "by_workflow": {
     "Günlük üretim": 196,
     "Instagram paylaşımları": 103,
-    "İstatistik": 36,
+    "İstatistik": 37,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
