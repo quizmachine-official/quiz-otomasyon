@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:03:19.617812+03:00",
+ "updated": "2026-12-16T16:27:03.159524+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -19,7 +19,7 @@
       "published": "2026-12-16T12:00:09Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 78,
       "likes": 0,
       "comments": 0,
       "duration": 84,
@@ -32,7 +32,7 @@
       "published": "2026-12-16T09:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "duration": 81,
@@ -1265,7 +1265,7 @@
    "date": "2026-12-16",
    "tr_yt_subs": 4,
    "tr_yt_views": 2204,
-   "tr_yt_short_views": 2238,
+   "tr_yt_short_views": 2315,
    "tr_yt_long_views": 22,
    "tr_ig_followers": 0,
    "tr_ig_likes": 2,
@@ -1999,13 +1999,13 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-16T13:02:54Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49802954488"
+    "at": "2026-12-16T13:26:43Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49807539232"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 463,
+   "used": 464,
    "limit": 2000,
    "per_day": 62,
    "projected": 1426,
@@ -2013,7 +2013,7 @@
    "by_workflow": {
     "Günlük üretim": 234,
     "Instagram paylaşımları": 129,
-    "İstatistik": 44,
+    "İstatistik": 45,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
