@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:11:41.569512+03:00",
+ "updated": "2026-12-16T16:03:19.617812+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -10,18 +10,44 @@
     "handle": "@quizmakinesi",
     "subs": 4,
     "views": 2204,
-    "videos": 30,
+    "videos": 32,
     "verified": true,
     "list": [
+     {
+      "id": "QEwy0Fe_98U",
+      "title": "TÜRKİYE'NİN ŞEHİRLERİ | Uzman Seviye Turu #shorts",
+      "published": "2026-12-16T12:00:09Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "duration": 84,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=QEwy0Fe_98U"
+     },
+     {
+      "id": "umF7xVJO6V0",
+      "title": "TÜRKİYE'NİN ŞEHİRLERİ | Zor Seviye Turu #shorts",
+      "published": "2026-12-16T09:00:32Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 5,
+      "likes": 0,
+      "comments": 1,
+      "duration": 81,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=umF7xVJO6V0"
+     },
      {
       "id": "qVM6VhgIbcs",
       "title": "TÜRKİYE'NİN ŞEHİRLERİ | Orta Seviye Turu #shorts",
       "published": "2026-12-16T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 20,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 84,
       "short": true,
       "url": "https://www.youtube.com/watch?v=qVM6VhgIbcs"
@@ -97,7 +123,7 @@
       "published": "2026-12-15T16:30:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 941,
+      "views": 943,
       "likes": 9,
       "comments": 1,
       "duration": 83,
@@ -123,7 +149,7 @@
       "published": "2026-12-15T12:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 53,
+      "views": 54,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -149,7 +175,7 @@
       "published": "2026-12-15T06:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 78,
+      "views": 80,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -157,38 +183,12 @@
       "url": "https://www.youtube.com/watch?v=o-6xqo2T98s"
      },
      {
-      "id": "QEwy0Fe_98U",
-      "title": "TÜRKİYE'NİN ŞEHİRLERİ | Uzman Seviye Turu #shorts",
-      "published": "2026-12-14T19:53:36Z",
-      "publish_at": "2026-12-16T12:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 84,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=QEwy0Fe_98U"
-     },
-     {
-      "id": "umF7xVJO6V0",
-      "title": "TÜRKİYE'NİN ŞEHİRLERİ | Zor Seviye Turu #shorts",
-      "published": "2026-12-14T19:53:33Z",
-      "publish_at": "2026-12-16T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 81,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=umF7xVJO6V0"
-     },
-     {
       "id": "j0aazNxN6cA",
       "title": "İNSAN VÜCUDU | Kolay Turu #shorts",
       "published": "2026-12-14T16:30:27Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 52,
+      "views": 54,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -240,7 +240,7 @@
       "published": "2026-12-14T06:00:16Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 437,
+      "views": 438,
       "likes": 1,
       "comments": 1,
       "duration": 37,
@@ -586,9 +586,22 @@
     "handle": "@quizmachinee",
     "subs": 2,
     "views": 360,
-    "videos": 28,
+    "videos": 29,
     "verified": true,
     "list": [
+     {
+      "id": "E_SIqx6d09w",
+      "title": "EUROPEAN CITIES | Easy Level Round #shorts",
+      "published": "2026-12-16T11:00:01Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 5,
+      "likes": 0,
+      "comments": 1,
+      "duration": 91,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=E_SIqx6d09w"
+     },
      {
       "id": "vn687t_CFo0",
       "title": "European Cities Quiz: Guess the City 🇪🇺",
@@ -772,19 +785,6 @@
       "url": "https://www.youtube.com/watch?v=UaVeuFySSdU"
      },
      {
-      "id": "E_SIqx6d09w",
-      "title": "EUROPEAN CITIES | Easy Level Round #shorts",
-      "published": "2026-12-14T19:53:46Z",
-      "publish_at": "2026-12-16T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 91,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=E_SIqx6d09w"
-     },
-     {
       "id": "Ptg6zquicEs",
       "title": "ANIMALS | Expert Round #shorts",
       "published": "2026-12-14T18:00:38Z",
@@ -803,7 +803,7 @@
       "published": "2026-12-14T16:00:13Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -829,7 +829,7 @@
       "published": "2026-12-14T11:00:33Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 71,
+      "views": 72,
       "likes": 1,
       "comments": 1,
       "duration": 37,
@@ -907,7 +907,7 @@
       "published": "2026-12-12T21:00:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -1265,14 +1265,14 @@
    "date": "2026-12-16",
    "tr_yt_subs": 4,
    "tr_yt_views": 2204,
-   "tr_yt_short_views": 2201,
+   "tr_yt_short_views": 2238,
    "tr_yt_long_views": 22,
    "tr_ig_followers": 0,
    "tr_ig_likes": 2,
    "en_yt_subs": 2,
    "en_yt_views": 360,
-   "en_yt_short_views": 359,
-   "en_yt_long_views": 7,
+   "en_yt_short_views": 366,
+   "en_yt_long_views": 8,
    "en_ig_followers": 0,
    "en_ig_likes": 0
   }
@@ -1334,8 +1334,8 @@
      "sub": "soru 1/3",
      "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
      "at": "2026-12-16T10:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18130645879905021",
      "error": null
     },
     {
@@ -1345,8 +1345,8 @@
      "sub": "soru 2/3",
      "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
      "at": "2026-12-16T10:00:01+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18021334529992452",
      "error": null
     },
     {
@@ -1356,8 +1356,8 @@
      "sub": "soru 3/3",
      "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
      "at": "2026-12-16T10:00:02+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18480531544136888",
      "error": null
     },
     {
@@ -1367,7 +1367,7 @@
      "sub": "Zor",
      "theme": "Türkiye'nin Şehirleri",
      "at": "2026-12-16T12:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "umF7xVJO6V0",
      "error": null
     },
@@ -1378,7 +1378,7 @@
      "sub": "Kolay",
      "theme": "Cities of Europe",
      "at": "2026-12-16T14:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "E_SIqx6d09w",
      "error": null
     },
@@ -1389,8 +1389,8 @@
      "sub": "cevaplar",
      "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
      "at": "2026-12-16T14:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18159985006522360",
      "error": null
     },
     {
@@ -1400,7 +1400,7 @@
      "sub": "Uzman",
      "theme": "Türkiye'nin Şehirleri",
      "at": "2026-12-16T15:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "QEwy0Fe_98U",
      "error": null
     },
@@ -1411,7 +1411,7 @@
      "sub": "soru 1/3",
      "theme": "Countries: Which is bigger, older, more populous?",
      "at": "2026-12-16T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1422,7 +1422,7 @@
      "sub": "soru 2/3",
      "theme": "Countries: Which is bigger, older, more populous?",
      "at": "2026-12-16T16:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1433,7 +1433,7 @@
      "sub": "soru 3/3",
      "theme": "Countries: Which is bigger, older, more populous?",
      "at": "2026-12-16T16:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -1993,27 +1993,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-16T04:32:35Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49719073181"
+    "at": "2026-12-16T11:33:00Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49786815629"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-16T06:11:22Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49732654883"
+    "at": "2026-12-16T13:02:54Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49802954488"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 458,
+   "used": 463,
    "limit": 2000,
-   "per_day": 65,
-   "projected": 1479,
-   "per_month_at_pace": 2011,
+   "per_day": 62,
+   "projected": 1426,
+   "per_month_at_pace": 1931,
    "by_workflow": {
     "Günlük üretim": 234,
-    "Instagram paylaşımları": 125,
-    "İstatistik": 43,
+    "Instagram paylaşımları": 129,
+    "İstatistik": 44,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
