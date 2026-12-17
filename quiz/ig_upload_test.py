@@ -14,7 +14,8 @@ def try_upload(channel, path, mode):
         h = {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size), "Content-Type": "application/octet-stream"}
     else:  # instagram host
         h = {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)}
-    url = f"https://rupload.facebook.com/ig-api-upload/{I.VER}/{cid}"
+    ver = mode.split(":")[1] if ":" in mode else I.VER
+    url = f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}" if ver != "none" else f"https://rupload.facebook.com/ig-api-upload/{cid}"
     r = requests.post(url, headers=h, data=data, timeout=600)
     print(f"IGTEST {mode}: container {cid} önce={st0} yükleme={r.status_code} {r.text[:300]}")
     if r.ok:
@@ -29,6 +30,6 @@ if __name__ == "__main__":
     ch, p = sys.argv[1], sys.argv[2]
     lim = requests.get(f"{I.HOST}/{I.VER}/{I._creds(ch)[0]}/content_publishing_limit", params={"fields": "quota_usage,config", "access_token": I._creds(ch)[1]}).json()
     print("IGTEST limit", lim)
-    for m in ("bytes", "bytes_ct"):
+    for m in ("bytes:v24.0", "bytes:v22.0", "bytes:none"):
         try: try_upload(ch, p, m)
         except Exception as e: print(f"IGTEST {m}: HATA {e!s:.300}")
