@@ -12,6 +12,7 @@ W, H, FPS = 1080, 1920, 30
 LEVEL_COLORS = {"easy": (46, 204, 113), "medium": (255, 140, 26), "hard": (231, 76, 60), "expert": (155, 89, 182)}
 MODE = {"level": None}  # seviye Shorts'u üretilirken {"level": "easy"} vb.
 T_HOOK, T_ASK, T_REV, T_END = 2.2, 5.0, 2.6, 3.8
+IG_MAX_SEC = 46  # Instagram API Reel yüklemesi (Aralık 2026 testi): 45 sn geçiyor, 55 sn reddediliyor
 TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
            "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",
@@ -227,12 +228,17 @@ def render_level_short(S, level, out, n=4, avoid=(), frames=False, voice=None):
 def render_reel(S, picks, out, frames=False, voice=None):
     """voice: (S, picks, level) -> (vo, vod) veren fonksiyon; hata ya da None olursa seslendirmesiz üretilir."""
     T = TXT[S.get("lang", "tr")]
+    orig_picks = list(picks)
     vo = vod = None
     if voice and not frames:
+        if not MODE["level"] and len(picks) > 2:
+            picks = [picks[0], picks[-1]]  # Instagram Reel yüklemesi ~50 sn üstünü reddediyor: sesli Reel'de 2 soru
         try:
             vo, vod = voice(S, picks, MODE["level"])
+            if not MODE["level"] and sum(d for _, d, _ in scenes(S, picks, vod)) > IG_MAX_SEC:
+                print("[reel] sesli Reel çok uzun, seslendirmesiz 4 soruyla üretiliyor"); vo = vod = None; picks = orig_picks
         except Exception as e:
-            print(f"[reel] seslendirme yok: {e!s:.150}"); vo = vod = None
+            print(f"[reel] seslendirme yok: {e!s:.150}"); vo = vod = None; picks = orig_picks
     init(); sc = scenes(S, picks, vod); n = len(picks)
     if frames:
         last = sc[-1]
