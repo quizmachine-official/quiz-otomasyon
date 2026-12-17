@@ -27,9 +27,10 @@ def try_upload(channel, path, mode):
 
 
 if __name__ == "__main__":
-    ch, p = sys.argv[1], sys.argv[2]
+    ch = sys.argv[1]
     lim = requests.get(f"{I.HOST}/{I.VER}/{I._creds(ch)[0]}/content_publishing_limit", params={"fields": "quota_usage,config", "access_token": I._creds(ch)[1]}).json()
     print("IGTEST limit", lim)
-    for m in ("bytes:v24.0", "bytes:v22.0", "bytes:none"):
-        try: try_upload(ch, p, m)
-        except Exception as e: print(f"IGTEST {m}: HATA {e!s:.300}")
+    for p in sys.argv[2:]:
+        print("IGTEST dosya", p, os.path.getsize(p))
+        try: try_upload(ch, p, "bytes")
+        except Exception as e: print(f"IGTEST HATA {e!s:.300}")
