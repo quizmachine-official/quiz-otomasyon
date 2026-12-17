@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:03:09.907956+03:00",
+ "updated": "2026-12-17T09:03:30.985321+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -8,11 +8,24 @@
    "youtube": {
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
-    "subs": 5,
-    "views": 2243,
-    "videos": 34,
+    "subs": 6,
+    "views": 3768,
+    "videos": 35,
     "verified": true,
     "list": [
+     {
+      "id": "qQij8lsqsLI",
+      "title": "HANGİSİ DAHA BÜYÜK? | Orta Seviye Turu #shorts",
+      "published": "2026-12-17T06:00:39Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 82,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=qQij8lsqsLI"
+     },
      {
       "id": "inawpUz-rBU",
       "title": "MEVLÂNA | Uzman Seviye Turu #shorts",
@@ -84,7 +97,7 @@
       "published": "2026-12-16T16:30:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 202,
+      "views": 386,
       "likes": 2,
       "comments": 1,
       "duration": 82,
@@ -97,7 +110,7 @@
       "published": "2026-12-16T15:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 839,
@@ -110,8 +123,8 @@
       "published": "2026-12-16T12:00:09Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 909,
-      "likes": 5,
+      "views": 913,
+      "likes": 4,
       "comments": 1,
       "duration": 84,
       "short": true,
@@ -123,7 +136,7 @@
       "published": "2026-12-16T09:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 74,
+      "views": 108,
       "likes": 2,
       "comments": 2,
       "duration": 81,
@@ -136,8 +149,8 @@
       "published": "2026-12-16T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 62,
-      "likes": 1,
+      "views": 93,
+      "likes": 0,
       "comments": 1,
       "duration": 84,
       "short": true,
@@ -170,26 +183,13 @@
       "url": "https://www.youtube.com/watch?v=xNSUYZzIInY"
      },
      {
-      "id": "qQij8lsqsLI",
-      "title": "HANGİSİ DAHA BÜYÜK? | Orta Seviye Turu #shorts",
-      "published": "2026-12-15T19:38:53Z",
-      "publish_at": "2026-12-17T06:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 82,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=qQij8lsqsLI"
-     },
-     {
       "id": "OzRhra-lzZo",
       "title": "TÜRKİYE'NİN ŞEHİRLERİ | Kolay Seviye Turu #shorts",
       "published": "2026-12-15T16:30:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 940,
-      "likes": 10,
+      "views": 943,
+      "likes": 9,
       "comments": 1,
       "duration": 83,
       "short": true,
@@ -214,8 +214,8 @@
       "published": "2026-12-15T12:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 57,
-      "likes": 1,
+      "views": 58,
+      "likes": 0,
       "comments": 1,
       "duration": 37,
       "short": true,
@@ -227,8 +227,8 @@
       "published": "2026-12-15T09:00:06Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 74,
-      "likes": 1,
+      "views": 75,
+      "likes": 0,
       "comments": 1,
       "duration": 37,
       "short": true,
@@ -240,7 +240,7 @@
       "published": "2026-12-15T06:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 90,
+      "views": 97,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -279,7 +279,7 @@
       "published": "2026-12-14T12:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 71,
+      "views": 72,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -292,7 +292,7 @@
       "published": "2026-12-14T09:00:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 37,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -422,7 +422,7 @@
       "published": "2026-12-12T09:00:33Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -539,7 +539,7 @@
       "published": "2026-12-09T17:00:30Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -651,9 +651,22 @@
     "handle": "@quizmachinee",
     "subs": 3,
     "views": 369,
-    "videos": 32,
+    "videos": 33,
     "verified": true,
     "list": [
+     {
+      "id": "l5GKEucM68M",
+      "title": "Which Is Bigger? Country Comparison Quiz ⚖️",
+      "published": "2026-12-16T21:00:39Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 919,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=l5GKEucM68M"
+     },
      {
       "id": "toHHOmVgfKw",
       "title": "AVIATION | Expert Level Round #shorts",
@@ -725,7 +738,7 @@
       "published": "2026-12-16T18:00:33Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 98,
@@ -738,8 +751,8 @@
       "published": "2026-12-16T16:00:40Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 31,
-      "likes": 1,
+      "views": 53,
+      "likes": 2,
       "comments": 1,
       "duration": 96,
       "short": true,
@@ -751,8 +764,8 @@
       "published": "2026-12-16T14:00:33Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 13,
-      "likes": 0,
+      "views": 17,
+      "likes": 1,
       "comments": 1,
       "duration": 93,
       "short": true,
@@ -764,7 +777,7 @@
       "published": "2026-12-16T11:00:01Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 60,
+      "views": 62,
       "likes": 1,
       "comments": 1,
       "duration": 91,
@@ -835,19 +848,6 @@
       "duration": 91,
       "short": true,
       "url": "https://www.youtube.com/watch?v=X4wBBJZ5iow"
-     },
-     {
-      "id": "l5GKEucM68M",
-      "title": "Which Is Bigger? Country Comparison Quiz ⚖️",
-      "published": "2026-12-15T19:39:01Z",
-      "publish_at": "2026-12-16T21:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 919,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=l5GKEucM68M"
      },
      {
       "id": "uKVFfh6k1tg",
@@ -1128,7 +1128,7 @@
       "published": "2026-12-11T16:00:12Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -1405,258 +1405,24 @@
    "en_yt_long_views": 8,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-17",
+   "tr_yt_subs": 6,
+   "tr_yt_views": 3768,
+   "tr_yt_short_views": 3752,
+   "tr_yt_long_views": 27,
+   "tr_ig_followers": 0,
+   "tr_ig_likes": 2,
+   "en_yt_subs": 3,
+   "en_yt_views": 369,
+   "en_yt_short_views": 501,
+   "en_yt_long_views": 8,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-16",
-   "theme_tr": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-   "theme_en": "Countries: Which is bigger, older, more populous?",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Cities of Europe",
-     "at": "2026-12-16T00:00:00+03:00",
-     "status": "yayında",
-     "id": "vn687t_CFo0",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Cities of Europe",
-     "at": "2026-12-16T02:00:00+03:00",
-     "status": "hata",
-     "id": null,
-     "error": "Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Cities of Europe",
-     "at": "2026-12-16T02:30:00+03:00",
-     "status": "yayında",
-     "id": "18124681436591155",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Türkiye'nin Şehirleri",
-     "at": "2026-12-16T09:00:00+03:00",
-     "status": "yayında",
-     "id": "qVM6VhgIbcs",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-     "at": "2026-12-16T10:00:00+03:00",
-     "status": "yayında",
-     "id": "18130645879905021",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-     "at": "2026-12-16T10:00:01+03:00",
-     "status": "yayında",
-     "id": "18021334529992452",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-     "at": "2026-12-16T10:00:02+03:00",
-     "status": "yayında",
-     "id": "18480531544136888",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Türkiye'nin Şehirleri",
-     "at": "2026-12-16T12:00:00+03:00",
-     "status": "yayında",
-     "id": "umF7xVJO6V0",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Cities of Europe",
-     "at": "2026-12-16T14:00:00+03:00",
-     "status": "yayında",
-     "id": "E_SIqx6d09w",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-     "at": "2026-12-16T14:00:00+03:00",
-     "status": "yayında",
-     "id": "18159985006522360",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Türkiye'nin Şehirleri",
-     "at": "2026-12-16T15:00:00+03:00",
-     "status": "yayında",
-     "id": "QEwy0Fe_98U",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Countries: Which is bigger, older, more populous?",
-     "at": "2026-12-16T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18153124396574028",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Countries: Which is bigger, older, more populous?",
-     "at": "2026-12-16T16:00:01+03:00",
-     "status": "yayında",
-     "id": "18242595238323076",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Countries: Which is bigger, older, more populous?",
-     "at": "2026-12-16T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18121376278821119",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Cities of Europe",
-     "at": "2026-12-16T17:00:00+03:00",
-     "status": "yayında",
-     "id": "UaVeuFySSdU",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-     "at": "2026-12-16T18:00:00+03:00",
-     "status": "yayında",
-     "id": "lAZbBYSyqYU",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Cities of Europe",
-     "at": "2026-12-16T19:00:00+03:00",
-     "status": "yayında",
-     "id": "F4H5s3zspbw",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-     "at": "2026-12-16T19:30:00+03:00",
-     "status": "yayında",
-     "id": "DogOuo1pCPs",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-     "at": "2026-12-16T20:00:00+03:00",
-     "status": "hata",
-     "id": null,
-     "error": "Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
-     "at": "2026-12-16T20:30:00+03:00",
-     "status": "yayında",
-     "id": "17887228785534328",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Cities of Europe",
-     "at": "2026-12-16T21:00:00+03:00",
-     "status": "yayında",
-     "id": "4ihnucfJYms",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Countries: Which is bigger, older, more populous?",
-     "at": "2026-12-16T22:00:00+03:00",
-     "status": "yayında",
-     "id": "18081539780743928",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "theme_tr": "Mevlâna ve Tasavvuf Kültürü",
@@ -1669,7 +1435,7 @@
      "sub": null,
      "theme": "Countries: Which is bigger, older, more populous?",
      "at": "2026-12-17T00:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "l5GKEucM68M",
      "error": null
     },
@@ -1680,9 +1446,9 @@
      "sub": null,
      "theme": "Countries: Which is bigger, older, more populous?",
      "at": "2026-12-17T02:00:00+03:00",
-     "status": "bekliyor",
+     "status": "hata",
      "id": null,
-     "error": null
+     "error": "Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
      "lang": "en",
@@ -1691,8 +1457,8 @@
      "sub": "yeni video",
      "theme": "Countries: Which is bigger, older, more populous?",
      "at": "2026-12-17T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18133758259829330",
      "error": null
     },
     {
@@ -1702,7 +1468,7 @@
      "sub": "Orta",
      "theme": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
      "at": "2026-12-17T09:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "qQij8lsqsLI",
      "error": null
     },
@@ -1905,6 +1671,277 @@
      "error": null
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "theme_tr": "Sanat: Ressamlar ve Ünlü Tablolar",
+   "theme_en": "Art: Famous Painters & Paintings",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Aviation & Inventions",
+     "at": "2026-12-18T00:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "B9R3E4p8q1w",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Aviation & Inventions",
+     "at": "2026-12-18T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Aviation & Inventions",
+     "at": "2026-12-18T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Mevlâna ve Tasavvuf Kültürü",
+     "at": "2026-12-18T09:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "xw_P4knIsJ8",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Mevlâna ve Tasavvuf Kültürü",
+     "at": "2026-12-18T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "ywNjFrcgRBY",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "carousel",
+     "sub": null,
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T12:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Aviation & Inventions",
+     "at": "2026-12-18T14:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "Yk7yUzURo0U",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Mevlâna ve Tasavvuf Kültürü",
+     "at": "2026-12-18T15:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "inawpUz-rBU",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Art: Famous Painters & Paintings",
+     "at": "2026-12-18T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Art: Famous Painters & Paintings",
+     "at": "2026-12-18T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Art: Famous Painters & Paintings",
+     "at": "2026-12-18T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Aviation & Inventions",
+     "at": "2026-12-18T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "oECDqxdnW2c",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T18:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Aviation & Inventions",
+     "at": "2026-12-18T19:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "uP72FAtbIkI",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "carousel",
+     "sub": null,
+     "theme": "Art: Famous Painters & Paintings",
+     "at": "2026-12-18T19:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T19:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
+     "at": "2026-12-18T20:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Aviation & Inventions",
+     "at": "2026-12-18T21:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "toHHOmVgfKw",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Art: Famous Painters & Paintings",
+     "at": "2026-12-18T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
   }
  ],
  "calendar": [
@@ -2075,6 +2112,14 @@
    "en": "Famous Quotes",
    "special": "",
    "instagram": "Reel + Carousel"
+  },
+  {
+   "date": "2026-12-30",
+   "series": "Temalı Test",
+   "tr": "Müzik ve Enstrümanlar",
+   "en": "Music & Instruments",
+   "special": "",
+   "instagram": "Reel + Story"
   }
  ],
  "todos": [
@@ -2111,7 +2156,7 @@
  ],
  "system": {
   "sets_ready_until": "2026-12-20",
-  "sets_ahead_days": 4,
+  "sets_ahead_days": 3,
   "questions_used": 540,
   "runs": [
    {
@@ -2123,27 +2168,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-16T19:31:04Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49885329883"
+    "at": "2026-12-17T04:32:01Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49976417075"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-16T20:02:48Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49891932960"
+    "at": "2026-12-17T06:03:00Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/49988614424"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 521,
+   "used": 526,
    "limit": 2000,
    "per_day": 61,
-   "projected": 1453,
-   "per_month_at_pace": 1904,
+   "projected": 1428,
+   "per_month_at_pace": 1895,
    "by_workflow": {
     "Günlük üretim": 280,
-    "Instagram paylaşımları": 138,
-    "İstatistik": 47,
+    "Instagram paylaşımları": 142,
+    "İstatistik": 48,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 15,
     "YouTube izni bağla": 6,
