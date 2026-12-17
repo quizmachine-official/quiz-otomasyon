@@ -11,9 +11,9 @@ jobs:
       - run: |
           git fetch -q origin voice-test && git show origin/voice-test:test_tr_reel.mp4 > /tmp/orig.mp4
           cp /tmp/orig.mp4 /tmp/fixed.mp4 && python -c "from quiz.build_day import ig_safe; ig_safe('/tmp/fixed.mp4')"
-          ffmpeg -loglevel error -i /tmp/fixed.mp4 -t 55 -c copy -movflags +faststart /tmp/c55.mp4
+          ffmpeg -loglevel error -i /tmp/fixed.mp4 -t 45 -c copy -movflags +faststart /tmp/c45.mp4; ffmpeg -loglevel error -i /tmp/fixed.mp4 -t 59 -c copy -movflags +faststart /tmp/c59.mp4; ffmpeg -loglevel error -i /tmp/orig.mp4 -t 40 -c copy -movflags +faststart /tmp/o40.mp4
           ffmpeg -loglevel error -i /tmp/fixed.mp4 -t 30 -c copy -movflags +faststart /tmp/c30.mp4
-          python -m quiz.ig_upload_test tr /tmp/c30.mp4 /tmp/c55.mp4
+          python -m quiz.ig_upload_test tr /tmp/c45.mp4 /tmp/c59.mp4 /tmp/o40.mp4
         env:
           IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
           IG_USER_ID_TR: ${{ secrets.IG_USER_ID_TR }}
