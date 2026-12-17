@@ -1,0 +1,17 @@
+name: Instagram yükleme testi
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q requests pyyaml
+      - run: |
+          git fetch -q origin voice-test && git show origin/voice-test:test_tr_reel.mp4 > /tmp/orig.mp4
+          cp /tmp/orig.mp4 /tmp/fixed.mp4 && python -c "from quiz.build_day import ig_safe; ig_safe('/tmp/fixed.mp4')"
+          python -m quiz.ig_upload_test tr /tmp/orig.mp4 /tmp/fixed.mp4
+        env:
+          IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
+          IG_USER_ID_TR: ${{ secrets.IG_USER_ID_TR }}

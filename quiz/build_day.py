@@ -105,6 +105,22 @@ def story_slots(ig, n):
     slots = [(f"soru {k + 1}/{n}", f"{q}:{k:02d}") for k in range(n)]
     return slots + [("cevaplar", ig["story_answer_time"]), ("yeni video", ig["story_new_video_time"])]
 
+def ig_safe(path, log=log, max_mb=90):
+    """Instagram Reel kurallarına uygun yeniden kodlama: 30 fps sabit, kapalı GOP (2 sn), en çok ~5 Mbps,
+    AAC 128 kbps 48 kHz, moov başta, 90 sn üstü kırpılmaz ama boyut 90 MB altında tutulur."""
+    import subprocess, json as _j
+    dur = float(_j.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", path],
+                                        capture_output=True, text=True).stdout)["format"]["duration"])
+    kbps = int(min(5000, max(1500, (max_mb * 8000) / max(dur, 1) - 160)))
+    tmp = path + ".ig.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high",
+                    "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-flags", "+cgop",
+                    "-b:v", f"{kbps}k", "-maxrate", f"{kbps}k", "-bufsize", f"{kbps * 2}k",
+                    "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, path)
+    log(f"[ig] reel Instagram'a uygun hale getirildi: {dur:.0f} sn, {os.path.getsize(path) / 1e6:.1f} MB")
+
+
 def render_all(S, day, outdir, row, log=log):
     import quiz_long, reel, thumb, social
     lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = CFG["channels"][lang]
@@ -140,6 +156,7 @@ def render_all(S, day, outdir, row, log=log):
         from quiz.narrate import narrate_short as voice
     if not (reuse and os.path.exists(p("reel.mp4"))):
         reel.render_reel(S, m["reel_picks"], p("reel.mp4"), voice=voice)
+        ig_safe(p("reel.mp4"), log)
     files["reel"] = p("reel.mp4")
     for sh in ch["youtube"].get("shorts", []):
         lv = sh["level"]; log(f"[{lang}] shorts: {lv}")
