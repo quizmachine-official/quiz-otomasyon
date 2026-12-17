@@ -12,7 +12,8 @@
    "id": "MG-M8N9YnpY",
    "channel": "tr",
    "at": "2026-12-16T22:12:06.795476+03:00",
-   "playlisted": true
+   "playlisted": true,
+   "commented": "2026-12-17T20:23:39.126631+03:00"
   },
   "youtube:tr:short:2026-12-18T09:00:00+03:00": {
    "id": "xw_P4knIsJ8",
@@ -98,6 +99,8 @@
    "at": "2026-12-17T16:47:00.236174+03:00"
   }
  },
- "errors": [],
+ "errors": [
+  "instagram:tr:reel:2026-12-17T20:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+ ],
  "cancelled": false
 }
