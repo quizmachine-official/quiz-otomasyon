@@ -80,7 +80,8 @@ def short_script(S, picks, level=None):
     for j, qi in enumerate(picks):
         q = S["questions"][qi]
         opts = " ".join(f"{L[k]}, {o}." for k, o in enumerate(q["opts"]))
-        out.append((f"q{j}", "host", f'{q["q"]} {opts}'))
+        # Reel (Instagram, ~45 sn sınırı): şıklar ekranda, sadece soru okunur
+        out.append((f"q{j}", "host", q["q"] if not level else f'{q["q"]} {opts}'))
         final = (j == n - 1) and not level
         out.append((f"a{j}", "co", T["fin"] if final else T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])))
     if level:
