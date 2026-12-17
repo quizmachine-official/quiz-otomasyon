@@ -1,5 +1,8 @@
 name: Teşhis
 on: workflow_dispatch
+permissions:
+  actions: read
+  contents: read
 jobs:
   diag:
     runs-on: ubuntu-latest
