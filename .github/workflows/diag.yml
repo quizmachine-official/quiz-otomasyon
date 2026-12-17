@@ -17,7 +17,8 @@ jobs:
           import subprocess, glob, os
           for day in ("2026-12-14", "2026-12-17"):
               base = fetch_artifact(day)
-              for f in sorted(glob.glob(f"{base}/**/reel*.mp4", recursive=True)):
+              print("DIAG base", base, [os.path.relpath(x, base) for x in glob.glob(f"{base}/**/*", recursive=True)][:40])
+              for f in sorted(glob.glob(f"{base}/**/*reel*.mp4", recursive=True) + glob.glob(f"{base}/**/short_medium.mp4", recursive=True)):
                   o = subprocess.run(["ffprobe","-v","error","-show_entries","format=duration,size,bit_rate:stream=codec_name,width,height,r_frame_rate,sample_rate,channels,bit_rate,profile,level,pix_fmt","-of","compact",f],capture_output=True,text=True).stdout
                   print("DIAG", day, f, o.replace("\n"," | "))
           PY
