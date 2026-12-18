@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:03:22.931144+03:00",
+ "updated": "2026-12-18T09:11:45.477153+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -816,7 +816,7 @@
       "published": "2026-12-17T16:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 23,
+      "views": 21,
       "likes": 2,
       "comments": 1,
       "duration": 100,
@@ -829,8 +829,8 @@
       "published": "2026-12-17T14:00:07Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
-      "likes": 1,
+      "views": 7,
+      "likes": 0,
       "comments": 1,
       "duration": 97,
       "short": true,
@@ -842,7 +842,7 @@
       "published": "2026-12-17T11:00:19Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -920,7 +920,7 @@
       "published": "2026-12-16T18:00:33Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 20,
+      "views": 22,
       "likes": 2,
       "comments": 1,
       "duration": 98,
@@ -959,7 +959,7 @@
       "published": "2026-12-16T11:00:01Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 63,
+      "views": 64,
       "likes": 1,
       "comments": 1,
       "duration": 91,
@@ -1561,7 +1561,7 @@
    "tr_ig_likes": 2,
    "en_yt_subs": 3,
    "en_yt_views": 563,
-   "en_yt_short_views": 566,
+   "en_yt_short_views": 565,
    "en_yt_long_views": 8,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -2327,21 +2327,21 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-18T06:02:54Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50236839536"
+    "at": "2026-12-18T06:11:20Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50237962768"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 633,
+   "used": 634,
    "limit": 2000,
    "per_day": 69,
-   "projected": 1587,
+   "projected": 1588,
    "per_month_at_pace": 2152,
    "by_workflow": {
     "Günlük üretim": 323,
     "Instagram paylaşımları": 159,
-    "İstatistik": 54,
+    "İstatistik": 55,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 23,
     "Teşhis": 19,
