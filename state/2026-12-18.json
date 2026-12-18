@@ -77,6 +77,8 @@
    "at": "2026-12-18T10:50:14.910764+03:00"
   }
  },
- "errors": [],
+ "errors": [
+  "instagram:tr:carousel:2026-12-18T12:00:00+03:00: Instagram API hatası 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Topluluğumuzu korumak için bazı hareketleri kısıtlıyoruz. Hata yaptığımızı düşünüyorsan bize bildir.\",\"error_user_title\":\"eylem engellendi\",\"fbtrace_id\":\"AcCfinJ1o6uB61kSDJYRPXK\"}}"
+ ],
  "cancelled": false
 }
