@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:03:19.844721+03:00",
+ "updated": "2026-12-19T09:03:26.758888+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,10 +9,23 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 8,
-    "views": 5958,
-    "videos": 44,
+    "views": 6663,
+    "videos": 45,
     "verified": true,
     "list": [
+     {
+      "id": "318EE4nvMyg",
+      "title": "SANAT | Orta Seviye Turu #shorts",
+      "published": "2026-12-19T06:00:36Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 89,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=318EE4nvMyg"
+     },
      {
       "id": "mr5XZotd-Hc",
       "title": "ATASÖZÜNÜ TAMAMLA | Uzman Seviye Turu #shorts",
@@ -84,8 +97,8 @@
       "published": "2026-12-18T16:30:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 173,
-      "likes": 1,
+      "views": 263,
+      "likes": 0,
       "comments": 1,
       "duration": 86,
       "short": true,
@@ -97,7 +110,7 @@
       "published": "2026-12-18T15:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 855,
@@ -110,7 +123,7 @@
       "published": "2026-12-18T12:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 49,
+      "views": 76,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -123,7 +136,7 @@
       "published": "2026-12-18T09:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 89,
+      "views": 113,
       "likes": 0,
       "comments": 1,
       "duration": 95,
@@ -136,7 +149,7 @@
       "published": "2026-12-18T06:00:02Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 78,
+      "views": 117,
       "likes": 0,
       "comments": 1,
       "duration": 89,
@@ -170,25 +183,12 @@
       "url": "https://www.youtube.com/watch?v=L9irLUAZRJA"
      },
      {
-      "id": "318EE4nvMyg",
-      "title": "SANAT | Orta Seviye Turu #shorts",
-      "published": "2026-12-17T19:07:16Z",
-      "publish_at": "2026-12-19T06:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 89,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=318EE4nvMyg"
-     },
-     {
       "id": "MG-M8N9YnpY",
       "title": "MEVLÂNA | Kolay Seviye Turu #shorts",
       "published": "2026-12-17T16:30:22Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 361,
+      "views": 433,
       "likes": 1,
       "comments": 1,
       "duration": 87,
@@ -227,7 +227,7 @@
       "published": "2026-12-17T09:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 557,
+      "views": 613,
       "likes": 1,
       "comments": 1,
       "duration": 85,
@@ -240,7 +240,7 @@
       "published": "2026-12-17T06:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 440,
+      "views": 476,
       "likes": 1,
       "comments": 1,
       "duration": 82,
@@ -817,9 +817,22 @@
     "handle": "@quizmachinee",
     "subs": 3,
     "views": 581,
-    "videos": 42,
+    "videos": 43,
     "verified": true,
     "list": [
+     {
+      "id": "bSLWrCwzPM4",
+      "title": "Art Quiz: Who Painted It? 🎨",
+      "published": "2026-12-18T21:00:36Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 941,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=bSLWrCwzPM4"
+     },
      {
       "id": "MVtC4SDr-6Y",
       "title": "FINISH THE IDIOM | Expert Level Round #shorts",
@@ -891,8 +904,8 @@
       "published": "2026-12-18T18:00:01Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
-      "likes": 0,
+      "views": 8,
+      "likes": 1,
       "comments": 1,
       "duration": 115,
       "short": true,
@@ -904,7 +917,7 @@
       "published": "2026-12-18T16:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 9,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "duration": 110,
@@ -917,7 +930,7 @@
       "published": "2026-12-18T14:00:37Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "duration": 103,
@@ -930,7 +943,7 @@
       "published": "2026-12-18T11:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "duration": 97,
@@ -1003,25 +1016,12 @@
       "url": "https://www.youtube.com/watch?v=RfGjInAyh1g"
      },
      {
-      "id": "bSLWrCwzPM4",
-      "title": "Art Quiz: Who Painted It? 🎨",
-      "published": "2026-12-17T19:07:25Z",
-      "publish_at": "2026-12-18T21:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 941,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=bSLWrCwzPM4"
-     },
-     {
       "id": "44OqXVNH_cI",
       "title": "WHICH IS BIGGER? | Expert Level Round #shorts",
       "published": "2026-12-17T18:00:02Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 10,
+      "views": 14,
       "likes": 1,
       "comments": 1,
       "duration": 97,
@@ -1034,7 +1034,7 @@
       "published": "2026-12-17T16:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 27,
+      "views": 30,
       "likes": 2,
       "comments": 1,
       "duration": 100,
@@ -1060,7 +1060,7 @@
       "published": "2026-12-17T11:00:19Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -1151,7 +1151,7 @@
       "published": "2026-12-15T18:00:30Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 25,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -1372,7 +1372,7 @@
       "published": "2026-12-12T14:00:19Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -1502,8 +1502,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 9,
+    "posts": 10,
     "list": [
+     {
+      "id": "18130306142297401",
+      "type": "REELS",
+      "caption": "Art quiz! Test yourself in 4 questions and drop the last answer below 🎨 #quiz #trivia #art",
+      "time": "2026-12-18T23:16:15+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhG6VONBtLY/"
+     },
      {
       "id": "18123278963046466",
       "type": "FEED",
@@ -1740,280 +1749,24 @@
    "en_yt_long_views": 8,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-19",
+   "tr_yt_subs": 8,
+   "tr_yt_views": 6663,
+   "tr_yt_short_views": 6925,
+   "tr_yt_long_views": 32,
+   "tr_ig_followers": 1,
+   "tr_ig_likes": 3,
+   "en_yt_subs": 3,
+   "en_yt_views": 581,
+   "en_yt_short_views": 627,
+   "en_yt_long_views": 8,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-18",
-   "theme_tr": "Sanat: Ressamlar ve Ünlü Tablolar",
-   "theme_en": "Art: Famous Painters & Paintings",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Aviation & Inventions",
-     "at": "2026-12-18T00:00:00+03:00",
-     "status": "yayında",
-     "id": "B9R3E4p8q1w",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Aviation & Inventions",
-     "at": "2026-12-18T02:00:00+03:00",
-     "status": "hata",
-     "id": null,
-     "error": "Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Aviation & Inventions",
-     "at": "2026-12-18T02:30:00+03:00",
-     "status": "yayında",
-     "id": "18057375200821191",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Mevlâna ve Tasavvuf Kültürü",
-     "at": "2026-12-18T09:00:00+03:00",
-     "status": "yayında",
-     "id": "xw_P4knIsJ8",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T10:00:00+03:00",
-     "status": "yayında",
-     "id": "18151273147573395",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T10:00:01+03:00",
-     "status": "yayında",
-     "id": "18059233412805112",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T10:00:02+03:00",
-     "status": "yayında",
-     "id": "18118895771160135",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Mevlâna ve Tasavvuf Kültürü",
-     "at": "2026-12-18T12:00:00+03:00",
-     "status": "yayında",
-     "id": "ywNjFrcgRBY",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "carousel",
-     "sub": null,
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T12:00:00+03:00",
-     "status": "hata",
-     "id": null,
-     "error": "Instagram API hatası 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,"
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Aviation & Inventions",
-     "at": "2026-12-18T14:00:00+03:00",
-     "status": "yayında",
-     "id": "Yk7yUzURo0U",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T14:00:00+03:00",
-     "status": "yayında",
-     "id": "18083434145754256",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Mevlâna ve Tasavvuf Kültürü",
-     "at": "2026-12-18T15:00:00+03:00",
-     "status": "yayında",
-     "id": "inawpUz-rBU",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Art: Famous Painters & Paintings",
-     "at": "2026-12-18T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18017763881764104",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Art: Famous Painters & Paintings",
-     "at": "2026-12-18T16:00:01+03:00",
-     "status": "yayında",
-     "id": "18145205068625056",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Art: Famous Painters & Paintings",
-     "at": "2026-12-18T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18116840536887798",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Aviation & Inventions",
-     "at": "2026-12-18T17:00:00+03:00",
-     "status": "yayında",
-     "id": "oECDqxdnW2c",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T18:00:00+03:00",
-     "status": "yayında",
-     "id": "1tA3xpwfk0c",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Aviation & Inventions",
-     "at": "2026-12-18T19:00:00+03:00",
-     "status": "yayında",
-     "id": "uP72FAtbIkI",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "carousel",
-     "sub": null,
-     "theme": "Art: Famous Painters & Paintings",
-     "at": "2026-12-18T19:00:00+03:00",
-     "status": "yayında",
-     "id": "18123278963046466",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T19:30:00+03:00",
-     "status": "yayında",
-     "id": "B_QS7-MsQFE",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T20:00:00+03:00",
-     "status": "yayında",
-     "id": "18033214268697296",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
-     "at": "2026-12-18T20:30:00+03:00",
-     "status": "yayında",
-     "id": "17999572680114556",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Aviation & Inventions",
-     "at": "2026-12-18T21:00:00+03:00",
-     "status": "yayında",
-     "id": "toHHOmVgfKw",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Art: Famous Painters & Paintings",
-     "at": "2026-12-18T22:00:00+03:00",
-     "status": "yayında",
-     "id": "18253182553314278",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-19",
    "theme_tr": "Atasözleri ve Deyimler",
@@ -2026,7 +1779,7 @@
      "sub": null,
      "theme": "Art: Famous Painters & Paintings",
      "at": "2026-12-19T00:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "bSLWrCwzPM4",
      "error": null
     },
@@ -2037,8 +1790,8 @@
      "sub": null,
      "theme": "Art: Famous Painters & Paintings",
      "at": "2026-12-19T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18130306142297401",
      "error": null
     },
     {
@@ -2048,8 +1801,8 @@
      "sub": "yeni video",
      "theme": "Art: Famous Painters & Paintings",
      "at": "2026-12-19T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18114238549906772",
      "error": null
     },
     {
@@ -2059,7 +1812,7 @@
      "sub": "Orta",
      "theme": "Sanat: Ressamlar ve Ünlü Tablolar",
      "at": "2026-12-19T09:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "318EE4nvMyg",
      "error": null
     },
@@ -2262,6 +2015,255 @@
      "error": null
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "theme_tr": "Mitoloji: Tanrılar ve Kahramanlar",
+   "theme_en": "Mythology: Gods & Heroes",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "English Idioms",
+     "at": "2026-12-20T00:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "WJRGsZYXSyc",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "English Idioms",
+     "at": "2026-12-20T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "English Idioms",
+     "at": "2026-12-20T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Atasözleri ve Deyimler",
+     "at": "2026-12-20T09:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "75cR-lHyDE4",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Mitoloji: Tanrılar ve Kahramanlar",
+     "at": "2026-12-20T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Mitoloji: Tanrılar ve Kahramanlar",
+     "at": "2026-12-20T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Mitoloji: Tanrılar ve Kahramanlar",
+     "at": "2026-12-20T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Atasözleri ve Deyimler",
+     "at": "2026-12-20T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "tXunxP_wP-4",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "English Idioms",
+     "at": "2026-12-20T14:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "DU-6sZ3nGm8",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Mitoloji: Tanrılar ve Kahramanlar",
+     "at": "2026-12-20T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Atasözleri ve Deyimler",
+     "at": "2026-12-20T15:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "mr5XZotd-Hc",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Mythology: Gods & Heroes",
+     "at": "2026-12-20T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Mythology: Gods & Heroes",
+     "at": "2026-12-20T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Mythology: Gods & Heroes",
+     "at": "2026-12-20T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "English Idioms",
+     "at": "2026-12-20T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "dV01RU47bkE",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Mitoloji: Tanrılar ve Kahramanlar",
+     "at": "2026-12-20T18:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "English Idioms",
+     "at": "2026-12-20T19:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "yRv4IQTrzjI",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Mitoloji: Tanrılar ve Kahramanlar",
+     "at": "2026-12-20T19:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Mitoloji: Tanrılar ve Kahramanlar",
+     "at": "2026-12-20T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Mitoloji: Tanrılar ve Kahramanlar",
+     "at": "2026-12-20T20:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "English Idioms",
+     "at": "2026-12-20T21:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "MVtC4SDr-6Y",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Mythology: Gods & Heroes",
+     "at": "2026-12-20T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
   }
  ],
  "calendar": [
@@ -2448,6 +2450,14 @@
    "en": "New Year's Traditions Around the World",
    "special": "31 Aralık: Yılbaşı gecesi",
    "instagram": "Reel + Carousel"
+  },
+  {
+   "date": "2027-01-01",
+   "series": "Mantık Soruları",
+   "tr": "Yeni yıla zihin açıcı mantık soruları",
+   "en": "New Year Brain Teasers",
+   "special": "1 Ocak: Yeni yıl",
+   "instagram": "Reel + Story"
   }
  ],
  "todos": [
@@ -2484,7 +2494,7 @@
  ],
  "system": {
   "sets_ready_until": "2026-12-20",
-  "sets_ahead_days": 2,
+  "sets_ahead_days": 1,
   "questions_used": 660,
   "runs": [
    {
@@ -2496,27 +2506,27 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-18T19:37:14Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50373263399"
+    "at": "2026-12-19T04:27:49Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50443388637"
    },
    {
     "name": "İstatistik",
-    "status": "in_progress",
-    "at": "2026-12-18T20:02:56Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50377690973"
+    "status": "pending",
+    "at": "2026-12-19T06:03:11Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50452129160"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 704,
+   "used": 710,
    "limit": 2000,
    "per_day": 73,
-   "projected": 1669,
-   "per_month_at_pace": 2272,
+   "projected": 1642,
+   "per_month_at_pace": 2267,
    "by_workflow": {
     "Günlük üretim": 365,
-    "Instagram paylaşımları": 184,
-    "İstatistik": 58,
+    "Instagram paylaşımları": 187,
+    "İstatistik": 61,
     "Seslendirme denemesi": 28,
     "Seslendirmeli video testi": 23,
     "Teşhis": 19,
