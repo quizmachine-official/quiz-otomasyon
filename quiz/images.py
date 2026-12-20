@@ -13,32 +13,41 @@ def _clean(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 
 
-def find(query, min_w=900):
-    """En uygun görselin bilgisi: {url, credit, license, page} ya da None."""
-    p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{query} filetype:bitmap",
-         "gsrnamespace": 6, "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1400}
+def _commons_info(fname):
+    p = {"action": "query", "format": "json", "titles": "File:" + fname, "prop": "imageinfo",
+         "iiprop": "url|size|extmetadata", "iiurlwidth": 1400}
     r = requests.get(API, params=p, headers=UA, timeout=30); r.raise_for_status()
-    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
-    best = None
+    pg = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
+    ii = (pg.get("imageinfo") or [{}])[0]
+    if not ii.get("url"): return None
+    md = ii.get("extmetadata") or {}
+    lic = _clean((md.get("LicenseShortName") or {}).get("value"))
+    return {"url": ii.get("thumburl") or ii["url"], "license": lic, "width": ii.get("width", 0), "height": ii.get("height", 1),
+            "credit": _clean((md.get("Artist") or {}).get("value"))[:80] or "Wikimedia Commons",
+            "page": ii.get("descriptionurl", ""), "title": pg.get("title", "File:" + fname),
+            "desc": _clean((md.get("ImageDescription") or {}).get("value"))[:300]}
+
+
+def find(query, min_w=800):
+    """Konuyla ilgili Vikipedi maddesinin serbest lisanslı ana görseli (en alakalı sonuç).
+    Dönüş: {url, credit, license, page, title} ya da None."""
     dbg = os.environ.get("IMG_DEBUG")
-    if dbg: print(f"[görsel-debug] '{query}': {len(pages)} sonuç")
+    p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": query, "gsrlimit": 4,
+         "gsrnamespace": 0, "prop": "pageimages", "piprop": "name", "pilicense": "free", "redirects": 1}
+    r = requests.get("https://en.wikipedia.org/w/api.php", params=p, headers=UA, timeout=30); r.raise_for_status()
+    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
+    if dbg: print(f"[görsel-debug] '{query}': {[(pg.get('title'), pg.get('pageimage')) for pg in pages]}")
     for pg in pages:
-        ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata") or {}
-        lic = _clean((md.get("LicenseShortName") or {}).get("value"))
-        title = pg.get("title", "")
-        desc = _clean((md.get("ImageDescription") or {}).get("value"))[:300]
-        if dbg: print(f"   {title[:60]} | lic={lic} | w={ii.get('width')} | bad={bool(BAD_WORDS.search(title) or BAD_WORDS.search(desc))}")
-        if not OK_LIC.match(lic or ""): continue
-        if ii.get("width", 0) < min_w: continue
-        if BAD_WORDS.search(title) or BAD_WORDS.search(desc): continue  # insan içeren görselleri ele
-        ar = ii["width"] / max(1, ii["height"])
-        score = -abs(ar - 1.5)
-        if best is None or score > best[0]:
-            best = (score, {"url": ii.get("thumburl") or ii["url"], "license": lic,
-                            "credit": _clean((md.get("Artist") or {}).get("value"))[:80] or "Wikimedia Commons",
-                            "page": ii.get("descriptionurl", ""), "title": title})
-        if score > -0.2: break
-    return best[1] if best else None
+        fname = pg.get("pageimage")
+        if not fname: continue
+        info = _commons_info(fname)
+        if not info: continue
+        if dbg: print(f"   {info['title'][:60]} | lic={info['license']} | w={info['width']}")
+        if not OK_LIC.match(info["license"] or ""): continue
+        if info["width"] < min_w: continue
+        if BAD_WORDS.search(info["title"]) or BAD_WORDS.search(info["desc"]): continue  # insan içeren görselleri ele
+        return info
+    return None
 
 
 def fetch(query, out_dir):
