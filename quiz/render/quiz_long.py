@@ -228,6 +228,32 @@ def glow_layer(qi, revealed, gx0, gy0, bw, bh, gx, gy):
 
 CUR_Q = None
 GLOW_PENDING = []
+_PHOTO = {}
+
+def _photo(path, size):
+    k = (path, size)
+    if k not in _PHOTO:
+        im = Image.open(path).convert("RGB")
+        w, h = size; r = max(w / im.width, h / im.height)
+        im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
+        x, y = (im.width - w) // 2, (im.height - h) // 2
+        _PHOTO[k] = im.crop((x, y, x + w, y + h)).convert("RGBA")
+    return _PHOTO[k]
+
+def photo_panel(img, box, path, path_r, a, rev):
+    """Yuvarlak köşeli fotoğraf çerçevesi; cevapta (rev) varsa cevap görseline geçer."""
+    x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0
+    if a <= 0: return
+    ph = _photo(path, (w, h))
+    if path_r and rev > 0:
+        ph = Image.blend(ph, _photo(path_r, (w, h)), min(1.0, rev))
+    m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 34, fill=int(255 * a))
+    sh = Image.new("RGBA", (w + 80, h + 80), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((40, 52, w + 40, h + 52), 34, fill=(0, 0, 0, int(150 * a)))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (x0 - 40, y0 - 40))
+    img.paste(ph, (x0, y0), m)
+    fr = Image.new("RGBA", (w, h), (0, 0, 0, 0)); ImageDraw.Draw(fr).rounded_rectangle((0, 0, w - 1, h - 1), 34, outline=(255, 255, 255, int(200 * a)), width=4)
+    img.alpha_composite(fr, (x0, y0))
+
 def frame_question(t, S, qi, R=0.0, TA=None):
     """R: seslendirmeli videoda soru okunurken geçen süre (sayaç bekler); TA: cevap süresi."""
     global CUR_Q
@@ -238,18 +264,30 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     top_bar(img, d, S, qi, q["lvl"])
     asking = tm < TA
 
-    # soru
-    fq = font(F_BOLD, 66)
-    lines = wrap(d, q["q"], fq, 1500)
-    k = ease(t / 0.4)
-    y = 215 + (1 - k) * 30
-    for ln in lines:
-        ctext(d, W / 2, y, ln, fq, with_alpha(WHITE, 255 * k))
-        y += 84
-    qb = 215 + 84 * len(lines)
+    has_img = bool(q.get("_img"))
+    if has_img:  # görselli düzen: solda fotoğraf, sağda soru + sayaç, altta şıklar
+        photo_panel(img, (110, 190, 880, 680), q["_img"], q.get("_img_r"),
+                    ease(t / 0.45), 0 if asking else ease((tm - TA - 0.2) / 0.5))
+        fq = font(F_BOLD, 54); lines = wrap(d, q["q"], fq, 860)
+        while len(lines) > 4 and fq.size > 40:
+            fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, 860)
+        k = ease(t / 0.4); lh = int(fq.size * 1.28)
+        y0 = 215 + max(0, (300 - lh * len(lines)) / 2); y = y0 + (1 - k) * 30
+        for ln in lines:
+            ctext(d, 1370, y, ln, fq, with_alpha(WHITE, 255 * k)); y += lh
+        cx, cy, r = 1370, 590, 66
+    else:
+        fq = font(F_BOLD, 66)
+        lines = wrap(d, q["q"], fq, 1500)
+        k = ease(t / 0.4)
+        y = 215 + (1 - k) * 30
+        for ln in lines:
+            ctext(d, W / 2, y, ln, fq, with_alpha(WHITE, 255 * k))
+            y += 84
+        qb = 215 + 84 * len(lines)
+        cx, cy, r = W / 2, qb + 105, 66
 
     # sayaç / onay
-    cx, cy, r = W / 2, qb + 105, 66
     if asking:
         remain = min(TA, TA - tm)
         col = RED if remain <= 3 else ORANGE
@@ -263,7 +301,7 @@ def frame_question(t, S, qi, R=0.0, TA=None):
             d.line(pts, fill=WHITE, width=13, joint="curve")
 
     # Q-Bot ve konuşma balonu (sayacın sağında)
-    has_b = bool(q.get("bubble_ask") or q.get("bubble_reveal")) and not voiced  # sesliyse yorumları sunucu söyler
+    has_b = bool(q.get("bubble_ask") or q.get("bubble_reveal")) and not voiced and not has_img  # sesliyse yorumları sunucu söyler
     mb = pop((t - 0.5) / 0.5) if has_b else 0
     if mb > 0:
         paste_mascot(img, 120, 1150, cy, scale=max(0.01, mb))
@@ -278,7 +316,7 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     fo, fl = font(F_BOLD, 46), font(F_BOLD, 40)
     bw, bh, gx, gy = 800, 128, 40, 30
     gx0 = (W - (2 * bw + gx)) / 2
-    gy0 = cy + r + 60
+    gy0 = 730 if has_img else cy + r + 60
     for i, opt in enumerate(q["opts"]):
         ap = ease((t - 0.35 - i * 0.1) / 0.35)
         if ap <= 0: continue

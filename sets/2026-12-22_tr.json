@@ -44,7 +44,9 @@
    "why": "Bugünkü pizzanın doğduğu yer İtalya'daki Napoli'dir.",
    "lvl": "easy",
    "bubble_ask": "Önce hafif bir dilim!",
-   "bubble_reveal": "İlk lokma tamam!"
+   "bubble_reveal": "İlk lokma tamam!",
+   "img": "Pizza margherita",
+   "img_reveal": "Colosseum Rome"
   },
   {
    "q": "Suşi en çok hangi ülkenin mutfağıyla özdeşleşmiştir?",
@@ -56,7 +58,9 @@
    ],
    "a": 0,
    "why": "Sirkeli pirinç ve balıkla yapılan suşi Japon mutfağının simgesidir.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Sushi platter",
+   "img_reveal": "Mount Fuji"
   },
   {
    "q": "Tako (tacos) hangi ülkenin yemeğidir?",
@@ -68,7 +72,9 @@
    ],
    "a": 0,
    "why": "Mısır tortillasına sarılan tako, Meksika sokak yemeğidir.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Tacos al pastor",
+   "img_reveal": "Chichen Itza El Castillo"
   },
   {
    "q": "Uzun ve ince 'baget' ekmeği hangi ülkenin simgesidir?",
@@ -80,7 +86,9 @@
    ],
    "a": 0,
    "why": "Baget yapım ustalığı UNESCO kültürel miras listesindedir.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Baguettes bakery",
+   "img_reveal": "Eiffel Tower Paris"
   },
   {
    "q": "Paella hangi ülkenin geleneksel yemeğidir?",
@@ -92,7 +100,9 @@
    ],
    "a": 0,
    "why": "Paella, İspanya'nın Valensiya bölgesinden çıkmıştır.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Paella valenciana",
+   "img_reveal": "Sagrada Familia Barcelona"
   },
   {
    "q": "Humusun ana malzemesi nedir?",
@@ -104,7 +114,9 @@
    ],
    "a": 0,
    "why": "Humus; ezilmiş nohut, tahin ve limonla yapılır.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Hummus plate",
+   "img_reveal": "Chickpeas"
   },
   {
    "q": "Guacamole hangi meyveden yapılır?",

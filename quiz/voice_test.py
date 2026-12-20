@@ -24,6 +24,8 @@ def main(day, lang, n, out):
     S = B.assemble(generate.normalize(json.load(open(f"sets/{day}_{lang}.json", encoding="utf-8"))),
                    lang, row["series"], row[f"{lang}_theme"])
     S["questions"] = S["questions"][:n]
+    from quiz import images
+    print("ATIF", images.attach(S, "out/vt/img"))
     S["music_seed"] = int(day.replace("-", "")) * 10
     t0 = time.time(); vo, vod = narrate(S); t1 = time.time()
     from quiz.narrate import script
