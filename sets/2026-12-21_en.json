@@ -1,0 +1,421 @@
+{
+ "screen_title": "SPACE QUIZ",
+ "intro_bubble": "Longest night of the year, perfect for stargazing!",
+ "section_bubbles": {
+  "easy": "Warm-up round, rockets ready!",
+  "medium": "We're in orbit now...",
+  "hard": "Heading into deep space!",
+  "expert": "Made it here? You're a real astronomer!"
+ },
+ "score_labels": [
+  "Grab a telescope",
+  "Stargazer",
+  "Amateur astronomer",
+  "Space expert!"
+ ],
+ "youtube_title": "Longest Night of the Year: Space Quiz 🌌",
+ "youtube_intro": "December 21 brings the longest night of the year in the Northern Hemisphere! 30 questions on planets, stars and space exploration, from easy to expert. Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "space quiz",
+  "astronomy",
+  "planets",
+  "stars",
+  "winter solstice",
+  "night sky",
+  "trivia questions"
+ ],
+ "thumb_top": "SPACE QUIZ",
+ "thumb_badge": "LONGEST NIGHT SPECIAL",
+ "reel_caption": "4 space questions for the longest night of the year! Drop the last answer below 🌌 #quiz #trivia #space #astronomy",
+ "carousel_caption": "Swipe, answer, check on the last page! 🌌 #quiz #trivia #space #nightsky",
+ "questions": [
+  {
+   "q": "What do we call a group of stars that forms a pattern in the sky?",
+   "opts": [
+    "Constellation",
+    "Galaxy",
+    "Nebula",
+    "Comet"
+   ],
+   "a": 0,
+   "why": "Orion and Ursa Major are famous constellations.",
+   "lvl": "easy",
+   "bubble_ask": "Longest night of the year, let's look up!",
+   "bubble_reveal": "Star-studded start!"
+  },
+  {
+   "q": "Which planet is famous for its bright rings?",
+   "opts": [
+    "Saturn",
+    "Mercury",
+    "Venus",
+    "Mars"
+   ],
+   "a": 0,
+   "why": "Saturn's rings are made of ice and rock.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is the name of our galaxy?",
+   "opts": [
+    "Milky Way",
+    "Andromeda",
+    "Whirlpool",
+    "Sombrero"
+   ],
+   "a": 0,
+   "why": "Our Solar System sits in one of the Milky Way's arms.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is a 'shooting star' really?",
+   "opts": [
+    "A meteor burning up",
+    "A dying star",
+    "A falling satellite",
+    "A fast planet"
+   ],
+   "a": 0,
+   "why": "Small space rocks glow as they burn up in our atmosphere.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Roughly how long does the Moon take to orbit Earth?",
+   "opts": [
+    "About a day",
+    "About a week",
+    "About a month",
+    "About a year"
+   ],
+   "a": 2,
+   "why": "The Moon circles Earth in about 27 days.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which planet is closest to the Sun?",
+   "opts": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "a": 0,
+   "why": "Mercury is the closest and the smallest planet.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What kind of object is the Sun?",
+   "opts": [
+    "A star",
+    "A planet",
+    "A moon",
+    "A comet"
+   ],
+   "a": 0,
+   "why": "The Sun is the star at the centre of our Solar System.",
+   "lvl": "easy"
+  },
+  {
+   "q": "The famous 1972 'Blue Marble' photo shows which planet?",
+   "opts": [
+    "Earth",
+    "Neptune",
+    "Uranus",
+    "Mars"
+   ],
+   "a": 0,
+   "why": "Apollo 17's crew took it on the way to the Moon.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who was the first person to travel into space?",
+   "opts": [
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "John Glenn",
+    "Buzz Aldrin"
+   ],
+   "a": 0,
+   "why": "Gagarin orbited Earth aboard Vostok 1 in 1961.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What do we call the times when the Moon looks full, half or crescent?",
+   "opts": [
+    "Phases of the Moon",
+    "Eclipses",
+    "Tides",
+    "Orbits"
+   ],
+   "a": 0,
+   "why": "We see different parts of the Moon's sunlit side.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What does the December solstice bring to the Northern Hemisphere?",
+   "opts": [
+    "The longest night",
+    "The shortest night",
+    "Equal day and night",
+    "A solar eclipse"
+   ],
+   "a": 0,
+   "why": "It falls on 21 or 22 December each year.",
+   "lvl": "medium",
+   "bubble_ask": "Fun fact: that's tonight!",
+   "fact": "At the same moment, the Southern Hemisphere enjoys its longest day of the year."
+  },
+  {
+   "q": "Which is the hottest planet in our Solar System?",
+   "opts": [
+    "Venus",
+    "Mercury",
+    "Mars",
+    "Jupiter"
+   ],
+   "a": 0,
+   "why": "Venus's thick carbon dioxide air traps heat.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What lies between the orbits of Mars and Jupiter?",
+   "opts": [
+    "The asteroid belt",
+    "The Kuiper Belt",
+    "The Oort Cloud",
+    "A dwarf star"
+   ],
+   "a": 0,
+   "why": "Millions of rocky bodies orbit the Sun there.",
+   "lvl": "medium"
+  },
+  {
+   "q": "In 2006, Pluto was reclassified as a…?",
+   "opts": [
+    "Dwarf planet",
+    "Asteroid",
+    "Moon",
+    "Comet"
+   ],
+   "a": 0,
+   "why": "The International Astronomical Union made the change.",
+   "lvl": "medium",
+   "bubble_reveal": "Small, but still loved!"
+  },
+  {
+   "q": "Which is the brightest star in the night sky?",
+   "opts": [
+    "Sirius",
+    "Polaris",
+    "Vega",
+    "Betelgeuse"
+   ],
+   "a": 0,
+   "why": "Sirius is in the constellation Canis Major.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What mainly causes Earth's seasons?",
+   "opts": [
+    "The tilt of Earth's axis",
+    "Distance from the Sun",
+    "The Moon's gravity",
+    "Sunspots"
+   ],
+   "a": 0,
+   "why": "Earth's axis is tilted by about 23.5 degrees.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which constellation has a 'belt' of three bright stars?",
+   "opts": [
+    "Orion",
+    "Leo",
+    "Cygnus",
+    "Taurus"
+   ],
+   "a": 0,
+   "why": "Orion's Belt is easy to spot on winter nights.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Halley's Comet returns roughly every how many years?",
+   "opts": [
+    "12",
+    "33",
+    "76",
+    "150"
+   ],
+   "a": 2,
+   "why": "Halley comes back about every 75 to 76 years.",
+   "lvl": "medium"
+  },
+  {
+   "q": "A light-year is a unit of…?",
+   "opts": [
+    "Distance",
+    "Time",
+    "Brightness",
+    "Speed"
+   ],
+   "a": 0,
+   "why": "It's how far light travels in one year.",
+   "lvl": "medium",
+   "bubble_reveal": "Sneaky one, right?"
+  },
+  {
+   "q": "Which planet looks like it spins on its side?",
+   "opts": [
+    "Uranus",
+    "Neptune",
+    "Saturn",
+    "Venus"
+   ],
+   "a": 0,
+   "why": "Uranus's axis is tilted by about 98 degrees.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who discovered Jupiter's four largest moons in 1610?",
+   "opts": [
+    "Galileo Galilei",
+    "Johannes Kepler",
+    "Tycho Brahe",
+    "Edmond Halley"
+   ],
+   "a": 0,
+   "why": "They're still called the Galilean moons.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which star is the closest to the Sun?",
+   "opts": [
+    "Proxima Centauri",
+    "Sirius",
+    "Barnard's Star",
+    "Vega"
+   ],
+   "a": 0,
+   "why": "Proxima Centauri is about 4.2 light-years away.",
+   "lvl": "hard",
+   "fact": "Light from Proxima Centauri takes over four years to reach us."
+  },
+  {
+   "q": "What is the largest moon in the Solar System?",
+   "opts": [
+    "Ganymede",
+    "Titan",
+    "Callisto",
+    "Europa"
+   ],
+   "a": 0,
+   "why": "Jupiter's moon Ganymede is even bigger than Mercury.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which planet has a giant storm called the Great Red Spot?",
+   "opts": [
+    "Jupiter",
+    "Mars",
+    "Saturn",
+    "Neptune"
+   ],
+   "a": 0,
+   "why": "The storm has been observed since at least the 1830s.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which space telescope, launched in 2021, mainly sees infrared light?",
+   "opts": [
+    "James Webb",
+    "Hubble",
+    "Kepler",
+    "Chandra"
+   ],
+   "a": 0,
+   "why": "Webb's gold mirror is 6.5 metres across.",
+   "lvl": "hard",
+   "fact": "Webb orbits about 1.5 million km from Earth, near a spot called L2."
+  },
+  {
+   "q": "Who published a Sun-centred model of the universe in 1543?",
+   "opts": [
+    "Nicolaus Copernicus",
+    "Ptolemy",
+    "Galileo Galilei",
+    "Johannes Kepler"
+   ],
+   "a": 0,
+   "why": "His book appeared in the year he died.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What are the Moon's large, dark basalt plains called?",
+   "opts": [
+    "Maria",
+    "Craters",
+    "Regolith",
+    "Rilles"
+   ],
+   "a": 0,
+   "why": "Early astronomers thought they were seas; 'mare' means sea.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which moon of Saturn has a thick, hazy atmosphere?",
+   "opts": [
+    "Titan",
+    "Enceladus",
+    "Mimas",
+    "Rhea"
+   ],
+   "a": 0,
+   "why": "Titan is the only moon with a thick atmosphere.",
+   "lvl": "expert",
+   "fact": "Titan has lakes and seas, but they are filled with liquid methane and ethane."
+  },
+  {
+   "q": "What is the boundary around a black hole beyond which nothing escapes?",
+   "opts": [
+    "Event horizon",
+    "Accretion disk",
+    "Singularity",
+    "Corona"
+   ],
+   "a": 0,
+   "why": "Not even light can escape from inside the event horizon.",
+   "lvl": "expert"
+  },
+  {
+   "q": "What process powers the core of the Sun?",
+   "opts": [
+    "Nuclear fusion",
+    "Nuclear fission",
+    "Burning gas",
+    "Electrolysis"
+   ],
+   "a": 0,
+   "why": "Hydrogen nuclei fuse into helium, releasing energy.",
+   "lvl": "expert",
+   "bubble_ask": "Final question, shine bright!",
+   "bubble_reveal": "You're a star!"
+  }
+ ],
+ "reel_picks": [
+  3,
+  13,
+  20,
+  27
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  16,
+  22,
+  29
+ ],
+ "story_pick": 5
+}

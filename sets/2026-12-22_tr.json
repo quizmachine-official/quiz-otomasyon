@@ -1,0 +1,422 @@
+{
+ "screen_title": "DÜNYA MUTFAKLARI",
+ "intro_bubble": "Bugün dünya turuna sofrada çıkıyoruz!",
+ "section_bubbles": {
+  "easy": "Meze turu, iştah açıcı!",
+  "medium": "Ana yemeğe geçiyoruz...",
+  "hard": "Şefin özel tabağı geliyor!",
+  "expert": "Buraya geldiysen tam bir gurmesin!"
+ },
+ "score_labels": [
+  "Mutfağa yeni giriyorsun",
+  "Meraklı damak",
+  "Gezgin gurme",
+  "Usta şef!"
+ ],
+ "youtube_title": "Dünya Mutfakları Testi: Bu Yemek Nereden? 🍜",
+ "youtube_intro": "Suşiden gulaşa, paelladan feijoadaya: bu yemekler hangi ülkeden? Dünya mutfakları üzerine 30 soruluk test. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "yemek",
+  "dünya mutfakları",
+  "mutfak",
+  "gastronomi",
+  "bu yemek nereden",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "DÜNYA MUTFAKLARI",
+ "thumb_badge": "BU YEMEK NEREDEN?",
+ "reel_caption": "Bu yemek nereden? 4 soruda damak zevkini test et, son cevabı yorumlara yaz 🍜 #quiz #genelkültür #yemek #mutfak",
+ "carousel_caption": "Kaydır, tahmin et, son sayfada kontrol et! 🍜 #quiz #genelkültür #yemek #gastronomi",
+ "questions": [
+  {
+   "q": "Pizza hangi ülkenin mutfağından dünyaya yayılmıştır?",
+   "opts": [
+    "İtalya",
+    "Fransa",
+    "İspanya",
+    "Yunanistan"
+   ],
+   "a": 0,
+   "why": "Bugünkü pizzanın doğduğu yer İtalya'daki Napoli'dir.",
+   "lvl": "easy",
+   "bubble_ask": "Önce hafif bir dilim!",
+   "bubble_reveal": "İlk lokma tamam!"
+  },
+  {
+   "q": "Suşi en çok hangi ülkenin mutfağıyla özdeşleşmiştir?",
+   "opts": [
+    "Japonya",
+    "Çin",
+    "Kore",
+    "Tayland"
+   ],
+   "a": 0,
+   "why": "Sirkeli pirinç ve balıkla yapılan suşi Japon mutfağının simgesidir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Tako (tacos) hangi ülkenin yemeğidir?",
+   "opts": [
+    "Meksika",
+    "Arjantin",
+    "İspanya",
+    "Peru"
+   ],
+   "a": 0,
+   "why": "Mısır tortillasına sarılan tako, Meksika sokak yemeğidir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Uzun ve ince 'baget' ekmeği hangi ülkenin simgesidir?",
+   "opts": [
+    "Fransa",
+    "Almanya",
+    "İngiltere",
+    "Rusya"
+   ],
+   "a": 0,
+   "why": "Baget yapım ustalığı UNESCO kültürel miras listesindedir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Paella hangi ülkenin geleneksel yemeğidir?",
+   "opts": [
+    "İspanya",
+    "Portekiz",
+    "İtalya",
+    "Meksika"
+   ],
+   "a": 0,
+   "why": "Paella, İspanya'nın Valensiya bölgesinden çıkmıştır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Humusun ana malzemesi nedir?",
+   "opts": [
+    "Nohut",
+    "Mercimek",
+    "Fasulye",
+    "Bezelye"
+   ],
+   "a": 0,
+   "why": "Humus; ezilmiş nohut, tahin ve limonla yapılır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Guacamole hangi meyveden yapılır?",
+   "opts": [
+    "Avokado",
+    "Mango",
+    "Kivi",
+    "Muz"
+   ],
+   "a": 0,
+   "why": "Guacamole, ezilmiş avokadoyla yapılan bir Meksika sosudur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kimçi hangi ülkenin geleneksel yemeğidir?",
+   "opts": [
+    "Kore",
+    "Japonya",
+    "Vietnam",
+    "Tayland"
+   ],
+   "a": 0,
+   "why": "Kimçi, fermente lahana ve baharatla yapılan bir Kore yemeğidir.",
+   "lvl": "easy",
+   "bubble_reveal": "Acısı bile mideye iyi geliyor!"
+  },
+  {
+   "q": "Peynir fondüsü en çok hangi ülkeyle özdeşleşmiştir?",
+   "opts": [
+    "İsviçre",
+    "Avusturya",
+    "Belçika",
+    "Hollanda"
+   ],
+   "a": 0,
+   "why": "Fondü, İsviçre'nin ulusal yemeklerinden sayılır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Baklavada kullanılan ince açılmış hamura ne denir?",
+   "opts": [
+    "Yufka",
+    "Pide",
+    "Lavaş",
+    "Bazlama"
+   ],
+   "a": 0,
+   "why": "Baklava, kat kat yufka ve cevizle ya da fıstıkla yapılır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Borş çorbasına koyu kırmızı rengini veren sebze hangisidir?",
+   "opts": [
+    "Pancar",
+    "Havuç",
+    "Domates",
+    "Kırmızı lahana"
+   ],
+   "a": 0,
+   "why": "Borş, Doğu Avrupa'da sevilen pancarlı bir çorbadır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Pad Thai hangi ülkenin meşhur yemeğidir?",
+   "opts": [
+    "Tayland",
+    "Vietnam",
+    "Endonezya",
+    "Malezya"
+   ],
+   "a": 0,
+   "why": "Pad Thai, sote edilmiş pirinç eriştesiyle yapılır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Gulaş hangi ülkenin ulusal yemeği sayılır?",
+   "opts": [
+    "Macaristan",
+    "Polonya",
+    "Romanya",
+    "Çekya"
+   ],
+   "a": 0,
+   "why": "Macar gulaşı bol kırmızı biberle pişen bir et yemeğidir.",
+   "lvl": "medium",
+   "bubble_reveal": "Kırmızı biberi bol olsun!"
+  },
+  {
+   "q": "Klasik pesto sosunun ana yeşil malzemesi hangisidir?",
+   "opts": [
+    "Fesleğen",
+    "Maydanoz",
+    "Nane",
+    "Roka"
+   ],
+   "a": 0,
+   "why": "Ceneviz usulü pesto fesleğen, çam fıstığı ve peynirle yapılır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Japon mutfağında pilavsız servis edilen çiğ balık dilimine ne denir?",
+   "opts": [
+    "Saşimi",
+    "Tempura",
+    "Ramen",
+    "Miso"
+   ],
+   "a": 0,
+   "why": "Saşimi, ince dilimlenmiş çiğ balık ya da deniz ürünüdür.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Pho' adlı erişte çorbası hangi ülkenin mutfağına aittir?",
+   "opts": [
+    "Vietnam",
+    "Tayland",
+    "Kamboçya",
+    "Laos"
+   ],
+   "a": 0,
+   "why": "Pho, et suyuyla hazırlanan bir Vietnam çorbasıdır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Tiramisu hangi ülkenin tatlısıdır?",
+   "opts": [
+    "İtalya",
+    "Fransa",
+    "Avusturya",
+    "İspanya"
+   ],
+   "a": 0,
+   "why": "Tiramisu kahve, kakao ve maskarpone peyniriyle yapılır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Feijoada hangi ülkenin ulusal yemeği olarak bilinir?",
+   "opts": [
+    "Brezilya",
+    "Arjantin",
+    "Meksika",
+    "Küba"
+   ],
+   "a": 0,
+   "why": "Feijoada, siyah fasulye ve etlerle pişen bir güveçtir.",
+   "lvl": "medium",
+   "fact": "Feijoada geleneksel olarak pilav, portakal dilimleri ve kavrulmuş manyok unuyla servis edilir."
+  },
+  {
+   "q": "Kuskus hangi bölgenin mutfağıyla özdeşleşmiştir?",
+   "opts": [
+    "Kuzey Afrika",
+    "Güney Amerika",
+    "İskandinavya",
+    "Doğu Asya"
+   ],
+   "a": 0,
+   "why": "Kuskus, Fas, Cezayir ve Tunus mutfaklarının temelidir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Hint mutfağında naan ekmeği geleneksel olarak nerede pişirilir?",
+   "opts": [
+    "Tandır",
+    "Wok",
+    "Mikrodalga",
+    "Fondü kabı"
+   ],
+   "a": 0,
+   "why": "Naan, tandır fırınının sıcak çeperine yapıştırılarak pişer.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Geleneksel paellaya altın sarısı rengini veren baharat hangisidir?",
+   "opts": [
+    "Safran",
+    "Kimyon",
+    "Tarçın",
+    "Karabiber"
+   ],
+   "a": 0,
+   "why": "Safran, paellaya hem renk hem de hafif bir aroma katar.",
+   "lvl": "hard",
+   "fact": "Safran, çiçeklerin minik tepeciklerinden elle toplanır; dünyanın en pahalı baharatlarındandır."
+  },
+  {
+   "q": "Haggis hangi ülkenin geleneksel yemeğidir?",
+   "opts": [
+    "İskoçya",
+    "İrlanda",
+    "Galler",
+    "Norveç"
+   ],
+   "a": 0,
+   "why": "Haggis, İskoçya'nın ulusal yemeği olarak bilinir.",
+   "lvl": "hard",
+   "bubble_ask": "Gayda sesi duyuyor musun?"
+  },
+  {
+   "q": "Limonda 'pişen' çiğ balık yemeği ceviche hangi ülkenin ulusal yemeğidir?",
+   "opts": [
+    "Peru",
+    "Şili",
+    "Arjantin",
+    "Küba"
+   ],
+   "a": 0,
+   "why": "Peru, ceviche'yi ulusal mirası olarak kabul eder.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Japon yemeği tempura nasıl hazırlanır?",
+   "opts": [
+    "Hamura bulanıp kızartılır",
+    "Buharda pişirilir",
+    "Çiğ servis edilir",
+    "Közde pişirilir"
+   ],
+   "a": 0,
+   "why": "Tempurada sebze ya da deniz ürünü hafif hamurla kızartılır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Meksika'nın mole poblano sosundaki şaşırtıcı malzeme hangisidir?",
+   "opts": [
+    "Çikolata",
+    "Bal",
+    "Yoğurt",
+    "Zeytin"
+   ],
+   "a": 0,
+   "why": "Mole poblano, biber ve baharatların yanında çikolata da içerir.",
+   "lvl": "hard",
+   "bubble_ask": "Bu sos biraz tatlı bir sürpriz saklıyor...",
+   "fact": "Mole poblano; onlarca malzemeyle yapılan koyu bir sostur, çoğunlukla hindi ya da tavukla yenir."
+  },
+  {
+   "q": "Ramen eriştesi Japonya'ya hangi ülkeden gelmiştir?",
+   "opts": [
+    "Çin",
+    "Kore",
+    "Hindistan",
+    "Tayland"
+   ],
+   "a": 0,
+   "why": "Ramen, Çin usulü buğday eriştesinden gelişmiştir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Parmesan peynirinin adı hangi İtalyan şehrinden gelir?",
+   "opts": [
+    "Parma",
+    "Milano",
+    "Napoli",
+    "Torino"
+   ],
+   "a": 0,
+   "why": "Parmigiano Reggiano, Parma ve Reggio Emilia çevresinde üretilir.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Hint mutfağında sıkça kullanılan 'ghee' nedir?",
+   "opts": [
+    "Sadeyağ",
+    "Taze peynir",
+    "Mercimek ezmesi",
+    "Baharat karışımı"
+   ],
+   "a": 0,
+   "why": "Ghee, tereyağının suyu ve süt katıları ayrılarak elde edilir.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Avusturya'da gerçek 'Wiener Schnitzel' hangi etten yapılır?",
+   "opts": [
+    "Dana eti",
+    "Tavuk eti",
+    "Kuzu eti",
+    "Hindi eti"
+   ],
+   "a": 0,
+   "why": "Viyana usulü şnitzel, inceltilmiş dana etinden yapılır.",
+   "lvl": "expert",
+   "fact": "Avusturya'da 'Wiener Schnitzel' adı yalnızca dana etinden yapılan şnitzel için kullanılabilir."
+  },
+  {
+   "q": "Japonca 'umami' kelimesi neyi ifade eder?",
+   "opts": [
+    "Beşinci temel tadı",
+    "Bir bıçak türünü",
+    "Bir çay türünü",
+    "Bir pirinç türünü"
+   ],
+   "a": 0,
+   "why": "Umami, tatlı, tuzlu, ekşi ve acıdan sonraki beşinci temel tattır.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, tadı damakta kalsın!",
+   "bubble_reveal": "Afiyet olsun, tam bir gurmesin!"
+  }
+ ],
+ "reel_picks": [
+  3,
+  12,
+  22,
+  28
+ ],
+ "carousel_picks": [
+  0,
+  7,
+  17,
+  24,
+  29
+ ],
+ "story_pick": 5
+}

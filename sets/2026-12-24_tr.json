@@ -1,0 +1,421 @@
+{
+ "screen_title": "TÜRK EDEBİYATI",
+ "intro_bubble": "Bugün kütüphanenin en güzel rafındayız!",
+ "section_bubbles": {
+  "easy": "Isınma turu, okul yıllarına dönüş!",
+  "medium": "Sayfalar kalınlaşıyor...",
+  "hard": "Şiir rafına geçtik, dikkat!",
+  "expert": "Buraya geldiysen gerçek bir kitap kurdusun!"
+ },
+ "score_labels": [
+  "Kütüphaneye uğra",
+  "Kitap sever",
+  "Edebiyat meraklısı",
+  "Gerçek kitap kurdu!"
+ ],
+ "youtube_title": "Türk Edebiyatı Testi: Bu Eser Kimin? 📚",
+ "youtube_intro": "Çalıkuşu'ndan Tutunamayanlar'a, Kutadgu Bilig'den Garip şiirine: bu eserler kimin? Türk edebiyatı üzerine 30 soruluk test. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "türk edebiyatı",
+  "edebiyat",
+  "romanlar",
+  "şairler",
+  "bu eser kimin",
+  "kitap",
+  "test"
+ ],
+ "thumb_top": "TÜRK EDEBİYATI",
+ "thumb_badge": "BU ESER KİMİN?",
+ "reel_caption": "Bu eser kimin? 4 soruda edebiyat bilgini test et, son cevabı yorumlara yaz 📚 #quiz #genelkültür #edebiyat #kitap",
+ "carousel_caption": "Kaydır, eşleştir, son sayfada kontrol et! 📚 #quiz #genelkültür #edebiyat #türkedebiyatı",
+ "questions": [
+  {
+   "q": "İstiklal Marşı'nın şairi kimdir?",
+   "opts": [
+    "Mehmet Âkif Ersoy",
+    "Namık Kemal",
+    "Ziya Gökalp",
+    "Tevfik Fikret"
+   ],
+   "a": 0,
+   "why": "Mehmet Âkif Ersoy, İstiklal Marşı'nı Kurtuluş Savaşı yıllarında yazdı.",
+   "lvl": "easy",
+   "bubble_ask": "İlk soru, en kıymetli eserimizden!",
+   "fact": "İstiklal Marşı, 12 Mart 1921'de TBMM tarafından millî marş olarak kabul edildi."
+  },
+  {
+   "q": "'Çalıkuşu' romanının yazarı kimdir?",
+   "opts": [
+    "Reşat Nuri Güntekin",
+    "Halide Edib Adıvar",
+    "Peyami Safa",
+    "Yakup Kadri"
+   ],
+   "a": 0,
+   "why": "Çalıkuşu, öğretmen Feride'nin Anadolu'daki hayatını anlatır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "'İnce Memed' romanının yazarı kimdir?",
+   "opts": [
+    "Yaşar Kemal",
+    "Orhan Kemal",
+    "Kemal Tahir",
+    "Fakir Baykurt"
+   ],
+   "a": 0,
+   "why": "İnce Memed, Çukurova'da geçen ünlü bir romandır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "'Kürk Mantolu Madonna' romanının yazarı kimdir?",
+   "opts": [
+    "Sabahattin Ali",
+    "Sait Faik",
+    "Oğuz Atay",
+    "Peyami Safa"
+   ],
+   "a": 0,
+   "why": "Roman, Raif Efendi'nin Berlin'deki aşkını anlatır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "'Aşk-ı Memnu' romanının yazarı kimdir?",
+   "opts": [
+    "Halit Ziya Uşaklıgil",
+    "Namık Kemal",
+    "Ahmet Mithat",
+    "Hüseyin Rahmi"
+   ],
+   "a": 0,
+   "why": "Aşk-ı Memnu, Servet-i Fünun döneminin önemli romanıdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "'Memleketimden İnsan Manzaraları' kimin eseridir?",
+   "opts": [
+    "Nazım Hikmet",
+    "Orhan Veli",
+    "Cemal Süreya",
+    "Attilâ İlhan"
+   ],
+   "a": 0,
+   "why": "Nazım Hikmet bu uzun şiirinde insan portreleri çizer.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Nasreddin Hoca'nın türbesi hangi ilçemizdedir?",
+   "opts": [
+    "Akşehir",
+    "Bodrum",
+    "Safranbolu",
+    "Kemaliye"
+   ],
+   "a": 0,
+   "why": "Nasreddin Hoca'nın türbesi Konya'nın Akşehir ilçesindedir.",
+   "lvl": "easy",
+   "bubble_ask": "Göl maya tutar mı, sen söyle!"
+  },
+  {
+   "q": "'Huzur' romanının yazarı kimdir?",
+   "opts": [
+    "Ahmet Hamdi Tanpınar",
+    "Yahya Kemal",
+    "Peyami Safa",
+    "Refik Halit"
+   ],
+   "a": 0,
+   "why": "Huzur, İstanbul'u ve Mümtaz'ın iç dünyasını anlatır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Ömer Seyfettin en çok hangi türde eser vermiştir?",
+   "opts": [
+    "Hikâye",
+    "Roman",
+    "Tiyatro",
+    "Destan"
+   ],
+   "a": 0,
+   "why": "Kaşağı ve Forsa, Ömer Seyfettin'in ünlü hikâyeleridir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "'Sinekli Bakkal' romanının yazarı kimdir?",
+   "opts": [
+    "Halide Edib Adıvar",
+    "Reşat Nuri",
+    "Sabahattin Ali",
+    "Orhan Kemal"
+   ],
+   "a": 0,
+   "why": "Sinekli Bakkal, Halide Edib'in en bilinen romanlarındandır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "'Tutunamayanlar' romanının yazarı kimdir?",
+   "opts": [
+    "Oğuz Atay",
+    "Yusuf Atılgan",
+    "Bilge Karasu",
+    "Ferit Edgü"
+   ],
+   "a": 0,
+   "why": "Oğuz Atay'ın bu romanı modern Türk edebiyatının dönüm noktasıdır.",
+   "lvl": "medium",
+   "bubble_reveal": "Tutunamadıysan sorun değil, devam!"
+  },
+  {
+   "q": "İlk yerli Türk romanı sayılan eser hangisidir?",
+   "opts": [
+    "Taaşşuk-ı Talat ve Fitnat",
+    "İntibah",
+    "Araba Sevdası",
+    "Mai ve Siyah"
+   ],
+   "a": 0,
+   "why": "Şemsettin Sami bu romanı 1872'de yayımladı.",
+   "lvl": "medium",
+   "fact": "Şemsettin Sami, ünlü Kâmûs-ı Türkî sözlüğünü de hazırlamıştır."
+  },
+  {
+   "q": "'Araba Sevdası' romanının yazarı kimdir?",
+   "opts": [
+    "Recaizade Mahmut Ekrem",
+    "Namık Kemal",
+    "Ahmet Mithat",
+    "Şinasi"
+   ],
+   "a": 0,
+   "why": "Roman, alafranga hayata özenen Bihruz Bey'i anlatır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Kutadgu Bilig' kimin eseridir?",
+   "opts": [
+    "Yusuf Has Hacib",
+    "Kaşgarlı Mahmud",
+    "Ahmed Yesevi",
+    "Edib Ahmed"
+   ],
+   "a": 0,
+   "why": "Kutadgu Bilig 11. yüzyılda Karahanlılar döneminde yazıldı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Divanü Lugati't-Türk' adlı sözlüğü kim hazırladı?",
+   "opts": [
+    "Kaşgarlı Mahmud",
+    "Yusuf Has Hacib",
+    "Ali Şir Nevâî",
+    "Kâtip Çelebi"
+   ],
+   "a": 0,
+   "why": "Bu eser Türkçeyi Araplara öğretmek için yazıldı.",
+   "lvl": "medium",
+   "fact": "Divanü Lugati't-Türk'ün tek el yazması nüshası İstanbul'daki Millet Kütüphanesi'ndedir."
+  },
+  {
+   "q": "'Yaban' romanının yazarı kimdir?",
+   "opts": [
+    "Yakup Kadri Karaosmanoğlu",
+    "Reşat Nuri Güntekin",
+    "Kemal Tahir",
+    "Tarık Buğra"
+   ],
+   "a": 0,
+   "why": "Yaban, Kurtuluş Savaşı yıllarında bir Anadolu köyünü anlatır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Leylâ vü Mecnûn' mesnevisiyle ünlü 16. yüzyıl şairi kimdir?",
+   "opts": [
+    "Fuzûlî",
+    "Bâkî",
+    "Nedîm",
+    "Şeyh Gâlib"
+   ],
+   "a": 0,
+   "why": "Fuzûlî, Leylâ ile Mecnûn'un hikâyesini Türkçe yazdı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Hüsn ü Aşk' adlı mesnevinin şairi kimdir?",
+   "opts": [
+    "Şeyh Gâlib",
+    "Fuzûlî",
+    "Nef'î",
+    "Bâkî"
+   ],
+   "a": 0,
+   "why": "Şeyh Gâlib bu eseri 18. yüzyılın sonunda yazdı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Lâle Devri şairi' olarak anılan divan şairi kimdir?",
+   "opts": [
+    "Nedîm",
+    "Nef'î",
+    "Bâkî",
+    "Fuzûlî"
+   ],
+   "a": 0,
+   "why": "Nedîm, Lâle Devri İstanbul'unun eğlenceli hayatını anlattı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "'Semaver' ve 'Sarnıç' hangi yazarın öykü kitaplarıdır?",
+   "opts": [
+    "Sait Faik Abasıyanık",
+    "Ömer Seyfettin",
+    "Memduh Şevket",
+    "Refik Halit"
+   ],
+   "a": 0,
+   "why": "Sait Faik, modern Türk öykücülüğünün öncülerindendir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "İlk psikolojik roman sayılan 'Eylül'ün yazarı kimdir?",
+   "opts": [
+    "Mehmet Rauf",
+    "Halit Ziya",
+    "Hüseyin Rahmi",
+    "Ahmet Mithat"
+   ],
+   "a": 0,
+   "why": "Mehmet Rauf'un Eylül romanı 1901'de yayımlandı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Garip akımının öncü şairlerinden biri kimdir?",
+   "opts": [
+    "Orhan Veli Kanık",
+    "Necip Fazıl",
+    "Ahmet Haşim",
+    "Yahya Kemal"
+   ],
+   "a": 0,
+   "why": "Garip; Orhan Veli, Oktay Rifat ve Melih Cevdet'in akımıdır.",
+   "lvl": "hard",
+   "bubble_ask": "Burada her şey biraz garip olabilir!"
+  },
+  {
+   "q": "'Kaldırımlar' şiiriyle tanınan şair kimdir?",
+   "opts": [
+    "Necip Fazıl Kısakürek",
+    "Cahit Sıtkı",
+    "Ahmet Muhip",
+    "Ziya Osman"
+   ],
+   "a": 0,
+   "why": "Necip Fazıl, Kaldırımlar şiiriyle genç yaşta ün kazandı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "'Otuz Beş Yaş' şiirinin şairi kimdir?",
+   "opts": [
+    "Cahit Sıtkı Tarancı",
+    "Orhan Veli",
+    "Ahmet Haşim",
+    "Faruk Nafiz"
+   ],
+   "a": 0,
+   "why": "Cahit Sıtkı bu şiirde hayatın yarısına varmayı anlatır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "'Göl Saatleri' adlı şiir kitabının şairi kimdir?",
+   "opts": [
+    "Ahmet Haşim",
+    "Yahya Kemal",
+    "Tevfik Fikret",
+    "Cenap Şahabettin"
+   ],
+   "a": 0,
+   "why": "Ahmet Haşim, Türk sembolist şiirinin önemli adıdır.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Divan şiirinde 'Sultânü'ş-şuarâ' unvanıyla anılan şair kimdir?",
+   "opts": [
+    "Bâkî",
+    "Fuzûlî",
+    "Nedîm",
+    "Nâbî"
+   ],
+   "a": 0,
+   "why": "Bâkî'ye 'şairler sultanı' anlamındaki bu unvan verilmiştir.",
+   "lvl": "hard",
+   "bubble_reveal": "Şairlerin sultanı, sen de soruların sultanı!"
+  },
+  {
+   "q": "İlk Türk tiyatro eseri sayılan 'Şair Evlenmesi'nin yazarı kimdir?",
+   "opts": [
+    "İbrahim Şinasi",
+    "Namık Kemal",
+    "Ahmet Vefik Paşa",
+    "Ziya Paşa"
+   ],
+   "a": 0,
+   "why": "Şinasi bu tek perdelik komediyi 1860'ta yayımladı.",
+   "lvl": "expert",
+   "fact": "Şinasi, Agâh Efendi ile birlikte ilk özel Türk gazetesi Tercüman-ı Ahvâl'i 1860'ta çıkardı."
+  },
+  {
+   "q": "Türkçeyi Farsçayla karşılaştırdığı 'Muhâkemetü'l-Lugateyn'in yazarı?",
+   "opts": [
+    "Ali Şir Nevâî",
+    "Ahmed Yesevi",
+    "Fuzûlî",
+    "Nesîmî"
+   ],
+   "a": 0,
+   "why": "Nevâî bu eserinde Türkçenin zenginliğini savunur.",
+   "lvl": "expert"
+  },
+  {
+   "q": "'Dîvân-ı Hikmet' kimin eseridir?",
+   "opts": [
+    "Hoca Ahmed Yesevi",
+    "Yunus Emre",
+    "Hacı Bektaş-ı Velî",
+    "Kaygusuz Abdal"
+   ],
+   "a": 0,
+   "why": "Ahmed Yesevi'nin hikmetleri bu eserde toplanmıştır.",
+   "lvl": "expert"
+  },
+  {
+   "q": "'Aylak Adam' ve 'Anayurt Oteli' romanlarının yazarı kimdir?",
+   "opts": [
+    "Yusuf Atılgan",
+    "Oğuz Atay",
+    "Vüs'at O. Bener",
+    "Sevim Burak"
+   ],
+   "a": 0,
+   "why": "Yusuf Atılgan az ama çok etkili eser veren bir yazardır.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, son sayfa!",
+   "bubble_reveal": "Tam bir kitap kurdusun!"
+  }
+ ],
+ "reel_picks": [
+  1,
+  13,
+  22,
+  27
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  16,
+  23,
+  29
+ ],
+ "story_pick": 4
+}

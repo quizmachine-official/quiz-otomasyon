@@ -1,0 +1,421 @@
+{
+ "screen_title": "UZAY TESTİ",
+ "intro_bubble": "Yılın en uzun gecesi, yıldızlara bakma vakti!",
+ "section_bubbles": {
+  "easy": "Isınma turu, roket ateşleniyor!",
+  "medium": "Yörüngeye girdik, dikkat...",
+  "hard": "Derin uzaya açılıyoruz!",
+  "expert": "Buraya geldiysen sen bir astronomsun!"
+ },
+ "score_labels": [
+  "Dürbünü çıkar",
+  "Gökyüzü meraklısı",
+  "Amatör astronom",
+  "Uzay uzmanı!"
+ ],
+ "youtube_title": "Yılın En Uzun Gecesi Özel: Uzay Testi 🌌",
+ "youtube_intro": "21 Aralık kış gündönümü, yılın en uzun gecesi! Gezegenler, yıldızlar ve uzay keşifleri üzerine kolaydan zora 30 soru. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "uzay",
+  "astronomi",
+  "gezegenler",
+  "yıldızlar",
+  "kış gündönümü",
+  "test",
+  "kolaydan zora"
+ ],
+ "thumb_top": "UZAY TESTİ",
+ "thumb_badge": "YILIN EN UZUN GECESİ",
+ "reel_caption": "Yılın en uzun gecesinde 4 uzay sorusu! Son sorunun cevabını yorumlara yaz 🌌 #quiz #genelkültür #uzay #astronomi",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🌌 #quiz #genelkültür #uzay #gökyüzü",
+ "questions": [
+  {
+   "q": "Güneş Sistemi'nde Güneş'e en yakın gezegen hangisidir?",
+   "opts": [
+    "Merkür",
+    "Venüs",
+    "Dünya",
+    "Mars"
+   ],
+   "a": 0,
+   "why": "Merkür, Güneş'e en yakın ve en küçük gezegendir.",
+   "lvl": "easy",
+   "bubble_ask": "Yılın en uzun gecesi, bol bol soru var!",
+   "bubble_reveal": "Merkür hep ön sırada!"
+  },
+  {
+   "q": "Belirgin halkalarıyla en ünlü gezegen hangisidir?",
+   "opts": [
+    "Satürn",
+    "Merkür",
+    "Venüs",
+    "Mars"
+   ],
+   "a": 0,
+   "why": "Satürn'ün halkaları buz ve kaya parçalarından oluşur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Dünya'nın tek doğal uydusu hangisidir?",
+   "opts": [
+    "Ay",
+    "Titan",
+    "Fobos",
+    "Europa"
+   ],
+   "a": 0,
+   "why": "Dünya'nın tek doğal uydusu Ay'dır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Güneş aslında nedir?",
+   "opts": [
+    "Bir yıldız",
+    "Bir gezegen",
+    "Bir kuyruklu yıldız",
+    "Bir galaksi"
+   ],
+   "a": 0,
+   "why": "Güneş, Güneş Sistemi'nin merkezindeki bir yıldızdır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Dünya kendi ekseni etrafında bir turu yaklaşık ne kadar sürede atar?",
+   "opts": [
+    "1 gün",
+    "1 hafta",
+    "1 ay",
+    "1 yıl"
+   ],
+   "a": 0,
+   "why": "Dünya kendi etrafında yaklaşık 24 saatte bir döner.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kuzey yönünü bulmak için kullanılan ünlü yıldız hangisidir?",
+   "opts": [
+    "Kutup Yıldızı",
+    "Sirius",
+    "Vega",
+    "Betelgeuse"
+   ],
+   "a": 0,
+   "why": "Kutup Yıldızı, gökyüzünün kuzey kutbuna çok yakındır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Ay'ın hilal, yarım ve dolunay gibi görünümlerine ne denir?",
+   "opts": [
+    "Ay'ın evreleri",
+    "Ay tutulması",
+    "Gelgit",
+    "Yörünge"
+   ],
+   "a": 0,
+   "why": "Ay'ın Güneş'ten aldığı ışığı farklı açılardan görürüz.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Güneş Sistemi'nin içinde bulunduğu galaksinin adı nedir?",
+   "opts": [
+    "Samanyolu",
+    "Andromeda",
+    "Sombrero",
+    "Girdap"
+   ],
+   "a": 0,
+   "why": "Güneş Sistemi, Samanyolu Galaksisi'nin bir kolundadır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Uzaya çıkan ilk insan kimdir?",
+   "opts": [
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "John Glenn"
+   ],
+   "a": 0,
+   "why": "Gagarin 1961'de Vostok 1 ile Dünya'nın çevresini dolaştı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Gece gördüğümüz 'kayan yıldız' aslında nedir?",
+   "opts": [
+    "Atmosferde yanan taş",
+    "Ölen bir yıldız",
+    "Düşen bir uydu",
+    "Hızlı bir gezegen"
+   ],
+   "a": 0,
+   "why": "Atmosfere hızla giren küçük göktaşları ısınıp parlar.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kuzey Yarımküre'de yılın en uzun gecesi hangi olayla yaşanır?",
+   "opts": [
+    "Kış gündönümü",
+    "Yaz gündönümü",
+    "İlkbahar ekinoksu",
+    "Sonbahar ekinoksu"
+   ],
+   "a": 0,
+   "why": "Kış gündönümü 21 ya da 22 Aralık'a denk gelir.",
+   "lvl": "medium",
+   "bubble_ask": "Bu gece tam da o gece!",
+   "fact": "Kış gündönümünde Güney Yarımküre'de ise tam tersine yılın en uzun gündüzü yaşanır."
+  },
+  {
+   "q": "Mevsimlerin oluşmasının asıl nedeni nedir?",
+   "opts": [
+    "Dünya'nın eksen eğikliği",
+    "Güneş'e olan uzaklık",
+    "Ay'ın çekimi",
+    "Güneş lekeleri"
+   ],
+   "a": 0,
+   "why": "Dünya'nın ekseni yaklaşık 23,5 derece eğiktir.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Güneş Sistemi'nin en sıcak gezegeni hangisidir?",
+   "opts": [
+    "Venüs",
+    "Merkür",
+    "Mars",
+    "Jüpiter"
+   ],
+   "a": 0,
+   "why": "Venüs'ün kalın karbondioksit atmosferi ısıyı hapseder.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Halley Kuyruklu Yıldızı yaklaşık kaç yılda bir görünür?",
+   "opts": [
+    "12",
+    "33",
+    "76",
+    "150"
+   ],
+   "a": 2,
+   "why": "Halley yaklaşık 75-76 yılda bir Güneş'in yakınına döner.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Mars ile Jüpiter arasındaki bölgede ne bulunur?",
+   "opts": [
+    "Asteroit kuşağı",
+    "Kuiper kuşağı",
+    "Oort bulutu",
+    "Bir cüce yıldız"
+   ],
+   "a": 0,
+   "why": "Asteroit kuşağında milyonlarca kaya parçası dolanır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Ay'ın Dünya'ya hep aynı yüzünü göstermesinin nedeni nedir?",
+   "opts": [
+    "Dönüşü yörüngesine eşit",
+    "Kendi etrafında dönmez",
+    "Dünya'nın gölgesi",
+    "Güneş'in ışığı"
+   ],
+   "a": 0,
+   "why": "Ay kendi etrafında, Dünya'nın çevresinde döndüğü sürede döner.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Plüton 2006 yılında hangi sınıfa alındı?",
+   "opts": [
+    "Cüce gezegen",
+    "Asteroit",
+    "Uydu",
+    "Kuyruklu yıldız"
+   ],
+   "a": 0,
+   "why": "Uluslararası Astronomi Birliği 2006'da Plüton'u cüce gezegen saydı.",
+   "lvl": "medium",
+   "bubble_reveal": "Plüton küçüldü ama kalbimizde büyük!"
+  },
+  {
+   "q": "Gece gökyüzünde Güneş dışında en parlak görünen yıldız hangisidir?",
+   "opts": [
+    "Sirius",
+    "Kutup Yıldızı",
+    "Vega",
+    "Betelgeuse"
+   ],
+   "a": 0,
+   "why": "Sirius, Büyük Köpek takımyıldızında yer alır.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Uzaya giden ilk Türk astronot kimdir?",
+   "opts": [
+    "Alper Gezeravcı",
+    "Tuva Cihangir Atasever",
+    "Cahit Arf",
+    "Ali Kuşçu"
+   ],
+   "a": 0,
+   "why": "Alper Gezeravcı 2024'te Uluslararası Uzay İstasyonu'na gitti.",
+   "lvl": "medium",
+   "fact": "Gezeravcı, Ocak 2024'te Axiom-3 göreviyle uzay istasyonuna gitti ve orada bilimsel deneyler yaptı."
+  },
+  {
+   "q": "Ali Kuşçu hangi alandaki çalışmalarıyla tanınır?",
+   "opts": [
+    "Astronomi",
+    "Tıp",
+    "Mimarlık",
+    "Şiir"
+   ],
+   "a": 0,
+   "why": "15. yüzyılda yaşayan Ali Kuşçu astronom ve matematikçiydi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Uluğ Bey'in ünlü gözlemevi hangi şehirdeydi?",
+   "opts": [
+    "Semerkant",
+    "Buhara",
+    "Bağdat",
+    "Konya"
+   ],
+   "a": 0,
+   "why": "Uluğ Bey gözlemevini 1420'lerde Semerkant'ta kurdu.",
+   "lvl": "hard",
+   "fact": "Uluğ Bey'in kataloğu yaklaşık 1000 yıldızın konumunu, döneminin en yüksek doğruluğuyla verir."
+  },
+  {
+   "q": "Hangi gezegen ekseni çok eğik olduğu için yan yatmış gibi döner?",
+   "opts": [
+    "Uranüs",
+    "Neptün",
+    "Satürn",
+    "Venüs"
+   ],
+   "a": 0,
+   "why": "Uranüs'ün ekseni yaklaşık 98 derece eğiktir.",
+   "lvl": "hard",
+   "bubble_reveal": "Uranüs uzayda yuvarlanıyor resmen!"
+  },
+  {
+   "q": "Güneş'in yaşı yaklaşık ne kadardır?",
+   "opts": [
+    "500 milyon yıl",
+    "4,6 milyar yıl",
+    "25 milyar yıl",
+    "100 milyar yıl"
+   ],
+   "a": 1,
+   "why": "Güneş ve gezegenler yaklaşık 4,6 milyar yıl önce oluştu.",
+   "lvl": "hard"
+  },
+  {
+   "q": "1610'da Jüpiter'in dört büyük uydusunu keşfeden bilim insanı kimdir?",
+   "opts": [
+    "Galileo Galilei",
+    "Johannes Kepler",
+    "Tycho Brahe",
+    "Edmond Halley"
+   ],
+   "a": 0,
+   "why": "Bu dört uyduya bugün 'Galileo uyduları' denir.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Güneş merkezli evren modelini 1543'te yayımlayan kimdir?",
+   "opts": [
+    "Nikolaus Kopernik",
+    "Batlamyus",
+    "Galileo Galilei",
+    "Johannes Kepler"
+   ],
+   "a": 0,
+   "why": "Kopernik'in eseri ölüm yılı olan 1543'te yayımlandı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "'Büyük Kırmızı Leke' adlı dev fırtına hangi gezegendedir?",
+   "opts": [
+    "Jüpiter",
+    "Mars",
+    "Satürn",
+    "Neptün"
+   ],
+   "a": 0,
+   "why": "Bu dev fırtına en az 1830'lardan beri gözlemleniyor.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Güneş'e en yakın yıldız hangisidir?",
+   "opts": [
+    "Proxima Centauri",
+    "Sirius",
+    "Barnard Yıldızı",
+    "Vega"
+   ],
+   "a": 0,
+   "why": "Proxima Centauri yaklaşık 4,2 ışık yılı uzaklıktadır.",
+   "lvl": "expert",
+   "fact": "Işığın Proxima Centauri'den bize ulaşması 4 yıldan biraz fazla sürer."
+  },
+  {
+   "q": "Ay'daki geniş ve koyu renkli bazalt düzlüklere ne ad verilir?",
+   "opts": [
+    "Mare (deniz)",
+    "Krater",
+    "Regolit",
+    "Kaldera"
+   ],
+   "a": 0,
+   "why": "Eski gökbilimciler bu koyu alanları deniz sanmıştı.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Güneş Sistemi'nin en büyük uydusu hangisidir?",
+   "opts": [
+    "Ganymede",
+    "Titan",
+    "Ay",
+    "Europa"
+   ],
+   "a": 0,
+   "why": "Jüpiter'in uydusu Ganymede, Merkür gezegeninden bile büyüktür.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Yıldızların çekirdeğinde enerji üreten süreç hangisidir?",
+   "opts": [
+    "Nükleer füzyon",
+    "Nükleer fisyon",
+    "Yanma",
+    "Elektroliz"
+   ],
+   "a": 0,
+   "why": "Hidrojen çekirdekleri birleşip helyuma dönüşürken enerji açığa çıkar.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, en parlak soru!",
+   "bubble_reveal": "Yıldız gibi parladın!"
+  }
+ ],
+ "reel_picks": [
+  2,
+  12,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  16,
+  22,
+  29
+ ],
+ "story_pick": 5
+}

@@ -1,0 +1,422 @@
+{
+ "screen_title": "WORLD FOOD QUIZ",
+ "intro_bubble": "Today we're travelling the world by plate!",
+ "section_bubbles": {
+  "easy": "Starters first, nice and easy!",
+  "medium": "Main course coming up...",
+  "hard": "Chef's special, handle with care!",
+  "expert": "Made it here? You're a true foodie!"
+ },
+ "score_labels": [
+  "Still reading the menu",
+  "Curious taster",
+  "Travelling foodie",
+  "Master chef!"
+ ],
+ "youtube_title": "World Food Quiz: Where Is This Dish From? 🍜",
+ "youtube_intro": "From sushi to goulash, paella to feijoada: where do these dishes come from? 30 questions on world cuisines. Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "food quiz",
+  "world cuisines",
+  "cooking",
+  "foodie",
+  "where is this dish from",
+  "trivia questions",
+  "geography"
+ ],
+ "thumb_top": "WORLD FOOD QUIZ",
+ "thumb_badge": "WHERE IS THIS DISH FROM?",
+ "reel_caption": "Where is this dish from? Test your taste buds in 4 questions and drop the last answer below 🍜 #quiz #trivia #food #foodie",
+ "carousel_caption": "Swipe, guess, check on the last page! 🍜 #quiz #trivia #food #worldcuisine",
+ "questions": [
+  {
+   "q": "Sushi is most closely linked with which country?",
+   "opts": [
+    "Japan",
+    "China",
+    "Korea",
+    "Thailand"
+   ],
+   "a": 0,
+   "why": "Sushi pairs vinegared rice with fish or vegetables.",
+   "lvl": "easy",
+   "bubble_ask": "First course, coming right up!",
+   "bubble_reveal": "Off to a tasty start!"
+  },
+  {
+   "q": "Tacos come from which country?",
+   "opts": [
+    "Mexico",
+    "Argentina",
+    "Spain",
+    "Peru"
+   ],
+   "a": 0,
+   "why": "Tacos are a classic Mexican street food.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which country is famous for the long, thin baguette?",
+   "opts": [
+    "France",
+    "Germany",
+    "Russia",
+    "England"
+   ],
+   "a": 0,
+   "why": "The craft of baguette-making is on UNESCO's heritage list.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Paella is a classic dish from which country?",
+   "opts": [
+    "Spain",
+    "Portugal",
+    "Italy",
+    "Mexico"
+   ],
+   "a": 0,
+   "why": "Paella comes from the Valencia region of Spain.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is the main ingredient of hummus?",
+   "opts": [
+    "Chickpeas",
+    "Lentils",
+    "Kidney beans",
+    "Peas"
+   ],
+   "a": 0,
+   "why": "Hummus blends chickpeas with tahini and lemon.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Guacamole is made mainly from which fruit?",
+   "opts": [
+    "Avocado",
+    "Mango",
+    "Kiwi",
+    "Banana"
+   ],
+   "a": 0,
+   "why": "Guacamole is a Mexican dip of mashed avocado.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Pizza Margherita comes from which country?",
+   "opts": [
+    "Italy",
+    "France",
+    "Greece",
+    "Spain"
+   ],
+   "a": 0,
+   "why": "It was created in Naples, Italy.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Kimchi is a traditional food from which country?",
+   "opts": [
+    "Korea",
+    "Japan",
+    "Vietnam",
+    "Thailand"
+   ],
+   "a": 0,
+   "why": "Kimchi is spicy fermented cabbage from Korea.",
+   "lvl": "easy",
+   "bubble_reveal": "Spicy and good for your gut!"
+  },
+  {
+   "q": "The custard tart 'pastel de nata' comes from which country?",
+   "opts": [
+    "Portugal",
+    "Spain",
+    "France",
+    "Brazil"
+   ],
+   "a": 0,
+   "why": "It was first made by monks in Lisbon.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Fish and chips originated in which country?",
+   "opts": [
+    "United Kingdom",
+    "Norway",
+    "Germany",
+    "Italy"
+   ],
+   "a": 0,
+   "why": "Fish and chips has been a British favourite since the 1800s.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Goulash is the national dish of which country?",
+   "opts": [
+    "Hungary",
+    "Poland",
+    "Romania",
+    "Czechia"
+   ],
+   "a": 0,
+   "why": "Hungarian goulash is a stew rich in paprika.",
+   "lvl": "medium",
+   "bubble_reveal": "Extra paprika, please!"
+  },
+  {
+   "q": "Pad Thai comes from which country?",
+   "opts": [
+    "Thailand",
+    "Vietnam",
+    "Indonesia",
+    "Malaysia"
+   ],
+   "a": 0,
+   "why": "Pad Thai is made with stir-fried rice noodles.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which herb is the base of classic pesto?",
+   "opts": [
+    "Basil",
+    "Parsley",
+    "Mint",
+    "Rocket"
+   ],
+   "a": 0,
+   "why": "Genoese pesto uses basil, pine nuts and cheese.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Pho is a noodle soup from which country?",
+   "opts": [
+    "Vietnam",
+    "Thailand",
+    "Cambodia",
+    "Laos"
+   ],
+   "a": 0,
+   "why": "Pho is a Vietnamese broth with rice noodles.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Borscht gets its deep red colour from which vegetable?",
+   "opts": [
+    "Beetroot",
+    "Carrot",
+    "Tomato",
+    "Red cabbage"
+   ],
+   "a": 0,
+   "why": "Borscht is a beetroot soup loved in Eastern Europe.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which dessert is made of thin pastry layers, nuts and syrup?",
+   "opts": [
+    "Baklava",
+    "Tiramisu",
+    "Churros",
+    "Mochi"
+   ],
+   "a": 0,
+   "why": "Baklava is a famous sweet of Turkish cuisine.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Couscous is a staple food of which region?",
+   "opts": [
+    "North Africa",
+    "South America",
+    "Scandinavia",
+    "East Asia"
+   ],
+   "a": 0,
+   "why": "Couscous is central to Moroccan, Algerian and Tunisian food.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Tiramisu comes from which country?",
+   "opts": [
+    "Italy",
+    "France",
+    "Austria",
+    "Spain"
+   ],
+   "a": 0,
+   "why": "Tiramisu layers coffee, cocoa and mascarpone.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Feijoada is the national dish of which country?",
+   "opts": [
+    "Brazil",
+    "Argentina",
+    "Mexico",
+    "Cuba"
+   ],
+   "a": 0,
+   "why": "Feijoada is a stew of black beans and meats.",
+   "lvl": "medium",
+   "fact": "Feijoada is traditionally served with rice, orange slices and toasted cassava flour."
+  },
+  {
+   "q": "Pierogi dumplings are most associated with which country?",
+   "opts": [
+    "Poland",
+    "Portugal",
+    "Greece",
+    "Mexico"
+   ],
+   "a": 0,
+   "why": "Pierogi are filled dumplings, a Polish favourite.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which spice gives traditional paella its golden colour?",
+   "opts": [
+    "Saffron",
+    "Cumin",
+    "Cinnamon",
+    "Black pepper"
+   ],
+   "a": 0,
+   "why": "Saffron adds both colour and a gentle aroma.",
+   "lvl": "hard",
+   "fact": "Saffron threads are picked by hand from flowers, making it one of the world's priciest spices."
+  },
+  {
+   "q": "Haggis is a traditional dish from which country?",
+   "opts": [
+    "Scotland",
+    "Ireland",
+    "Wales",
+    "Norway"
+   ],
+   "a": 0,
+   "why": "Haggis is known as Scotland's national dish.",
+   "lvl": "hard",
+   "bubble_ask": "Can you hear the bagpipes?"
+  },
+  {
+   "q": "Which surprising ingredient goes into Mexican mole poblano?",
+   "opts": [
+    "Chocolate",
+    "Honey",
+    "Yoghurt",
+    "Olives"
+   ],
+   "a": 0,
+   "why": "Mole poblano blends chillies, spices and chocolate.",
+   "lvl": "hard",
+   "bubble_ask": "This sauce hides a sweet secret...",
+   "fact": "Mole poblano can contain dozens of ingredients and is often served with turkey or chicken."
+  },
+  {
+   "q": "Jollof rice is a famous dish from which region?",
+   "opts": [
+    "West Africa",
+    "East Asia",
+    "South America",
+    "Scandinavia"
+   ],
+   "a": 0,
+   "why": "Jollof is a tomato rice dish loved across West Africa.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Ramen noodles came to Japan from which country?",
+   "opts": [
+    "China",
+    "Korea",
+    "India",
+    "Thailand"
+   ],
+   "a": 0,
+   "why": "Ramen grew out of Chinese-style wheat noodles.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Ceviche is the national dish of which country?",
+   "opts": [
+    "Peru",
+    "Chile",
+    "Argentina",
+    "Cuba"
+   ],
+   "a": 0,
+   "why": "Peru treats ceviche as part of its national heritage.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Parmesan cheese is named after which Italian city?",
+   "opts": [
+    "Parma",
+    "Milan",
+    "Naples",
+    "Turin"
+   ],
+   "a": 0,
+   "why": "Parmigiano Reggiano is made around Parma and Reggio Emilia.",
+   "lvl": "expert"
+  },
+  {
+   "q": "In Austria, a true 'Wiener Schnitzel' must be made from…?",
+   "opts": [
+    "Veal",
+    "Pork",
+    "Chicken",
+    "Lamb"
+   ],
+   "a": 0,
+   "why": "Viennese schnitzel uses thin, breaded veal.",
+   "lvl": "expert",
+   "fact": "In Austria, the name 'Wiener Schnitzel' may only be used for schnitzel made from veal."
+  },
+  {
+   "q": "Which Japanese dish is battered and deep-fried?",
+   "opts": [
+    "Tempura",
+    "Sashimi",
+    "Miso soup",
+    "Udon"
+   ],
+   "a": 0,
+   "why": "Tempura coats seafood or vegetables in a light batter.",
+   "lvl": "expert"
+  },
+  {
+   "q": "What is 'umami' in Japanese food culture?",
+   "opts": [
+    "The fifth basic taste",
+    "A type of knife",
+    "A green tea",
+    "A rice variety"
+   ],
+   "a": 0,
+   "why": "Umami joins sweet, salty, sour and bitter as a basic taste.",
+   "lvl": "expert",
+   "bubble_ask": "Last bite, make it count!",
+   "bubble_reveal": "Bon appétit, top foodie!"
+  }
+ ],
+ "reel_picks": [
+  2,
+  13,
+  22,
+  28
+ ],
+ "carousel_picks": [
+  0,
+  8,
+  18,
+  24,
+  29
+ ],
+ "story_pick": 5
+}

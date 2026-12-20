@@ -1,0 +1,421 @@
+{
+ "screen_title": "WHICH CAME FIRST?",
+ "intro_bubble": "Today we're riding a time machine!",
+ "section_bubbles": {
+  "easy": "Warm-up round, centuries apart!",
+  "medium": "Dates are getting closer...",
+  "hard": "Your instincts may fool you here!",
+  "expert": "Made it here? You're a walking timeline!"
+ },
+ "score_labels": [
+  "Time to rewind",
+  "Curious inventor",
+  "History detective",
+  "Living timeline!"
+ ],
+ "youtube_title": "Which Came First? Inventions Timeline Quiz ⏳",
+ "youtube_intro": "Telegraph or telephone? Paper or gunpowder? 30 timeline questions on inventions and discoveries, from easy to expert. Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "inventions",
+  "discoveries",
+  "which came first",
+  "history of science",
+  "timeline quiz",
+  "trivia questions",
+  "history"
+ ],
+ "thumb_top": "WHICH CAME FIRST?",
+ "thumb_badge": "INVENTIONS TIMELINE",
+ "reel_caption": "Which came first? Test your timeline in 4 questions and drop the last answer below ⏳ #quiz #trivia #inventions #history",
+ "carousel_caption": "Swipe, sort it out, check on the last page! ⏳ #quiz #trivia #inventions #science",
+ "questions": [
+  {
+   "q": "On the road, which came first?",
+   "opts": [
+    "Horse-drawn cart",
+    "Bicycle",
+    "Car",
+    "Motorbike"
+   ],
+   "a": 0,
+   "why": "Wheeled carts were in use thousands of years ago.",
+   "lvl": "easy",
+   "bubble_ask": "Time machine ready, first stop!",
+   "bubble_reveal": "The wheel wins again!"
+  },
+  {
+   "q": "For long-distance messages, which came first?",
+   "opts": [
+    "Carrier pigeon",
+    "Telegraph",
+    "Telephone",
+    "Email"
+   ],
+   "a": 0,
+   "why": "Pigeons carried messages in ancient times.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which way of lighting a home came first?",
+   "opts": [
+    "Candle",
+    "Gas lamp",
+    "Light bulb",
+    "LED lamp"
+   ],
+   "a": 0,
+   "why": "Candles have been used for thousands of years.",
+   "lvl": "easy"
+  },
+  {
+   "q": "For playing music at home, which came first?",
+   "opts": [
+    "Vinyl record",
+    "Cassette tape",
+    "CD",
+    "MP3 player"
+   ],
+   "a": 0,
+   "why": "Vinyl records were around before cassettes arrived in the 1960s.",
+   "lvl": "easy"
+  },
+  {
+   "q": "For writing, which was used first?",
+   "opts": [
+    "Clay tablet",
+    "Pencil",
+    "Typewriter",
+    "Keyboard"
+   ],
+   "a": 0,
+   "why": "The Sumerians wrote on clay about 5,000 years ago.",
+   "lvl": "easy"
+  },
+  {
+   "q": "In the kitchen, which came first?",
+   "opts": [
+    "Clay pot",
+    "Tin can",
+    "Fridge",
+    "Microwave oven"
+   ],
+   "a": 0,
+   "why": "People made clay pots thousands of years ago.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which way of telling the time came first?",
+   "opts": [
+    "Sundial",
+    "Pendulum clock",
+    "Wristwatch",
+    "Digital watch"
+   ],
+   "a": 0,
+   "why": "Sundials were used even in ancient Egypt.",
+   "lvl": "easy"
+  },
+  {
+   "q": "At sea, which came first?",
+   "opts": [
+    "Sailing ship",
+    "Steamship",
+    "Hovercraft",
+    "Jet ski"
+   ],
+   "a": 0,
+   "why": "Sailing ships have crossed seas for thousands of years.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which toy is the oldest?",
+   "opts": [
+    "Yo-yo",
+    "Lego bricks",
+    "Rubik's Cube",
+    "Video game console"
+   ],
+   "a": 0,
+   "why": "Yo-yos appear in ancient Greek art.",
+   "lvl": "easy",
+   "bubble_reveal": "Up and down for 2,000+ years!"
+  },
+  {
+   "q": "For watching moving pictures, which came first?",
+   "opts": [
+    "Cinema",
+    "Television",
+    "VHS tape",
+    "DVD"
+   ],
+   "a": 0,
+   "why": "Public film shows began in the 1890s.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which of these came first?",
+   "opts": [
+    "Steam locomotive",
+    "Telephone",
+    "Petrol car",
+    "Aeroplane"
+   ],
+   "a": 0,
+   "why": "The first steam locomotive ran on rails in 1804.",
+   "lvl": "medium"
+  },
+  {
+   "q": "In medicine, which came first?",
+   "opts": [
+    "Smallpox vaccine",
+    "X-ray imaging",
+    "Insulin treatment",
+    "Heart transplant"
+   ],
+   "a": 0,
+   "why": "Edward Jenner developed the smallpox vaccine in 1796.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which aid for the eyes came first?",
+   "opts": [
+    "Eyeglasses",
+    "Microscope",
+    "Contact lenses",
+    "Laser eye surgery"
+   ],
+   "a": 0,
+   "why": "Eyeglasses appeared in Italy in the late 1200s.",
+   "lvl": "medium"
+  },
+  {
+   "q": "For doing sums, which came first?",
+   "opts": [
+    "Abacus",
+    "Slide rule",
+    "Pocket calculator",
+    "Spreadsheet"
+   ],
+   "a": 0,
+   "why": "The abacus has been used for thousands of years.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which household helper came first?",
+   "opts": [
+    "Sewing machine",
+    "Electric vacuum",
+    "Microwave oven",
+    "Robot vacuum"
+   ],
+   "a": 0,
+   "why": "Sewing machines were developed in the early 1800s.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which of these games is the oldest?",
+   "opts": [
+    "Chess",
+    "Monopoly",
+    "Scrabble",
+    "Tetris"
+   ],
+   "a": 0,
+   "why": "Chess dates back about 1,500 years.",
+   "lvl": "medium",
+   "bubble_ask": "Your move!"
+  },
+  {
+   "q": "In science, which discovery came first?",
+   "opts": [
+    "Cells in cork",
+    "The electron",
+    "DNA's double helix",
+    "The Higgs boson"
+   ],
+   "a": 0,
+   "why": "Robert Hooke described cells in cork in 1665.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which voyage happened first?",
+   "opts": [
+    "Columbus reaches America",
+    "Magellan's world voyage",
+    "Cook reaches Australia",
+    "Darwin's Beagle voyage"
+   ],
+   "a": 0,
+   "why": "Columbus reached the Americas in 1492.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which form of city transport came first?",
+   "opts": [
+    "Underground railway",
+    "Electric tram",
+    "Trolleybus",
+    "High-speed rail"
+   ],
+   "a": 0,
+   "why": "London's Underground opened in 1863.",
+   "lvl": "medium"
+  },
+  {
+   "q": "In clothing, which came first?",
+   "opts": [
+    "Buttons",
+    "Zip",
+    "Velcro",
+    "Nylon stockings"
+   ],
+   "a": 0,
+   "why": "Buttons are centuries old; the modern zip arrived in the 1910s.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which Chinese invention is the oldest?",
+   "opts": [
+    "Paper",
+    "Gunpowder",
+    "Movable type",
+    "Paper money"
+   ],
+   "a": 0,
+   "why": "Paper was being made in China by the 2nd century BC.",
+   "lvl": "hard",
+   "fact": "Chinese records credit Cai Lun with improving papermaking in the year 105 AD."
+  },
+  {
+   "q": "Which element was discovered first?",
+   "opts": [
+    "Oxygen",
+    "Helium",
+    "Radium",
+    "Plutonium"
+   ],
+   "a": 0,
+   "why": "Oxygen was discovered in the 1770s.",
+   "lvl": "hard",
+   "fact": "Helium was first spotted in sunlight during an 1868 eclipse, before it was found on Earth."
+  },
+  {
+   "q": "Which electrical invention came first?",
+   "opts": [
+    "Lightning rod",
+    "Light bulb",
+    "Transistor",
+    "Microchip"
+   ],
+   "a": 0,
+   "why": "Benjamin Franklin developed the lightning rod in the 1750s.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Careful: which medical invention is the MOST RECENT?",
+   "opts": [
+    "Implanted pacemaker",
+    "Stethoscope",
+    "Aspirin",
+    "Insulin treatment"
+   ],
+   "a": 0,
+   "why": "The first pacemaker was implanted in 1958.",
+   "lvl": "hard",
+   "bubble_ask": "Twist: newest wins this time!"
+  },
+  {
+   "q": "In recorded sound, which came first?",
+   "opts": [
+    "Phonograph",
+    "Magnetic tape recorder",
+    "Cassette tape",
+    "Compact disc"
+   ],
+   "a": 0,
+   "why": "The phonograph was invented in 1877.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which communication milestone came first?",
+   "opts": [
+    "Transatlantic telegraph",
+    "Transatlantic radio",
+    "First email",
+    "First text message"
+   ],
+   "a": 0,
+   "why": "The first transatlantic telegraph cable worked in 1858.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Which of these came first?",
+   "opts": [
+    "Safety elevator",
+    "Telephone",
+    "Phonograph",
+    "Petrol car"
+   ],
+   "a": 0,
+   "why": "Elisha Otis introduced his safety elevator in the 1850s.",
+   "lvl": "expert",
+   "fact": "In 1854, Otis had his elevator's rope cut in public to prove the safety brake worked."
+  },
+  {
+   "q": "Which 20th-century technology came first?",
+   "opts": [
+    "Radar",
+    "Transistor",
+    "Laser",
+    "Microchip"
+   ],
+   "a": 0,
+   "why": "Practical radar was developed in the 1930s.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which everyday item came first?",
+   "opts": [
+    "Safety pin",
+    "Paper clip",
+    "Zip",
+    "Ballpoint pen"
+   ],
+   "a": 0,
+   "why": "Walter Hunt patented the safety pin in 1849.",
+   "lvl": "expert"
+  },
+  {
+   "q": "In which century did al-Jazari describe his 'Elephant Clock'?",
+   "opts": [
+    "9th century",
+    "13th century",
+    "16th century",
+    "19th century"
+   ],
+   "a": 1,
+   "why": "His book of ingenious machines was finished in 1206.",
+   "lvl": "expert",
+   "bubble_ask": "Last one, meet a robot pioneer!",
+   "bubble_reveal": "Timeline complete!",
+   "fact": "The Elephant Clock used water power and moving figures to mark the passing hours."
+  }
+ ],
+ "reel_picks": [
+  4,
+  12,
+  21,
+  27
+ ],
+ "carousel_picks": [
+  0,
+  9,
+  18,
+  25,
+  29
+ ],
+ "story_pick": 6
+}

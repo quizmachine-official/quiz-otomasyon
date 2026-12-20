@@ -1,0 +1,421 @@
+{
+ "screen_title": "CLASSIC LITERATURE",
+ "intro_bubble": "Today we're browsing the greatest bookshelf ever!",
+ "section_bubbles": {
+  "easy": "Warm-up round, school reading list!",
+  "medium": "The books are getting thicker...",
+  "hard": "Now we're in the rare books room!",
+  "expert": "Made it here? You're a true bookworm!"
+ },
+ "score_labels": [
+  "Time to visit the library",
+  "Casual reader",
+  "Literature lover",
+  "True bookworm!"
+ ],
+ "youtube_title": "Classic Literature Quiz: Who Wrote It? 📚",
+ "youtube_intro": "From Pride and Prejudice to the Shahnameh: who wrote these classics? 30 questions on the world's great books, from easy to expert. Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "literature quiz",
+  "classic books",
+  "authors",
+  "who wrote it",
+  "novels",
+  "book quiz",
+  "trivia questions"
+ ],
+ "thumb_top": "CLASSIC LITERATURE",
+ "thumb_badge": "WHO WROTE IT?",
+ "reel_caption": "Who wrote it? Test your bookshelf in 4 questions and drop the last answer below 📚 #quiz #trivia #books #literature",
+ "carousel_caption": "Swipe, match the author, check on the last page! 📚 #quiz #trivia #books #classics",
+ "questions": [
+  {
+   "q": "Who wrote 'Pride and Prejudice'?",
+   "opts": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Mary Shelley",
+    "George Eliot"
+   ],
+   "a": 0,
+   "why": "Austen's novel was published in 1813.",
+   "lvl": "easy",
+   "bubble_ask": "First chapter, let's begin!",
+   "bubble_reveal": "A truth universally acknowledged!"
+  },
+  {
+   "q": "Who wrote 'Oliver Twist'?",
+   "opts": [
+    "Charles Dickens",
+    "Mark Twain",
+    "Thomas Hardy",
+    "Oscar Wilde"
+   ],
+   "a": 0,
+   "why": "Oliver Twist follows an orphan in Victorian London.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who wrote 'The Adventures of Tom Sawyer'?",
+   "opts": [
+    "Mark Twain",
+    "Jack London",
+    "Herman Melville",
+    "Charles Dickens"
+   ],
+   "a": 0,
+   "why": "Tom Sawyer grows up beside the Mississippi River.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who wrote the novel 'Frankenstein'?",
+   "opts": [
+    "Mary Shelley",
+    "Bram Stoker",
+    "Jane Austen",
+    "Emily Brontë"
+   ],
+   "a": 0,
+   "why": "Mary Shelley published Frankenstein in 1818.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who created the detective Sherlock Holmes?",
+   "opts": [
+    "Arthur Conan Doyle",
+    "Agatha Christie",
+    "Edgar Allan Poe",
+    "Wilkie Collins"
+   ],
+   "a": 0,
+   "why": "Holmes first appeared in 'A Study in Scarlet' in 1887.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who wrote 'Alice's Adventures in Wonderland'?",
+   "opts": [
+    "Lewis Carroll",
+    "J. M. Barrie",
+    "Roald Dahl",
+    "Beatrix Potter"
+   ],
+   "a": 0,
+   "why": "Lewis Carroll was the pen name of Charles Dodgson.",
+   "lvl": "easy"
+  },
+  {
+   "q": "The 'Iliad' and the 'Odyssey' are credited to which poet?",
+   "opts": [
+    "Homer",
+    "Virgil",
+    "Sophocles",
+    "Ovid"
+   ],
+   "a": 0,
+   "why": "These Greek epics are traditionally credited to Homer.",
+   "lvl": "easy",
+   "bubble_reveal": "Truly epic!"
+  },
+  {
+   "q": "Who wrote 'Treasure Island'?",
+   "opts": [
+    "Robert Louis Stevenson",
+    "Daniel Defoe",
+    "Jules Verne",
+    "Jack London"
+   ],
+   "a": 0,
+   "why": "Treasure Island gave us Long John Silver.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who wrote 'Little Women'?",
+   "opts": [
+    "Louisa May Alcott",
+    "Harriet Beecher Stowe",
+    "Emily Dickinson",
+    "Edith Wharton"
+   ],
+   "a": 0,
+   "why": "Little Women follows the four March sisters.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who wrote 'Don Quixote'?",
+   "opts": [
+    "Miguel de Cervantes",
+    "Lope de Vega",
+    "Dante Alighieri",
+    "Victor Hugo"
+   ],
+   "a": 0,
+   "why": "Don Quixote tilts at windmills he thinks are giants.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Who wrote 'War and Peace'?",
+   "opts": [
+    "Leo Tolstoy",
+    "Fyodor Dostoevsky",
+    "Anton Chekhov",
+    "Ivan Turgenev"
+   ],
+   "a": 0,
+   "why": "Tolstoy's epic is set during Napoleon's wars with Russia.",
+   "lvl": "medium",
+   "bubble_reveal": "That's a heavy book, well done!"
+  },
+  {
+   "q": "Who wrote 'Les Misérables'?",
+   "opts": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Émile Zola",
+    "Honoré de Balzac"
+   ],
+   "a": 0,
+   "why": "Hugo's novel follows the former convict Jean Valjean.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who wrote 'Moby-Dick'?",
+   "opts": [
+    "Herman Melville",
+    "Nathaniel Hawthorne",
+    "Mark Twain",
+    "Jack London"
+   ],
+   "a": 0,
+   "why": "Moby-Dick follows Captain Ahab's hunt for a white whale.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who wrote 'The Divine Comedy'?",
+   "opts": [
+    "Dante Alighieri",
+    "Giovanni Boccaccio",
+    "Petrarch",
+    "Virgil"
+   ],
+   "a": 0,
+   "why": "Dante's poem journeys through Hell, Purgatory and Paradise.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who wrote 'Wuthering Heights'?",
+   "opts": [
+    "Emily Brontë",
+    "Charlotte Brontë",
+    "Anne Brontë",
+    "Jane Austen"
+   ],
+   "a": 0,
+   "why": "It was Emily Brontë's only novel.",
+   "lvl": "medium",
+   "fact": "Emily Brontë first published Wuthering Heights under the pen name Ellis Bell."
+  },
+  {
+   "q": "Who wrote 'Crime and Punishment'?",
+   "opts": [
+    "Fyodor Dostoevsky",
+    "Leo Tolstoy",
+    "Nikolai Gogol",
+    "Alexander Pushkin"
+   ],
+   "a": 0,
+   "why": "The novel follows Raskolnikov in St Petersburg.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who wrote 'The Three Musketeers'?",
+   "opts": [
+    "Alexandre Dumas",
+    "Victor Hugo",
+    "Jules Verne",
+    "Gustave Flaubert"
+   ],
+   "a": 0,
+   "why": "Its heroes' motto is 'All for one, one for all'.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who wrote the novel 'Dracula'?",
+   "opts": [
+    "Bram Stoker",
+    "Mary Shelley",
+    "Edgar Allan Poe",
+    "H. G. Wells"
+   ],
+   "a": 0,
+   "why": "Bram Stoker published Dracula in 1897.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who wrote 'Robinson Crusoe'?",
+   "opts": [
+    "Daniel Defoe",
+    "Jonathan Swift",
+    "Robert L. Stevenson",
+    "Walter Scott"
+   ],
+   "a": 0,
+   "why": "Crusoe spends years shipwrecked on an island.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who wrote 'Gulliver's Travels'?",
+   "opts": [
+    "Jonathan Swift",
+    "Daniel Defoe",
+    "Henry Fielding",
+    "Laurence Sterne"
+   ],
+   "a": 0,
+   "why": "Gulliver visits tiny Lilliput and giant Brobdingnag.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who wrote 'Madame Bovary'?",
+   "opts": [
+    "Gustave Flaubert",
+    "Émile Zola",
+    "Stendhal",
+    "Guy de Maupassant"
+   ],
+   "a": 0,
+   "why": "Flaubert's novel was published in 1857.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Who wrote 'The Canterbury Tales'?",
+   "opts": [
+    "Geoffrey Chaucer",
+    "John Milton",
+    "Edmund Spenser",
+    "Thomas Malory"
+   ],
+   "a": 0,
+   "why": "Pilgrims tell stories on the way to Canterbury.",
+   "lvl": "hard",
+   "fact": "Chaucer wrote The Canterbury Tales in Middle English in the late 1300s."
+  },
+  {
+   "q": "Which German writer wrote the drama 'Faust'?",
+   "opts": [
+    "Johann W. von Goethe",
+    "Friedrich Schiller",
+    "Heinrich Heine",
+    "Rainer Maria Rilke"
+   ],
+   "a": 0,
+   "why": "Goethe worked on Faust for most of his life.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Who wrote 'The Metamorphosis', where a man wakes up as an insect?",
+   "opts": [
+    "Franz Kafka",
+    "Thomas Mann",
+    "Hermann Hesse",
+    "Albert Camus"
+   ],
+   "a": 0,
+   "why": "Kafka's Gregor Samsa wakes up transformed.",
+   "lvl": "hard",
+   "bubble_ask": "Don't bug out on this one!"
+  },
+  {
+   "q": "Who wrote the epic poem 'Paradise Lost'?",
+   "opts": [
+    "John Milton",
+    "William Blake",
+    "John Donne",
+    "Alexander Pope"
+   ],
+   "a": 0,
+   "why": "Milton's epic retells the fall of Adam and Eve.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Who wrote the verse novel 'Eugene Onegin'?",
+   "opts": [
+    "Alexander Pushkin",
+    "Leo Tolstoy",
+    "Mikhail Lermontov",
+    "Anton Chekhov"
+   ],
+   "a": 0,
+   "why": "Pushkin is often called the father of Russian literature.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Who narrates the frame story of 'One Thousand and One Nights'?",
+   "opts": [
+    "Scheherazade",
+    "Shahryar",
+    "Aladdin",
+    "Ali Baba"
+   ],
+   "a": 0,
+   "why": "Scheherazade tells a new tale each night to stay alive.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Which poet wrote the Persian epic 'Shahnameh'?",
+   "opts": [
+    "Ferdowsi",
+    "Rumi",
+    "Hafez",
+    "Omar Khayyam"
+   ],
+   "a": 0,
+   "why": "The Shahnameh is the national epic of Iran.",
+   "lvl": "expert",
+   "fact": "Ferdowsi spent about 30 years writing the Shahnameh, finishing it around 1010."
+  },
+  {
+   "q": "Who wrote 'The Tale of Genji', often called the first novel?",
+   "opts": [
+    "Murasaki Shikibu",
+    "Sei Shōnagon",
+    "Matsuo Bashō",
+    "Yukio Mishima"
+   ],
+   "a": 0,
+   "why": "Murasaki Shikibu was a lady at Japan's imperial court.",
+   "lvl": "expert",
+   "fact": "The Tale of Genji was written in Japan in the early 11th century, about 1,000 years ago."
+  },
+  {
+   "q": "Under which pen name did Mary Ann Evans write 'Middlemarch'?",
+   "opts": [
+    "George Eliot",
+    "George Sand",
+    "Currer Bell",
+    "Acton Bell"
+   ],
+   "a": 0,
+   "why": "She used a male pen name to be taken seriously.",
+   "lvl": "expert",
+   "bubble_ask": "Last page, final chapter!",
+   "bubble_reveal": "Bookworm status: confirmed!"
+  }
+ ],
+ "reel_picks": [
+  1,
+  12,
+  23,
+  27
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  16,
+  21,
+  29
+ ],
+ "story_pick": 4
+}

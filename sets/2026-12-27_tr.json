@@ -1,0 +1,422 @@
+{
+ "screen_title": "FUTBOL TARİHİ",
+ "intro_bubble": "Düdük çaldı, futbol tarihine giriyoruz!",
+ "section_bubbles": {
+  "easy": "Isınma turu, top ortada!",
+  "medium": "Maç kızışıyor...",
+  "hard": "Uzatmalara girdik!",
+  "expert": "Buraya geldiysen gerçek bir futbol arşivisin!"
+ },
+ "score_labels": [
+  "Yedek kulübesine",
+  "Tribün taraftarı",
+  "Sıkı taraftar",
+  "Futbol ansiklopedisi!"
+ ],
+ "youtube_title": "Futbol Tarihi Testi: Gerçek Taraftar Bunları Bilir ⚽",
+ "youtube_intro": "İlk Dünya Kupası'ndan Tanrı'nın Eli golüne, Maracanã'dan Türkiye'nin 2002 macerasına! Futbol tarihi üzerine 30 soruluk test. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "futbol",
+  "futbol tarihi",
+  "dünya kupası",
+  "spor",
+  "taraftar",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "FUTBOL TARİHİ",
+ "thumb_badge": "GERÇEK TARAFTAR TESTİ",
+ "reel_caption": "Gerçek taraftar bunları bilir! 4 soruda kendini dene, son cevabı yorumlara yaz ⚽ #quiz #genelkültür #futbol #spor",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! ⚽ #quiz #genelkültür #futbol #dünyakupası",
+ "questions": [
+  {
+   "q": "Bir futbol takımı sahaya kaç oyuncuyla çıkar?",
+   "opts": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "a": 2,
+   "why": "Her takım sahada kaleci dahil 11 oyuncuyla oynar.",
+   "lvl": "easy",
+   "bubble_ask": "Düdük çaldı, ilk soru!",
+   "bubble_reveal": "Gol gibi başlangıç!"
+  },
+  {
+   "q": "Normal süreli bir futbol maçı kaç dakikadır?",
+   "opts": [
+    "60",
+    "80",
+    "90",
+    "120"
+   ],
+   "a": 2,
+   "why": "Maç 45'er dakikalık iki devreden oluşur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Ceza sahasında topu eliyle tutabilen oyuncu hangisidir?",
+   "opts": [
+    "Kaleci",
+    "Defans oyuncusu",
+    "Forvet",
+    "Orta saha"
+   ],
+   "a": 0,
+   "why": "Kaleci, kendi ceza sahasında topu eliyle oynayabilir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Aynı maçta ikinci sarı kartı gören oyuncuya ne olur?",
+   "opts": [
+    "Oyundan atılır",
+    "Penaltı kullanır",
+    "Sadece uyarılır",
+    "Kaptan olur"
+   ],
+   "a": 0,
+   "why": "İki sarı kart, kırmızı karta dönüşür.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Efsane futbolcu Pelé hangi ülkenin oyuncusuydu?",
+   "opts": [
+    "Brezilya",
+    "Arjantin",
+    "Portekiz",
+    "Uruguay"
+   ],
+   "a": 0,
+   "why": "Pelé, Brezilya Milli Takımı'nın efsanesidir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Hakemin oyunu durdurmak için kullandığı alet hangisidir?",
+   "opts": [
+    "Düdük",
+    "Bayrak",
+    "Kronometre",
+    "Megafon"
+   ],
+   "a": 0,
+   "why": "Hakem oyunu düdükle başlatır ve durdurur.",
+   "lvl": "easy"
+  },
+  {
+   "q": "FIFA Dünya Kupası kaç yılda bir düzenlenir?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "why": "Dünya Kupası 4 yılda bir yapılır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Diego Maradona hangi ülkenin efsane futbolcusudur?",
+   "opts": [
+    "Arjantin",
+    "Brezilya",
+    "İspanya",
+    "İtalya"
+   ],
+   "a": 0,
+   "why": "Maradona, 1986'da Arjantin'i dünya şampiyonu yaptı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Futbolda 'hat-trick' ne anlama gelir?",
+   "opts": [
+    "Bir maçta 3 gol",
+    "Kendi kalesine gol",
+    "Penaltı golü",
+    "Kafa golü"
+   ],
+   "a": 0,
+   "why": "Bir oyuncunun aynı maçta 3 gol atmasına hat-trick denir.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Modern futbolun kuralları ilk kez hangi ülkede yazıldı?",
+   "opts": [
+    "İngiltere",
+    "İtalya",
+    "Brezilya",
+    "İspanya"
+   ],
+   "a": 0,
+   "why": "İngiltere Futbol Federasyonu 1863'te kuralları yazdı.",
+   "lvl": "easy"
+  },
+  {
+   "q": "İlk FIFA Dünya Kupası hangi ülkede düzenlendi?",
+   "opts": [
+    "Uruguay",
+    "Brezilya",
+    "İtalya",
+    "Fransa"
+   ],
+   "a": 0,
+   "why": "İlk Dünya Kupası 1930'da Uruguay'da oynandı.",
+   "lvl": "medium",
+   "bubble_ask": "Tarih yolculuğu başlıyor!",
+   "fact": "1930'daki ilk Dünya Kupası'nı ev sahibi Uruguay, finalde Arjantin'i 4-2 yenerek kazandı."
+  },
+  {
+   "q": "Türkiye 2002 Dünya Kupası'nı kaçıncı sırada bitirdi?",
+   "opts": [
+    "Üçüncü",
+    "İkinci",
+    "Dördüncü",
+    "Beşinci"
+   ],
+   "a": 0,
+   "why": "Türkiye, üçüncülük maçında Güney Kore'yi 3-2 yendi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Galatasaray UEFA Kupası'nı hangi yıl kazandı?",
+   "opts": [
+    "1998",
+    "1999",
+    "2000",
+    "2002"
+   ],
+   "a": 2,
+   "why": "Galatasaray finalde Arsenal'i penaltılarla yendi.",
+   "lvl": "medium",
+   "fact": "Galatasaray, 2000'de UEFA Kupası ve UEFA Süper Kupası'nı kazanan ilk Türk takımı oldu."
+  },
+  {
+   "q": "Maradona'nın 'Tanrı'nın Eli' golü hangi takıma atıldı?",
+   "opts": [
+    "İngiltere",
+    "Almanya",
+    "Brezilya",
+    "İtalya"
+   ],
+   "a": 0,
+   "why": "Gol, 1986 Dünya Kupası çeyrek finalinde atıldı.",
+   "lvl": "medium",
+   "bubble_reveal": "Hakem görmedi, tarih gördü!"
+  },
+  {
+   "q": "FIFA hangi yıl kuruldu?",
+   "opts": [
+    "1863",
+    "1904",
+    "1930",
+    "1954"
+   ],
+   "a": 1,
+   "why": "FIFA, 1904'te Paris'te kuruldu.",
+   "lvl": "medium"
+  },
+  {
+   "q": "2026 Dünya Kupası'na hangi ülkeler ev sahipliği yaptı?",
+   "opts": [
+    "ABD, Kanada ve Meksika",
+    "İspanya ve Portekiz",
+    "Brezilya ve Arjantin",
+    "Katar"
+   ],
+   "a": 0,
+   "why": "2026 turnuvası üç ülkede, 48 takımla oynandı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Resmî kuruluş tarihine göre üç büyüklerden en eskisi hangisidir?",
+   "opts": [
+    "Beşiktaş",
+    "Galatasaray",
+    "Fenerbahçe",
+    "İstanbulspor"
+   ],
+   "a": 0,
+   "why": "Beşiktaş 1903, Galatasaray 1905, Fenerbahçe 1907'de kuruldu.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Sarı ve kırmızı kartlar ilk kez hangi Dünya Kupası'nda kullanıldı?",
+   "opts": [
+    "1954",
+    "1962",
+    "1970",
+    "1982"
+   ],
+   "a": 2,
+   "why": "Kartlar ilk kez 1970 Meksika Dünya Kupası'nda kullanıldı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "1970'lerde 'Total Futbol' anlayışıyla ünlenen milli takım hangisidir?",
+   "opts": [
+    "Hollanda",
+    "İtalya",
+    "İngiltere",
+    "Uruguay"
+   ],
+   "a": 0,
+   "why": "Johan Cruyff'lu Hollanda bu oyun anlayışıyla tanındı.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Penaltı vuruşu futbol kurallarına hangi yıl girdi?",
+   "opts": [
+    "1863",
+    "1891",
+    "1920",
+    "1958"
+   ],
+   "a": 1,
+   "why": "Penaltı kuralı 1891'de kabul edildi.",
+   "lvl": "medium"
+  },
+  {
+   "q": "1950'de Maracanã'da Brezilya'yı yenip şampiyon olan takım hangisidir?",
+   "opts": [
+    "Uruguay",
+    "İsveç",
+    "İspanya",
+    "İtalya"
+   ],
+   "a": 0,
+   "why": "Uruguay'ın bu zaferi 'Maracanazo' diye anılır.",
+   "lvl": "hard",
+   "bubble_ask": "Brezilya'nın unutamadığı gün!",
+   "fact": "1950 Dünya Kupası'nda final maçı yoktu; şampiyon, dört takımlı final grubunda belirlendi."
+  },
+  {
+   "q": "İlk Avrupa Futbol Şampiyonası'nı 1960'ta hangi takım kazandı?",
+   "opts": [
+    "Sovyetler Birliği",
+    "Yugoslavya",
+    "İspanya",
+    "Fransa"
+   ],
+   "a": 0,
+   "why": "Sovyetler Birliği finalde Yugoslavya'yı yendi.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Pelé oyuncu olarak kaç kez Dünya Kupası kazandı?",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "why": "Pelé 1958, 1962 ve 1970'te dünya şampiyonu oldu.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Türkiye Milli Takımı ilk resmi maçını 1923'te kime karşı oynadı?",
+   "opts": [
+    "Romanya",
+    "Yunanistan",
+    "Bulgaristan",
+    "Macaristan"
+   ],
+   "a": 0,
+   "why": "İstanbul'daki bu maç 2-2 berabere bitti.",
+   "lvl": "hard"
+  },
+  {
+   "q": "1966'da çalınan Dünya Kupası'nı kim buldu?",
+   "opts": [
+    "Pickles adlı bir köpek",
+    "Bir taksi şoförü",
+    "Bir futbolcu",
+    "Bir dedektif"
+   ],
+   "a": 0,
+   "why": "Kupa, Londra'da bir bahçede köpek Pickles tarafından bulundu.",
+   "lvl": "hard",
+   "bubble_reveal": "Haftanın oyuncusu: Pickles!"
+  },
+  {
+   "q": "Türkiye'de profesyonel Millî Lig hangi yıl başladı?",
+   "opts": [
+    "1928",
+    "1946",
+    "1959",
+    "1970"
+   ],
+   "a": 2,
+   "why": "Bugünkü Süper Lig'in temeli olan Millî Lig 1959'da başladı.",
+   "lvl": "hard"
+  },
+  {
+   "q": "İlk Ballon d'Or ödülünü 1956'da kim kazandı?",
+   "opts": [
+    "Stanley Matthews",
+    "Alfredo Di Stéfano",
+    "Raymond Kopa",
+    "Ferenc Puskás"
+   ],
+   "a": 0,
+   "why": "İngiliz Stanley Matthews ilk Ballon d'Or sahibidir.",
+   "lvl": "expert",
+   "fact": "Stanley Matthews, profesyonel futbolu 50 yaşını geçtikten sonra bıraktı."
+  },
+  {
+   "q": "'Panenka penaltısı' adını hangi ülkenin oyuncusundan alır?",
+   "opts": [
+    "Çekoslovakya",
+    "Polonya",
+    "Macaristan",
+    "Yugoslavya"
+   ],
+   "a": 0,
+   "why": "Antonín Panenka bu vuruşu 1976 Avrupa finalinde yaptı.",
+   "lvl": "expert"
+  },
+  {
+   "q": "FIFA'nın dünyanın en eski kulübü saydığı Sheffield FC hangi yıl kuruldu?",
+   "opts": [
+    "1857",
+    "1878",
+    "1888",
+    "1903"
+   ],
+   "a": 0,
+   "why": "Sheffield FC 1857'de İngiltere'de kuruldu.",
+   "lvl": "expert"
+  },
+  {
+   "q": "İlk FIFA Kadınlar Dünya Kupası 1991'de hangi ülkede yapıldı?",
+   "opts": [
+    "Çin",
+    "ABD",
+    "İsveç",
+    "Almanya"
+   ],
+   "a": 0,
+   "why": "1991'deki ilk turnuvayı ABD kazandı.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, son düdük!",
+   "bubble_reveal": "Sen gerçek bir futbol ansiklopedisisin!"
+  }
+ ],
+ "reel_picks": [
+  4,
+  13,
+  21,
+  24
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  16,
+  23,
+  29
+ ],
+ "story_pick": 7
+}

@@ -1,0 +1,422 @@
+{
+ "screen_title": "ZİHİNDEN HESAPLA",
+ "intro_bubble": "Hesap makinesini kaldır, beyin zamanı!",
+ "section_bubbles": {
+  "easy": "Isınma turu, parmaklar serbest!",
+  "medium": "Sayılar büyüyor, dikkat...",
+  "hard": "Kısayolları hatırla!",
+  "expert": "Buraya geldiysen beynin işlemci gibi!"
+ },
+ "score_labels": [
+  "Hesap makinesi lazım",
+  "Pratik zekâ",
+  "Sayı ustası",
+  "İnsan hesap makinesi!"
+ ],
+ "youtube_title": "Zihinden Hesapla: Hesap Makinesiz Kaçını Çözersin? 🧮",
+ "youtube_intro": "Kâğıt yok, kalem yok, hesap makinesi hiç yok! Kolaydan zora 30 zihinden hesap sorusu. Kaçını çözdün? Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "matematik",
+  "zihinden hesap",
+  "işlem",
+  "beyin egzersizi",
+  "hesap makinesiz",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "ZİHİNDEN HESAPLA",
+ "thumb_badge": "HESAP MAKİNESİ YASAK!",
+ "reel_caption": "Hesap makinesi yasak! 4 soruda zihnini test et, son cevabı yorumlara yaz 🧮 #quiz #matematik #zihindenhesap #beyinegzersizi",
+ "carousel_caption": "Kaydır, kafadan hesapla, son sayfada kontrol et! 🧮 #quiz #matematik #zekasoruları #beyinegzersizi",
+ "questions": [
+  {
+   "q": "15 + 27 kaçtır?",
+   "opts": [
+    "32",
+    "42",
+    "44",
+    "52"
+   ],
+   "a": 1,
+   "why": "15 + 27 = 42.",
+   "lvl": "easy",
+   "bubble_ask": "Hesap makinesi yasak, başlıyoruz!",
+   "bubble_reveal": "Isınma tamam!"
+  },
+  {
+   "q": "9 × 6 kaçtır?",
+   "opts": [
+    "45",
+    "54",
+    "56",
+    "63"
+   ],
+   "a": 1,
+   "why": "9 × 6 = 54.",
+   "lvl": "easy"
+  },
+  {
+   "q": "100 − 37 kaçtır?",
+   "opts": [
+    "53",
+    "63",
+    "67",
+    "73"
+   ],
+   "a": 1,
+   "why": "100 − 37 = 63.",
+   "lvl": "easy"
+  },
+  {
+   "q": "72 ÷ 8 kaçtır?",
+   "opts": [
+    "7",
+    "8",
+    "9",
+    "12"
+   ],
+   "a": 2,
+   "why": "8 × 9 = 72, yani cevap 9.",
+   "lvl": "easy"
+  },
+  {
+   "q": "25 × 4 kaçtır?",
+   "opts": [
+    "75",
+    "90",
+    "100",
+    "125"
+   ],
+   "a": 2,
+   "why": "Dört tane 25, 100 eder.",
+   "lvl": "easy"
+  },
+  {
+   "q": "13 + 19 + 8 kaçtır?",
+   "opts": [
+    "38",
+    "40",
+    "41",
+    "42"
+   ],
+   "a": 1,
+   "why": "13 + 19 = 32, 32 + 8 = 40.",
+   "lvl": "easy"
+  },
+  {
+   "q": "3 × 3 × 3 kaçtır?",
+   "opts": [
+    "9",
+    "18",
+    "27",
+    "33"
+   ],
+   "a": 2,
+   "why": "3 × 3 = 9, 9 × 3 = 27.",
+   "lvl": "easy"
+  },
+  {
+   "q": "1000 − 250 kaçtır?",
+   "opts": [
+    "650",
+    "750",
+    "775",
+    "850"
+   ],
+   "a": 1,
+   "why": "1000'den 250 çıkınca 750 kalır.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Bir saatin çeyreği kaç dakikadır?",
+   "opts": [
+    "10",
+    "15",
+    "20",
+    "25"
+   ],
+   "a": 1,
+   "why": "60 ÷ 4 = 15 dakika.",
+   "lvl": "easy",
+   "bubble_reveal": "Çeyrek saat, tam bir çay molası!"
+  },
+  {
+   "q": "11 × 11 kaçtır?",
+   "opts": [
+    "111",
+    "121",
+    "122",
+    "131"
+   ],
+   "a": 1,
+   "why": "11 × 11 = 121.",
+   "lvl": "easy"
+  },
+  {
+   "q": "15 × 15 kaçtır?",
+   "opts": [
+    "205",
+    "215",
+    "225",
+    "255"
+   ],
+   "a": 2,
+   "why": "15 × 15 = 225.",
+   "lvl": "medium",
+   "bubble_ask": "Kareler geliyor, hazır mısın?"
+  },
+  {
+   "q": "156 ÷ 12 kaçtır?",
+   "opts": [
+    "12",
+    "13",
+    "14",
+    "16"
+   ],
+   "a": 1,
+   "why": "12 × 13 = 156.",
+   "lvl": "medium"
+  },
+  {
+   "q": "80'in %25'i kaçtır?",
+   "opts": [
+    "16",
+    "20",
+    "24",
+    "25"
+   ],
+   "a": 1,
+   "why": "%25 dörtte bir demektir: 80 ÷ 4 = 20.",
+   "lvl": "medium"
+  },
+  {
+   "q": "37 + 48 + 63 kaçtır?",
+   "opts": [
+    "138",
+    "146",
+    "148",
+    "158"
+   ],
+   "a": 2,
+   "why": "37 + 63 = 100, 100 + 48 = 148.",
+   "lvl": "medium"
+  },
+  {
+   "q": "7² + 5² kaçtır?",
+   "opts": [
+    "64",
+    "70",
+    "74",
+    "84"
+   ],
+   "a": 2,
+   "why": "49 + 25 = 74.",
+   "lvl": "medium"
+  },
+  {
+   "q": "60'ın dörtte üçü kaçtır?",
+   "opts": [
+    "35",
+    "40",
+    "45",
+    "48"
+   ],
+   "a": 2,
+   "why": "60 ÷ 4 = 15, 15 × 3 = 45.",
+   "lvl": "medium"
+  },
+  {
+   "q": "999 + 999 kaçtır?",
+   "opts": [
+    "1898",
+    "1988",
+    "1998",
+    "2008"
+   ],
+   "a": 2,
+   "why": "1000 + 1000 = 2000, eksi 2 = 1998.",
+   "lvl": "medium"
+  },
+  {
+   "q": "24 × 5 kaçtır?",
+   "opts": [
+    "100",
+    "115",
+    "120",
+    "125"
+   ],
+   "a": 2,
+   "why": "24 × 10 = 240, yarısı 120.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Saatte 60 km giden bir araç 2,5 saatte kaç km yol alır?",
+   "opts": [
+    "120",
+    "140",
+    "150",
+    "160"
+   ],
+   "a": 2,
+   "why": "60 × 2 = 120, yarım saatte 30 km daha: 150.",
+   "lvl": "medium"
+  },
+  {
+   "q": "2⁸ kaçtır?",
+   "opts": [
+    "128",
+    "216",
+    "256",
+    "512"
+   ],
+   "a": 2,
+   "why": "2'yi 8 kez çarpınca 256 olur.",
+   "lvl": "medium",
+   "bubble_reveal": "Bilgisayarların sevdiği sayı!"
+  },
+  {
+   "q": "125 × 8 kaçtır?",
+   "opts": [
+    "800",
+    "1000",
+    "1025",
+    "1250"
+   ],
+   "a": 1,
+   "why": "125 × 8 = 1000.",
+   "lvl": "hard",
+   "fact": "125, 1000'in sekizde biridir; 125 ile çarpmak, 1000 ile çarpıp 8'e bölmek demektir."
+  },
+  {
+   "q": "17 × 6 kaçtır?",
+   "opts": [
+    "96",
+    "102",
+    "108",
+    "112"
+   ],
+   "a": 1,
+   "why": "10 × 6 = 60, 7 × 6 = 42; toplam 102.",
+   "lvl": "hard"
+  },
+  {
+   "q": "1'den 10'a kadar olan sayıların toplamı kaçtır?",
+   "opts": [
+    "45",
+    "50",
+    "55",
+    "60"
+   ],
+   "a": 2,
+   "why": "10 × 11 ÷ 2 = 55.",
+   "lvl": "hard",
+   "fact": "1'den n'ye kadar toplam n × (n + 1) ÷ 2 formülüyle hızla bulunur; Gauss'a atfedilen bir kısayoldur."
+  },
+  {
+   "q": "45 × 22 kaçtır?",
+   "opts": [
+    "890",
+    "960",
+    "990",
+    "1010"
+   ],
+   "a": 2,
+   "why": "45 × 2 = 90, 45 × 20 = 900; toplam 990.",
+   "lvl": "hard"
+  },
+  {
+   "q": "200 TL'lik bir ürün %15 indirimle kaç TL olur?",
+   "opts": [
+    "150",
+    "165",
+    "170",
+    "185"
+   ],
+   "a": 2,
+   "why": "200'ün %15'i 30'dur; 200 − 30 = 170.",
+   "lvl": "hard"
+  },
+  {
+   "q": "1/2 + 1/3 kaçtır?",
+   "opts": [
+    "2/5",
+    "2/3",
+    "5/6",
+    "7/6"
+   ],
+   "a": 2,
+   "why": "Payda 6 olur: 3/6 + 2/6 = 5/6.",
+   "lvl": "hard",
+   "bubble_ask": "Kesirler geldi, paydaları eşitle!"
+  },
+  {
+   "q": "99 × 99 kaçtır?",
+   "opts": [
+    "9701",
+    "9801",
+    "9891",
+    "9901"
+   ],
+   "a": 1,
+   "why": "(100 − 1)² = 10000 − 200 + 1 = 9801.",
+   "lvl": "expert",
+   "fact": "99 × 99 gibi işlemler, 100'e yakın sayıları (100 − 1) biçiminde düşünerek kolayca yapılır."
+  },
+  {
+   "q": "13 × 17 kaçtır?",
+   "opts": [
+    "211",
+    "221",
+    "231",
+    "241"
+   ],
+   "a": 1,
+   "why": "13 × 17 = 15² − 2² = 225 − 4 = 221.",
+   "lvl": "expert"
+  },
+  {
+   "q": "Bir sayının 3 katının 7 fazlası 40 ise sayı kaçtır?",
+   "opts": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "a": 2,
+   "why": "40 − 7 = 33, 33 ÷ 3 = 11.",
+   "lvl": "expert"
+  },
+  {
+   "q": "1'den 100'e kadar olan tek sayıların toplamı kaçtır?",
+   "opts": [
+    "2450",
+    "2500",
+    "2550",
+    "5050"
+   ],
+   "a": 1,
+   "why": "İlk 50 tek sayının toplamı 50² = 2500'dür.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, en büyük hesap!",
+   "bubble_reveal": "İnsan hesap makinesi sensin!",
+   "fact": "İlk n tek sayının toplamı her zaman n²'dir: 1 + 3 + 5 = 9 = 3²."
+  }
+ ],
+ "reel_picks": [
+  2,
+  14,
+  22,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  16,
+  21,
+  29
+ ],
+ "story_pick": 5
+}

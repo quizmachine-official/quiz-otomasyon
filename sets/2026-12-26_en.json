@@ -1,0 +1,422 @@
+{
+ "screen_title": "MENTAL MATH",
+ "intro_bubble": "Put the calculator away, brain time!",
+ "section_bubbles": {
+  "easy": "Warm-up round, nice and easy!",
+  "medium": "The numbers are growing...",
+  "hard": "Remember your shortcuts!",
+  "expert": "Made it here? Your brain is a processor!"
+ },
+ "score_labels": [
+  "Grab a calculator",
+  "Quick thinker",
+  "Number ninja",
+  "Human calculator!"
+ ],
+ "youtube_title": "Mental Math Challenge: No Calculator! 🧮",
+ "youtube_intro": "No paper, no pen, no calculator! 30 mental math questions that get harder as you go. How many can you solve? Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "math quiz",
+  "mental math",
+  "brain teaser",
+  "maths challenge",
+  "no calculator",
+  "brain training",
+  "trivia questions",
+  "puzzle"
+ ],
+ "thumb_top": "MENTAL MATH",
+ "thumb_badge": "NO CALCULATOR!",
+ "reel_caption": "No calculator allowed! Test your brain in 4 questions and drop the last answer below 🧮 #quiz #math #mentalmath #braintraining",
+ "carousel_caption": "Swipe, solve it in your head, check on the last page! 🧮 #quiz #math #puzzle #braintraining",
+ "questions": [
+  {
+   "q": "What is 18 + 25?",
+   "opts": [
+    "33",
+    "41",
+    "43",
+    "53"
+   ],
+   "a": 2,
+   "why": "18 + 25 = 43.",
+   "lvl": "easy",
+   "bubble_ask": "Calculators away, let's go!",
+   "bubble_reveal": "Warmed up!"
+  },
+  {
+   "q": "What is 6 × 8?",
+   "opts": [
+    "42",
+    "46",
+    "48",
+    "54"
+   ],
+   "a": 2,
+   "why": "6 × 8 = 48.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is 100 − 64?",
+   "opts": [
+    "34",
+    "36",
+    "44",
+    "46"
+   ],
+   "a": 1,
+   "why": "100 − 64 = 36.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is 63 ÷ 7?",
+   "opts": [
+    "7",
+    "8",
+    "9",
+    "11"
+   ],
+   "a": 2,
+   "why": "7 × 9 = 63, so the answer is 9.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is 50 × 4?",
+   "opts": [
+    "150",
+    "180",
+    "200",
+    "250"
+   ],
+   "a": 2,
+   "why": "Four fifties make 200.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is 14 + 16 + 9?",
+   "opts": [
+    "37",
+    "39",
+    "40",
+    "41"
+   ],
+   "a": 1,
+   "why": "14 + 16 = 30, plus 9 is 39.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is half of 86?",
+   "opts": [
+    "41",
+    "43",
+    "46",
+    "48"
+   ],
+   "a": 1,
+   "why": "Half of 80 is 40, half of 6 is 3: 43.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is 500 − 125?",
+   "opts": [
+    "275",
+    "365",
+    "375",
+    "385"
+   ],
+   "a": 2,
+   "why": "500 − 125 = 375.",
+   "lvl": "easy"
+  },
+  {
+   "q": "How many minutes are in three quarters of an hour?",
+   "opts": [
+    "30",
+    "40",
+    "45",
+    "50"
+   ],
+   "a": 2,
+   "why": "A quarter hour is 15 minutes; 3 × 15 = 45.",
+   "lvl": "easy",
+   "bubble_reveal": "Perfect time for a tea break!"
+  },
+  {
+   "q": "What is 12 × 11?",
+   "opts": [
+    "122",
+    "130",
+    "132",
+    "142"
+   ],
+   "a": 2,
+   "why": "12 × 10 = 120, plus 12 is 132.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What is 25 × 25?",
+   "opts": [
+    "525",
+    "600",
+    "625",
+    "650"
+   ],
+   "a": 2,
+   "why": "25 × 25 = 625.",
+   "lvl": "medium",
+   "bubble_ask": "Squares incoming, ready?"
+  },
+  {
+   "q": "What is 168 ÷ 12?",
+   "opts": [
+    "12",
+    "14",
+    "16",
+    "18"
+   ],
+   "a": 1,
+   "why": "12 × 14 = 168.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is 20% of 90?",
+   "opts": [
+    "9",
+    "18",
+    "20",
+    "22"
+   ],
+   "a": 1,
+   "why": "10% of 90 is 9, so 20% is 18.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is 46 + 37 + 54?",
+   "opts": [
+    "127",
+    "135",
+    "137",
+    "147"
+   ],
+   "a": 2,
+   "why": "46 + 54 = 100, plus 37 is 137.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is 6² + 8²?",
+   "opts": [
+    "64",
+    "96",
+    "100",
+    "112"
+   ],
+   "a": 2,
+   "why": "36 + 64 = 100.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is two-thirds of 75?",
+   "opts": [
+    "45",
+    "50",
+    "55",
+    "60"
+   ],
+   "a": 1,
+   "why": "75 ÷ 3 = 25, and 25 × 2 = 50.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is 1001 − 99?",
+   "opts": [
+    "892",
+    "902",
+    "912",
+    "1002"
+   ],
+   "a": 1,
+   "why": "1001 − 100 = 901, plus 1 is 902.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is 35 × 4?",
+   "opts": [
+    "120",
+    "135",
+    "140",
+    "145"
+   ],
+   "a": 2,
+   "why": "35 × 2 = 70, doubled is 140.",
+   "lvl": "medium"
+  },
+  {
+   "q": "A train goes 80 km/h for 1.5 hours. How far does it travel, in km?",
+   "opts": [
+    "100",
+    "110",
+    "120",
+    "130"
+   ],
+   "a": 2,
+   "why": "80 km in one hour plus 40 km in half an hour: 120.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is 3⁵?",
+   "opts": [
+    "125",
+    "216",
+    "243",
+    "729"
+   ],
+   "a": 2,
+   "why": "3 × 3 × 3 × 3 × 3 = 243.",
+   "lvl": "medium",
+   "bubble_reveal": "Powerful work!"
+  },
+  {
+   "q": "What is 250 × 16?",
+   "opts": [
+    "3500",
+    "4000",
+    "4250",
+    "4500"
+   ],
+   "a": 1,
+   "why": "250 × 4 = 1000, so 250 × 16 = 4000.",
+   "lvl": "hard",
+   "fact": "250 is a quarter of 1,000, so multiplying by 250 is the same as multiplying by 1,000 and dividing by 4."
+  },
+  {
+   "q": "What is 19 × 7?",
+   "opts": [
+    "123",
+    "126",
+    "133",
+    "143"
+   ],
+   "a": 2,
+   "why": "20 × 7 = 140, minus 7 is 133.",
+   "lvl": "hard"
+  },
+  {
+   "q": "What is the sum of all whole numbers from 1 to 20?",
+   "opts": [
+    "190",
+    "200",
+    "210",
+    "220"
+   ],
+   "a": 2,
+   "why": "20 × 21 ÷ 2 = 210.",
+   "lvl": "hard",
+   "fact": "The sum 1 to n equals n × (n + 1) ÷ 2, a shortcut credited to the young Carl Friedrich Gauss."
+  },
+  {
+   "q": "What is 55 × 11?",
+   "opts": [
+    "550",
+    "595",
+    "605",
+    "655"
+   ],
+   "a": 2,
+   "why": "55 × 10 = 550, plus 55 is 605.",
+   "lvl": "hard",
+   "fact": "Quick trick for ×11 with two digits: add the digits and put the sum in the middle, carrying if needed."
+  },
+  {
+   "q": "An $80 jacket is 25% off. What is the sale price, in dollars?",
+   "opts": [
+    "55",
+    "60",
+    "64",
+    "65"
+   ],
+   "a": 1,
+   "why": "25% of 80 is 20, and 80 − 20 = 60.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Add one quarter and two thirds (1/4 + 2/3). What do you get?",
+   "opts": [
+    "3/7",
+    "3/4",
+    "11/12",
+    "13/12"
+   ],
+   "a": 2,
+   "why": "Use twelfths: 3/12 + 8/12 = 11/12.",
+   "lvl": "hard",
+   "bubble_ask": "Fractions! Find a common denominator!"
+  },
+  {
+   "q": "What is 101 × 99?",
+   "opts": [
+    "9899",
+    "9990",
+    "9999",
+    "10099"
+   ],
+   "a": 2,
+   "why": "(100 + 1)(100 − 1) = 10000 − 1 = 9999.",
+   "lvl": "expert",
+   "fact": "(a + b)(a − b) = a² − b², which makes products like 101 × 99 easy to do in your head."
+  },
+  {
+   "q": "What is 16 × 24?",
+   "opts": [
+    "364",
+    "374",
+    "384",
+    "394"
+   ],
+   "a": 2,
+   "why": "16 × 24 = 20² − 4² = 400 − 16 = 384.",
+   "lvl": "expert"
+  },
+  {
+   "q": "If 5x − 8 = 37, what is x?",
+   "opts": [
+    "7",
+    "8",
+    "9",
+    "11"
+   ],
+   "a": 2,
+   "why": "5x = 45, so x = 9.",
+   "lvl": "expert"
+  },
+  {
+   "q": "What is 2¹⁰?",
+   "opts": [
+    "1000",
+    "1024",
+    "1048",
+    "2048"
+   ],
+   "a": 1,
+   "why": "Doubling 2 ten times gives 1,024.",
+   "lvl": "expert",
+   "bubble_ask": "Final question, biggest number!",
+   "bubble_reveal": "You're a human calculator!"
+  }
+ ],
+ "reel_picks": [
+  2,
+  14,
+  22,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  16,
+  21,
+  29
+ ],
+ "story_pick": 5
+}

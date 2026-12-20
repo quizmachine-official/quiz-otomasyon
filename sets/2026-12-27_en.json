@@ -1,0 +1,421 @@
+{
+ "screen_title": "FOOTBALL HISTORY",
+ "intro_bubble": "Kick-off! Let's dive into football history!",
+ "section_bubbles": {
+  "easy": "Warm-up round, ball's in play!",
+  "medium": "The match is heating up...",
+  "hard": "We're into extra time!",
+  "expert": "Made it here? You're a football encyclopedia!"
+ },
+ "score_labels": [
+  "Back to the bench",
+  "Casual fan",
+  "Die-hard supporter",
+  "Football encyclopedia!"
+ ],
+ "youtube_title": "Football History Quiz: Only True Fans Know ⚽",
+ "youtube_intro": "From the first World Cup to the Hand of God, from the Maracanã to Pickles the dog! 30 football history questions, from easy to expert. Drop your score in the comments!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "general knowledge",
+  "football quiz",
+  "soccer quiz",
+  "football history",
+  "world cup",
+  "sports quiz",
+  "trivia questions",
+  "soccer"
+ ],
+ "thumb_top": "FOOTBALL HISTORY",
+ "thumb_badge": "ONLY TRUE FANS KNOW",
+ "reel_caption": "Only true fans know these! Test yourself in 4 questions and drop the last answer below ⚽ #quiz #trivia #football #soccer",
+ "carousel_caption": "Swipe, answer, check on the last page! ⚽ #quiz #trivia #football #worldcup",
+ "questions": [
+  {
+   "q": "How many players does each team have on the pitch?",
+   "opts": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "a": 2,
+   "why": "Each side fields 11 players, including the goalkeeper.",
+   "lvl": "easy",
+   "bubble_ask": "Kick-off! First question!",
+   "bubble_reveal": "What a start!"
+  },
+  {
+   "q": "How long is a standard football match, in minutes?",
+   "opts": [
+    "60",
+    "80",
+    "90",
+    "120"
+   ],
+   "a": 2,
+   "why": "A match has two halves of 45 minutes.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which player may handle the ball in their own penalty area?",
+   "opts": [
+    "Goalkeeper",
+    "Defender",
+    "Striker",
+    "Midfielder"
+   ],
+   "a": 0,
+   "why": "Only the goalkeeper can handle it there.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which colour card sends a player off straight away?",
+   "opts": [
+    "Red",
+    "Yellow",
+    "Green",
+    "Blue"
+   ],
+   "a": 0,
+   "why": "A red card means the player must leave the pitch.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Pelé played for which national team?",
+   "opts": [
+    "Brazil",
+    "Argentina",
+    "Portugal",
+    "Uruguay"
+   ],
+   "a": 0,
+   "why": "Pelé is Brazil's most famous football legend.",
+   "lvl": "easy"
+  },
+  {
+   "q": "The men's FIFA World Cup is held every how many years?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "why": "The World Cup comes around every four years.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Lionel Messi is from which country?",
+   "opts": [
+    "Argentina",
+    "Spain",
+    "Uruguay",
+    "Brazil"
+   ],
+   "a": 0,
+   "why": "Messi was born in Rosario, Argentina.",
+   "lvl": "easy"
+  },
+  {
+   "q": "What do we call three goals by one player in one match?",
+   "opts": [
+    "Hat-trick",
+    "Own goal",
+    "Brace",
+    "Clean sheet"
+   ],
+   "a": 0,
+   "why": "A 'brace' is two goals; three is a hat-trick.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which rule stops attackers from lurking behind the last defender?",
+   "opts": [
+    "Offside",
+    "Handball",
+    "Back-pass",
+    "Advantage"
+   ],
+   "a": 0,
+   "why": "The offside rule keeps attackers from waiting near the goal.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which country is known as the home of modern football?",
+   "opts": [
+    "England",
+    "Italy",
+    "Brazil",
+    "Spain"
+   ],
+   "a": 0,
+   "why": "England's Football Association wrote the first rules in 1863.",
+   "lvl": "easy"
+  },
+  {
+   "q": "Which country hosted the first World Cup in 1930?",
+   "opts": [
+    "Uruguay",
+    "Brazil",
+    "Italy",
+    "France"
+   ],
+   "a": 0,
+   "why": "Uruguay hosted and won the first World Cup.",
+   "lvl": "medium",
+   "bubble_ask": "Back to where it all began!",
+   "fact": "Uruguay beat Argentina 4-2 in the first World Cup final in 1930."
+  },
+  {
+   "q": "Maradona's 'Hand of God' goal was scored against which team?",
+   "opts": [
+    "England",
+    "West Germany",
+    "Brazil",
+    "Italy"
+   ],
+   "a": 0,
+   "why": "It came in the 1986 World Cup quarter-final.",
+   "lvl": "medium",
+   "bubble_reveal": "The referee missed it, history didn't!"
+  },
+  {
+   "q": "Which countries co-hosted the 2026 World Cup?",
+   "opts": [
+    "USA, Canada and Mexico",
+    "Spain, Portugal, Morocco",
+    "Brazil and Argentina",
+    "England and Ireland"
+   ],
+   "a": 0,
+   "why": "The 2026 tournament was the first with 48 teams.",
+   "lvl": "medium"
+  },
+  {
+   "q": "In which year was FIFA founded?",
+   "opts": [
+    "1863",
+    "1904",
+    "1930",
+    "1954"
+   ],
+   "a": 1,
+   "why": "FIFA was founded in Paris in 1904.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Yellow and red cards were first used at which World Cup?",
+   "opts": [
+    "1954",
+    "1962",
+    "1970",
+    "1982"
+   ],
+   "a": 2,
+   "why": "Cards made their World Cup debut in Mexico in 1970.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which 1970s national team was famous for 'Total Football'?",
+   "opts": [
+    "Netherlands",
+    "Italy",
+    "England",
+    "Uruguay"
+   ],
+   "a": 0,
+   "why": "Johan Cruyff's Dutch side made it famous.",
+   "lvl": "medium"
+  },
+  {
+   "q": "What is the name of the legendary stadium in Rio de Janeiro?",
+   "opts": [
+    "Maracanã",
+    "Wembley",
+    "Camp Nou",
+    "San Siro"
+   ],
+   "a": 0,
+   "why": "The Maracanã opened for the 1950 World Cup.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Which team won the first European Championship in 1960?",
+   "opts": [
+    "Soviet Union",
+    "Yugoslavia",
+    "Spain",
+    "France"
+   ],
+   "a": 0,
+   "why": "The Soviet Union beat Yugoslavia in the final.",
+   "lvl": "medium"
+  },
+  {
+   "q": "In which year did Türkiye finish third at the World Cup?",
+   "opts": [
+    "1954",
+    "1990",
+    "2002",
+    "2014"
+   ],
+   "a": 2,
+   "why": "Türkiye beat South Korea 3-2 in the third-place match.",
+   "lvl": "medium"
+  },
+  {
+   "q": "The penalty kick was added to the laws in which year?",
+   "opts": [
+    "1863",
+    "1891",
+    "1920",
+    "1958"
+   ],
+   "a": 1,
+   "why": "The penalty kick was introduced in 1891.",
+   "lvl": "medium"
+  },
+  {
+   "q": "Who won the 1950 World Cup by beating Brazil at the Maracanã?",
+   "opts": [
+    "Uruguay",
+    "Sweden",
+    "Spain",
+    "Italy"
+   ],
+   "a": 0,
+   "why": "The shock win is known as the 'Maracanazo'.",
+   "lvl": "hard"
+  },
+  {
+   "q": "How many World Cups did Pelé win as a player?",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "why": "Pelé won in 1958, 1962 and 1970.",
+   "lvl": "hard"
+  },
+  {
+   "q": "Who won the first Ballon d'Or, in 1956?",
+   "opts": [
+    "Stanley Matthews",
+    "Alfredo Di Stéfano",
+    "Raymond Kopa",
+    "Ferenc Puskás"
+   ],
+   "a": 0,
+   "why": "England's Stanley Matthews won the first Ballon d'Or.",
+   "lvl": "hard",
+   "fact": "Stanley Matthews kept playing top-level football until after his 50th birthday."
+  },
+  {
+   "q": "The 'Panenka' penalty is named after a player from which country?",
+   "opts": [
+    "Czechoslovakia",
+    "Poland",
+    "Hungary",
+    "Yugoslavia"
+   ],
+   "a": 0,
+   "why": "Antonín Panenka chipped it in at the 1976 Euro final.",
+   "lvl": "hard"
+  },
+  {
+   "q": "In 1966, who found the stolen World Cup trophy?",
+   "opts": [
+    "A dog named Pickles",
+    "A taxi driver",
+    "A goalkeeper",
+    "A detective"
+   ],
+   "a": 0,
+   "why": "Pickles sniffed it out in a London garden.",
+   "lvl": "hard",
+   "bubble_reveal": "Player of the week: Pickles!"
+  },
+  {
+   "q": "Which Turkish club won the UEFA Cup in 2000?",
+   "opts": [
+    "Galatasaray",
+    "Fenerbahçe",
+    "Beşiktaş",
+    "Trabzonspor"
+   ],
+   "a": 0,
+   "why": "Galatasaray beat Arsenal on penalties in the final.",
+   "lvl": "hard",
+   "fact": "Galatasaray was the first Turkish club to win a major European trophy."
+  },
+  {
+   "q": "Where was the first FIFA Women's World Cup held, in 1991?",
+   "opts": [
+    "China",
+    "USA",
+    "Sweden",
+    "Germany"
+   ],
+   "a": 0,
+   "why": "The United States won that first tournament.",
+   "lvl": "expert"
+  },
+  {
+   "q": "In which year was England's Football Association founded?",
+   "opts": [
+    "1823",
+    "1863",
+    "1888",
+    "1904"
+   ],
+   "a": 1,
+   "why": "The FA was formed in a London pub in 1863.",
+   "lvl": "expert",
+   "fact": "The FA was founded at the Freemasons' Tavern in London in October 1863."
+  },
+  {
+   "q": "The first World Cup trophy (1930–1970) was later named after whom?",
+   "opts": [
+    "Jules Rimet",
+    "Henri Delaunay",
+    "Pierre de Coubertin",
+    "Charles Miller"
+   ],
+   "a": 0,
+   "why": "It was renamed in 1946 in honour of FIFA president Jules Rimet.",
+   "lvl": "expert"
+  },
+  {
+   "q": "In which year was Sheffield FC, FIFA's recognised oldest club, founded?",
+   "opts": [
+    "1857",
+    "1878",
+    "1888",
+    "1903"
+   ],
+   "a": 0,
+   "why": "FIFA recognises Sheffield FC as the oldest football club.",
+   "lvl": "expert",
+   "bubble_ask": "Final whistle coming up!",
+   "bubble_reveal": "You're a football encyclopedia!"
+  }
+ ],
+ "reel_picks": [
+  4,
+  11,
+  21,
+  24
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  16,
+  23,
+  29
+ ],
+ "story_pick": 7
+}
