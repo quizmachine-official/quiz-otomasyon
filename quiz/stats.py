@@ -170,7 +170,9 @@ def actions_health(errors):
     return out
 
 
-ACTIONS_FREE_MIN = 2000  # GitHub Free, gizli depo: ayda 2.000 dk (Linux)
+ACTIONS_FREE_MIN = 2000  # GitHub Free, gizli depo: ayda 12 $ hak (= 2.000 dk standart Linux)
+ACTIONS_FREE_USD = 12.0
+RATE = {"slim": 0.002, "std": 0.006}  # $/dk: ubuntu-slim (1 çekirdek) ve standart Linux (2 çekirdek)
 
 
 def actions_usage(errors):
@@ -198,13 +200,15 @@ def actions_usage(errors):
                     continue
                 jobs = requests.get(f"https://api.github.com/repos/{repo}/actions/runs/{rid}/jobs", headers=H,
                                     timeout=30).json().get("jobs", [])
-                mins = 0
+                mins = 0; usd = 0.0
                 for j in jobs:
                     if j.get("started_at") and j.get("completed_at"):
                         sec = (datetime.fromisoformat(j["completed_at"].replace("Z", "+00:00"))
                                - datetime.fromisoformat(j["started_at"].replace("Z", "+00:00"))).total_seconds()
-                        mins += max(1, math.ceil(sec / 60)) if sec > 0 else 0
-                cache["runs"][rid] = {"wf": run.get("name"), "min": mins, "at": run.get("created_at")}
+                        m = max(1, math.ceil(sec / 60)) if sec > 0 else 0
+                        mins += m
+                        usd += m * RATE["slim" if "ubuntu-slim" in (j.get("labels") or []) else "std"]
+                cache["runs"][rid] = {"wf": run.get("name"), "min": mins, "usd": round(usd, 4), "at": run.get("created_at")}
             if len(runs) < 100:
                 break
             page += 1
@@ -212,6 +216,8 @@ def actions_usage(errors):
         errors.append(f"GitHub dakika: {e!s:.100}")
     json.dump(cache, open(cp, "w"), ensure_ascii=False)
     used = sum(v["min"] for v in cache["runs"].values())
+    usd = lambda v: v.get("usd", v["min"] * RATE["std"])
+    used_usd = sum(usd(v) for v in cache["runs"].values())
     by = {}
     for v in cache["runs"].values():
         by[v["wf"]] = by.get(v["wf"], 0) + v["min"]
@@ -220,10 +226,13 @@ def actions_usage(errors):
     start = max(min(ats), utc - timedelta(days=7)) if ats else utc
     span = max(1.0, (utc - start).total_seconds() / 86400)
     per_day = sum(v["min"] for v, a in zip(cache["runs"].values(), ats) if a >= start) / span if ats else 0
+    per_day_usd = sum(usd(v) for v, a in zip(cache["runs"].values(), ats) if a >= start) / span if ats else 0
     import calendar as _c
     days_in = _c.monthrange(utc.year, utc.month)[1]
     left_days = days_in - utc.day + (1 - (utc.hour * 60 + utc.minute) / 1440)
-    return {"month": month, "used": used, "limit": ACTIONS_FREE_MIN, "per_day": round(per_day),
+    return {"month": month, "used": used, "limit": ACTIONS_FREE_MIN,
+            "used_usd": round(used_usd, 2), "limit_usd": ACTIONS_FREE_USD, "per_day_usd": round(per_day_usd, 3),
+            "projected_usd": round(used_usd + per_day_usd * left_days, 2), "per_month_usd": round(per_day_usd * days_in, 2), "per_day": round(per_day),
             "projected": round(used + per_day * left_days), "per_month_at_pace": round(per_day * days_in),
             "by_workflow": dict(sorted(by.items(), key=lambda x: -x[1])),
             "resets": f"{utc.year + (utc.month == 12)}-{(utc.month % 12) + 1:02d}-01",
