@@ -71,7 +71,8 @@ def frame_hook(t, S, T, n):
 
 def frame_q(t, S, T, q, idx, n, reveal, final, R=0.0):
     t_anim = t; t = t - R  # R: seslendirmede soru okunurken sayaç bekler
-    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    has_img = bool(q.get("_img"))
+    img = (Q.blur_bg(q["_img"], (W, H), 0.3) if has_img else BG).copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     header(img, d, S)
     # soru etiketi
     lvl = MODE["level"]
@@ -80,29 +81,39 @@ def frame_q(t, S, T, q, idx, n, reveal, final, R=0.0):
     d.rounded_rectangle((W / 2 - tw / 2 - 30, 300, W / 2 + tw / 2 + 30, 362), radius=31, fill=LEVEL_COLORS[lvl] if lvl else ORANGE)
     ct(d, W / 2, 308, lab, f, WHITE)
     # soru
-    fq = font(F_BOLD, 70)
-    lines = wrap(d, q["q"], fq, 900)
-    k = ease(t_anim / 0.35)
-    y = 420
-    for ln in lines:
-        ct(d, W / 2, y + (1 - k) * 25, ln, fq, with_alpha(WHITE, 255 * k)); y += 88
-    cy = max(y + 110, 760)
+    if has_img:  # fotoğraf üstte, sayaç fotoğrafın sağ alt köşesinde, soru altında
+        z = 0 if (t < T_ASK or final) else 14 * ease((t - T_ASK) / 0.4)
+        Q.photo_panel(img, (int(90 - z), int(400 - z), int(990 + z), int(900 + z)), q["_img"], None, ease(t_anim / 0.45), 0)
+        fq = font(F_BOLD, 62); lines = wrap(d, q["q"], fq, 900)
+        while len(lines) > 3 and fq.size > 44: fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, 900)
+        k = ease(t_anim / 0.35); y = 960
+        for ln in lines:
+            ct(d, W / 2, y + (1 - k) * 25, ln, fq, with_alpha(WHITE, 255 * k)); y += int(fq.size * 1.25)
+        cy = 890; tcx = 900
+    else:
+        fq = font(F_BOLD, 70)
+        lines = wrap(d, q["q"], fq, 900)
+        k = ease(t_anim / 0.35)
+        y = 420
+        for ln in lines:
+            ct(d, W / 2, y + (1 - k) * 25, ln, fq, with_alpha(WHITE, 255 * k)); y += 88
+        cy = max(y + 110, 760); tcx = W / 2
     asking = t < T_ASK or final
     if t < T_ASK:
         remain = min(T_ASK, T_ASK - t); r = 74
-        d.ellipse((W / 2 - r, cy - r, W / 2 + r, cy + r), fill=(0, 0, 0, 70))
-        d.arc((W / 2 - r, cy - r, W / 2 + r, cy + r), 0, 360, fill=(255, 255, 255, 50), width=13)
-        d.arc((W / 2 - r, cy - r, W / 2 + r, cy + r), -90, -90 + 360 * remain / T_ASK, fill=RED if remain <= 2 else ORANGE, width=13)
-        ct(d, W / 2, cy - 46, str(max(1, math.ceil(remain))), font(F_BOLD, 70), WHITE)
+        d.ellipse((tcx - r, cy - r, tcx + r, cy + r), fill=(0, 0, 0, 200) if has_img else (0, 0, 0, 70))
+        d.arc((tcx - r, cy - r, tcx + r, cy + r), 0, 360, fill=(255, 255, 255, 50), width=13)
+        d.arc((tcx - r, cy - r, tcx + r, cy + r), -90, -90 + 360 * remain / T_ASK, fill=RED if remain <= 2 else ORANGE, width=13)
+        ct(d, tcx, cy - 46, str(max(1, math.ceil(remain))), font(F_BOLD, 70), WHITE)
     elif final:
-        ct(d, W / 2, cy - 46, "?", font(F_BOLD, 110), with_alpha(ORANGE, 255))
+        ct(d, tcx, cy - 46, "?", font(F_BOLD, 110), with_alpha(ORANGE, 255))
     else:
         s = pop((t - T_ASK) / 0.35); rr = 74 * max(0.01, s)
-        d.ellipse((W / 2 - rr, cy - rr, W / 2 + rr, cy + rr), fill=GREEN)
+        d.ellipse((tcx - rr, cy - rr, tcx + rr, cy + rr), fill=GREEN)
         if s > 0.5:
-            d.line([(W / 2 - 32, cy + 2), (W / 2 - 8, cy + 28), (W / 2 + 36, cy - 24)], fill=WHITE, width=14, joint="curve")
+            d.line([(tcx - 32, cy + 2), (tcx - 8, cy + 28), (tcx + 36, cy - 24)], fill=WHITE, width=14, joint="curve")
     # şıklar (alt alta)
-    top = cy + 130; bh, gap, x0, x1 = 128, 26, 90, 990
+    top, bh, gap = (y + 30, 116, 20) if has_img else (cy + 130, 128, 26); x0, x1 = 90, 990
     fo = font(F_BOLD, 50)
     for i, opt in enumerate(q["opts"]):
         ap = ease((t_anim - 0.3 - i * 0.09) / 0.3)

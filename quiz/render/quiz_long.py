@@ -8,7 +8,7 @@ Soru seti ve tüm metinler JSON dosyasından gelir; aynı şablon TR ve global i
 import json, math, os, subprocess, sys, wave
 from multiprocessing import Pool
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 A = lambda p: os.path.join(HERE, "..", "..", "assets", p)
@@ -240,6 +240,20 @@ def _photo(path, size):
         _PHOTO[k] = im.crop((x, y, x + w, y + h)).convert("RGBA")
     return _PHOTO[k]
 
+_BLUR = {}
+
+def blur_bg(path, size, dark=0.35):
+    """Fotoğrafın koyulaştırılmış, bulanık hali (tüm ekran arka planı)."""
+    k = (path, size)
+    if k not in _BLUR:
+        w, h = size; im = Image.open(path).convert("RGB")
+        r = max(w / 4 / im.width, h / 4 / im.height)
+        im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
+        x, y = (im.width - w // 4) // 2, (im.height - h // 4) // 2
+        im = im.crop((x, y, x + w // 4, y + h // 4)).filter(ImageFilter.GaussianBlur(10)).resize((w, h), Image.LANCZOS)
+        _BLUR[k] = ImageEnhance.Brightness(im).enhance(dark).convert("RGBA")
+    return _BLUR[k]
+
 def photo_panel(img, box, path, path_r, a, rev):
     """Yuvarlak köşeli fotoğraf çerçevesi; cevapta (rev) varsa cevap görseline geçer."""
     x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0
@@ -260,14 +274,14 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     q = S["questions"][qi]; CUR_Q = q
     TA = TA or T_ASK; tm = t - R
     voiced = bool(S.get("_vod"))
-    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    has_img = bool(q.get("_img"))
+    img = (blur_bg(q["_img"], (W, H)) if has_img else BG).copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     top_bar(img, d, S, qi, q["lvl"])
     asking = tm < TA
 
-    has_img = bool(q.get("_img"))
-    if has_img:  # görselli düzen: solda fotoğraf, sağda soru + sayaç, altta şıklar
-        photo_panel(img, (110, 190, 880, 680), q["_img"], q.get("_img_r"),
-                    ease(t / 0.45), 0 if asking else ease((tm - TA - 0.2) / 0.5))
+    if has_img:  # görselli düzen: arkada bulanık fotoğraf, solda net fotoğraf, sağda soru + sayaç, altta şıklar
+        z = 0 if asking else 20 * ease((tm - TA) / 0.4)  # cevapta fotoğraf hafifçe büyür (değişmez)
+        photo_panel(img, (int(110 - z), int(190 - z * 0.8), int(880 + z), int(680 + z * 0.8)), q["_img"], None, ease(t / 0.45), 0)
         fq = font(F_BOLD, 54); lines = wrap(d, q["q"], fq, 860)
         while len(lines) > 4 and fq.size > 40:
             fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, 860)
@@ -316,7 +330,7 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     fo, fl = font(F_BOLD, 46), font(F_BOLD, 40)
     bw, bh, gx, gy = 800, 128, 40, 30
     gx0 = (W - (2 * bw + gx)) / 2
-    gy0 = 730 if has_img else cy + r + 60
+    gy0 = 740 if has_img else cy + r + 60
     for i, opt in enumerate(q["opts"]):
         ap = ease((t - 0.35 - i * 0.1) / 0.35)
         if ap <= 0: continue

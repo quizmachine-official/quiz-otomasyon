@@ -77,12 +77,22 @@ def attach(S, out_dir, log=print):
     Dönüş: açıklamaya eklenecek atıf satırları."""
     credits = []
     for q in S["questions"]:
-        for fld, dst in (("img", "_img"), ("img_reveal", "_img_r")):
+        for fld, dst in (("img", "_img"),):
             info = fetch(q.get(fld), out_dir)
             if info:
                 q[dst] = info["path"]
                 c = f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
+                if fld == "img": q["_credit"] = c
                 if c not in credits: credits.append(c)
     n = sum(1 for q in S["questions"] if q.get("_img"))
     log(f"[görsel] {n}/{len(S['questions'])} soruya görsel eklendi")
     return credits
+
+
+def credit_block(S, idx=None, lang="tr"):
+    """Açıklamaya eklenecek atıf metni (idx verilirse sadece o sorular)."""
+    qs = S["questions"] if idx is None else [S["questions"][i] for i in idx if 0 <= i < len(S["questions"])]
+    cs = list(dict.fromkeys(q["_credit"] for q in qs if q.get("_credit")))
+    if not cs: return ""
+    head = "Görseller (Wikimedia Commons):" if lang == "tr" else "Images (Wikimedia Commons):"
+    return head + "\n" + "\n".join("• " + c for c in cs)

@@ -192,7 +192,10 @@ def render_all(S, day, outdir, row, log=log):
 def manifest_entries(S, files, day, row):
     lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = CFG["channels"][lang]
     title = (row.get(f"{lang}_title") if row.get("_series_native") else "") or m.get("youtube_title") or S["title"]
+    from quiz import images
+    cr = images.credit_block(S, lang=lang)
     desc = f'{m.get("youtube_intro", "")}\n\n{s["description_tail"]}\n\n{" ".join(s["hashtags"])}'.strip()
+    if cr: desc = (desc + "\n\n" + cr)[:4900]
     tags = (m.get("tags") or [])[:15]
     E = []
     yt, ig = ch["youtube"], ch["instagram"]
@@ -205,10 +208,13 @@ def manifest_entries(S, files, day, row):
             lv = sh["level"]
             stitle = f'{base_t} | {s["short_round"].format(lv=s["levels"][lv].capitalize() if lang == "en" else s["levels"][lv].title())} #shorts'
             E.append(dict(platform="youtube", channel=lang, kind="short", level=lv, file=files[f"short_{lv}"],
-                          title=stitle[:100], description=s["short_desc"] + "\n{video_url}\n\n" + " ".join(s["hashtags"][:4]),
+                          title=stitle[:100], description=s["short_desc"] + "\n{video_url}\n\n" + " ".join(s["hashtags"][:4])
+                          + (("\n\n" + ("Görsel kaynakları ve lisansları ana videonun açıklamasında." if lang == "tr" else "Image sources and licences are in the main video's description.")) if cr else ""),
                           tags=tags, category_id=yt["category_id"], language=yt["default_language"], publish_at=at(day, sh["time"])))
     if ig.get("enabled"):
         cap = (m.get("reel_caption") or "") + "\n" + s["reel_tail"]
+        rc = images.credit_block(S, m.get("reel_picks") or [], lang)
+        if rc: cap = (cap + "\n\n" + rc)[:2150]
         E.append(dict(platform="instagram", channel=lang, kind="reel", file=files["reel"], caption=cap, publish_at=at(day, ig["reel_time"])))
         n = int(ig.get("story_questions", 1))
         for k, (sub, t) in enumerate(story_slots(ig, n), 1):
@@ -257,6 +263,12 @@ def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True
                 msg = f"{lang}: {day} için soru seti yok (sets/{day}_{lang}.json bulunamadı), bu dil atlandı"
                 log(msg); manifest["warnings"].append(msg)
                 continue
+        # soru görselleri (Wikimedia, ticari kullanıma uygun lisans); hata olursa görselsiz devam
+        try:
+            from quiz import images
+            images.attach(S, os.path.join(out, "img", lang), log=log)
+        except Exception as e:
+            log(f"[{lang}] görseller alınamadı: {e!s:.120}")
         # her gün (ve her dil) farklı müzik: tarihten türeyen tohum
         S["music_seed"] = int(str(day).replace("-", "")) * 10 + (1 if lang == "en" else 0)
         set_path = os.path.join(out, f"{day}_{lang}_set.json")

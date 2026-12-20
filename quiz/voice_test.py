@@ -13,6 +13,8 @@ def shorts(day, lang, out):
     S = B.assemble(generate.normalize(json.load(open(f"sets/{day}_{lang}.json", encoding="utf-8"))),
                    lang, row["series"], row[f"{lang}_theme"])
     S["music_seed"] = int(day.replace("-", "")) * 10
+    from quiz import images
+    images.attach(S, "out/vt/img")
     t0 = time.time()
     a = reel.render_level_short(S, "medium", out.replace(".mp4", "_short.mp4"), avoid=S["meta"].get("reel_picks") or (), voice=narrate_short)
     b = reel.render_reel(S, S["meta"]["reel_picks"], out.replace(".mp4", "_reel.mp4"), voice=narrate_short)

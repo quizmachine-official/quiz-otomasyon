@@ -44,7 +44,8 @@
    "why": "Sushi pairs vinegared rice with fish or vegetables.",
    "lvl": "easy",
    "bubble_ask": "First course, coming right up!",
-   "bubble_reveal": "Off to a tasty start!"
+   "bubble_reveal": "Off to a tasty start!",
+   "img": "Sushi platter"
   },
   {
    "q": "Tacos come from which country?",
@@ -56,7 +57,8 @@
    ],
    "a": 0,
    "why": "Tacos are a classic Mexican street food.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Tacos al pastor"
   },
   {
    "q": "Which country is famous for the long, thin baguette?",
@@ -68,7 +70,8 @@
    ],
    "a": 0,
    "why": "The craft of baguette-making is on UNESCO's heritage list.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Baguette"
   },
   {
    "q": "Paella is a classic dish from which country?",
@@ -80,7 +83,8 @@
    ],
    "a": 0,
    "why": "Paella comes from the Valencia region of Spain.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Paella valenciana"
   },
   {
    "q": "What is the main ingredient of hummus?",
@@ -92,7 +96,8 @@
    ],
    "a": 0,
    "why": "Hummus blends chickpeas with tahini and lemon.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Hummus"
   },
   {
    "q": "Guacamole is made mainly from which fruit?",
@@ -104,7 +109,8 @@
    ],
    "a": 0,
    "why": "Guacamole is a Mexican dip of mashed avocado.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Guacamole"
   },
   {
    "q": "Pizza Margherita comes from which country?",
@@ -116,7 +122,8 @@
    ],
    "a": 0,
    "why": "It was created in Naples, Italy.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Pizza margherita"
   },
   {
    "q": "Kimchi is a traditional food from which country?",
@@ -129,7 +136,8 @@
    "a": 0,
    "why": "Kimchi is spicy fermented cabbage from Korea.",
    "lvl": "easy",
-   "bubble_reveal": "Spicy and good for your gut!"
+   "bubble_reveal": "Spicy and good for your gut!",
+   "img": "Kimchi"
   },
   {
    "q": "The custard tart 'pastel de nata' comes from which country?",
@@ -141,7 +149,8 @@
    ],
    "a": 0,
    "why": "It was first made by monks in Lisbon.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Pastel de nata"
   },
   {
    "q": "Fish and chips originated in which country?",
@@ -153,7 +162,8 @@
    ],
    "a": 0,
    "why": "Fish and chips has been a British favourite since the 1800s.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Fish and chips"
   },
   {
    "q": "Goulash is the national dish of which country?",
@@ -166,7 +176,8 @@
    "a": 0,
    "why": "Hungarian goulash is a stew rich in paprika.",
    "lvl": "medium",
-   "bubble_reveal": "Extra paprika, please!"
+   "bubble_reveal": "Extra paprika, please!",
+   "img": "Goulash"
   },
   {
    "q": "Pad Thai comes from which country?",
@@ -178,7 +189,8 @@
    ],
    "a": 0,
    "why": "Pad Thai is made with stir-fried rice noodles.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Pad thai"
   },
   {
    "q": "Which herb is the base of classic pesto?",
@@ -190,7 +202,8 @@
    ],
    "a": 0,
    "why": "Genoese pesto uses basil, pine nuts and cheese.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Pesto"
   },
   {
    "q": "Pho is a noodle soup from which country?",
@@ -202,7 +215,8 @@
    ],
    "a": 0,
    "why": "Pho is a Vietnamese broth with rice noodles.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Pho"
   },
   {
    "q": "Borscht gets its deep red colour from which vegetable?",
@@ -214,7 +228,8 @@
    ],
    "a": 0,
    "why": "Borscht is a beetroot soup loved in Eastern Europe.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Borscht"
   },
   {
    "q": "Which dessert is made of thin pastry layers, nuts and syrup?",
@@ -226,7 +241,8 @@
    ],
    "a": 0,
    "why": "Baklava is a famous sweet of Turkish cuisine.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Phyllo"
   },
   {
    "q": "Couscous is a staple food of which region?",
@@ -238,7 +254,8 @@
    ],
    "a": 0,
    "why": "Couscous is central to Moroccan, Algerian and Tunisian food.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Couscous"
   },
   {
    "q": "Tiramisu comes from which country?",
@@ -250,7 +267,8 @@
    ],
    "a": 0,
    "why": "Tiramisu layers coffee, cocoa and mascarpone.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Tiramisu"
   },
   {
    "q": "Feijoada is the national dish of which country?",
@@ -263,7 +281,8 @@
    "a": 0,
    "why": "Feijoada is a stew of black beans and meats.",
    "lvl": "medium",
-   "fact": "Feijoada is traditionally served with rice, orange slices and toasted cassava flour."
+   "fact": "Feijoada is traditionally served with rice, orange slices and toasted cassava flour.",
+   "img": "Feijoada"
   },
   {
    "q": "Pierogi dumplings are most associated with which country?",
@@ -275,7 +294,8 @@
    ],
    "a": 0,
    "why": "Pierogi are filled dumplings, a Polish favourite.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Pierogi"
   },
   {
    "q": "Which spice gives traditional paella its golden colour?",
@@ -288,7 +308,8 @@
    "a": 0,
    "why": "Saffron adds both colour and a gentle aroma.",
    "lvl": "hard",
-   "fact": "Saffron threads are picked by hand from flowers, making it one of the world's priciest spices."
+   "fact": "Saffron threads are picked by hand from flowers, making it one of the world's priciest spices.",
+   "img": "Paella"
   },
   {
    "q": "Haggis is a traditional dish from which country?",
@@ -301,7 +322,8 @@
    "a": 0,
    "why": "Haggis is known as Scotland's national dish.",
    "lvl": "hard",
-   "bubble_ask": "Can you hear the bagpipes?"
+   "bubble_ask": "Can you hear the bagpipes?",
+   "img": "Haggis"
   },
   {
    "q": "Which surprising ingredient goes into Mexican mole poblano?",
@@ -315,7 +337,8 @@
    "why": "Mole poblano blends chillies, spices and chocolate.",
    "lvl": "hard",
    "bubble_ask": "This sauce hides a sweet secret...",
-   "fact": "Mole poblano can contain dozens of ingredients and is often served with turkey or chicken."
+   "fact": "Mole poblano can contain dozens of ingredients and is often served with turkey or chicken.",
+   "img": "Mole poblano"
   },
   {
    "q": "Jollof rice is a famous dish from which region?",
@@ -327,7 +350,8 @@
    ],
    "a": 0,
    "why": "Jollof is a tomato rice dish loved across West Africa.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Jollof rice"
   },
   {
    "q": "Ramen noodles came to Japan from which country?",
@@ -339,7 +363,8 @@
    ],
    "a": 0,
    "why": "Ramen grew out of Chinese-style wheat noodles.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Ramen"
   },
   {
    "q": "Ceviche is the national dish of which country?",
@@ -351,7 +376,8 @@
    ],
    "a": 0,
    "why": "Peru treats ceviche as part of its national heritage.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Ceviche"
   },
   {
    "q": "Parmesan cheese is named after which Italian city?",
@@ -363,7 +389,8 @@
    ],
    "a": 0,
    "why": "Parmigiano Reggiano is made around Parma and Reggio Emilia.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Parmigiano Reggiano"
   },
   {
    "q": "In Austria, a true 'Wiener Schnitzel' must be made from…?",
@@ -376,7 +403,8 @@
    "a": 0,
    "why": "Viennese schnitzel uses thin, breaded veal.",
    "lvl": "expert",
-   "fact": "In Austria, the name 'Wiener Schnitzel' may only be used for schnitzel made from veal."
+   "fact": "In Austria, the name 'Wiener Schnitzel' may only be used for schnitzel made from veal.",
+   "img": "Wiener schnitzel"
   },
   {
    "q": "Which Japanese dish is battered and deep-fried?",
@@ -388,7 +416,8 @@
    ],
    "a": 0,
    "why": "Tempura coats seafood or vegetables in a light batter.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Japanese cuisine"
   },
   {
    "q": "What is 'umami' in Japanese food culture?",
@@ -402,7 +431,8 @@
    "why": "Umami joins sweet, salty, sour and bitter as a basic taste.",
    "lvl": "expert",
    "bubble_ask": "Last bite, make it count!",
-   "bubble_reveal": "Bon appétit, top foodie!"
+   "bubble_reveal": "Bon appétit, top foodie!",
+   "img": "Miso soup"
   }
  ],
  "reel_picks": [
