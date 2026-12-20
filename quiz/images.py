@@ -84,6 +84,8 @@ def attach(S, out_dir, log=print):
                 c = f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
                 if fld == "img": q["_credit"] = c
                 if c not in credits: credits.append(c)
+    miss = [f'{i + 1}. soru ("{q["img"]}")' for i, q in enumerate(S["questions"]) if q.get("img") and not q.get("_img")]
+    if miss: log(f"[görsel] bulunamadı: {', '.join(miss)}")
     n = sum(1 for q in S["questions"] if q.get("_img"))
     log(f"[görsel] {n}/{len(S['questions'])} soruya görsel eklendi")
     return credits
