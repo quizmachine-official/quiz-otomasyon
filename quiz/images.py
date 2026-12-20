@@ -20,13 +20,16 @@ def find(query, min_w=900):
     r = requests.get(API, params=p, headers=UA, timeout=30); r.raise_for_status()
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
     best = None
+    dbg = os.environ.get("IMG_DEBUG")
+    if dbg: print(f"[görsel-debug] '{query}': {len(pages)} sonuç")
     for pg in pages:
         ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata") or {}
         lic = _clean((md.get("LicenseShortName") or {}).get("value"))
-        if not OK_LIC.match(lic or ""): continue
-        if ii.get("width", 0) < min_w: continue
         title = pg.get("title", "")
         desc = _clean((md.get("ImageDescription") or {}).get("value"))[:300]
+        if dbg: print(f"   {title[:60]} | lic={lic} | w={ii.get('width')} | bad={bool(BAD_WORDS.search(title) or BAD_WORDS.search(desc))}")
+        if not OK_LIC.match(lic or ""): continue
+        if ii.get("width", 0) < min_w: continue
         if BAD_WORDS.search(title) or BAD_WORDS.search(desc): continue  # insan içeren görselleri ele
         ar = ii["width"] / max(1, ii["height"])
         score = -abs(ar - 1.5)
