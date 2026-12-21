@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:31:58.795299+03:00",
+ "updated": "2026-12-21T09:33:18.671730+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -97,7 +97,7 @@
       "published": "2026-12-20T16:30:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 375,
+      "views": 374,
       "likes": 1,
       "comments": 2,
       "duration": 82,
@@ -123,7 +123,7 @@
       "published": "2026-12-20T12:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 283,
+      "views": 276,
       "likes": 3,
       "comments": 2,
       "duration": 86,
@@ -136,7 +136,7 @@
       "published": "2026-12-20T09:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 690,
+      "views": 689,
       "likes": 2,
       "comments": 2,
       "duration": 82,
@@ -1053,7 +1053,7 @@
       "published": "2026-12-20T18:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 11,
+      "views": 14,
       "likes": 1,
       "comments": 1,
       "duration": 95,
@@ -1066,7 +1066,7 @@
       "published": "2026-12-20T16:00:26Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 13,
+      "views": 14,
       "likes": 1,
       "comments": 1,
       "duration": 94,
@@ -1897,8 +1897,8 @@
   }
  },
  "errors": [
-  "YouTube Analytics TR: <HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2025-12-21&endDate=2026-12-21&metrics=views%2CestimatedMinutesWatched&dimensions=creat",
-  "YouTube Analytics EN: <HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2025-12-21&endDate=2026-12-21&metrics=views%2CestimatedMinutesWatched&dimensions=creat"
+  "YouTube Analytics TR: YouTube Analytics API has not been used in project 42117488721 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=42117488721 then retry. If you enabled this API recently, wait a few minutes for the action t",
+  "YouTube Analytics EN: YouTube Analytics API has not been used in project 195851210107 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=195851210107 then retry. If you enabled this API recently, wait a few minutes for the action"
  ],
  "history": [
   {
@@ -2085,13 +2085,13 @@
    "date": "2026-12-21",
    "tr_yt_subs": 13,
    "tr_yt_views": 10767,
-   "tr_yt_short_views": 10837,
+   "tr_yt_short_views": 10828,
    "tr_yt_long_views": 44,
    "tr_ig_followers": 1,
    "tr_ig_likes": 3,
    "en_yt_subs": 3,
    "en_yt_views": 707,
-   "en_yt_short_views": 724,
+   "en_yt_short_views": 728,
    "en_yt_long_views": 8,
    "en_ig_followers": 0,
    "en_ig_likes": 0
@@ -2881,26 +2881,26 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-21T06:31:07Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50743566677"
+    "at": "2026-12-21T06:32:36Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50743764691"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 867,
+   "used": 869,
    "limit": 2000,
    "used_usd": 5.13,
    "limit_usd": 12.0,
-   "per_day_usd": 0.486,
-   "projected_usd": 10.34,
-   "per_month_usd": 15.07,
+   "per_day_usd": 0.487,
+   "projected_usd": 10.35,
+   "per_month_usd": 15.09,
    "per_day": 83,
-   "projected": 1756,
-   "per_month_at_pace": 2569,
+   "projected": 1761,
+   "per_month_at_pace": 2577,
    "by_workflow": {
     "Günlük üretim": 446,
     "Instagram paylaşımları": 220,
-    "İstatistik": 81,
+    "İstatistik": 83,
     "Seslendirmeli video testi": 46,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
