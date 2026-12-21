@@ -276,6 +276,69 @@ def band_f1(w, h):
     return im
 
 
+def band_muzik(w, h):
+    im = Image.new("RGBA", (w, h), (34, 16, 58, 255)); d = ImageDraw.Draw(im)
+    import random as _r; rnd = _r.Random(7)
+    for i, x in enumerate(range(20, w - 20, 34)):
+        hh = int((0.25 + 0.75 * abs(math.sin(i * 0.37)) * rnd.uniform(0.5, 1)) * (h - 60))
+        col = (240, 53, 158, 255) if i % 3 else (255, 196, 40, 255)
+        d.rounded_rectangle((x, h // 2 - hh // 2, x + 20, h // 2 + hh // 2), 8, fill=col)
+    for cx in (130, w - 130):
+        r = h // 2 - 20; d.ellipse((cx - r, h // 2 - r, cx + r, h // 2 + r), fill=(15, 15, 18, 255))
+        for k in range(6, r, 10): d.ellipse((cx - k, h // 2 - k, cx + k, h // 2 + k), outline=(45, 45, 52, 255), width=2)
+        d.ellipse((cx - 28, h // 2 - 28, cx + 28, h // 2 + 28), fill=(240, 53, 158, 255))
+    return im
+
+
+def band_bilim(w, h):
+    im = Image.new("RGBA", (w, h), (18, 46, 60, 255)); d = ImageDraw.Draw(im)
+    f = mont(34, 600); c = (210, 235, 240, 200)
+    items = ["E = mc²", "F = m·a", "H₂O", "π ≈ 3,14", "a² + b² = c²", "DNA", "λ", "∫ f(x) dx", "6,02·10²³", "⚛", "c = 299 792 km/s"]
+    x = 30; y0 = 30
+    for i, t in enumerate(items * 2):
+        y = y0 + (i % 3) * (h - 60) // 3
+        d.text((x, y), t, font=f, fill=c); x += int(d.textlength(t, font=f)) + 70
+        if x > w: break
+    for cx, cy in ((w * 0.2, h * 0.5), (w * 0.8, h * 0.45)):
+        for a in (0, 60, 120):
+            d.ellipse((cx - 90, cy - 30, cx + 90, cy + 30), outline=(90, 200, 230, 200), width=3)
+            break
+    return im
+
+
+def band_tarih(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im)
+    t = np.linspace(0, 1, h)[:, None]
+    g = np.zeros((h, w, 4), np.uint8); g[..., 0] = 222 - 40 * t; g[..., 1] = 196 - 40 * t; g[..., 2] = 140 - 35 * t; g[..., 3] = 255
+    im = Image.fromarray(g); d = ImageDraw.Draw(im)
+    ink = (110, 72, 34, 200)
+    for k in range(0, w, 120): d.line([(k, 0), (k + 60, h)], fill=(150, 110, 60, 70), width=2)
+    pts = [(60, 220), (200, 160), (330, 190), (420, 110), (560, 140), (640, 90)]
+    d.line(pts, fill=ink, width=4)
+    pts2 = [(w - 80, 230), (w - 260, 200), (w - 330, 120), (w - 520, 150), (w - 640, 80)]
+    d.line(pts2, fill=ink, width=4)
+    cx, cy, r = w // 2 + 420, h // 2, 90
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=ink, width=4)
+    for a in range(0, 360, 45):
+        L = r if a % 90 == 0 else r * 0.6
+        d.line([(cx, cy), (cx + L * math.cos(math.radians(a)), cy + L * math.sin(math.radians(a)))], fill=ink, width=4)
+    return im
+
+
+def band_edebiyat(w, h):
+    im = Image.new("RGBA", (w, h), (246, 238, 220, 255)); d = ImageDraw.Draw(im)
+    d.rectangle((w // 2 - 6, 0, w // 2 + 6, h), fill=(200, 186, 160, 255))
+    for side in (0, 1):
+        x0 = 40 if side == 0 else w // 2 + 40; x1 = w // 2 - 40 if side == 0 else w - 40
+        for y in range(40, h - 30, 26): d.line([(x0, y), (x1 - (y * 37 % 120), y)], fill=(150, 140, 120, 160), width=4)
+    d.line([(w - 260, h - 30), (w - 60, 40)], fill=(60, 40, 30, 255), width=8)
+    d.polygon([(w - 60, 40), (w - 30, 10), (w - 120, 60)], fill=(80, 60, 50, 255))
+    return im
+
+
+CELEB_BANDS = {"muzik": (band_muzik, "#F0359E"), "bilim": (band_bilim, "#16B8C4"),
+               "tarih": (band_tarih, "#F5B700"), "edebiyat": (band_edebiyat, "#8A4DFF")}
+
 SPORTS = [  # (anahtar kelimeler, çizim fonksiyonu, arka plan rengi)
     (("basketbol", "basketball", "nba", "🏀"), band_basketbol, "#FF6B1A"),
     (("voleybol", "volleyball", "🏐"), band_voleybol, "#2F6BFF"),
@@ -304,14 +367,18 @@ def make_celeb(S, out, lang):
     raw = (m.get("thumb_top") or S.get("title") or "").strip()
     name = raw.replace("i", "İ").upper() if lang == "tr" else raw.upper()
     txt = " ".join([S.get("theme") or "", m.get("youtube_title") or "", m.get("thumb_style") or ""]).lower()
-    fn, acc = sport_band((m.get("thumb_style") or "").lower()) if (m.get("thumb_style") or "").startswith("spor") else (None, None)
-    if not fn and m.get("thumb_style") != "film":
-        fn, acc = sport_band(txt)
-    sport = fn is not None; acc = acc or "#F5B700"
+    st = (m.get("thumb_style") or "").lower()
+    fn, acc = sport_band(st) if st.startswith("spor") else (None, None)
+    sport = fn is not None
+    if st in CELEB_BANDS:
+        fn, acc = CELEB_BANDS[st]
+    elif not fn and st != "film":
+        fn, acc = sport_band(txt); sport = fn is not None
+    acc = acc or "#F5B700"
     im = stage(acc, seed=zlib.crc32(name.encode()) % 997, spot=(640, -120)); brand(im, lang)
-    band = (fn(1500, 330) if sport else filmstrip(1500, 330)).rotate(-4, expand=True, resample=Image.BICUBIC)
+    band = (fn(1500, 330) if fn else filmstrip(1500, 330)).rotate(-4, expand=True, resample=Image.BICUBIC)
     b = Image.new("RGBA", (W, H), (0, 0, 0, 0)); b.alpha_composite(band, (-110, 170))
-    b.putalpha(b.split()[3].point(lambda v: int(v * (0.45 if sport else 0.55)))); im.alpha_composite(b)
+    b.putalpha(b.split()[3].point(lambda v: int(v * (0.45 if fn else 0.55)))); im.alpha_composite(b)
     d = ImageDraw.Draw(im); w = name.split()
     one = " ".join(w); size = 210
     while d.textlength(one, font=anton(size)) > 1160 and size > 120: size -= 6
@@ -325,7 +392,10 @@ def make_celeb(S, out, lang):
         while max(d.textlength(l1, font=anton(size)), d.textlength(l2, font=anton(size))) > 1160: size -= 6
         white_text(im, ((W - d.textlength(l1, font=anton(size))) / 2, 170), l1, anton(size))
         gold_text(im, ((W - d.textlength(l2, font=anton(size))) / 2, 170 + size * 1.1), l2, anton(size))
-    kick = ("SPORCULAR SERİSİ" if sport else "ÜNLÜLER SERİSİ") if lang == "tr" else ("SPORTS LEGENDS" if sport else "MOVIE STARS")
+    KT = {"muzik": ("ŞARKICILAR SERİSİ", "MUSIC LEGENDS"), "bilim": ("BİLİM İNSANLARI SERİSİ", "GREAT MINDS"),
+          "tarih": ("TARİHÎ ŞAHSİYETLER SERİSİ", "HISTORY MAKERS"), "edebiyat": ("YAZARLAR VE ŞAİRLER SERİSİ", "GREAT WRITERS")}
+    if st in KT: kick = KT[st][0 if lang == "tr" else 1]
+    else: kick = ("SPORCULAR SERİSİ" if sport else "OYUNCULAR SERİSİ") if lang == "tr" else ("SPORTS LEGENDS" if sport else "MOVIE STARS")
     f = mont(24, 800); kicker(im, (W - d.textlength(kick, font=f) - 48) / 2, 150, kick)
     c1 = f"{len(S.get('questions') or [])} SORU" if lang == "tr" else f"{len(S.get('questions') or [])} QUESTIONS"
     c2 = (m.get("thumb_badge") or (f"SADECE GERÇEK HAYRANLAR {len(S.get('questions') or [])}/{len(S.get('questions') or [])}" if lang == "tr" else f"ONLY TRUE FANS GET {len(S.get('questions') or [])}/{len(S.get('questions') or [])}")).strip()
@@ -339,7 +409,10 @@ def make_celeb(S, out, lang):
 def make(S, out, lang=None):
     lang = lang or S.get("lang", "tr"); m = S.get("meta") or {}
     th = (S.get("theme") or "").replace("İ", "i").lower()
-    if any(k in th for k in ("ünlüler serisi", "sporcular serisi", "movie stars series", "sports legends series", "legends series")):
+    if any(k in th for k in ("ünlüler serisi", "oyuncular serisi", "sporcular serisi", "şarkıcılar serisi", "bilim insanları serisi",
+                             "tarihî şahsiyetler serisi", "tarihi şahsiyetler serisi", "yazarlar ve şairler serisi", "movie stars series",
+                             "sports legends series", "legends series", "music legends series", "great minds series",
+                             "history makers series", "great writers series")):
         return make_celeb(S, out, lang)
     raw = (m.get("thumb_top") or S.get("title") or "").strip()
     top = raw.replace("i", "İ").upper() if lang == "tr" else raw.upper()

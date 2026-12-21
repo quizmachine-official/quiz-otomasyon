@@ -30,7 +30,7 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
    - Siyaset, din tartışması, saldırgan içerik yok. Türk kanalında milli ve dini konulara saygılı dil.
    - Uzunluk: soru ≤ 80 karakter, şık ≤ 26, açıklama (why) ≤ 85, bilgi kartı (fact) ≤ 105.
    - Soru sayısı (kullanıcı isteği, video süresini kısaltmak için): **81 İl, Ülkeler, Takımlar, Topluluklar ve
-     Ünlüler ve Sporcular serileri 20 soru** (7 kolay, 6 orta, 4 zor, 3 uzman; ~9-10 dk video). Diğer konular 30 soru
+     ünlü serileri (Oyuncular, Sporcular, Şarkıcılar, Bilim İnsanları, Tarihî Şahsiyetler, Yazarlar ve Şairler) 20 soru** (7 kolay, 6 orta, 4 zor, 3 uzman; ~9-10 dk video). Diğer konular 30 soru
      (10 kolay, 10 orta, 6 zor, 4 uzman; ~14 dk). Bu sırayla (`lvl`: easy/medium/hard/expert). 20 soruluk
      setlerde Q-Bot yorumu 4-8 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-19 arası.
    - (30 soruluk setlerde) Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
@@ -48,9 +48,18 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
 7. Commit ve push: `git add sets && git commit -m "Haftalık soru setleri ..." && git push`.
 
 ## Haftalık düzen ve seriler
-**Sabit seri günleri (kullanıcı isteği, ana video 20:00):** Pazartesi Ünlüler · Salı 81 İl · Çarşamba Ülkeler ·
-Perşembe Sporcular · Cuma Topluluklar (iki haftada bir; diğer cuma serbest) · Cumartesi serbest · Pazar Takımlar.
-Ayda bir cuma "Bu Ülkeleri Duydun mu?" serbest cumanın yerine geçer. Özel gün (bayram, yılbaşı, anma günü vb.) bir
+**Sabit seri günleri (kullanıcı isteği, ana video 20:00):** Pazartesi Oyuncular · Salı 81 İl · Çarşamba Ülkeler ·
+Perşembe Sporcular · Cuma dönüşümlü seri (bir hafta Bilim İnsanları, bir hafta Tarihî Şahsiyetler, bir hafta
+Yazarlar ve Şairler, sonra baştan) · Cumartesi Şarkıcılar · Pazar Takımlar. 12:00 ikinci video serbest konudur;
+Topluluklar iki haftada bir cumartesi 12:00'de, "Bu Ülkeleri Duydun mu?" ayda bir 12:00'de.
+İsim sıraları `config/unluler.yaml`: tr_oyuncular/en_stars, tr_sporcular/en_athletes, tr_sarkicilar/en_music,
+tr_bilim/en_minds, tr_tarih/en_history, tr_edebiyat/en_writers (takvimde kullanılmış isimleri atla). Tema adları:
+"Oyuncular Serisi: X", "Sporcular Serisi: X", "Şarkıcılar Serisi: X", "Bilim İnsanları Serisi: X",
+"Tarihî Şahsiyetler Serisi: X", "Yazarlar ve Şairler Serisi: X"; İngilizcede "Movie Stars Series", "Sports Legends
+Series", "Music Legends Series", "Great Minds Series", "History Makers Series", "Great Writers Series". Hepsi 20 soru.
+`thumb_style`: oyuncular "film", sporcular "spor:<dal>", şarkıcılar "muzik", bilim "bilim", tarih "tarih", yazarlar
+"edebiyat". Şarkıcılarda şarkı sözü YOK (şarkı adı, albüm, yıl, kariyer olur). Tarihî şahsiyetlerde yakın dönem ve
+yaşayan siyasetçiler YOK; tarihî olaylar tartışmalı yorum katmadan, kalıcı bilgilerle. Özel gün (bayram, yılbaşı, anma günü vb.) bir
 seri gününe denk gelirse özel gün 20:00 ana videoya, o günün serisi 12:00 ikinci videoya (calendar_b.csv) kayar.
 İkinci video (12:00) diğer günlerde serbest konudur.
 

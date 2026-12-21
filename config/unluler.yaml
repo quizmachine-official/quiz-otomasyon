@@ -1,6 +1,6 @@
-# Ünlüler Serisi (oyuncular, pazartesi) ve Sporcular Serisi (perşembe), haftada birer. Takvimde kullanılan isimler atlanır. Kullanıcı isteğiyle ayrıldı.
+# Oyuncular (pazartesi), Sporcular (perşembe), Şarkıcılar (cumartesi) haftada birer; Bilim İnsanları / Tarihî Şahsiyetler / Yazarlar ve Şairler cuma günleri sırayla dönüşümlü. Takvimde kullanılan isimler atlanır. Kullanıcı isteğiyle ayrıldı.
 # Türk kanalında yerli ve Türkiye'de çok tanınan yabancı isimler karışık. Liste bitince aynı ölçütlerle yeni isimler ekle.
-tr_unluler:
+tr_oyuncular:
   - "Kemal Sunal"
   - "Türkan Şoray"
   - "Charlie Chaplin"
@@ -44,3 +44,77 @@ en_athletes:
   - {ad: "Roger Federer", stil: "spor:tenis"}
   - {ad: "LeBron James", stil: "spor:basketbol"}
   - {ad: "Pelé", stil: "spor:futbol"}
+tr_sarkicilar:
+  - "Barış Manço"
+  - "Sezen Aksu"
+  - "Zeki Müren"
+  - "Queen"
+  - "MFÖ"
+  - "Michael Jackson"
+  - "Cem Karaca"
+  - "Ajda Pekkan"
+  - "The Beatles"
+  - "Tarkan"
+en_music:
+  - "Queen"
+  - "The Beatles"
+  - "Michael Jackson"
+  - "ABBA"
+  - "Elvis Presley"
+  - "Madonna"
+  - "Bob Marley"
+  - "Whitney Houston"
+tr_bilim:
+  - "Aziz Sancar"
+  - "Cahit Arf"
+  - "Albert Einstein"
+  - "Marie Curie"
+  - "Nikola Tesla"
+  - "Uluğ Bey"
+  - "Isaac Newton"
+  - "İbn-i Sina"
+en_minds:
+  - "Albert Einstein"
+  - "Marie Curie"
+  - "Nikola Tesla"
+  - "Isaac Newton"
+  - "Thomas Edison"
+  - "Galileo Galilei"
+  - "Charles Darwin"
+  - "Ada Lovelace"
+tr_tarih:
+  - "Mimar Sinan"
+  - "Fatih Sultan Mehmet"
+  - "Piri Reis"
+  - "Leonardo da Vinci"
+  - "Kanuni Sultan Süleyman"
+  - "Barbaros Hayreddin Paşa"
+  - "Evliya Çelebi"
+  - "Marco Polo"
+en_history:
+  - "Leonardo da Vinci"
+  - "Cleopatra"
+  - "Napoleon Bonaparte"
+  - "Marco Polo"
+  - "Julius Caesar"
+  - "Genghis Khan"
+  - "Christopher Columbus"
+  - "Joan of Arc"
+tr_edebiyat:
+  - "Yunus Emre"
+  - "Yaşar Kemal"
+  - "Sait Faik Abasıyanık"
+  - "William Shakespeare"
+  - "Ömer Seyfettin"
+  - "Nasreddin Hoca"
+  - "Reşat Nuri Güntekin"
+  - "Jules Verne"
+en_writers:
+  - "William Shakespeare"
+  - "Jane Austen"
+  - "Mark Twain"
+  - "Charles Dickens"
+  - "Agatha Christie"
+  - "J.R.R. Tolkien"
+  - "Jules Verne"
+  - "Leo Tolstoy"
