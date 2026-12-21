@@ -3,15 +3,24 @@
 Bu dosya, her hafta çalışan Claude görevinin uyguladığı talimattır. Görev, önümüzdeki 7 günün
 soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim (GitHub Actions) bu dosyaları kullanır.
 
+## Günde 2 video (kullanıcı isteği, 21 Aralık 2026)
+Her gün iki uzun video çıkar: **ana video** (`config/calendar.csv`, set dosyası `sets/TARİH_DİL.json`, TR 18:00)
+ve **ikinci video** (`config/calendar_b.csv`, set dosyası `sets/TARİH_DİL_b.json`, TR 13:00). Yani haftada
+dil başına 14 set yazılır. Seriler (81 İl, Ülkeler, Takımlar, Topluluklar, Ünlüler, Sporcular) ana takvimde kalır;
+ikinci takvim serbest konulara (özel günler, trendler, popüler kültür, iyi giden konuların yeni versiyonları,
+iki haftada bir sınav konusu) ayrılır. Aynı gün iki videonun konusu birbirine benzemesin; iki takvim birlikte
+düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` satırları da aynı sütunlara sahiptir.
+
 ## Adımlar
-1. `config/calendar.csv` dosyasından önümüzdeki 7 günün satırlarını oku (görevin çalıştığı günün ertesi gününden başlayarak).
+1. `config/calendar.csv` ve `config/calendar_b.csv` dosyalarından önümüzdeki 7 günün satırlarını oku (görevin çalıştığı günün ertesi gününden başlayarak).
    Takvimde olmayan gün için aşağıdaki "Haftalık düzen ve seriler" bölümüne göre tema seç ve o günün satırını
    `config/calendar.csv` dosyasına da ekle (takvime sadece yeni satır eklenebilir, var olan satırlar değiştirilmez).
    Yeni satırda `playlist_tr` / `playlist_en` (o videonun gireceği YouTube oynatma listesi; `quiz/engage.py` içindeki
    PLAYLISTS adlarından biri, ör. "81 İl Serisi" / "US States Series") ve `questions` (20 ya da 30) sütunlarını doldur.
    `config/channels.yaml` → `series_fallback` listesindeki seriler şimdilik "Temalı Test" olarak yazılır (o günün temasıyla).
 2. Zaten var olan `sets/TARİH_DİL.json` dosyalarına dokunma (elle düzeltilmiş olabilir).
-3. Her gün × her dil (tr, en) için bir set yaz: `sets/YYYY-AA-GG_tr.json` ve `sets/YYYY-AA-GG_en.json`.
+3. Her gün × her dil (tr, en) × her video (ana, ikinci) için bir set yaz: `sets/YYYY-AA-GG_tr.json`,
+   `sets/YYYY-AA-GG_en.json`, `sets/YYYY-AA-GG_tr_b.json`, `sets/YYYY-AA-GG_en_b.json`.
    - Türk kanalı Türkçe, global kanal İngilizce. Global set Türkçe setin çevirisi DEĞİL, ayrı yazılır;
      ama aynı temayı işler (temalar farklıysa takvimdeki `en_theme` kullanılır).
 4. Kurallar (çok önemli, içerik otomatik yayınlanıyor):

@@ -31,11 +31,17 @@ AUTO_THEMES = [  # takvimde gün yoksa sırayla kullanılır
 def log(*a):
     print(time.strftime("%H:%M:%S"), *a, flush=True)
 
-def calendar_row(day):
-    with open(os.path.join(ROOT, "config", "calendar.csv"), encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            if r["date"] == str(day):
-                return r
+def calendar_row(day, slot=""):
+    """slot "" = günün ana videosu (calendar.csv), "b" = ikinci video (calendar_b.csv)."""
+    fn = "calendar.csv" if not slot else f"calendar_{slot}.csv"
+    path = os.path.join(ROOT, "config", fn)
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r["date"] == str(day):
+                    return r
+    if slot:
+        return None
     tr, en = AUTO_THEMES[day.toordinal() % len(AUTO_THEMES)]
     series = "Kolaydan Zora" if day.weekday() == 0 else "Temalı Test"
     return {"date": str(day), "series": series, "tr_theme": tr, "en_theme": en, "special": "",
@@ -122,10 +128,24 @@ def ig_safe(path, log=log, max_mb=90):
     log(f"[ig] reel Instagram'a uygun hale getirildi: {dur:.0f} sn, {os.path.getsize(path) / 1e6:.1f} MB")
 
 
+def slot_cfg(lang, slot=""):
+    """Kanal ayarlarının o yuva (slot) için hali. slot "b": *_b anahtarları kullanılır; hikâye/carousel yok."""
+    import copy
+    ch = copy.deepcopy(CFG["channels"][lang])
+    if not slot:
+        return ch
+    yt, ig = ch["youtube"], ch["instagram"]
+    yt["video_time"] = yt.get(f"video_time_{slot}", yt["video_time"]); yt["shorts"] = yt.get(f"shorts_{slot}", [])
+    ig["reel_time"] = ig.get(f"reel_time_{slot}", ig["reel_time"]); ig["extra_reels"] = ig.get(f"extra_reels_{slot}", [])
+    ig["no_stories"] = True
+    return ch
+
+
 def render_all(S, day, outdir, row, log=log):
     import quiz_long, reel, thumb, social
-    lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = CFG["channels"][lang]
-    p = lambda name: os.path.join(outdir, f"{day}_{lang}_{name}")
+    lang = S["lang"]; m = S["meta"]; s = STR[lang]; slot = S.get("_slot", ""); ch = slot_cfg(lang, slot)
+    tag = lang + (f"_{slot}" if slot else "")
+    p = lambda name: os.path.join(outdir, f"{day}_{tag}_{name}")
     files = {}
     reuse = os.environ.get("QUIZ_REUSE") == "1"  # geliştirme: var olan videoyu yeniden üretme
     log(f"[{lang}] uzun video")
@@ -171,7 +191,12 @@ def render_all(S, day, outdir, row, log=log):
         files[f"short_{lv}"] = p(f"short_{lv}.mp4")
     for er in ch["instagram"].get("extra_reels", []) if ch["instagram"].get("enabled") else []:
         lv = er["level"]; src = files.get(f"short_{lv}")
-        if not src: continue
+        if not src:  # YouTube'a gitmeyen seviye: sadece Instagram için üret
+            try:
+                reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=m.get("reel_picks") or (), voice=voice)
+                src = p(f"short_{lv}.mp4")
+            except Exception as e:
+                log(f"[{lang}] ek reel ({lv}) üretilemedi: {e!s:.120}"); continue
         try:  # aynı Shorts videosu Instagram'a uygun kodlanır; 46 sn'yi aşarsa atlanır
             import shutil, subprocess
             dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log)
@@ -182,6 +207,8 @@ def render_all(S, day, outdir, row, log=log):
             files[f"reel_{lv}"] = dst
         except Exception as e:
             log(f"[{lang}] ek reel ({lv}) hazırlanamadı: {e!s:.120}")
+    if ch["instagram"].get("no_stories"):
+        return files
     log(f"[{lang}] story'ler")
     ig = ch["instagram"]; picks = story_picks(S, ch); n = len(picks)
     qt, atime = ig["story_question_time"], ig["story_answer_time"]
@@ -209,7 +236,7 @@ def render_all(S, day, outdir, row, log=log):
     return files
 
 def manifest_entries(S, files, day, row):
-    lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = CFG["channels"][lang]
+    lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = slot_cfg(lang, S.get("_slot", ""))
     title = (row.get(f"{lang}_title") if row.get("_series_native") else "") or m.get("youtube_title") or S["title"]
     from quiz import images
     cr = images.credit_block(S, lang=lang)
@@ -245,21 +272,40 @@ def manifest_entries(S, files, day, row):
             if cr: ecap += "\n\n" + ("Görsel kaynakları ve lisansları YouTube'daki ana videonun açıklamasında." if lang == "tr" else "Image sources and licences are in the main YouTube video's description.")
             E.append(dict(platform="instagram", channel=lang, kind="reel", sub=lv, file=files[f"reel_{lv}"],
                           caption=ecap, publish_at=at(day, er["time"])))
-        n = int(ig.get("story_questions", 1))
-        for k, (sub, t) in enumerate(story_slots(ig, n), 1):
+        n = int(ig.get("story_questions", 1)) if not ig.get("no_stories") else 0
+        for k, (sub, t) in enumerate(story_slots(ig, n) if n else [], 1):
             E.append(dict(platform="instagram", channel=lang, kind="story", sub=sub, file=files[f"story{k}"], publish_at=at(day, t)))
         if files.get("carousel"):
             E.append(dict(platform="instagram", channel=lang, kind="carousel", files=files["carousel"],
                           caption=m.get("carousel_caption") or "", publish_at=at(day, ig["carousel_time"])))
+    for e in E:
+        e["slot"] = S.get("_slot", "")
     return E
 
 def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True):
+    out = os.path.join(out_root or os.path.join(ROOT, "out"), str(day)); os.makedirs(out, exist_ok=True)
+    manifest = None
+    for slot in ("", "b"):  # günün ana videosu + ikinci video (calendar_b.csv / sets/*_b.json)
+        row = calendar_row(day, slot)
+        if row is None:
+            continue
+        mf = build_slot(day, slot, row, langs, offline_sets if not slot else None, out, record)
+        if manifest is None:
+            manifest = mf
+        else:
+            manifest["entries"] += mf["entries"]; manifest["warnings"] += mf["warnings"]; manifest["sets"].update(mf["sets"])
+            manifest["row_b"] = row
+    json.dump(manifest, open(os.path.join(out, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    log(f"bitti: {len(manifest['entries'])} paylaşım hazır -> {out}")
+    return manifest
+
+
+def build_slot(day, slot, row, langs, offline_sets, out, record):
     from . import generate, verify
-    row = calendar_row(day)
+    sfx = f"_{slot}" if slot else ""
     series_native = row["series"]
     series = CFG["series_fallback"].get(series_native, series_native)
     row["_series_native"] = series == series_native
-    out = os.path.join(out_root or os.path.join(ROOT, "out"), str(day)); os.makedirs(out, exist_ok=True)
     manifest = {"date": str(day), "series": series, "row": row, "entries": [], "warnings": [], "sets": {}}
     for lang in langs:
         theme = row[f"{lang}_theme"]
@@ -270,7 +316,7 @@ def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True
                                   "youtube_title": row.get(f"{lang}_title") or S["title"], "youtube_intro": "", "tags": [],
                                   "reel_caption": "", "carousel_caption": ""})
         else:
-            pre = os.path.join(ROOT, "sets", f"{day}_{lang}.json")
+            pre = os.path.join(ROOT, "sets", f"{day}_{lang}{sfx}.json")
             if os.path.exists(pre):
                 # Haftalık görevin önceden yazdığı set (Claude üyeliğiyle, ek ücretsiz)
                 log(f"[{lang}] hazır set kullanılıyor: {pre}")
@@ -280,7 +326,7 @@ def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True
                 if errs:
                     manifest["warnings"].append(f"{lang}: hazır sette sorunlar: {errs[:5]}")
                 S = assemble(generate.normalize(G), lang, series, theme)
-            elif os.environ.get("ANTHROPIC_API_KEY"):
+            elif os.environ.get("ANTHROPIC_API_KEY") and not slot:
                 G = generate.generate(lang, theme, row.get("special", ""), series, CFG["models"]["generate"])
                 S = assemble(G, lang, series, theme)
                 S, unresolved = verify.verify_and_fix(S, lang, theme, CFG["models"]["verify"],
@@ -289,20 +335,21 @@ def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True
                     manifest["warnings"].append(f"{lang}: {len(unresolved)} soru doğrulanamadı (soru no: {[i + 1 for i in unresolved]})")
                 S = generate.normalize(S) if not unresolved else S
             else:
-                msg = f"{lang}: {day} için soru seti yok (sets/{day}_{lang}.json bulunamadı), bu dil atlandı"
+                msg = f"{lang}{sfx}: {day} için soru seti yok (sets/{day}_{lang}{sfx}.json bulunamadı), atlandı"
                 log(msg); manifest["warnings"].append(msg)
                 continue
         # soru görselleri (Wikimedia, ticari kullanıma uygun lisans); hata olursa görselsiz devam
         try:
             from quiz import images
-            images.attach(S, os.path.join(out, "img", lang), log=log)
+            images.attach(S, os.path.join(out, "img", lang + sfx), log=log)
         except Exception as e:
             log(f"[{lang}] görseller alınamadı: {e!s:.120}")
         # her gün (ve her dil) farklı müzik: tarihten türeyen tohum
-        S["music_seed"] = int(str(day).replace("-", "")) * 10 + (1 if lang == "en" else 0)
-        set_path = os.path.join(out, f"{day}_{lang}_set.json")
+        S["music_seed"] = int(str(day).replace("-", "")) * 10 + (1 if lang == "en" else 0) + (5 if slot else 0)
+        S["_slot"] = slot
+        set_path = os.path.join(out, f"{day}_{lang}{sfx}_set.json")
         json.dump(S, open(set_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        manifest["sets"][lang] = set_path
+        manifest["sets"][lang + sfx] = set_path
         files = render_all(S, day, out, row)
         rel = lambda x: os.path.relpath(x, out)
         for e in manifest_entries(S, files, day, row):
@@ -312,9 +359,8 @@ def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True
             manifest["entries"].append(e)
         if record:
             db.record(S, day)
-    json.dump(manifest, open(os.path.join(out, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    log(f"bitti: {len(manifest['entries'])} paylaşım hazır -> {out}")
     return manifest
+
 
 def main():
     ap = argparse.ArgumentParser()

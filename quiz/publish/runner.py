@@ -54,9 +54,12 @@ def entries(day, base):
         if "files" in e: e["files"] = [os.path.join(base, f) for f in e["files"]]
     return m["entries"]
 
-def theme_of(day, lang):
+def theme_of(day, lang, slot=""):
     import csv
-    with open(os.path.join(ROOT, "config", "calendar.csv"), encoding="utf-8") as f:
+    fn = "calendar.csv" if not slot else f"calendar_{slot}.csv"
+    if not os.path.exists(os.path.join(ROOT, "config", fn)):
+        return ""
+    with open(os.path.join(ROOT, "config", fn), encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if r["date"] == str(day):
                 return r.get(f"playlist_{lang}") or r["tr_theme" if lang == "tr" else "en_theme"]
@@ -67,22 +70,23 @@ def do_youtube(day):
     from quiz.engage import add_to_playlist
     base = os.path.join(ROOT, "out", day)
     st = load_state(day)
-    vids = {v["channel"]: v["id"] for k, v in st["done"].items() if k.startswith("youtube:") and ":video" in k}
+    vids = {(v["channel"], v.get("slot", "")): v["id"] for k, v in st["done"].items() if k.startswith("youtube:") and ":video" in k}
     for e in entries(day, base):
         if e["platform"] != "youtube" or key(e) in st["done"] or st["cancelled"]:
             continue
         if "description" in e:
-            vid = vids.get(e["channel"])
+            vid = vids.get((e["channel"], e.get("slot", "")))
             e["description"] = e["description"].replace("{video_url}", f"https://www.youtube.com/watch?v={vid}" if vid else "")
         try:
-            st["done"][key(e)] = {"id": youtube.upload(e, log), "channel": e["channel"], "at": datetime.now(TZ).isoformat()}
-            if e["kind"] == "video": vids[e["channel"]] = st["done"][key(e)]["id"]
+            st["done"][key(e)] = {"id": youtube.upload(e, log), "channel": e["channel"], "slot": e.get("slot", ""),
+                                  "at": datetime.now(TZ).isoformat()}
+            if e["kind"] == "video": vids[(e["channel"], e.get("slot", ""))] = st["done"][key(e)]["id"]
         except Exception as ex:
             st["errors"].append(f"{key(e)}: {ex}"); log("HATA", key(e), ex)
             save_state(st); continue
         save_state(st)
         try:  # konu oynatma listesine ekle (başarısız olursa yükleme yine geçerli)
-            add_to_playlist(e["channel"], st["done"][key(e)]["id"], theme_of(day, e["channel"]), e["kind"], log)
+            add_to_playlist(e["channel"], st["done"][key(e)]["id"], theme_of(day, e["channel"], e.get("slot", "")), e["kind"], log)
             st["done"][key(e)]["playlisted"] = True; save_state(st)
         except Exception as ex:
             log("oynatma listesi hatası:", ex)

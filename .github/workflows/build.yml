@@ -19,7 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     env:
       HAS_YT: ${{ secrets.YT_CLIENT_ID != '' }}
     steps:

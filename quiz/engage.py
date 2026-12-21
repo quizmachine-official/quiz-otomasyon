@@ -39,14 +39,16 @@ PLAYLISTS = [  # ilk eşleşen kazanır: seriler en üstte
     (("ünlüler serisi", "movie stars series"), "Ünlüler Serisi", "Movie Stars Series"),
     (("sporcular serisi", "sports legends series"), "Sporcular Serisi", "Sports Legends Series"),
     (("bu ülkeleri duydun", "have you heard of these"), "Bu Ülkeleri Duydun mu?", "Have You Heard of These Countries?"),
-    (("yılbaşı", "yeni yıl", "bayram", "özel gün", "en uzun gece", "2026'nın özeti", "new year", "christmas", "year in review",
+    (("yılbaşı", "yeni yıl", "bayram", "özel gün", "en uzun gece", "2026'nın özeti", "new year", "christmas", "santa", "noel", "year in review",
       "longest night"), "Özel Gün Testleri", "Special Day Quizzes"),
+    (("dizi", "oyun testi", "video oyun", "şarkı", "emoji", "netflix", "movie", "video game", "sings", "pop hits", "film"),
+     "Popüler Kültür Testleri", "Pop Culture Quizzes"),
     (("mantık", "zeka", "zihinden", "hesapla", "logic", "brain teaser", "mental math", "puzzle"), "Zeka ve Mantık Testleri",
      "Brain Teasers & Logic"),
     (("spor", "olimpiyat", "futbol", "sport", "olymp", "football"), "Spor Testleri", "Sports Quizzes"),
     (("coğrafya", "dağ", "şehir", "ülke", "nehir", "bayrak", "kutup", "geograph", "mountain", "cities", "countr", "river",
-      "flag", "landmark"), "Coğrafya Testleri", "Geography Quizzes"),
-    (("tarih", "uygarlık", "osmanlı", "antik", "mitoloji", "imparator", "history", "civiliz", "empire", "myth"),
+      "flag", "landmark", "capital", "başkent"), "Coğrafya Testleri", "Geography Quizzes"),
+    (("tarih", "uygarlık", "osmanlı", "antik", "mitoloji", "imparator", "history", "ancient", "egypt", "civiliz", "empire", "myth"),
      "Tarih ve Mitoloji Testleri", "History & Mythology Quizzes"),
     (("bilim", "uzay", "vücut", "hayvan", "doğa", "icat", "keşif", "science", "space", "body", "animal", "nature", "invent"),
      "Bilim ve Doğa Testleri", "Science & Nature Quizzes"),
@@ -112,7 +114,7 @@ def first_comments(log=print):
             if platform == "youtube" and v.get("id") and not v.get("deleted") and not v.get("playlisted"):
                 try:  # önceki yüklemeler için geriye dönük konu listesi
                     from quiz.publish.runner import theme_of
-                    add_to_playlist(ch, v["id"], theme_of(day, ch), kind, log)
+                    add_to_playlist(ch, v["id"], theme_of(day, ch, v.get("slot", "")), kind, log)
                     v["playlisted"] = True; changed = True
                 except Exception as e:
                     log(f"[youtube/{ch}] oynatma listesi hatası: {e}")
@@ -123,7 +125,8 @@ def first_comments(log=print):
             text = random.choice(FIRST.get((ch, kind), FIRST[(ch, "video")]))
             if platform == "youtube" and kind == "short":  # Shorts'tan uzun videoya yönlendirme
                 long_id = next((d.get("id") for kk, d in st.get("done", {}).items()
-                                if kk.startswith(f"youtube:{ch}:video:") and d.get("id") and not d.get("deleted")), None)
+                                if kk.startswith(f"youtube:{ch}:video:") and d.get("id") and not d.get("deleted")
+                                and d.get("slot", "") == v.get("slot", "")), None)
                 if long_id:
                     text += ("\n▶ Testin tamamı: " if ch == "tr" else "\n▶ Full quiz: ") + f"https://youtu.be/{long_id}"
             try:

@@ -1,7 +1,7 @@
 """Haftalık yazılan soru setlerini denetler (biçim, uzunluk, tekrar).
 Kullanım: python -m quiz.check_sets sets/2026-12-14_tr.json sets/2026-12-14_en.json ...
 Çıkış kodu 0 = hepsi geçerli."""
-import json, sys
+import json, os, sys
 from . import db, generate
 
 REQUIRED = ["screen_title", "intro_bubble", "section_bubbles", "score_labels", "youtube_title", "youtube_intro",
@@ -12,7 +12,7 @@ def main(paths):
     ok = True
     week = {"tr": [], "en": []}
     for p in paths:
-        lang = "en" if p.endswith("_en.json") else "tr"
+        lang = "en" if ("_en.json" in p or "_en_" in os.path.basename(p)) else "tr"
         try:
             G = json.load(open(p, encoding="utf-8"))
         except Exception as e:
