@@ -27,4 +27,4 @@ jobs:
           cp out/vt/*.mp4 out/vt/*.jpg /tmp/ 2>/dev/null || true
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
           git checkout --orphan voice-test && git rm -rq --cached . && git clean -fdq -e out
-          cp /tmp/test_*.mp4 /tmp/thumb_*.jpg . 2>/dev/null; git add -A . ; git commit -qm "Test" && git push -qf origin voice-test
+          cp /tmp/test_*.mp4 /tmp/thumb_*.jpg . 2>/dev/null; for f in test_*.mp4 thumb_*.jpg; do [ -f "$f" ] && git add "$f"; done; git commit -qm "Test" && git push -qf origin voice-test
