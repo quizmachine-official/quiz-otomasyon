@@ -64,6 +64,34 @@ def youtube_stats(ch, errors):
         return None
 
 
+def youtube_analytics(ch, errors):
+    """Ortaklık Programı ölçütleri (YouTube Analytics; veriler 1-2 gün gecikmeli):
+    son 365 günde uzun video izlenme saati, son 90 günde Shorts izlenmesi."""
+    from quiz.publish import youtube
+    try:
+        ya = youtube.service(ch, ("youtubeAnalytics", "v2"))
+        end = now().date(); out = {"as_of": str(end - timedelta(days=2))}
+        def q(days, metrics):
+            r = ya.reports().query(ids="channel==MINE", startDate=str(end - timedelta(days=days)), endDate=str(end),
+                                   metrics=metrics, dimensions="creatorContentType").execute()
+            hdr = [h["name"] for h in r.get("columnHeaders", [])]
+            return {row[0]: dict(zip(hdr[1:], row[1:])) for row in r.get("rows", []) or []}
+        y = q(365, "views,estimatedMinutesWatched")
+        out["long_watch_hours_365"] = round(sum(v.get("estimatedMinutesWatched", 0) for k, v in y.items()
+                                                if k.lower() in ("videoondemand", "livestream")) / 60, 1)
+        out["long_views_365"] = int(sum(v.get("views", 0) for k, v in y.items() if k.lower() == "videoondemand"))
+        try:
+            n = q(90, "views,engagedViews"); key = "engagedViews"
+        except Exception:
+            n = q(90, "views"); key = "views"
+        out["shorts_views_90"] = int(sum(v.get(key, 0) for k, v in n.items() if k.lower() == "shorts"))
+        out["shorts_metric"] = key
+        return out
+    except Exception as e:
+        errors.append(f"YouTube Analytics {ch.upper()}: {e!s:.200}")
+        return None
+
+
 def instagram_stats(ch, errors):
     import requests
     from quiz.publish import instagram as ig
@@ -249,7 +277,8 @@ def main():
 
     data = {"updated": now().isoformat(), "channels": {}, "errors": errors}
     for lang in ("tr", "en"):
-        data["channels"][lang] = {**CH[lang], "youtube": youtube_stats(lang, errors), "instagram": instagram_stats(lang, errors)}
+        data["channels"][lang] = {**CH[lang], "youtube": youtube_stats(lang, errors), "instagram": instagram_stats(lang, errors),
+                                  "ypp": youtube_analytics(lang, errors)}
 
     # günlük geçmiş (her gün tek satır, gün içinde güncellenir)
     hp = os.path.join(OUT, "history.json")
@@ -260,6 +289,8 @@ def main():
             snap[f"{lang}_yt_subs"] = c["youtube"]["subs"]; snap[f"{lang}_yt_views"] = c["youtube"]["views"]
             snap[f"{lang}_yt_short_views"] = sum(v["views"] for v in c["youtube"]["list"] if v["short"])
             snap[f"{lang}_yt_long_views"] = sum(v["views"] for v in c["youtube"]["list"] if not v["short"])
+        if c.get("ypp"):
+            snap[f"{lang}_watch_hours"] = c["ypp"]["long_watch_hours_365"]; snap[f"{lang}_shorts_90"] = c["ypp"]["shorts_views_90"]
         if c["instagram"]:
             snap[f"{lang}_ig_followers"] = c["instagram"]["followers"]
             snap[f"{lang}_ig_likes"] = sum(p["likes"] or 0 for p in c["instagram"]["list"])
@@ -293,6 +324,7 @@ def main():
                   "previews": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/issues?q=label%3Aonizleme"},
     }
     data["goals"] = {"ypp_subs": 1000, "ypp_watch_hours": 4000, "ypp_short_views_90d": 10_000_000,
+                     "ypp_lite": {"subs": 500, "uploads_90d": 3, "watch_hours": 3000, "short_views_90d": 3_000_000},
                      "ig_milestones": [100, 1000, 10000]}
     json.dump(data, open(os.path.join(OUT, "data.json"), "w"), ensure_ascii=False, indent=1)
     print(f"panel verisi yazıldı; hatalar: {errors or 'yok'}")

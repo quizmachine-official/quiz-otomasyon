@@ -9,7 +9,7 @@ import os
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube",
           "https://www.googleapis.com/auth/youtube.force-ssl"]
 
-def service(channel):
+def service(channel, api=("youtube", "v3")):
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
     from quiz.yt_auth import stored_refresh_token, client
@@ -20,7 +20,7 @@ def service(channel):
     creds = Credentials(None, refresh_token=rt,
                         client_id=cid, client_secret=csecret,
                         token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)
-    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+    return build(api[0], api[1], credentials=creds, cache_discovery=False)
 
 def upload(entry, log=print):
     """Videoyu 'gizli + zamanlanmış' olarak yükler; YouTube publish_at saatinde kendisi yayınlar."""
