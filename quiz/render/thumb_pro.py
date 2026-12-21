@@ -171,17 +171,131 @@ def filmstrip(w, h, frames=5):
     return im
 
 
-def pitch(w, h):
-    """Saha bandı: çim şeritleri ve beyaz çizgiler (sporcular için)."""
-    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    for i, x in enumerate(range(0, w, 90)):
-        d.rectangle((x, 0, x + 90, h), fill=(34, 120, 60, 255) if i % 2 else (40, 138, 70, 255))
-    L = (245, 245, 240, 230)
-    d.rectangle((6, 6, w - 7, h - 7), outline=L, width=6); d.line([(w // 2, 6), (w // 2, h - 7)], fill=L, width=6)
-    r = h // 3; d.ellipse((w // 2 - r, h // 2 - r, w // 2 + r, h // 2 + r), outline=L, width=6)
-    for x0, x1 in ((6, 200), (w - 200, w - 7)):
-        d.rectangle((x0, h // 2 - h // 3, x1, h // 2 + h // 3), outline=L, width=6)
+L_ = (245, 245, 240, 230)
+
+def _stripes(d, w, h, c1, c2, step=90, vertical=True):
+    for i, x in enumerate(range(0, w if vertical else h, step)):
+        box = (x, 0, x + step, h) if vertical else (0, x, w, x + step)
+        d.rectangle(box, fill=c1 if i % 2 else c2)
+
+
+def band_futbol(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); _stripes(d, w, h, (34, 120, 60, 255), (40, 138, 70, 255))
+    d.rectangle((6, 6, w - 7, h - 7), outline=L_, width=6); d.line([(w // 2, 6), (w // 2, h - 7)], fill=L_, width=6)
+    r = h // 3; d.ellipse((w // 2 - r, h // 2 - r, w // 2 + r, h // 2 + r), outline=L_, width=6)
+    for x0, x1 in ((6, 200), (w - 200, w - 7)): d.rectangle((x0, h // 2 - h // 3, x1, h // 2 + h // 3), outline=L_, width=6)
     return im
+
+
+def band_basketbol(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im)
+    for i, x in enumerate(range(0, w, 26)): d.rectangle((x, 0, x + 26, h), fill=(196, 132, 74, 255) if i % 2 else (184, 122, 66, 255))
+    d.rectangle((6, 6, w - 7, h - 7), outline=L_, width=6); d.line([(w // 2, 6), (w // 2, h - 7)], fill=L_, width=6)
+    r = h // 6; d.ellipse((w // 2 - r, h // 2 - r, w // 2 + r, h // 2 + r), outline=L_, width=6)
+    for side in (0, 1):
+        x = 6 if side == 0 else w - 7; k = 1 if side == 0 else -1
+        d.rectangle((min(x, x + k * 230), h // 2 - 70, max(x, x + k * 230), h // 2 + 70), fill=(150, 40, 40, 255), outline=L_, width=6)
+        R = h // 2 - 20; d.arc((x - R, h // 2 - R, x + R, h // 2 + R), -90 if side == 0 else 90, 90 if side == 0 else 270, fill=L_, width=6)
+    return im
+
+
+def band_voleybol(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rectangle((0, 0, w, h), fill=(30, 90, 160, 255))
+    d.rectangle((120, 20, w - 120, h - 20), fill=(222, 120, 50, 255), outline=L_, width=6)
+    d.line([(w // 2, 20), (w // 2, h - 20)], fill=L_, width=10)
+    for x in (w // 2 - 180, w // 2 + 180): d.line([(x, 20), (x, h - 20)], fill=L_, width=5)
+    for y in range(28, h - 20, 22): d.line([(w // 2 - 4, y), (w // 2 + 4, y)], fill=(30, 30, 30, 255), width=2)
+    return im
+
+
+def band_tenis(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rectangle((0, 0, w, h), fill=(40, 95, 60, 255))
+    d.rectangle((100, 20, w - 100, h - 20), fill=(42, 92, 160, 255), outline=L_, width=6)
+    d.line([(100, 60), (w - 100, 60)], fill=L_, width=5); d.line([(100, h - 60), (w - 100, h - 60)], fill=L_, width=5)
+    d.line([(w // 2, 20), (w // 2, h - 20)], fill=L_, width=8)
+    for x in (w // 2 - 330, w // 2 + 330): d.line([(x, 60), (x, h - 60)], fill=L_, width=5)
+    d.line([(w // 2 - 330, h // 2), (w // 2 + 330, h // 2)], fill=L_, width=5)
+    return im
+
+
+def band_gures(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rectangle((0, 0, w, h), fill=(30, 70, 150, 255))
+    cx, cy = w // 2, h // 2
+    for r, c in ((h * 0.95, (30, 70, 150)), (h * 0.62, (210, 50, 50)), (h * 0.5, (240, 196, 60)), (h * 0.12, (240, 196, 60))):
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=c + (255,))
+    d.ellipse((cx - h * 0.12, cy - h * 0.12, cx + h * 0.12, cy + h * 0.12), outline=(210, 50, 50, 255), width=6)
+    return im
+
+
+def band_halter(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im)
+    for i, x in enumerate(range(0, w, 60)): d.rectangle((x, 0, x + 60, h), fill=(150, 100, 58, 255) if i % 2 else (162, 110, 64, 255))
+    cy = h // 2; d.rounded_rectangle((60, cy - 9, w - 60, cy + 9), 9, fill=(200, 200, 205, 255))
+    for side in (0, 1):
+        for k, (pw, ph, col) in enumerate(((48, h - 60, (200, 40, 40)), (40, h - 90, (40, 80, 190)), (34, h - 130, (240, 196, 40)))):
+            x = 150 + k * 52 if side == 0 else w - 150 - k * 52 - pw
+            d.rounded_rectangle((x, cy - ph // 2, x + pw, cy + ph // 2), 10, fill=col + (255,), outline=(20, 20, 20, 255), width=3)
+    return im
+
+
+def band_yuzme(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rectangle((0, 0, w, h), fill=(30, 150, 210, 255))
+    n = 5; lh = h / n
+    for i in range(1, n):
+        y = int(i * lh)
+        for x in range(0, w, 40): d.ellipse((x, y - 8, x + 16, y + 8), fill=(240, 60, 60, 255) if (x // 40) % 2 else (250, 250, 250, 255))
+    for i in range(n): d.rectangle((0, int((i + 0.5) * lh) - 4, w, int((i + 0.5) * lh) + 4), fill=(20, 60, 120, 200))
+    return im
+
+
+def band_atletizm(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rectangle((0, 0, w, h), fill=(186, 70, 50, 255))
+    n = 6
+    for i in range(n + 1): d.line([(0, 10 + i * (h - 20) // n), (w, 10 + i * (h - 20) // n)], fill=L_, width=5)
+    for i in range(n): d.text((60, 10 + i * (h - 20) // n + (h - 20) // (2 * n)), str(i + 1), font=anton(36), fill=L_, anchor="mm")
+    return im
+
+
+def band_boks(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rectangle((0, 0, w, h), fill=(40, 70, 140, 255))
+    for k, col in enumerate(((220, 40, 40), (245, 245, 240), (40, 90, 200))):
+        y = 40 + k * (h - 80) // 2; d.rectangle((0, y - 6, w, y + 6), fill=col + (255,))
+    for x in (120, w - 120): d.rounded_rectangle((x - 20, 10, x + 20, h - 10), 10, fill=(200, 40, 40, 255))
+    return im
+
+
+def band_f1(w, h):
+    im = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(im); d.rectangle((0, 0, w, h), fill=(55, 58, 64, 255))
+    for x in range(0, w, 60):
+        d.rectangle((x, 0, x + 30, 22), fill=(220, 40, 40, 255)); d.rectangle((x + 30, 0, x + 60, 22), fill=(245, 245, 240, 255))
+        d.rectangle((x, h - 22, x + 30, h), fill=(245, 245, 240, 255)); d.rectangle((x + 30, h - 22, x + 60, h), fill=(220, 40, 40, 255))
+    s = 30
+    for r in range(4):
+        for c in range(8):
+            if (r + c) % 2: d.rectangle((w // 2 - 4 * s + c * s, h // 2 - 2 * s + r * s, w // 2 - 3 * s + c * s, h // 2 - s + r * s), fill=(245, 245, 240, 255))
+    return im
+
+
+SPORTS = [  # (anahtar kelimeler, çizim fonksiyonu, arka plan rengi)
+    (("basketbol", "basketball", "nba", "🏀"), band_basketbol, "#FF6B1A"),
+    (("voleybol", "volleyball", "🏐"), band_voleybol, "#2F6BFF"),
+    (("tenis", "tennis", "🎾"), band_tenis, "#16B8C4"),
+    (("güreş", "gures", "wrestl", "🤼"), band_gures, "#E53935"),
+    (("halter", "weightlift", "🏋"), band_halter, "#F5B700"),
+    (("yüzme", "yuzme", "swim", "🏊"), band_yuzme, "#16B8C4"),
+    (("atletizm", "koşu", "sprint", "athlet", "olimpiyat", "🏃"), band_atletizm, "#E53935"),
+    (("boks", "boxing", "boxer", "🥊"), band_boks, "#E53935"),
+    (("formula", "f1", "yarış pilotu", "racing driver", "🏎"), band_f1, "#E53935"),
+    (("futbol", "football", "soccer", "⚽"), band_futbol, "#16C46B"),
+]
+
+
+def sport_band(key):
+    """thumb_style 'spor:<dal>' ya da metindeki anahtar kelimelere göre spor dalına özel bant."""
+    for keys, fn, col in SPORTS:
+        if any(k in key for k in keys):
+            return fn, col
+    return None, None
 
 
 def make_celeb(S, out, lang):
@@ -190,11 +304,12 @@ def make_celeb(S, out, lang):
     raw = (m.get("thumb_top") or S.get("title") or "").strip()
     name = raw.replace("i", "İ").upper() if lang == "tr" else raw.upper()
     txt = " ".join([S.get("theme") or "", m.get("youtube_title") or "", m.get("thumb_style") or ""]).lower()
-    sport = (m.get("thumb_style") == "spor") or any(k in txt for k in ("futbol", "basketbol", "voleybol", "sporcu", "halter", "güreş",
-                                                                       "football", "basketball", "soccer", "athlete", "tennis", "⚽", "🏀", "🏐", "🎾"))
-    acc = "#16C46B" if sport else "#F5B700"
+    fn, acc = sport_band((m.get("thumb_style") or "").lower()) if (m.get("thumb_style") or "").startswith("spor") else (None, None)
+    if not fn and m.get("thumb_style") != "film":
+        fn, acc = sport_band(txt)
+    sport = fn is not None; acc = acc or "#F5B700"
     im = stage(acc, seed=zlib.crc32(name.encode()) % 997, spot=(640, -120)); brand(im, lang)
-    band = (pitch(1500, 330) if sport else filmstrip(1500, 330)).rotate(-4, expand=True, resample=Image.BICUBIC)
+    band = (fn(1500, 330) if sport else filmstrip(1500, 330)).rotate(-4, expand=True, resample=Image.BICUBIC)
     b = Image.new("RGBA", (W, H), (0, 0, 0, 0)); b.alpha_composite(band, (-110, 170))
     b.putalpha(b.split()[3].point(lambda v: int(v * (0.45 if sport else 0.55)))); im.alpha_composite(b)
     d = ImageDraw.Draw(im); w = name.split()
