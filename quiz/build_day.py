@@ -252,8 +252,8 @@ def manifest_entries(S, files, day, row):
                 label = (f"{nm.title()} sorular ({a}–{b})" if lang == "tr" else f"{nm.capitalize()} questions ({a}–{b})")
             else:
                 label = L[kind]
-            if lines and t0 - lines[-1][0] < 10:
-                continue
+            if lines and t0 - lines[-1][0] < 10:  # 10 sn'den kısa bölüm olmaz: öncekinin yerine geçer
+                lines[-1] = (lines[-1][0], label); continue
             lines.append((t0, label))
         if len(lines) >= 3:
             chap = ("Bölümler:" if lang == "tr" else "Chapters:") + "\n" + "\n".join(f"{ts(t0)} {lb}" for t0, lb in lines)
