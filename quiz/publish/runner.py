@@ -59,7 +59,7 @@ def theme_of(day, lang):
     with open(os.path.join(ROOT, "config", "calendar.csv"), encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if r["date"] == str(day):
-                return r["tr_theme" if lang == "tr" else "en_theme"]
+                return r.get(f"playlist_{lang}") or r["tr_theme" if lang == "tr" else "en_theme"]
     return ""
 
 def do_youtube(day):

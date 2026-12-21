@@ -317,7 +317,8 @@ def main():
     states = load_states()
     data["plan"] = [plan(today, cfg, cal, states), plan(today + timedelta(days=1), cfg, cal, states)]
     data["calendar"] = [{"date": r["date"], "series": r["series"], "tr": r["tr_theme"], "en": r["en_theme"],
-                         "special": r.get("special"), "instagram": r.get("instagram")}
+                         "special": r.get("special"), "instagram": r.get("instagram"),
+                         "playlist_tr": r.get("playlist_tr"), "playlist_en": r.get("playlist_en"), "questions": r.get("questions")}
                         for r in rows if "2026-12-09" <= r["date"] <= str(today + timedelta(days=13))]
     tp = os.path.join(ROOT, "config", "todos.yaml")
     data["todos"] = yaml.safe_load(open(tp, encoding="utf-8")) if os.path.exists(tp) else []

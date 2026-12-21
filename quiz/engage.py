@@ -36,13 +36,19 @@ PLAYLISTS = [  # ilk eşleşen kazanır: seriler en üstte
     (("ülkeler serisi", "countries series"), "Ülkeler Serisi", "Countries Series"),
     (("takımlar serisi", "club series"), "Takımlar Serisi", "Club Series"),
     (("topluluklar serisi", "peoples series"), "Topluluklar Serisi", "Peoples Series"),
-    (("coğrafya", "dağ", "şehir", "ülke", "nehir", "geograph", "mountain", "cities", "countr", "river"),
-     "Coğrafya Testleri", "Geography Quizzes"),
+    (("ünlüler serisi", "legends series"), "Ünlüler Serisi", "Legends Series"),
+    (("bu ülkeleri duydun", "have you heard of these"), "Bu Ülkeleri Duydun mu?", "Have You Heard of These Countries?"),
+    (("yılbaşı", "yeni yıl", "bayram", "özel gün", "en uzun gece", "2026'nın özeti", "new year", "christmas", "year in review",
+      "longest night"), "Özel Gün Testleri", "Special Day Quizzes"),
+    (("mantık", "zeka", "zihinden", "hesapla", "logic", "brain teaser", "mental math", "puzzle"), "Zeka ve Mantık Testleri",
+     "Brain Teasers & Logic"),
+    (("spor", "olimpiyat", "futbol", "sport", "olymp", "football"), "Spor Testleri", "Sports Quizzes"),
+    (("coğrafya", "dağ", "şehir", "ülke", "nehir", "bayrak", "kutup", "geograph", "mountain", "cities", "countr", "river",
+      "flag", "landmark"), "Coğrafya Testleri", "Geography Quizzes"),
     (("tarih", "uygarlık", "osmanlı", "antik", "mitoloji", "imparator", "history", "civiliz", "empire", "myth"),
      "Tarih ve Mitoloji Testleri", "History & Mythology Quizzes"),
     (("bilim", "uzay", "vücut", "hayvan", "doğa", "icat", "keşif", "science", "space", "body", "animal", "nature", "invent"),
      "Bilim ve Doğa Testleri", "Science & Nature Quizzes"),
-    (("spor", "olimpiyat", "futbol", "sport", "olymp", "football"), "Spor Testleri", "Sports Quizzes"),
     (("sanat", "edebiyat", "müzik", "ressam", "atasöz", "deyim", "dil", "kelime", "art", "literat", "music", "paint",
       "idiom", "language", "word"), "Sanat, Dil ve Edebiyat Testleri", "Art, Language & Literature Quizzes"),
 ]
@@ -54,7 +60,10 @@ def playlist_name(theme, lang, kind):
     i = 0 if lang == "tr" else 1
     if kind == "short":
         return SHORTS[i]
-    t = (theme or "").replace("İ", "i").replace("I", "ı").lower()
+    for keys, tr, en in PLAYLISTS:  # takvimde oynatma listesi adı doğrudan yazılmışsa onu kullan
+        if theme in (tr, en) or theme in GENERAL:
+            return theme
+    t = (theme or "").replace("İ", "i").replace("I", "ı").lower() if lang == "tr" else (theme or "").lower()
     for keys, tr, en in PLAYLISTS:
         if any(k in t for k in keys):
             return (tr, en)[i]

@@ -7,6 +7,8 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
 1. `config/calendar.csv` dosyasından önümüzdeki 7 günün satırlarını oku (görevin çalıştığı günün ertesi gününden başlayarak).
    Takvimde olmayan gün için aşağıdaki "Haftalık düzen ve seriler" bölümüne göre tema seç ve o günün satırını
    `config/calendar.csv` dosyasına da ekle (takvime sadece yeni satır eklenebilir, var olan satırlar değiştirilmez).
+   Yeni satırda `playlist_tr` / `playlist_en` (o videonun gireceği YouTube oynatma listesi; `quiz/engage.py` içindeki
+   PLAYLISTS adlarından biri, ör. "81 İl Serisi" / "US States Series") ve `questions` (20 ya da 30) sütunlarını doldur.
    `config/channels.yaml` → `series_fallback` listesindeki seriler şimdilik "Temalı Test" olarak yazılır (o günün temasıyla).
 2. Zaten var olan `sets/TARİH_DİL.json` dosyalarına dokunma (elle düzeltilmiş olabilir).
 3. Her gün × her dil (tr, en) için bir set yaz: `sets/YYYY-AA-GG_tr.json` ve `sets/YYYY-AA-GG_en.json`.
