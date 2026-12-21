@@ -53,6 +53,14 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
 - **Topluluklar Serisi** (iki haftada 1): halklar ve topluluklar (ör. Yörükler, Türk dünyası halkları; İngilizcede
   Vikingler, Maya gibi). Sadece kültür, tarih, gelenek, dil, mutfak. Saygılı dil; siyaset, kalıp yargı, gruplar
   arası kıyas YOK.
+- **Ünlüler Serisi** (haftada 1, kullanıcı isteği): ünlü oyuncular ve sporcular, sırayla bir oyuncu bir sporcu.
+  Türk kanalında öncelik Türk sinemasının, dizilerinin ve sporunun sevilen isimleri (Kemal Sunal, Naim
+  Süleymanoğlu, Hidayet Türkoğlu, Arda Güler gibi); İngilizcede dünya çapında tanınan isimler. Sadece kariyer,
+  eserler, başarılar, rekorlar (yaşayan kişilerde değişebilecek sayıları "... yılına kadar" gibi tarihleyerek ya da
+  hiç sormadan). Özel hayat, ilişkiler, sağlık, dedikodu, siyasi görüşler, tartışmalı olaylar YOK; kişiyi küçük
+  düşüren ya da alay eden soru/yorum YOK. Kişi fotoğrafı KULLANILMAZ: `img` ve `thumb_img` için kişinin kendisini
+  değil, ilgili yer/nesneyi seç (stadyum, spor salonu, film şehri, şehir manzarası; afiş ve logo değil).
+  Tema: "Ünlüler Serisi: İsim"; başlık "... | Ünlüler Serisi".
 - Kalan günler: özel günler (bayramlar, anma günleri, yılbaşı vb.), trendler ve popüler kültür (dizi, müzik,
   oyun; sadece isim ve bilgi, şarkı sözü yok), iyi giden konuların yeni versiyonları. Sınav konuları (KPSS, ehliyet)
   en fazla iki haftada bir.
