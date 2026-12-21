@@ -6,7 +6,7 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
 ## Günde 2 video (kullanıcı isteği, 21 Aralık 2026)
 Her gün iki uzun video çıkar: **ana video** (`config/calendar.csv`, set dosyası `sets/TARİH_DİL.json`, TR 18:00)
 ve **ikinci video** (`config/calendar_b.csv`, set dosyası `sets/TARİH_DİL_b.json`, TR 13:00). Yani haftada
-dil başına 14 set yazılır. Seriler (81 İl, Ülkeler, Takımlar, Topluluklar, Ünlüler, Sporcular) ana takvimde kalır;
+dil başına 14 set yazılır. Seriler (81 İl, Ülkeler, Futbol Günü, ünlü serileri) ana takvimde kalır;
 ikinci takvim serbest konulara (özel günler, trendler, popüler kültür, iyi giden konuların yeni versiyonları,
 iki haftada bir sınav konusu) ayrılır. Aynı gün iki videonun konusu birbirine benzemesin; iki takvim birlikte
 düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` satırları da aynı sütunlara sahiptir.
@@ -29,7 +29,7 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
    - `data/kliseler.txt` listesindeki klişeler ve `data/used_questions.jsonl` içindeki kullanılmış sorular tekrar edilmez.
    - Siyaset, din tartışması, saldırgan içerik yok. Türk kanalında milli ve dini konulara saygılı dil.
    - Uzunluk: soru ≤ 80 karakter, şık ≤ 26, açıklama (why) ≤ 85, bilgi kartı (fact) ≤ 105.
-   - Soru sayısı (kullanıcı isteği, video süresini kısaltmak için): **81 İl, Ülkeler, Takımlar, Topluluklar ve
+   - Soru sayısı (kullanıcı isteği, video süresini kısaltmak için): **81 İl, Ülkeler, Topluluklar ve
      ünlü serileri (Oyuncular, Sporcular, Şarkıcılar, Bilim İnsanları, Tarihî Şahsiyetler, Yazarlar ve Şairler) 20 soru** (7 kolay, 6 orta, 4 zor, 3 uzman; ~9-10 dk video). Diğer konular 30 soru
      (10 kolay, 10 orta, 6 zor, 4 uzman; ~14 dk). Bu sırayla (`lvl`: easy/medium/hard/expert). 20 soruluk
      setlerde Q-Bot yorumu 4-8 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-19 arası.
@@ -50,7 +50,7 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
 ## Haftalık düzen ve seriler
 **Sabit seri günleri (kullanıcı isteği, ana video 20:00):** Pazartesi Oyuncular · Salı 81 İl · Çarşamba Ülkeler ·
 Perşembe Sporcular · Cuma dönüşümlü seri (bir hafta Bilim İnsanları, bir hafta Tarihî Şahsiyetler, bir hafta
-Yazarlar ve Şairler, sonra baştan) · Cumartesi Şarkıcılar · Pazar Takımlar. 12:00 ikinci video serbest konudur;
+Yazarlar ve Şairler, sonra baştan) · Cumartesi Şarkıcılar · **Pazar Futbol Günü** (20:00) ve **Spor Günü** (pazar 12:00). Diğer günlerde 12:00 ikinci video serbest konudur;
 Topluluklar iki haftada bir cumartesi 12:00'de, "Bu Ülkeleri Duydun mu?" ayda bir 12:00'de.
 İsim sıraları `config/unluler.yaml`: tr_oyuncular/en_stars, tr_sporcular/en_athletes, tr_sarkicilar/en_music,
 tr_bilim/en_minds, tr_tarih/en_history, tr_edebiyat/en_writers (takvimde kullanılmış isimleri atla). Tema adları:
@@ -76,9 +76,19 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
 - **Bu Ülkeleri Duydun mu?** (ayda 1): listede OLMAYAN küçük ve az bilinen ülkelerden 8-10 tanesi tek bölümde
   (her ülkeye 3-4 soru). Tema: "Bu Ülkeleri Duydun mu? #N: Dünyanın En Az Bilinen Ülkeleri"; İngilizcede
   "Have You Heard of These Countries? #N". Daha önceki bölümlerde işlenen ülkeleri tekrar etme.
-- **Takımlar Serisi** (haftada 1): Süper Lig kulüpleri kuruluş yılı sırasıyla (Beşiktaş 1903, Galatasaray 1905,
-  Fenerbahçe 1907, ...); İngilizcede Premier League kulüpleri alfabetik. Sadece kalıcı bilgiler: kuruluş, renkler,
-  stadyum, tarihî başarılar. Güncel kadro, puan durumu yok; rakip kulüplere laf atma yok.
+- **Futbol Günü** (her pazar 20:00, 30 soru, kullanıcı isteği; eski "Takımlar Serisi"nin yerini aldı): Süper Lig
+  ağırlıklı (yaklaşık %60), kalanı Premier League, La Liga, Serie A, Bundesliga, Şampiyonlar Ligi, milli takımlar.
+  Her bölümün bir vurgusu olsun ve dönüşümlü gitsin: karışık Süper Lig · şampiyonlar ve efsaneler · "bu futbolcu hangi
+  takımda oynadı/oynamadı" · milli takımlar ve turnuvalar · derbiler, stadyumlar, rekorlar. Soru tipleri: hangi
+  takımda oynadı/oynamadı, şu sezonun şampiyonu kim, hangi yıl, hangi stadyum, gol krallığı, kupa sayıları.
+  "Hangisi daha değerli" gibi zamanla değişen sorular SADECE tarih ve kaynakla sorulur (ör. "Transfermarkt'a göre
+  Ağustos 2025'te hangisinin piyasa değeri daha yüksekti?") ve web'den doğrulanır; tarih/kaynak verilemiyorsa sorma.
+  Aktif futbolcuların kulüp geçmişini "2026 sonuna kadar" diye tarihle. Rakip kulüplere laf atma, taraf tutma yok.
+  Tema: "Futbol Günü #N: vurgu"; başlık "Futbol Testi #N: ... | Futbol Günü". İngilizcede "Football Sunday #N"
+  (Premier League ağırlıklı). Oynatma listesi "Futbol Günü" / "Football Sunday".
+- **Spor Günü** (her pazar 12:00, 30 soru): futbol dışındaki tüm spor dalları karışık ya da bir iki dal ağırlıklı
+  (basketbol, voleybol, tenis, F1, güreş, halter, atletizm, yüzme, olimpiyatlar, Türk sporcuların başarıları).
+  Tema: "Spor Günü #N: vurgu"; İngilizcede "Sports Sunday #N". Oynatma listesi "Spor Günü" / "Sports Sunday".
 - **Topluluklar Serisi** (iki haftada 1): halklar ve topluluklar (ör. Yörükler, Türk dünyası halkları; İngilizcede
   Vikingler, Maya gibi). Sadece kültür, tarih, gelenek, dil, mutfak. Saygılı dil; siyaset, kalıp yargı, gruplar
   arası kıyas YOK.

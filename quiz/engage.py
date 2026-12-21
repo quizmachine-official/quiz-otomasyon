@@ -34,7 +34,9 @@ FIRST = {
 PLAYLISTS = [  # ilk eşleşen kazanır: seriler en üstte
     (("81 il serisi", "us states series"), "81 İl Serisi", "US States Series"),
     (("ülkeler serisi", "countries series"), "Ülkeler Serisi", "Countries Series"),
-    (("takımlar serisi", "club series"), "Takımlar Serisi", "Club Series"),
+    (("futbol günü", "football sunday"), "Futbol Günü", "Football Sunday"),
+    (("spor günü", "sports sunday"), "Spor Günü", "Sports Sunday"),
+    (("takımlar serisi", "club series"), "Futbol Günü", "Football Sunday"),
     (("topluluklar serisi", "peoples series"), "Topluluklar Serisi", "Peoples Series"),
     (("oyuncular serisi", "ünlüler serisi", "movie stars series"), "Oyuncular Serisi", "Movie Stars Series"),
     (("şarkıcılar serisi", "music legends series"), "Şarkıcılar Serisi", "Music Legends Series"),
