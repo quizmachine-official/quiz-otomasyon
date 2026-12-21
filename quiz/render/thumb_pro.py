@@ -155,8 +155,77 @@ def split_lines(text):
     return [" ".join(w[:best]), " ".join(w[best:])]
 
 
+def filmstrip(w, h, frames=5):
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), 18, fill=(18, 16, 14, 255))
+    for x in range(14, w - 14, 34):
+        d.rounded_rectangle((x, 10, x + 18, 30), 4, fill=(235, 230, 220, 255))
+        d.rounded_rectangle((x, h - 30, x + 18, h - 10), 4, fill=(235, 230, 220, 255))
+    fw = (w - 24 * (frames + 1)) // frames
+    for i in range(frames):
+        x0 = 24 + i * (fw + 24); fh = h - 88
+        t = np.linspace(1, 0, fh)[:, None]
+        g = np.zeros((fh, fw, 4), np.uint8); g[..., 0] = (60 + 120 * t); g[..., 1] = (45 + 90 * t); g[..., 2] = (30 + 40 * t); g[..., 3] = 255
+        im.alpha_composite(Image.fromarray(g), (x0, 44))
+        d.text((x0 + fw // 2, 44 + fh // 2), "?", font=anton(110), fill=(255, 236, 170, 230), anchor="mm")
+    return im
+
+
+def pitch(w, h):
+    """Saha bandı: çim şeritleri ve beyaz çizgiler (sporcular için)."""
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for i, x in enumerate(range(0, w, 90)):
+        d.rectangle((x, 0, x + 90, h), fill=(34, 120, 60, 255) if i % 2 else (40, 138, 70, 255))
+    L = (245, 245, 240, 230)
+    d.rectangle((6, 6, w - 7, h - 7), outline=L, width=6); d.line([(w // 2, 6), (w // 2, h - 7)], fill=L, width=6)
+    r = h // 3; d.ellipse((w // 2 - r, h // 2 - r, w // 2 + r, h // 2 + r), outline=L, width=6)
+    for x0, x1 in ((6, 200), (w - 200, w - 7)):
+        d.rectangle((x0, h // 2 - h // 3, x1, h // 2 + h // 3), outline=L, width=6)
+    return im
+
+
+def make_celeb(S, out, lang):
+    """Ünlüler Serisi: isim tüm genişlikte, arkada film şeridi ya da saha bandı. Kişi fotoğrafı yok."""
+    m = S.get("meta") or {}
+    raw = (m.get("thumb_top") or S.get("title") or "").strip()
+    name = raw.replace("i", "İ").upper() if lang == "tr" else raw.upper()
+    txt = " ".join([S.get("theme") or "", m.get("youtube_title") or "", m.get("thumb_style") or ""]).lower()
+    sport = (m.get("thumb_style") == "spor") or any(k in txt for k in ("futbol", "basketbol", "voleybol", "sporcu", "halter", "güreş",
+                                                                       "football", "basketball", "soccer", "athlete", "tennis", "⚽", "🏀", "🏐", "🎾"))
+    acc = "#16C46B" if sport else "#F5B700"
+    im = stage(acc, seed=zlib.crc32(name.encode()) % 997, spot=(640, -120)); brand(im, lang)
+    band = (pitch(1500, 330) if sport else filmstrip(1500, 330)).rotate(-4, expand=True, resample=Image.BICUBIC)
+    b = Image.new("RGBA", (W, H), (0, 0, 0, 0)); b.alpha_composite(band, (-110, 170))
+    b.putalpha(b.split()[3].point(lambda v: int(v * (0.45 if sport else 0.55)))); im.alpha_composite(b)
+    d = ImageDraw.Draw(im); w = name.split()
+    one = " ".join(w); size = 210
+    while d.textlength(one, font=anton(size)) > 1160 and size > 120: size -= 6
+    if d.textlength(one, font=anton(size)) <= 1160:  # tek satır: son kelime altın
+        a, z = (" ".join(w[:-1]) + " ") if len(w) > 1 else "", w[-1]
+        x0 = (W - d.textlength(a + z, font=anton(size))) / 2; y = 360 - size * 0.62
+        if a: white_text(im, (x0, y), a, anton(size))
+        gold_text(im, (x0 + d.textlength(a, font=anton(size)), y), z, anton(size))
+    else:  # iki satır
+        l1, l2 = split_lines(one); size = 150
+        while max(d.textlength(l1, font=anton(size)), d.textlength(l2, font=anton(size))) > 1160: size -= 6
+        white_text(im, ((W - d.textlength(l1, font=anton(size))) / 2, 170), l1, anton(size))
+        gold_text(im, ((W - d.textlength(l2, font=anton(size))) / 2, 170 + size * 1.1), l2, anton(size))
+    kick = "ÜNLÜLER SERİSİ" if lang == "tr" else "LEGENDS SERIES"
+    f = mont(24, 800); kicker(im, (W - d.textlength(kick, font=f) - 48) / 2, 150, kick)
+    c1 = f"{len(S.get('questions') or [])} SORU" if lang == "tr" else f"{len(S.get('questions') or [])} QUESTIONS"
+    c2 = (m.get("thumb_badge") or ("SADECE GERÇEK HAYRANLAR 30/30" if lang == "tr" else "ONLY TRUE FANS GET 30/30")).strip()
+    c2 = c2.replace("i", "İ").upper() if lang == "tr" else c2.upper()
+    fw = mont(24, 800); wid = d.textlength(c1, font=fw) + 40 + 14 + d.textlength(c2, font=fw) + 40
+    x = chip(im, (W - wid) / 2, 570, c1) + 14; chip(im, x, 570, c2, fill=True)
+    im.convert("RGB").save(out, quality=92)
+    return out
+
+
 def make(S, out, lang=None):
     lang = lang or S.get("lang", "tr"); m = S.get("meta") or {}
+    th = (S.get("theme") or "").replace("İ", "i").lower()
+    if "ünlüler serisi" in th or "legends series" in th:
+        return make_celeb(S, out, lang)
     raw = (m.get("thumb_top") or S.get("title") or "").strip()
     top = raw.replace("i", "İ").upper() if lang == "tr" else raw.upper()
     badge = (m.get("thumb_badge") or "").strip()

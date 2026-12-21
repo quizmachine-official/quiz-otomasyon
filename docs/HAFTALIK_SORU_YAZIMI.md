@@ -60,7 +60,9 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
   hiç sormadan). Özel hayat, ilişkiler, sağlık, dedikodu, siyasi görüşler, tartışmalı olaylar YOK; kişiyi küçük
   düşüren ya da alay eden soru/yorum YOK. Kişi fotoğrafı KULLANILMAZ: `img` ve `thumb_img` için kişinin kendisini
   değil, ilgili yer/nesneyi seç (stadyum, spor salonu, film şehri, şehir manzarası; afiş ve logo değil).
-  Tema: "Ünlüler Serisi: İsim"; başlık "... | Ünlüler Serisi".
+  Tema: "Ünlüler Serisi: İsim"; başlık "... | Ünlüler Serisi". Bu setlerde `thumb_top` sadece kişinin adı olsun
+  (ör. "Kemal Sunal"), `thumb_style` sporcular için "spor", oyuncular için "film"; `thumb_badge` kısa bir merak
+  cümlesi (ör. "SADECE GERÇEK HAYRANLAR 30/30"). Kapak otomatik olarak isim ağırlıklı düzende üretilir.
 - Kalan günler: özel günler (bayramlar, anma günleri, yılbaşı vb.), trendler ve popüler kültür (dizi, müzik,
   oyun; sadece isim ve bilgi, şarkı sözü yok), iyi giden konuların yeni versiyonları. Sınav konuları (KPSS, ehliyet)
   en fazla iki haftada bir.

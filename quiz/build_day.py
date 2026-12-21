@@ -57,7 +57,7 @@ def assemble(G, lang, series, theme):
     rows = [["0–10", ""], ["11–20", ""], ["21–26", ""], ["27–30", ""]]
     for r, lab in zip(rows, G.get("score_labels", [])): r[1] = lab
     S = {
-        "lang": lang, "brand": CFG["channels"][lang]["brand"], "title": G.get("screen_title", theme.upper())[:24],
+        "lang": lang, "theme": theme, "brand": CFG["channels"][lang]["brand"], "title": G.get("screen_title", theme.upper())[:24],
         "intro_big": s["intro_big"].format(n=n), "intro_sub": s["intro_sub"], "intro_note": s["intro_note"],
         "intro_bubble": G.get("intro_bubble", ""), "q_label": s["q_label"], "section_range": s["section_range"],
         "score_title": s["score_title"], "score_rows": rows, "score_cta": s["score_cta"],
@@ -65,7 +65,7 @@ def assemble(G, lang, series, theme):
         "section_bubbles": G.get("section_bubbles", {}), "music": music_for(series, theme),
         "reel_music": "neseli" if music_for(series, theme) != "neseli" else "yarisma",
         "bg_motif": motif_for(theme), "questions": G["questions"],
-        "meta": {k: G.get(k) for k in ("youtube_title", "youtube_intro", "tags", "thumb_top", "thumb_badge", "thumb_img",
+        "meta": {k: G.get(k) for k in ("youtube_title", "youtube_intro", "tags", "thumb_top", "thumb_badge", "thumb_img", "thumb_style",
                                        "reel_caption", "carousel_caption", "reel_picks", "carousel_picks", "story_pick")},
     }
     return S
