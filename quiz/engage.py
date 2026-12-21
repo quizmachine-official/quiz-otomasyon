@@ -31,7 +31,11 @@ FIRST = {
 }
 
 # Konuya göre oynatma listeleri (anahtar kelimeler tema adında aranır)
-PLAYLISTS = [
+PLAYLISTS = [  # ilk eşleşen kazanır: seriler en üstte
+    (("81 il serisi", "us states series"), "81 İl Serisi", "US States Series"),
+    (("ülkeler serisi", "countries series"), "Ülkeler Serisi", "Countries Series"),
+    (("takımlar serisi", "club series"), "Takımlar Serisi", "Club Series"),
+    (("topluluklar serisi", "peoples series"), "Topluluklar Serisi", "Peoples Series"),
     (("coğrafya", "dağ", "şehir", "ülke", "nehir", "geograph", "mountain", "cities", "countr", "river"),
      "Coğrafya Testleri", "Geography Quizzes"),
     (("tarih", "uygarlık", "osmanlı", "antik", "mitoloji", "imparator", "history", "civiliz", "empire", "myth"),
@@ -50,7 +54,7 @@ def playlist_name(theme, lang, kind):
     i = 0 if lang == "tr" else 1
     if kind == "short":
         return SHORTS[i]
-    t = (theme or "").lower()
+    t = (theme or "").replace("İ", "i").replace("I", "ı").lower()
     for keys, tr, en in PLAYLISTS:
         if any(k in t for k in keys):
             return (tr, en)[i]

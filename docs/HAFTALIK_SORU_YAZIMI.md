@@ -5,7 +5,8 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
 
 ## Adımlar
 1. `config/calendar.csv` dosyasından önümüzdeki 7 günün satırlarını oku (görevin çalıştığı günün ertesi gününden başlayarak).
-   Takvimde olmayan gün için `quiz/build_day.py` içindeki `AUTO_THEMES` listesinden, son 30 günde kullanılmamış bir tema seç.
+   Takvimde olmayan gün için aşağıdaki "Haftalık düzen ve seriler" bölümüne göre tema seç ve o günün satırını
+   `config/calendar.csv` dosyasına da ekle (takvime sadece yeni satır eklenebilir, var olan satırlar değiştirilmez).
    `config/channels.yaml` → `series_fallback` listesindeki seriler şimdilik "Temalı Test" olarak yazılır (o günün temasıyla).
 2. Zaten var olan `sets/TARİH_DİL.json` dosyalarına dokunma (elle düzeltilmiş olabilir).
 3. Her gün × her dil (tr, en) için bir set yaz: `sets/YYYY-AA-GG_tr.json` ve `sets/YYYY-AA-GG_en.json`.
@@ -20,9 +21,36 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
    - 30 soru: 10 kolay, 10 orta, 6 zor, 4 uzman, bu sırayla (`lvl`: easy/medium/hard/expert).
    - Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
    - Tam 4 soruda `fact` (bilgi kartı).
+   - Görseller: her soruya `img` alanı ekle: Vikipedi'de (İngilizce) aranacak 1-4 kelimelik İngilizce arama
+     ifadesi (ör. "Pizza margherita", "Mount Nemrut", "Seyhan River"). Görsel soruyla ilgili olmalı ama CEVABI
+     ELE VERMEMELİ (ör. "Pizza hangi ülkenin?" → "Pizza margherita" olur, "Italy" olmaz). Görselde insan olacak
+     konular (kişiler, ünlüler, sanatçılar, futbolcular, topluluk insanları) için `img` YAZMA; yer, nesne, yapı,
+     yemek, doğa, stadyum, bayrak gibi konular seç. Logo, film/dizi afişi, albüm kapağı isteme.
+   - Kapak: sete `thumb_img` alanı ekle: kapakta merak uyandıracak, alışılmadık ama konuyla ilgili bir görselin
+     İngilizce arama ifadesi (ör. dünya mutfakları için pizza değil "Mole poblano"; futbol için "Estadio Centenario").
+     İnsan içeren görsel seçme.
 5. Her seti yazdıktan sonra her cevabı ayrıca kontrol et (gerekirse web araması). Emin olmadığın soruyu değiştir.
 6. Biçim denetimi: `python -m quiz.check_sets sets/....json` → hepsi ✓ olana kadar düzelt.
 7. Commit ve push: `git add sets && git commit -m "Haftalık soru setleri ..." && git push`.
+
+## Haftalık düzen ve seriler
+Kanal verisine göre en iyi giden konular: Türk kültürü ve özel günler, mitoloji, karşılaştırma ("hangisi daha
+büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvanlar, dağlar. Takvim boşsa bu düzeni izle:
+- **81 İl Serisi** (haftada 2-3 gün): plaka sırasıyla devam et. Son yazılan ilin plakasını takvimden/`sets/`ten bul,
+  bir sonrakini yaz. Tema: "81 İl Serisi NN: İlAdı"; başlık: "İlAdı Testi: ... | 81 İl Serisi #NN".
+  Sorular: ilin tarihi, coğrafyası, yemekleri, ünlü yapıları, ilçeleri, gelenekleri, ekonomisi (kalıcı bilgiler).
+  İngilizce kanalda aynı günler **US States Series** (alfabetik sırayla bir sonraki eyalet).
+- **Ülkeler Serisi** (haftada 1): ülkenin tarihi, coğrafyası, mutfağı, kültürü. Türk kanalında Türk dünyası ve
+  Türkiye'nin ilgisini çeken ülkeleri öne al.
+- **Takımlar Serisi** (haftada 1): Süper Lig kulüpleri kuruluş yılı sırasıyla (Beşiktaş 1903, Galatasaray 1905,
+  Fenerbahçe 1907, ...); İngilizcede Premier League kulüpleri alfabetik. Sadece kalıcı bilgiler: kuruluş, renkler,
+  stadyum, tarihî başarılar. Güncel kadro, puan durumu yok; rakip kulüplere laf atma yok.
+- **Topluluklar Serisi** (iki haftada 1): halklar ve topluluklar (ör. Yörükler, Türk dünyası halkları; İngilizcede
+  Vikingler, Maya gibi). Sadece kültür, tarih, gelenek, dil, mutfak. Saygılı dil; siyaset, kalıp yargı, gruplar
+  arası kıyas YOK.
+- Kalan günler: özel günler (bayramlar, anma günleri, yılbaşı vb.), trendler ve popüler kültür (dizi, müzik,
+  oyun; sadece isim ve bilgi, şarkı sözü yok), iyi giden konuların yeni versiyonları. Sınav konuları (KPSS, ehliyet)
+  en fazla iki haftada bir.
 
 ## Dosya biçimi
 ```json
@@ -36,10 +64,11 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
  "tags": ["8-12 etiket"],
  "thumb_top": "COĞRAFYA",
  "thumb_badge": "NEHİRLER, GÖLLER, ADALAR",
+ "thumb_img": "Amazon River aerial",
  "reel_caption": "Reel/Shorts açıklaması + 4 hashtag",
  "carousel_caption": "Carousel açıklaması + 4 hashtag",
  "questions": [
-   {"q": "Soru?", "opts": ["A", "B", "C", "D"], "a": 2, "why": "Kısa açıklama.", "lvl": "easy",
+   {"q": "Soru?", "opts": ["A", "B", "C", "D"], "a": 2, "why": "Kısa açıklama.", "lvl": "easy", "img": "Seyhan River",
     "bubble_ask": "isteğe bağlı", "bubble_reveal": "isteğe bağlı", "fact": "isteğe bağlı"}
  ],
  "reel_picks": [7, 14, 21, 26],
