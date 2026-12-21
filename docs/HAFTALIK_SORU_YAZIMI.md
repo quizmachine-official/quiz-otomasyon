@@ -36,7 +36,7 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
 ## Haftalık düzen ve seriler
 Kanal verisine göre en iyi giden konular: Türk kültürü ve özel günler, mitoloji, karşılaştırma ("hangisi daha
 büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvanlar, dağlar. Takvim boşsa bu düzeni izle:
-- **81 İl Serisi** (haftada 2-3 gün): plaka sırasıyla devam et. Son yazılan ilin plakasını takvimden/`sets/`ten bul,
+- **81 İl Serisi** (haftada 1 gün, kullanıcı isteği): plaka sırasıyla devam et. Son yazılan ilin plakasını takvimden/`sets/`ten bul,
   bir sonrakini yaz. Tema: "81 İl Serisi NN: İlAdı"; başlık: "İlAdı Testi: ... | 81 İl Serisi #NN".
   Sorular: ilin tarihi, coğrafyası, yemekleri, ünlü yapıları, ilçeleri, gelenekleri, ekonomisi (kalıcı bilgiler).
   İngilizce kanalda aynı günler **US States Series** (alfabetik sırayla bir sonraki eyalet).
