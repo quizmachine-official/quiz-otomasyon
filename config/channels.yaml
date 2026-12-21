@@ -55,13 +55,12 @@ channels:
     youtube:
       enabled: true
       video_time: "01:00"         # ABD doğu 17:00, batı 14:00
-      shorts:                     # video 00:00'da (ertesi gün) çıkar; Shorts ondan sonra
+      second_video: false         # kullanıcı kararı (21 Ara): global kanalda günde tek uzun video
+      shorts:                     # video 01:00'da (ertesi gün) çıkar; Shorts ondan sonra (tek video → 4 Shorts)
+        - {level: easy, time: "+1 12:00"}
         - {level: medium, time: "+1 14:00"}
         - {level: hard, time: "+1 17:00"}
-      video_time_b: "18:00"       # ABD doğu 10:00
-      shorts_b:
-        - {level: medium, time: "19:30"}
-        - {level: hard, time: "+1 12:00"}
+        - {level: expert, time: "+1 20:00"}
       category_id: "27"
       default_language: en
     instagram:

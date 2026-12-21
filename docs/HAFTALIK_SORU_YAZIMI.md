@@ -6,7 +6,8 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
 ## Günde 2 video (kullanıcı isteği, 21 Aralık 2026)
 Her gün iki uzun video çıkar: **ana video** (`config/calendar.csv`, set dosyası `sets/TARİH_DİL.json`, TR 18:00)
 ve **ikinci video** (`config/calendar_b.csv`, set dosyası `sets/TARİH_DİL_b.json`, TR 13:00). Yani haftada
-dil başına 14 set yazılır. Seriler (81 İl, Ülkeler, Futbol Günü, ünlü serileri) ana takvimde kalır;
+Türkçe için haftada 14 set yazılır. **Global (İngilizce) kanal günde TEK video yayınlar** (kullanıcı kararı):
+İngilizce için sadece ana setler (`_en.json`) yazılır, `_en_b.json` YAZILMAZ; calendar_b.csv'deki en_theme kullanılmaz. Seriler (81 İl, Ülkeler, Futbol Günü, ünlü serileri) ana takvimde kalır;
 ikinci takvim serbest konulara (özel günler, trendler, popüler kültür, iyi giden konuların yeni versiyonları,
 iki haftada bir sınav konusu) ayrılır. Aynı gün iki videonun konusu birbirine benzemesin; iki takvim birlikte
 düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` satırları da aynı sütunlara sahiptir.

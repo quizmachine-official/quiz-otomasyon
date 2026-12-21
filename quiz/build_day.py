@@ -308,6 +308,8 @@ def build_slot(day, slot, row, langs, offline_sets, out, record):
     row["_series_native"] = series == series_native
     manifest = {"date": str(day), "series": series, "row": row, "entries": [], "warnings": [], "sets": {}}
     for lang in langs:
+        if slot and CFG["channels"][lang]["youtube"].get("second_video") is False:
+            continue  # bu kanalda günde tek uzun video
         theme = row[f"{lang}_theme"]
         log(f"[{lang}] tema: {theme} ({series})")
         if offline_sets and lang in offline_sets:
