@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:54:11.479916+03:00",
+ "updated": "2026-12-21T10:48:33.537388+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -19,7 +19,7 @@
       "published": "2026-12-21T06:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration": 87,
@@ -97,7 +97,7 @@
       "published": "2026-12-20T16:30:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 375,
+      "views": 374,
       "likes": 1,
       "comments": 2,
       "duration": 82,
@@ -123,7 +123,7 @@
       "published": "2026-12-20T12:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 283,
+      "views": 276,
       "likes": 3,
       "comments": 2,
       "duration": 86,
@@ -136,7 +136,7 @@
       "published": "2026-12-20T09:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 690,
+      "views": 689,
       "likes": 2,
       "comments": 2,
       "duration": 82,
@@ -396,7 +396,7 @@
       "published": "2026-12-16T15:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 839,
@@ -1241,7 +1241,7 @@
       "published": "2026-12-20T18:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 14,
+      "views": 11,
       "likes": 1,
       "comments": 1,
       "duration": 95,
@@ -1280,7 +1280,7 @@
       "published": "2026-12-20T11:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -2442,13 +2442,13 @@
    "date": "2026-12-21",
    "tr_yt_subs": 13,
    "tr_yt_views": 10767,
-   "tr_yt_short_views": 10837,
-   "tr_yt_long_views": 45,
+   "tr_yt_short_views": 10829,
+   "tr_yt_long_views": 44,
    "tr_ig_followers": 1,
    "tr_ig_likes": 3,
    "en_yt_subs": 3,
    "en_yt_views": 707,
-   "en_yt_short_views": 728,
+   "en_yt_short_views": 723,
    "en_yt_long_views": 8,
    "en_ig_followers": 0,
    "en_ig_likes": 0,
@@ -2515,7 +2515,7 @@
      "sub": "soru 1/3",
      "theme": "Uzay ve Gökyüzü",
      "at": "2026-12-21T10:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2526,7 +2526,7 @@
      "sub": "soru 2/3",
      "theme": "Uzay ve Gökyüzü",
      "at": "2026-12-21T10:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2537,7 +2537,7 @@
      "sub": "soru 3/3",
      "theme": "Uzay ve Gökyüzü",
      "at": "2026-12-21T10:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2987,7 +2987,10 @@
    "tr": "Kelimeler & Sayılar",
    "en": "Words & Numbers",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Sanat, Dil ve Edebiyat Testleri",
+   "playlist_en": "Art, Language & Literature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-10",
@@ -2995,7 +2998,10 @@
    "tr": "Nobel Ödülleri",
    "en": "The Nobel Prize",
    "special": "10 Aralık: Nobel ödül töreni, İnsan Hakları Günü",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Genel Kültür Testleri",
+   "playlist_en": "General Knowledge Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-11",
@@ -3003,7 +3009,10 @@
    "tr": "Dağlar ve Zirveler",
    "en": "Mountains & Peaks",
    "special": "11 Aralık: Dünya Dağ Günü",
-   "instagram": "Reel + Carousel"
+   "instagram": "Reel + Carousel",
+   "playlist_tr": "Coğrafya Testleri",
+   "playlist_en": "Geography Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-12",
@@ -3011,7 +3020,10 @@
    "tr": "Spor: Olimpiyatlar",
    "en": "Sports: The Olympics",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Spor Testleri",
+   "playlist_en": "Sports Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-13",
@@ -3019,7 +3031,10 @@
    "tr": "Hayvanlar Alemi",
    "en": "Animal Kingdom",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Bilim ve Doğa Testleri",
+   "playlist_en": "Science & Nature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-14",
@@ -3027,7 +3042,10 @@
    "tr": "Bilim: İnsan Vücudu",
    "en": "Science: The Human Body",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Bilim ve Doğa Testleri",
+   "playlist_en": "Science & Nature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-15",
@@ -3035,7 +3053,10 @@
    "tr": "Türkiye'nin Şehirleri",
    "en": "Cities of Europe",
    "special": "Temalar kanala göre farklı",
-   "instagram": "Reel + Carousel"
+   "instagram": "Reel + Carousel",
+   "playlist_tr": "Coğrafya Testleri",
+   "playlist_en": "Geography Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-16",
@@ -3043,7 +3064,10 @@
    "tr": "Ülkeler: Hangisi daha büyük, kalabalık, eski?",
    "en": "Countries: Which is bigger, older, more populous?",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Coğrafya Testleri",
+   "playlist_en": "Geography Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-17",
@@ -3051,7 +3075,10 @@
    "tr": "Mevlâna ve Tasavvuf Kültürü",
    "en": "Aviation & Inventions",
    "special": "TR: 17 Aralık Şeb-i Arus | Global: 17 Aralık 1903 Wright Kardeşler'in ilk uçuşu",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Genel Kültür Testleri",
+   "playlist_en": "Science & Nature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-18",
@@ -3059,7 +3086,10 @@
    "tr": "Sanat: Ressamlar ve Ünlü Tablolar",
    "en": "Art: Famous Painters & Paintings",
    "special": "",
-   "instagram": "Reel + Carousel"
+   "instagram": "Reel + Carousel",
+   "playlist_tr": "Sanat, Dil ve Edebiyat Testleri",
+   "playlist_en": "Art, Language & Literature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-19",
@@ -3067,7 +3097,10 @@
    "tr": "Atasözleri ve Deyimler",
    "en": "English Idioms",
    "special": "Seri kanala göre farklı",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Sanat, Dil ve Edebiyat Testleri",
+   "playlist_en": "Art, Language & Literature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-20",
@@ -3075,7 +3108,10 @@
    "tr": "Mitoloji: Tanrılar ve Kahramanlar",
    "en": "Mythology: Gods & Heroes",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Tarih ve Mitoloji Testleri",
+   "playlist_en": "History & Mythology Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-21",
@@ -3083,7 +3119,10 @@
    "tr": "Uzay ve Gökyüzü",
    "en": "Space & the Night Sky",
    "special": "21 Aralık: Kış gündönümü, yılın en uzun gecesi",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Bilim ve Doğa Testleri",
+   "playlist_en": "Science & Nature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-22",
@@ -3091,7 +3130,10 @@
    "tr": "Yemek: Dünya Mutfakları",
    "en": "Food: World Cuisines",
    "special": "",
-   "instagram": "Reel + Carousel"
+   "instagram": "Reel + Carousel",
+   "playlist_tr": "Genel Kültür Testleri",
+   "playlist_en": "General Knowledge Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-23",
@@ -3099,7 +3141,10 @@
    "tr": "İcatlar ve Keşifler",
    "en": "Inventions & Discoveries",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Bilim ve Doğa Testleri",
+   "playlist_en": "Science & Nature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-24",
@@ -3107,7 +3152,10 @@
    "tr": "Türk Edebiyatı",
    "en": "Classic Literature",
    "special": "Temalar kanala göre farklı",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Sanat, Dil ve Edebiyat Testleri",
+   "playlist_en": "Art, Language & Literature Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-25",
@@ -3115,7 +3163,10 @@
    "tr": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
    "en": "Christmas Around the World",
    "special": "Global: Noel. TR'de dini gün olarak işlenmiyor",
-   "instagram": "Reel + Carousel"
+   "instagram": "Reel + Carousel",
+   "playlist_tr": "Coğrafya Testleri",
+   "playlist_en": "Special Day Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-26",
@@ -3123,7 +3174,10 @@
    "tr": "Matematik: giderek zorlaşan işlemler",
    "en": "Mental Math Challenge",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Zeka ve Mantık Testleri",
+   "playlist_en": "Brain Teasers & Logic",
+   "questions": "30"
   },
   {
    "date": "2026-12-27",
@@ -3131,31 +3185,43 @@
    "tr": "Spor: Futbol Tarihi",
    "en": "Sports: Football History",
    "special": "",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Spor Testleri",
+   "playlist_en": "Sports Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-28",
-   "series": "Kolaydan Zora",
-   "tr": "Genel Kültür (karışık)",
-   "en": "General Knowledge (mixed)",
-   "special": "",
-   "instagram": "Reel + Story"
+   "series": "Temalı Test",
+   "tr": "2026'nın Özeti: Yılın olayları, rekorları ve trendleri",
+   "en": "2026 Year in Review",
+   "special": "Yıl sonu. Sadece kesinleşmiş, iyi belgelenmiş 2026 olayları; web'den doğrula",
+   "instagram": "Reel + Story",
+   "playlist_tr": "Özel Gün Testleri",
+   "playlist_en": "Special Day Quizzes",
+   "questions": "30"
   },
   {
    "date": "2026-12-29",
-   "series": "Kim Söyledi?",
-   "tr": "Ünlü Sözler",
-   "en": "Famous Quotes",
-   "special": "",
-   "instagram": "Reel + Carousel"
+   "series": "Temalı Test",
+   "tr": "81 İl Serisi 01: Adana",
+   "en": "US States Series: Alabama",
+   "special": "81 İl serisi (haftada 1, plaka sırası) / US States (alfabetik)",
+   "instagram": "Reel + Carousel",
+   "playlist_tr": "81 İl Serisi",
+   "playlist_en": "US States Series",
+   "questions": "20"
   },
   {
    "date": "2026-12-30",
    "series": "Temalı Test",
-   "tr": "Müzik ve Enstrümanlar",
-   "en": "Music & Instruments",
-   "special": "",
-   "instagram": "Reel + Story"
+   "tr": "Ülkeler Serisi 01: Afganistan",
+   "en": "Countries Series #1: Afghanistan",
+   "special": "Ülkeler serisi (haftada 1): BM üyesi ülkeler alfabetik sırayla (TR: Türkçe adlarla Türk alfabesi, EN: İngilizce adlarla). Siyaset yok; coğrafya, tarih, kültür, mutfak",
+   "instagram": "Reel + Story",
+   "playlist_tr": "Ülkeler Serisi",
+   "playlist_en": "Countries Series",
+   "questions": "20"
   },
   {
    "date": "2026-12-31",
@@ -3163,31 +3229,43 @@
    "tr": "Yılbaşı: Dünyada Yeni Yıl Gelenekleri",
    "en": "New Year's Traditions Around the World",
    "special": "31 Aralık: Yılbaşı gecesi",
-   "instagram": "Reel + Carousel"
+   "instagram": "Reel + Carousel",
+   "playlist_tr": "Özel Gün Testleri",
+   "playlist_en": "Special Day Quizzes",
+   "questions": "30"
   },
   {
    "date": "2027-01-01",
-   "series": "Mantık Soruları",
+   "series": "Temalı Test",
    "tr": "Yeni yıla zihin açıcı mantık soruları",
    "en": "New Year Brain Teasers",
    "special": "1 Ocak: Yeni yıl",
-   "instagram": "Reel + Story"
+   "instagram": "Reel + Story",
+   "playlist_tr": "Özel Gün Testleri",
+   "playlist_en": "Special Day Quizzes",
+   "questions": "30"
   },
   {
    "date": "2027-01-02",
-   "series": "Hafıza Testi",
-   "tr": "Gör, hatırla, cevapla",
-   "en": "See it, remember it, answer it",
-   "special": "",
-   "instagram": "Reel + Story"
+   "series": "Temalı Test",
+   "tr": "Atasözleri ve Deyimler #2: Bu sözün devamı ne?",
+   "en": "Guess the Flag",
+   "special": "İyi giden konunun devamı",
+   "instagram": "Reel + Story",
+   "playlist_tr": "Sanat, Dil ve Edebiyat Testleri",
+   "playlist_en": "Geography Quizzes",
+   "questions": "30"
   },
   {
    "date": "2027-01-03",
    "series": "Temalı Test",
-   "tr": "Osmanlı Tarihi",
-   "en": "Great Empires of History",
-   "special": "Temalar kanala göre farklı",
-   "instagram": "Reel + Story"
+   "tr": "Takımlar Serisi: Beşiktaş (kuruluş sırasına göre, 1903)",
+   "en": "Club Series: Arsenal",
+   "special": "Takımlar serisi: Süper Lig kulüpleri kuruluş yılına göre / Premier League kulüpleri. Sadece kulüp tarihi, stadyum, kupalar gibi kalıcı bilgiler",
+   "instagram": "Reel + Story",
+   "playlist_tr": "Takımlar Serisi",
+   "playlist_en": "Club Series",
+   "questions": "20"
   }
  ],
  "todos": [
@@ -3242,27 +3320,27 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-21T06:53:00Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50746530493"
+    "at": "2026-12-21T07:47:48Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50754269889"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 872,
+   "used": 883,
    "limit": 2000,
-   "used_usd": 5.14,
+   "used_usd": 5.19,
    "limit_usd": 12.0,
-   "per_day_usd": 0.488,
-   "projected_usd": 10.36,
-   "per_month_usd": 15.12,
-   "per_day": 84,
-   "projected": 1767,
-   "per_month_at_pace": 2591,
+   "per_day_usd": 0.495,
+   "projected_usd": 10.48,
+   "per_month_usd": 15.35,
+   "per_day": 85,
+   "projected": 1790,
+   "per_month_at_pace": 2635,
    "by_workflow": {
     "Günlük üretim": 446,
     "Instagram paylaşımları": 220,
-    "İstatistik": 86,
-    "Seslendirmeli video testi": 46,
+    "İstatistik": 88,
+    "Seslendirmeli video testi": 55,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
     "Instagram yükleme testi": 14,
