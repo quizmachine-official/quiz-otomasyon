@@ -320,6 +320,12 @@ def main():
                          "special": r.get("special"), "instagram": r.get("instagram"),
                          "playlist_tr": r.get("playlist_tr"), "playlist_en": r.get("playlist_en"), "questions": r.get("questions")}
                         for r in rows if "2026-12-09" <= r["date"] <= str(today + timedelta(days=50))]
+    cb = os.path.join(ROOT, "config", "calendar_b.csv")
+    if os.path.exists(cb):
+        with open(cb, encoding="utf-8") as f:
+            data["calendar_b"] = [{"date": r["date"], "tr": r["tr_theme"], "en": r["en_theme"], "playlist_tr": r.get("playlist_tr"),
+                                   "playlist_en": r.get("playlist_en"), "questions": r.get("questions")}
+                                  for r in csv.DictReader(f) if str(today) <= r["date"] <= str(today + timedelta(days=50))]
     tp = os.path.join(ROOT, "config", "todos.yaml")
     data["todos"] = yaml.safe_load(open(tp, encoding="utf-8")) if os.path.exists(tp) else []
     sets = sorted(os.path.basename(p)[:10] for p in glob.glob(os.path.join(ROOT, "sets", "*_tr.json")))
