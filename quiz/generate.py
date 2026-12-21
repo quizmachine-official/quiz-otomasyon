@@ -86,8 +86,8 @@ def check_set(S, lang):
     """Biçim hatalarını listeler; boş liste = sorun yok."""
     errs = []
     qs = S.get("questions", [])
-    if len(qs) != 30:
-        errs.append(f"30 soru yerine {len(qs)} soru var")
+    if len(qs) not in (20, 30):
+        errs.append(f"20 ya da 30 soru olmalı, {len(qs)} soru var")
     used = db.load(lang)
     seen = []
     for i, q in enumerate(qs):
