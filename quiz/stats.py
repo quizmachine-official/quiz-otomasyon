@@ -327,7 +327,7 @@ def main():
                   "cancel": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/actions/workflows/cancel.yml",
                   "previews": f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'quizmachine-official/quiz-otomasyon')}/issues?q=label%3Aonizleme"},
     }
-    data["goals"] = {"ypp_subs": 1000, "ypp_watch_hours": 4000, "ypp_short_views_90d": 10_000_000,
+    data["goals"] = {"ypp_subs": 1000, "ypp_watch_hours": 8000, "ypp_short_views_90d": 20_000_000,  # 1 Şubat 2027 sonrası yeni başvurular
                      "ypp_lite": {"subs": 500, "uploads_90d": 3, "watch_hours": 3000, "short_views_90d": 3_000_000},
                      "ig_milestones": [100, 1000, 10000]}
     json.dump(data, open(os.path.join(OUT, "data.json"), "w"), ensure_ascii=False, indent=1)
