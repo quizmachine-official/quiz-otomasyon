@@ -240,7 +240,25 @@ def manifest_entries(S, files, day, row):
     title = (row.get(f"{lang}_title") if row.get("_series_native") else "") or m.get("youtube_title") or S["title"]
     from quiz import images
     cr = images.credit_block(S, lang=lang)
+    chap = ""
+    if S.get("_chapters"):  # YouTube bölümleri: ilki 00:00, her biri en az 10 sn, en az 3 tane
+        def ts(x):
+            x = int(x); return f"{x // 60:02d}:{x % 60:02d}"
+        L = {"intro": "Giriş" if lang == "tr" else "Intro", "score": "Puan tablosu" if lang == "tr" else "Score table"}
+        lines = []
+        for t0, kind, lvl, a, b in S["_chapters"]:
+            if kind == "section":
+                nm = s["levels"].get(lvl, lvl)
+                label = (f"{nm.title()} sorular ({a}–{b})" if lang == "tr" else f"{nm.capitalize()} questions ({a}–{b})")
+            else:
+                label = L[kind]
+            if lines and t0 - lines[-1][0] < 10:
+                continue
+            lines.append((t0, label))
+        if len(lines) >= 3:
+            chap = ("Bölümler:" if lang == "tr" else "Chapters:") + "\n" + "\n".join(f"{ts(t0)} {lb}" for t0, lb in lines)
     desc = f'{m.get("youtube_intro", "")}\n\n{s["description_tail"]}\n\n{" ".join(s["hashtags"])}'.strip()
+    if chap: desc = desc + "\n\n" + chap
     if cr: desc = (desc + "\n\n" + cr)[:4900]
     tags = (m.get("tags") or [])[:15]
     E = []

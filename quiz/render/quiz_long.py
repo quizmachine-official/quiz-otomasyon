@@ -585,6 +585,13 @@ def main():
 
 def render_frames(S, out):
     scenes = timeline(S)
+    t = 0.0; ch = []  # YouTube bölümleri (chapters) için başlangıç zamanları
+    for k, d, kw in scenes:
+        if k == "intro": ch.append([0.0, "intro", None, None, None])
+        elif k == "section": ch.append([t, "section", kw["lvl"], kw["a"], kw["b"]])
+        elif k == "score": ch.append([t, "score", None, None, None])
+        t += d
+    S["_chapters"] = ch
     work = os.path.splitext(out)[0] + "_parts"; os.makedirs(work, exist_ok=True)
     init(S.get("bg_motif"))
     picks = [("intro", 3.0, {}), ("section", 1.2, scenes[1][2]),
