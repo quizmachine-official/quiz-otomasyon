@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:27:57.444081+03:00",
+ "updated": "2026-12-21T09:31:58.795299+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -954,7 +954,8 @@
       "url": "https://www.instagram.com/reel/DgvGVtIBAX2/"
      }
     ]
-   }
+   },
+   "ypp": null
   },
   "en": {
    "name": "Quiz Machine",
@@ -1053,7 +1054,7 @@
       "publish_at": null,
       "privacy": "public",
       "views": 11,
-      "likes": 0,
+      "likes": 1,
       "comments": 1,
       "duration": 95,
       "short": true,
@@ -1065,7 +1066,7 @@
       "published": "2026-12-20T16:00:26Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 14,
+      "views": 13,
       "likes": 1,
       "comments": 1,
       "duration": 94,
@@ -1078,7 +1079,7 @@
       "published": "2026-12-20T14:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 17,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -1891,10 +1892,14 @@
       "url": "https://www.instagram.com/reel/Dgvy0tmM-x5/"
      }
     ]
-   }
+   },
+   "ypp": null
   }
  },
- "errors": [],
+ "errors": [
+  "YouTube Analytics TR: <HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2025-12-21&endDate=2026-12-21&metrics=views%2CestimatedMinutesWatched&dimensions=creat",
+  "YouTube Analytics EN: <HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2025-12-21&endDate=2026-12-21&metrics=views%2CestimatedMinutesWatched&dimensions=creat"
+ ],
  "history": [
   {
    "date": "2026-12-09",
@@ -2876,26 +2881,26 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-21T06:27:14Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50743021732"
+    "at": "2026-12-21T06:31:07Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50743566677"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 866,
+   "used": 867,
    "limit": 2000,
-   "used_usd": 5.12,
+   "used_usd": 5.13,
    "limit_usd": 12.0,
    "per_day_usd": 0.486,
    "projected_usd": 10.34,
    "per_month_usd": 15.07,
    "per_day": 83,
-   "projected": 1754,
-   "per_month_at_pace": 2564,
+   "projected": 1756,
+   "per_month_at_pace": 2569,
    "by_workflow": {
     "Günlük üretim": 446,
     "Instagram paylaşımları": 220,
-    "İstatistik": 80,
+    "İstatistik": 81,
     "Seslendirmeli video testi": 46,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
@@ -2932,6 +2937,12 @@
   "ypp_subs": 1000,
   "ypp_watch_hours": 4000,
   "ypp_short_views_90d": 10000000,
+  "ypp_lite": {
+   "subs": 500,
+   "uploads_90d": 3,
+   "watch_hours": 3000,
+   "short_views_90d": 3000000
+  },
   "ig_milestones": [
    100,
    1000,
