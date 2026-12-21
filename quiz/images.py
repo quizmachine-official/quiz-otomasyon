@@ -84,6 +84,14 @@ def attach(S, out_dir, log=print):
                 c = f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
                 if fld == "img": q["_credit"] = c
                 if c not in credits: credits.append(c)
+    tq = (S.get("meta") or {}).get("thumb_img") or S.get("thumb_img")
+    if tq:  # kapak için merak uyandıran ayrı görsel
+        info = fetch(tq, out_dir)
+        if info:
+            S["_thumb_img"] = info["path"]
+            S["_thumb_credit"] = f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
+        else:
+            log(f"[görsel] kapak görseli bulunamadı: \"{tq}\"")
     miss = [f'{i + 1}. soru ("{q["img"]}")' for i, q in enumerate(S["questions"]) if q.get("img") and not q.get("_img")]
     if miss: log(f"[görsel] bulunamadı: {', '.join(miss)}")
     n = sum(1 for q in S["questions"] if q.get("_img"))
@@ -94,7 +102,8 @@ def attach(S, out_dir, log=print):
 def credit_block(S, idx=None, lang="tr"):
     """Açıklamaya eklenecek atıf metni (idx verilirse sadece o sorular)."""
     qs = S["questions"] if idx is None else [S["questions"][i] for i in idx if 0 <= i < len(S["questions"])]
-    cs = list(dict.fromkeys(q["_credit"] for q in qs if q.get("_credit")))
+    cs = list(dict.fromkeys(([S["_thumb_credit"]] if idx is None and S.get("_thumb_credit") else [])
+                            + [q["_credit"] for q in qs if q.get("_credit")]))
     if not cs: return ""
     head = "Görseller (Wikimedia Commons):" if lang == "tr" else "Images (Wikimedia Commons):"
     return head + "\n" + "\n".join("• " + c for c in cs)

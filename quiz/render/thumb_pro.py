@@ -176,7 +176,8 @@ def make(S, out, lang=None):
     # sağ: cam kart + fotoğraf (yoksa emoji)
     box = (760, 140, 1220, 590)
     glass(im, box, glow=acc)
-    img = next((q["_img"] for q in S.get("questions") or [] if q.get("_img") and os.path.exists(q["_img"])), None)
+    img = S.get("_thumb_img") if S.get("_thumb_img") and os.path.exists(S["_thumb_img"]) else None
+    img = img or next((q["_img"] for q in S.get("questions") or [] if q.get("_img") and os.path.exists(q["_img"])), None)
     if img:
         photo(im, (box[0] + 18, box[1] + 18, box[2] - 18, box[3] - 18), img)
     else:

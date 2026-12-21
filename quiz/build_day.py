@@ -65,7 +65,7 @@ def assemble(G, lang, series, theme):
         "section_bubbles": G.get("section_bubbles", {}), "music": music_for(series, theme),
         "reel_music": "neseli" if music_for(series, theme) != "neseli" else "yarisma",
         "bg_motif": motif_for(theme), "questions": G["questions"],
-        "meta": {k: G.get(k) for k in ("youtube_title", "youtube_intro", "tags", "thumb_top", "thumb_badge",
+        "meta": {k: G.get(k) for k in ("youtube_title", "youtube_intro", "tags", "thumb_top", "thumb_badge", "thumb_img",
                                        "reel_caption", "carousel_caption", "reel_picks", "carousel_picks", "story_pick")},
     }
     return S

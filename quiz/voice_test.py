@@ -38,8 +38,24 @@ def main(day, lang, n, out):
     print(f"SONUC ses {t1-t0:.0f} sn, çizim {t2-t1:.0f} sn, video {dur:.0f} sn")
 
 
+def thumbs(days, lang, out):
+    """Sadece kapak testi: virgülle ayrılmış günler için kapak üretir."""
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "render"))
+    import thumb_pro
+    from quiz import images
+    for day in days.split(","):
+        d = datetime.date.fromisoformat(day); row = B.calendar_row(d)
+        S = B.assemble(generate.normalize(json.load(open(f"sets/{day}_{lang}.json", encoding="utf-8"))),
+                       lang, row["series"], row[f"{lang}_theme"])
+        images.attach(S, "out/vt/img")
+        thumb_pro.make(S, os.path.join(os.path.dirname(out), f"thumb_{day}_{lang}.jpg"), lang)
+        print("SONUC kapak", day, S.get("_thumb_credit"))
+
+
 if __name__ == "__main__":
-    if sys.argv[3] == "0":
+    if sys.argv[3] == "-1":
+        thumbs(sys.argv[1], sys.argv[2], sys.argv[4])
+    elif sys.argv[3] == "0":
         shorts(sys.argv[1], sys.argv[2], sys.argv[4])
     else:
         main(sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4])
