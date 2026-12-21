@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:30:33.871855+03:00",
+ "updated": "2026-12-21T23:03:40.345548+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -8,20 +8,85 @@
    "youtube": {
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
-    "subs": 13,
-    "views": 10767,
-    "videos": 57,
+    "subs": 14,
+    "views": 11018,
+    "videos": 58,
     "verified": true,
     "list": [
+     {
+      "id": "N67haICd5aI",
+      "title": "DÜNYA MUTFAKLARI | Zor Seviye Turu #shorts",
+      "published": "2026-12-21T19:05:05Z",
+      "publish_at": "2026-12-23T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=N67haICd5aI"
+     },
+     {
+      "id": "d754SenkeeM",
+      "title": "DÜNYA MUTFAKLARI | Orta Seviye Turu #shorts",
+      "published": "2026-12-21T19:05:03Z",
+      "publish_at": "2026-12-22T18:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=d754SenkeeM"
+     },
+     {
+      "id": "mweTj0vCtp0",
+      "title": "Dünya Mutfakları Testi: Bu Yemek Nereden? 🍜",
+      "published": "2026-12-21T19:04:57Z",
+      "publish_at": "2026-12-22T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 833,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=mweTj0vCtp0"
+     },
+     {
+      "id": "umLLKMP8zwM",
+      "title": "UZAY TESTİ | Kolay Seviye Turu #shorts",
+      "published": "2026-12-21T16:30:28Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 244,
+      "likes": 2,
+      "comments": 2,
+      "duration": 87,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=umLLKMP8zwM"
+     },
+     {
+      "id": "0Y6vS5ltt5Y",
+      "title": "Yılın En Uzun Gecesi Özel: Uzay Testi 🌌",
+      "published": "2026-12-21T15:00:05Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 1,
+      "duration": 864,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=0Y6vS5ltt5Y"
+     },
      {
       "id": "l2f16BcbxoI",
       "title": "MİTOLOJİ | Uzman Seviye Turu #shorts",
       "published": "2026-12-21T12:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 60,
-      "likes": 1,
-      "comments": 0,
+      "views": 299,
+      "likes": 5,
+      "comments": 1,
       "duration": 88,
       "short": true,
       "url": "https://www.youtube.com/watch?v=l2f16BcbxoI"
@@ -32,7 +97,7 @@
       "published": "2026-12-21T09:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 40,
+      "views": 127,
       "likes": 0,
       "comments": 1,
       "duration": 86,
@@ -45,8 +110,8 @@
       "published": "2026-12-21T06:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 24,
-      "likes": 0,
+      "views": 120,
+      "likes": 1,
       "comments": 1,
       "duration": 87,
       "short": true,
@@ -92,38 +157,12 @@
       "url": "https://www.youtube.com/watch?v=JolWrL_Ei6Q"
      },
      {
-      "id": "umLLKMP8zwM",
-      "title": "UZAY TESTİ | Kolay Seviye Turu #shorts",
-      "published": "2026-12-20T19:17:28Z",
-      "publish_at": "2026-12-21T16:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 87,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=umLLKMP8zwM"
-     },
-     {
-      "id": "0Y6vS5ltt5Y",
-      "title": "Yılın En Uzun Gecesi Özel: Uzay Testi 🌌",
-      "published": "2026-12-20T19:17:20Z",
-      "publish_at": "2026-12-21T15:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 864,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=0Y6vS5ltt5Y"
-     },
-     {
       "id": "zfTOvFTYFJo",
       "title": "MİTOLOJİ | Kolay Seviye Turu #shorts",
       "published": "2026-12-20T16:30:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 384,
+      "views": 408,
       "likes": 1,
       "comments": 2,
       "duration": 82,
@@ -149,7 +188,7 @@
       "published": "2026-12-20T12:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 304,
+      "views": 345,
       "likes": 2,
       "comments": 3,
       "duration": 86,
@@ -162,7 +201,7 @@
       "published": "2026-12-20T09:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 706,
+      "views": 758,
       "likes": 2,
       "comments": 2,
       "duration": 82,
@@ -175,7 +214,7 @@
       "published": "2026-12-20T06:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 604,
+      "views": 653,
       "likes": 5,
       "comments": 1,
       "duration": 84,
@@ -188,7 +227,7 @@
       "published": "2026-12-19T16:30:12Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 988,
+      "views": 993,
       "likes": 5,
       "comments": 3,
       "duration": 82,
@@ -214,7 +253,7 @@
       "published": "2026-12-19T12:00:40Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 242,
+      "views": 241,
       "likes": 1,
       "comments": 1,
       "duration": 92,
@@ -227,7 +266,7 @@
       "published": "2026-12-19T09:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 242,
+      "views": 240,
       "likes": 1,
       "comments": 1,
       "duration": 89,
@@ -422,7 +461,7 @@
       "published": "2026-12-16T09:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 133,
+      "views": 135,
       "likes": 2,
       "comments": 2,
       "duration": 81,
@@ -526,7 +565,7 @@
       "published": "2026-12-14T15:00:09Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -825,8 +864,17 @@
     "username": "quizmakinesi",
     "followers": 1,
     "following": 0,
-    "posts": 14,
+    "posts": 15,
     "list": [
+     {
+      "id": "17903813247395248",
+      "type": "REELS",
+      "caption": "Yılın en uzun gecesinde 4 uzay sorusu! Son sorunun cevabını yorumlara yaz 🌌 #quiz #genelkü",
+      "time": "2026-12-21T19:39:49+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhOP7NrN5GJ/"
+     },
      {
       "id": "18129615751936007",
       "type": "REELS",
@@ -958,61 +1006,81 @@
    "ypp": {
     "as_of": "2026-12-19",
     "long_watch_hours_365": 0.4,
-    "long_views_365": 32,
-    "shorts_views_90": 1608,
+    "long_views_365": 36,
+    "shorts_views_90": 2051,
     "shorts_metric": "engagedViews",
     "videos": {
      "OzRhra-lzZo": {
       "avd": 34,
       "avp": 41.4
      },
+     "exrRA4HJuxc": {
+      "avd": 29,
+      "avp": 31.6
+     },
      "QEwy0Fe_98U": {
       "avd": 29,
-      "avp": 34.8
+      "avp": 34.6
      },
-     "exrRA4HJuxc": {
-      "avd": 28,
-      "avp": 30.8
+     "TKE8xnMwqy4": {
+      "avd": 36,
+      "avp": 44.5
      },
      "xNSUYZzIInY": {
       "avd": 31,
-      "avp": 36.9
+      "avp": 36.8
      },
      "qQij8lsqsLI": {
       "avd": 25,
       "avp": 30.5
      },
+     "MG-M8N9YnpY": {
+      "avd": 29,
+      "avp": 34.0
+     },
      "tPzh-lRK_B8": {
       "avd": 19,
       "avp": 53.8
      },
-     "MG-M8N9YnpY": {
-      "avd": 28,
-      "avp": 33.3
-     },
      "DogOuo1pCPs": {
       "avd": 36,
-      "avp": 44.5
+      "avp": 44.0
      },
      "B_QS7-MsQFE": {
-      "avd": 28,
-      "avp": 33.1
+      "avd": 27,
+      "avp": 31.8
      },
-     "umF7xVJO6V0": {
-      "avd": 30,
-      "avp": 37.4
+     "L9irLUAZRJA": {
+      "avd": 15,
+      "avp": 17.9
      },
-     "qVM6VhgIbcs": {
-      "avd": 178,
-      "avp": 212.7
+     "W9BQu8WlWU0": {
+      "avd": 24,
+      "avp": 27
      },
      "xw_P4knIsJ8": {
-      "avd": 33,
-      "avp": 37.2
+      "avd": 32,
+      "avp": 36.9
      },
      "ywNjFrcgRBY": {
-      "avd": 18,
-      "avp": 19.0
+      "avd": 19,
+      "avp": 20.1
+     },
+     "umF7xVJO6V0": {
+      "avd": 29,
+      "avp": 36.5
+     },
+     "qVM6VhgIbcs": {
+      "avd": 171,
+      "avp": 204.0
+     },
+     "inawpUz-rBU": {
+      "avd": 23,
+      "avp": 26.1
+     },
+     "318EE4nvMyg": {
+      "avd": 26,
+      "avp": 30.1
      },
      "2Oc6kwPCFMY": {
       "avd": 14,
@@ -1022,9 +1090,9 @@
       "avd": 24,
       "avp": 66.2
      },
-     "inawpUz-rBU": {
-      "avd": 30,
-      "avp": 33.4
+     "75cR-lHyDE4": {
+      "avd": 41,
+      "avp": 49.8
      },
      "32wixQGqKdk": {
       "avd": 10,
@@ -1082,10 +1150,6 @@
       "avd": 53,
       "avp": 13.7
      },
-     "318EE4nvMyg": {
-      "avd": 85,
-      "avp": 95.6
-     },
      "EVIjRZaqePE": {
       "avd": 38,
       "avp": 103.6
@@ -1105,6 +1169,14 @@
      "8_EHY0gb_1w": {
       "avd": 9,
       "avp": 24.9
+     },
+     "MYbvnLWjNhk": {
+      "avd": 31,
+      "avp": 3.9
+     },
+     "kJuYrqXRPIM": {
+      "avd": 181,
+      "avp": 22.8
      },
      "kvVTqt_V4QE": {
       "avd": 1,
@@ -1134,10 +1206,6 @@
       "avd": 10,
       "avp": 2.6
      },
-     "kJuYrqXRPIM": {
-      "avd": 350,
-      "avp": 44.0
-     },
      "m8QUNDunIR0": {
       "avd": 3,
       "avp": 0.8
@@ -1153,19 +1221,123 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 707,
-    "videos": 54,
+    "views": 750,
+    "videos": 57,
     "verified": true,
     "list": [
+     {
+      "id": "AmjPaqkuBKY",
+      "title": "WORLD FOOD QUIZ | Expert Level Round #shorts",
+      "published": "2026-12-21T19:05:22Z",
+      "publish_at": "2026-12-23T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 39,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=AmjPaqkuBKY"
+     },
+     {
+      "id": "Nxt_OCKkjwQ",
+      "title": "WORLD FOOD QUIZ | Hard Level Round #shorts",
+      "published": "2026-12-21T19:05:19Z",
+      "publish_at": "2026-12-23T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 39,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Nxt_OCKkjwQ"
+     },
+     {
+      "id": "T_UTYVnirm4",
+      "title": "WORLD FOOD QUIZ | Medium Level Round #shorts",
+      "published": "2026-12-21T19:05:16Z",
+      "publish_at": "2026-12-23T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=T_UTYVnirm4"
+     },
+     {
+      "id": "tsu96x49xD4",
+      "title": "WORLD FOOD QUIZ | Easy Level Round #shorts",
+      "published": "2026-12-21T19:05:14Z",
+      "publish_at": "2026-12-23T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=tsu96x49xD4"
+     },
+     {
+      "id": "lbwyZ9EyBAo",
+      "title": "World Food Quiz: Where Is This Dish From? 🍜",
+      "published": "2026-12-21T19:05:08Z",
+      "publish_at": "2026-12-22T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 905,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=lbwyZ9EyBAo"
+     },
+     {
+      "id": "XMDSj60IP8E",
+      "title": "MYTHOLOGY | Expert Level Round #shorts",
+      "published": "2026-12-21T18:00:08Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 100,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=XMDSj60IP8E"
+     },
+     {
+      "id": "L9vgImp_ayQ",
+      "title": "MYTHOLOGY | Hard Level Round #shorts",
+      "published": "2026-12-21T16:00:19Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 8,
+      "likes": 2,
+      "comments": 1,
+      "duration": 97,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=L9vgImp_ayQ"
+     },
+     {
+      "id": "xFDJVn2OUG4",
+      "title": "MYTHOLOGY | Medium Level Round #shorts",
+      "published": "2026-12-21T14:00:21Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 9,
+      "likes": 1,
+      "comments": 1,
+      "duration": 92,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=xFDJVn2OUG4"
+     },
      {
       "id": "-etZ_6qIi64",
       "title": "MYTHOLOGY | Easy Level Round #shorts",
       "published": "2026-12-21T11:00:08Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
-      "likes": 0,
-      "comments": 0,
+      "views": 11,
+      "likes": 1,
+      "comments": 1,
       "duration": 91,
       "short": true,
       "url": "https://www.youtube.com/watch?v=-etZ_6qIi64"
@@ -1280,7 +1452,7 @@
       "published": "2026-12-20T14:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 22,
+      "views": 23,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -1293,7 +1465,7 @@
       "published": "2026-12-20T11:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 10,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -1312,45 +1484,6 @@
       "duration": 884,
       "short": false,
       "url": "https://www.youtube.com/watch?v=WJRGsZYXSyc"
-     },
-     {
-      "id": "XMDSj60IP8E",
-      "title": "MYTHOLOGY | Expert Level Round #shorts",
-      "published": "2026-12-19T18:55:58Z",
-      "publish_at": "2026-12-21T18:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 100,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=XMDSj60IP8E"
-     },
-     {
-      "id": "L9vgImp_ayQ",
-      "title": "MYTHOLOGY | Hard Level Round #shorts",
-      "published": "2026-12-19T18:55:55Z",
-      "publish_at": "2026-12-21T16:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 97,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=L9vgImp_ayQ"
-     },
-     {
-      "id": "xFDJVn2OUG4",
-      "title": "MYTHOLOGY | Medium Level Round #shorts",
-      "published": "2026-12-19T18:55:52Z",
-      "publish_at": "2026-12-21T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 92,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=xFDJVn2OUG4"
      },
      {
       "id": "TSTNv0RSU9c",
@@ -1397,7 +1530,7 @@
       "published": "2026-12-19T11:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 2,
       "comments": 1,
       "duration": 94,
@@ -1813,7 +1946,7 @@
       "published": "2026-12-12T18:00:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -2085,7 +2218,7 @@
     "as_of": "2026-12-19",
     "long_watch_hours_365": 0.0,
     "long_views_365": 8,
-    "shorts_views_90": 191,
+    "shorts_views_90": 208,
     "shorts_metric": "engagedViews",
     "videos": {
      "pAo_N0FvlQU": {
@@ -2136,13 +2269,17 @@
       "avd": 33,
       "avp": 36.5
      },
+     "44OqXVNH_cI": {
+      "avd": 57,
+      "avp": 59.0
+     },
      "DLHXLRlxoTQ": {
       "avd": 29,
       "avp": 81
      },
-     "44OqXVNH_cI": {
-      "avd": 57,
-      "avp": 59.0
+     "uP72FAtbIkI": {
+      "avd": 28,
+      "avp": 26
      },
      "FpISPR9XBG4": {
       "avd": 24,
@@ -2156,41 +2293,49 @@
       "avd": 1,
       "avp": 5.0
      },
-     "uP72FAtbIkI": {
-      "avd": 28,
-      "avp": 26
+     "toHHOmVgfKw": {
+      "avd": 36,
+      "avp": 31.8
+     },
+     "Yk7yUzURo0U": {
+      "avd": 32,
+      "avp": 33.1
      },
      "gZ1qnBxeAkE": {
       "avd": 42,
       "avp": 114.3
      },
-     "Yk7yUzURo0U": {
-      "avd": 31,
-      "avp": 32.9
+     "RfGjInAyh1g": {
+      "avd": 65,
+      "avp": 70.2
      },
-     "toHHOmVgfKw": {
-      "avd": 36,
-      "avp": 31.3
+     "TS_yD88h4OE": {
+      "avd": 4,
+      "avp": 11.5
      },
      "X4wBBJZ5iow": {
       "avd": 87,
       "avp": 96.5
      },
-     "TS_yD88h4OE": {
-      "avd": 0,
-      "avp": 0
+     "oECDqxdnW2c": {
+      "avd": 61,
+      "avp": 59.5
      },
      "Ubw1lCEViuE": {
       "avd": 12,
       "avp": 34.3
      },
-     "oECDqxdnW2c": {
-      "avd": 73,
-      "avp": 71.5
+     "6nFUCmspWWw": {
+      "avd": 64,
+      "avp": 62.7
      },
      "FU8D0RqD2OM": {
       "avd": 17,
       "avp": 47.8
+     },
+     "TSTNv0RSU9c": {
+      "avd": 79,
+      "avp": 76.2
      },
      "w22cJB8DhTU": {
       "avd": 6,
@@ -2219,6 +2364,10 @@
      "FJhQjz2k5ag": {
       "avd": 6,
       "avp": 1.8
+     },
+     "QETPnhqP13M": {
+      "avd": 57,
+      "avp": 60.9
      },
      "h7-esOxJmts": {
       "avd": 0,
@@ -2440,22 +2589,22 @@
   },
   {
    "date": "2026-12-21",
-   "tr_yt_subs": 13,
-   "tr_yt_views": 10767,
-   "tr_yt_short_views": 11105,
-   "tr_yt_long_views": 48,
+   "tr_yt_subs": 14,
+   "tr_yt_views": 11018,
+   "tr_yt_short_views": 11941,
+   "tr_yt_long_views": 52,
    "tr_ig_followers": 1,
    "tr_ig_likes": 3,
    "en_yt_subs": 3,
-   "en_yt_views": 707,
-   "en_yt_short_views": 744,
+   "en_yt_views": 750,
+   "en_yt_short_views": 776,
    "en_yt_long_views": 8,
    "en_ig_followers": 0,
    "en_ig_likes": 0,
    "tr_watch_hours": 0.4,
-   "tr_shorts_90": 1608,
+   "tr_shorts_90": 2051,
    "en_watch_hours": 0.0,
-   "en_shorts_90": 191
+   "en_shorts_90": 208
   }
  ],
  "plan": [
@@ -2581,8 +2730,8 @@
      "sub": "soru 1/3",
      "theme": "Space & the Night Sky",
      "at": "2026-12-21T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18103056842407698",
      "error": null
     },
     {
@@ -2592,8 +2741,8 @@
      "sub": "soru 2/3",
      "theme": "Space & the Night Sky",
      "at": "2026-12-21T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18113257511241008",
      "error": null
     },
     {
@@ -2603,8 +2752,8 @@
      "sub": "soru 3/3",
      "theme": "Space & the Night Sky",
      "at": "2026-12-21T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17968661757250503",
      "error": null
     },
     {
@@ -2614,7 +2763,7 @@
      "sub": "Zor",
      "theme": "Mythology: Gods & Heroes",
      "at": "2026-12-21T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "xFDJVn2OUG4",
      "error": null
     },
@@ -2625,7 +2774,7 @@
      "sub": "Uzman",
      "theme": "Mythology: Gods & Heroes",
      "at": "2026-12-21T20:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2636,7 +2785,7 @@
      "sub": null,
      "theme": "Uzay ve Gökyüzü",
      "at": "2026-12-21T20:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2647,7 +2796,7 @@
      "sub": "yeni video",
      "theme": "Uzay ve Gökyüzü",
      "at": "2026-12-21T20:15:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2658,7 +2807,7 @@
      "sub": null,
      "theme": "Uzay ve Gökyüzü",
      "at": "2026-12-21T21:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2669,7 +2818,7 @@
      "sub": "Orta",
      "theme": "Uzay ve Gökyüzü",
      "at": "2026-12-21T21:30:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2680,8 +2829,8 @@
      "sub": "cevaplar",
      "theme": "Space & the Night Sky",
      "at": "2026-12-21T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18158133508527133",
      "error": null
     }
    ]
@@ -2885,8 +3034,8 @@
      "sub": null,
      "theme": "Yemek: Dünya Mutfakları",
      "at": "2026-12-22T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "mweTj0vCtp0",
      "error": null
     },
     {
@@ -2918,8 +3067,8 @@
      "sub": "Orta",
      "theme": "Yemek: Dünya Mutfakları",
      "at": "2026-12-22T21:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "d754SenkeeM",
      "error": null
     },
     {
@@ -3721,43 +3870,43 @@
  "system": {
   "sets_ready_until": "2026-12-28",
   "sets_ahead_days": 7,
-  "questions_used": 780,
+  "questions_used": 840,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-20T18:35:20Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50664011260"
+    "at": "2026-12-21T18:29:35Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50869708378"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-21T11:35:40Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50791845560"
+    "at": "2026-12-21T19:37:12Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50882379130"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-21T13:29:53Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50811467612"
+    "at": "2026-12-21T20:02:50Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50887089447"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 895,
+   "used": 948,
    "limit": 2000,
-   "used_usd": 5.22,
+   "used_usd": 5.47,
    "limit_usd": 12.0,
-   "per_day_usd": 0.461,
-   "projected_usd": 10.03,
-   "per_month_usd": 14.29,
-   "per_day": 80,
-   "projected": 1734,
-   "per_month_at_pace": 2493,
+   "per_day_usd": 0.453,
+   "projected_usd": 10.07,
+   "per_month_usd": 14.03,
+   "per_day": 81,
+   "projected": 1767,
+   "per_month_at_pace": 2498,
    "by_workflow": {
-    "Günlük üretim": 446,
-    "Instagram paylaşımları": 226,
-    "İstatistik": 92,
+    "Günlük üretim": 483,
+    "Instagram paylaşımları": 240,
+    "İstatistik": 94,
     "Seslendirmeli video testi": 55,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
@@ -3774,16 +3923,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 3.39,
+   "gemini_usd": 3.76,
    "cap_usd": 20.0,
-   "gemini_min": 223.3,
+   "gemini_min": 247.8,
    "chirp_chars": 243,
    "chirp_free": 1000000,
    "fallbacks": 5,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 296.61
+   "trial_credit_left_est": 296.24
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
