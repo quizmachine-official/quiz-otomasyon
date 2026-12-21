@@ -1,0 +1,22 @@
+name: Kanal açıklaması güncelle
+on:
+  workflow_dispatch:
+    inputs:
+      channel: {description: "tr, en ya da all", required: true, default: "all"}
+
+jobs:
+  desc:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Açıklama
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+        run: python -m quiz.channel_desc "${{ inputs.channel }}"
