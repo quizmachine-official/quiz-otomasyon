@@ -1,0 +1,192 @@
+# Ülkeler Serisi listesi (kullanıcıyla kararlaştırıldı, 21 Aralık 2026)
+# Seri bu listede alfabetik sırayla ilerler; listede olmayan ülkeler atlanır.
+# Listede olmayan küçük/az bilinen ülkeler ayda bir "Bu Ülkeleri Duydun mu?" bölümlerinde 8-10'arlı işlenir.
+tr:
+  - Afganistan
+  - Almanya
+  - Amerika Birleşik Devletleri
+  - Arjantin
+  - Arnavutluk
+  - Avustralya
+  - Avusturya
+  - Azerbaycan
+  - Bangladeş
+  - Belçika
+  - Birleşik Arap Emirlikleri
+  - Bosna-Hersek
+  - Brezilya
+  - Bulgaristan
+  - Cezayir
+  - Çekya
+  - Çin
+  - Danimarka
+  - Endonezya
+  - Estonya
+  - Etiyopya
+  - Fas
+  - Filipinler
+  - Finlandiya
+  - Fransa
+  - Gana
+  - Güney Afrika
+  - Güney Kore
+  - Gürcistan
+  - Hırvatistan
+  - Hindistan
+  - Hollanda
+  - Irak
+  - İngiltere
+  - İran
+  - İrlanda
+  - İspanya
+  - İsveç
+  - İsviçre
+  - İtalya
+  - İzlanda
+  - Japonya
+  - Kamboçya
+  - Kanada
+  - Karadağ
+  - Katar
+  - Kazakistan
+  - Kenya
+  - Kırgızistan
+  - Kolombiya
+  - Kosova
+  - Kuveyt
+  - Kuzey Makedonya
+  - Küba
+  - Libya
+  - Litvanya
+  - Lübnan
+  - Macaristan
+  - Maldivler
+  - Malezya
+  - Malta
+  - Meksika
+  - Mısır
+  - Moğolistan
+  - Moldova
+  - Nepal
+  - Nijerya
+  - Norveç
+  - Özbekistan
+  - Pakistan
+  - Peru
+  - Polonya
+  - Portekiz
+  - Romanya
+  - Rusya
+  - Sırbistan
+  - Singapur
+  - Slovakya
+  - Slovenya
+  - Somali
+  - Suriye
+  - Suudi Arabistan
+  - Şili
+  - Tacikistan
+  - Tanzanya
+  - Tayland
+  - Tunus
+  - Türkmenistan
+  - Ukrayna
+  - Umman
+  - Ürdün
+  - Venezuela
+  - Vietnam
+  - Yeni Zelanda
+  - Yunanistan
+en:
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Argentina
+  - Australia
+  - Austria
+  - Azerbaijan
+  - Bangladesh
+  - Belgium
+  - Bolivia
+  - Brazil
+  - Bulgaria
+  - Cambodia
+  - Canada
+  - Chile
+  - China
+  - Colombia
+  - Costa Rica
+  - Croatia
+  - Cuba
+  - Czechia
+  - Denmark
+  - Ecuador
+  - Egypt
+  - Estonia
+  - Ethiopia
+  - Finland
+  - France
+  - Georgia
+  - Germany
+  - Ghana
+  - Greece
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran
+  - Iraq
+  - Ireland
+  - Italy
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kazakhstan
+  - Kenya
+  - Kuwait
+  - Kyrgyzstan
+  - Lebanon
+  - Lithuania
+  - Madagascar
+  - Malaysia
+  - Maldives
+  - Malta
+  - Mexico
+  - Mongolia
+  - Morocco
+  - Nepal
+  - Netherlands
+  - New Zealand
+  - Nigeria
+  - Norway
+  - Oman
+  - Pakistan
+  - Panama
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Qatar
+  - Romania
+  - Russia
+  - Saudi Arabia
+  - Serbia
+  - Singapore
+  - Slovenia
+  - South Africa
+  - South Korea
+  - Spain
+  - Sri Lanka
+  - Sweden
+  - Switzerland
+  - Tanzania
+  - Thailand
+  - Tunisia
+  - Turkey
+  - Ukraine
+  - United Arab Emirates
+  - United Kingdom
+  - United States
+  - Uruguay
+  - Uzbekistan
+  - Vietnam

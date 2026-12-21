@@ -40,11 +40,13 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
   bir sonrakini yaz. Tema: "81 İl Serisi NN: İlAdı"; başlık: "İlAdı Testi: ... | 81 İl Serisi #NN".
   Sorular: ilin tarihi, coğrafyası, yemekleri, ünlü yapıları, ilçeleri, gelenekleri, ekonomisi (kalıcı bilgiler).
   İngilizce kanalda aynı günler **US States Series** (alfabetik sırayla bir sonraki eyalet).
-- **Ülkeler Serisi** (haftada 1, kullanıcı isteği): BM üyesi 193 ülke ALFABETİK sırayla. Türk kanalı Türkçe
-  adlarla Türk alfabesine göre (Afganistan, Almanya, Amerika Birleşik Devletleri, Andorra, Angola, ...), İngilizce
-  kanal İngilizce adlarla (Afghanistan, Albania, Algeria, Andorra, ...). Son yazılan ülkeyi takvimden bulup bir
-  sonrakini yaz. Tema: "Ülkeler Serisi NN: ÜlkeAdı"; başlık "... | Ülkeler Serisi #NN". Ülkenin coğrafyası,
-  tarihi, mutfağı, kültürü; güncel siyaset, savaş ve çatışma konuları YOK.
+- **Ülkeler Serisi** (haftada 1, kullanıcı isteği): `config/ulkeler.yaml` listesindeki ülkeler, listedeki
+  ALFABETİK sırayla (tr listesi Türk kanalı, en listesi İngilizce kanal için). Listede olmayan ülkeyi seriye alma.
+  Son yazılan ülkeyi takvimden bulup listedeki bir sonrakini yaz. Tema: "Ülkeler Serisi NN: ÜlkeAdı"; başlık
+  "... | Ülkeler Serisi #NN". Ülkenin coğrafyası, tarihi, mutfağı, kültürü; güncel siyaset, savaş ve çatışma YOK.
+- **Bu Ülkeleri Duydun mu?** (ayda 1): listede OLMAYAN küçük ve az bilinen ülkelerden 8-10 tanesi tek bölümde
+  (her ülkeye 3-4 soru). Tema: "Bu Ülkeleri Duydun mu? #N: Dünyanın En Az Bilinen Ülkeleri"; İngilizcede
+  "Have You Heard of These Countries? #N". Daha önceki bölümlerde işlenen ülkeleri tekrar etme.
 - **Takımlar Serisi** (haftada 1): Süper Lig kulüpleri kuruluş yılı sırasıyla (Beşiktaş 1903, Galatasaray 1905,
   Fenerbahçe 1907, ...); İngilizcede Premier League kulüpleri alfabetik. Sadece kalıcı bilgiler: kuruluş, renkler,
   stadyum, tarihî başarılar. Güncel kadro, puan durumu yok; rakip kulüplere laf atma yok.
