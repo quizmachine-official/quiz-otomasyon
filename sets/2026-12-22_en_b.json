@@ -1,0 +1,452 @@
+{
+ "screen_title": "SUPERSTITIONS QUIZ",
+ "intro_bubble": "Fingers crossed! Well, if I had fingers...",
+ "section_bubbles": {
+  "easy": "Knock on wood, these are easy!",
+  "medium": "Now for luck around the world...",
+  "hard": "Even black cats get nervous here!",
+  "expert": "Only true folklore experts left!"
+ },
+ "score_labels": [
+  "Broke a mirror",
+  "Found a penny",
+  "Four-leaf clover!",
+  "Luck is all yours!"
+ ],
+ "youtube_title": "Superstitions Quiz: Lucky or Unlucky Around the World? 🍀",
+ "youtube_intro": "From black cats and broken mirrors to charms and spirits: 30 questions on superstitions, lucky charms and folklore. Post your score below!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "superstitions",
+  "folklore",
+  "lucky charms",
+  "world cultures",
+  "general knowledge",
+  "traditions",
+  "quiz with answers",
+  "fun facts"
+ ],
+ "thumb_top": "SUPERSTITIONS",
+ "thumb_badge": "LUCKY OR UNLUCKY?",
+ "thumb_img": "Maneki-neko",
+ "reel_caption": "Lucky or unlucky? Try 4 questions and drop your last answer below 🍀 #quiz #trivia #superstition #folklore",
+ "carousel_caption": "Swipe, answer, check yourself on the last slide! 🍀 #quiz #trivia #folklore #culture",
+ "questions": [
+  {
+   "q": "How many leaves does a lucky clover have?",
+   "opts": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "a": 1,
+   "why": "Most clovers have three leaves, so finding a fourth is rare luck.",
+   "lvl": "easy",
+   "img": "Trifolium repens",
+   "bubble_ask": "Warming up my lucky circuits!",
+   "bubble_reveal": "Lucky start!"
+  },
+  {
+   "q": "Breaking a mirror is said to bring how many years of bad luck?",
+   "opts": [
+    "3",
+    "7",
+    "10",
+    "13"
+   ],
+   "a": 1,
+   "why": "The seven-year idea is often traced back to ancient Rome.",
+   "lvl": "easy",
+   "img": "Hand mirror"
+  },
+  {
+   "q": "Which day of the month is feared when it falls on a Friday?",
+   "opts": [
+    "1st",
+    "7th",
+    "13th",
+    "31st"
+   ],
+   "a": 2,
+   "why": "Friday the 13th is considered unlucky in many Western countries.",
+   "lvl": "easy",
+   "img": "Calendar"
+  },
+  {
+   "q": "What should you never open indoors, according to superstition?",
+   "opts": [
+    "An umbrella",
+    "A suitcase",
+    "A window",
+    "A letter"
+   ],
+   "a": 0,
+   "why": "The umbrella belief became popular in Victorian England.",
+   "lvl": "easy",
+   "img": "Rain"
+  },
+  {
+   "q": "What do people throw over their left shoulder after spilling it?",
+   "opts": [
+    "Rice",
+    "Pepper",
+    "Sugar",
+    "Salt"
+   ],
+   "a": 3,
+   "why": "The salt was said to blind the devil waiting behind you.",
+   "lvl": "easy",
+   "img": "Table setting"
+  },
+  {
+   "q": "Which animal crossing your path is said to be unlucky in the US?",
+   "opts": [
+    "Red fox",
+    "Brown dog",
+    "White horse",
+    "Black cat"
+   ],
+   "a": 3,
+   "why": "In Britain and Japan, black cats are often seen as lucky instead.",
+   "lvl": "easy",
+   "img": "Cobblestone",
+   "bubble_reveal": "Unfair to cats, if you ask me!"
+  },
+  {
+   "q": "What do people 'knock on' to avoid tempting fate?",
+   "opts": [
+    "Stone",
+    "Metal",
+    "Wood",
+    "Glass"
+   ],
+   "a": 2,
+   "why": "Britons usually say 'touch wood', Americans 'knock on wood'.",
+   "lvl": "easy",
+   "img": "Door knocker"
+  },
+  {
+   "q": "Which metal object is hung over doors for good luck?",
+   "opts": [
+    "A bell",
+    "A horseshoe",
+    "An anchor",
+    "A padlock"
+   ],
+   "a": 1,
+   "why": "Horseshoes have been hung as lucky charms for centuries.",
+   "lvl": "easy",
+   "img": "Barn door"
+  },
+  {
+   "q": "What should you avoid walking under?",
+   "opts": [
+    "A bridge",
+    "A street lamp",
+    "A ladder",
+    "A balcony"
+   ],
+   "a": 2,
+   "why": "A leaning ladder forms a triangle people were warned not to break.",
+   "lvl": "easy",
+   "img": "House painter tools"
+  },
+  {
+   "q": "What do people make a wish on when they see it streak across the sky?",
+   "opts": [
+    "A rainbow",
+    "A shooting star",
+    "A plane",
+    "A kite"
+   ],
+   "a": 1,
+   "why": "Wishing on shooting stars is a tradition in many cultures.",
+   "lvl": "easy",
+   "img": "Night sky"
+  },
+  {
+   "q": "In China, which number is considered the luckiest?",
+   "opts": [
+    "4",
+    "6",
+    "8",
+    "13"
+   ],
+   "a": 2,
+   "why": "The word for eight sounds similar to a word for prosperity.",
+   "lvl": "medium",
+   "img": "Chinese numerals",
+   "fact": "The Beijing Olympics opened on 8/8/2008 at about 8 pm, a nod to the lucky number eight."
+  },
+  {
+   "q": "In China and Japan, which number is avoided as it sounds like 'death'?",
+   "opts": [
+    "2",
+    "4",
+    "7",
+    "9"
+   ],
+   "a": 1,
+   "why": "Some buildings even skip the fourth floor.",
+   "lvl": "medium",
+   "img": "Elevator buttons"
+  },
+  {
+   "q": "Japan's 'maneki-neko' is a lucky figure of which animal?",
+   "opts": [
+    "Cat",
+    "Frog",
+    "Dog",
+    "Crane"
+   ],
+   "a": 0,
+   "why": "The waving cat is said to beckon customers and good fortune.",
+   "lvl": "medium",
+   "img": "Japanese shop"
+  },
+  {
+   "q": "Visitors toss coins into which Rome landmark to return one day?",
+   "opts": [
+    "Trevi Fountain",
+    "Pantheon",
+    "Spanish Steps",
+    "Colosseum"
+   ],
+   "a": 0,
+   "why": "The coins are collected regularly and given to charity.",
+   "lvl": "medium",
+   "img": "Baroque architecture Rome"
+  },
+  {
+   "q": "The blue-and-white 'evil eye' bead is a famous charm of which country?",
+   "opts": [
+    "Japan",
+    "Peru",
+    "Norway",
+    "Turkey"
+   ],
+   "a": 3,
+   "why": "The glass bead is called 'nazar boncuğu' in Turkish.",
+   "lvl": "medium",
+   "img": "Glass beads"
+  },
+  {
+   "q": "Which bird is said to bring babies in European folklore?",
+   "opts": [
+    "Owl",
+    "Swan",
+    "Stork",
+    "Raven"
+   ],
+   "a": 2,
+   "why": "White storks nest on rooftops across central Europe.",
+   "lvl": "medium",
+   "img": "Bird nest on chimney",
+   "bubble_ask": "Special delivery question!"
+  },
+  {
+   "q": "Legend says Britain will fall if which birds leave the Tower of London?",
+   "opts": [
+    "Swans",
+    "Falcons",
+    "Ravens",
+    "Pigeons"
+   ],
+   "a": 2,
+   "why": "At least six ravens are kept at the Tower at all times.",
+   "lvl": "medium",
+   "img": "Tower of London"
+  },
+  {
+   "q": "Actors avoid saying the name of which Shakespeare play in a theatre?",
+   "opts": [
+    "King Lear",
+    "Othello",
+    "Hamlet",
+    "Macbeth"
+   ],
+   "a": 3,
+   "why": "They call it 'the Scottish play' instead.",
+   "lvl": "medium",
+   "img": "Globe Theatre"
+  },
+  {
+   "q": "In Greek tradition, what is smashed at celebrations?",
+   "opts": [
+    "Plates",
+    "Lamps",
+    "Mirrors",
+    "Clocks"
+   ],
+   "a": 0,
+   "why": "Plate smashing became a famous symbol of Greek festivity.",
+   "lvl": "medium",
+   "img": "Greek taverna"
+  },
+  {
+   "q": "Which creature is said to guard a pot of gold in Irish folklore?",
+   "opts": [
+    "Banshee",
+    "Selkie",
+    "Kelpie",
+    "Leprechaun"
+   ],
+   "a": 3,
+   "why": "Leprechauns are said to be shoemakers of the fairy world.",
+   "lvl": "medium",
+   "img": "Rainbow"
+  },
+  {
+   "q": "Italians see which number as unlucky instead of 13?",
+   "opts": [
+    "4",
+    "9",
+    "17",
+    "21"
+   ],
+   "a": 2,
+   "why": "Roman XVII can be rearranged to VIXI, 'I have lived'.",
+   "lvl": "hard",
+   "img": "Roman numerals",
+   "fact": "Some Italian airlines and hotels have skipped number 17, just as others skip 13."
+  },
+  {
+   "q": "What is the fear of the number 13 called?",
+   "opts": [
+    "Triskaidekaphobia",
+    "Acrophobia",
+    "Claustrophobia",
+    "Arachnophobia"
+   ],
+   "a": 0,
+   "why": "The word comes from the Greek for 'three and ten' plus 'fear'.",
+   "lvl": "hard",
+   "img": "Greek alphabet"
+  },
+  {
+   "q": "Guatemalan children tell their troubles to which tiny figures?",
+   "opts": [
+    "Worry dolls",
+    "Nesting dolls",
+    "Sugar skulls",
+    "Dream catchers"
+   ],
+   "a": 0,
+   "why": "The dolls are placed under the pillow so worries are gone by morning.",
+   "lvl": "hard",
+   "img": "Guatemala textiles"
+  },
+  {
+   "q": "Dream catchers come from which Native American people?",
+   "opts": [
+    "Navajo",
+    "Hopi",
+    "Cherokee",
+    "Ojibwe"
+   ],
+   "a": 3,
+   "why": "The hoop and web were hung above beds to protect sleepers.",
+   "lvl": "hard",
+   "img": "Dreamcatcher"
+  },
+  {
+   "q": "A Japanese legend grants a wish for folding 1,000 paper what?",
+   "opts": [
+    "Boats",
+    "Lotus flowers",
+    "Cranes",
+    "Frogs"
+   ],
+   "a": 2,
+   "why": "A set of 1,000 origami cranes is called 'senbazuru'.",
+   "lvl": "hard",
+   "img": "Origami",
+   "bubble_ask": "Time to get folding!"
+  },
+  {
+   "q": "Which insect landing on you is considered lucky in much of Europe?",
+   "opts": [
+    "Wasp",
+    "Moth",
+    "Hornet",
+    "Ladybird"
+   ],
+   "a": 3,
+   "why": "Its red wings and spots have been linked with good luck for centuries.",
+   "lvl": "hard",
+   "img": "Meadow"
+  },
+  {
+   "q": "The daruma, a lucky doll with blank eyes, comes from which country?",
+   "opts": [
+    "Thailand",
+    "Vietnam",
+    "Japan",
+    "Mongolia"
+   ],
+   "a": 2,
+   "why": "You paint one eye when setting a goal and the other when it comes true.",
+   "lvl": "expert",
+   "img": "Papier-mâché"
+  },
+  {
+   "q": "In Russian tradition, what do people do right before a long trip?",
+   "opts": [
+    "Shave their beard",
+    "Ring a bell",
+    "Sit down quietly",
+    "Break an egg"
+   ],
+   "a": 2,
+   "why": "A moment of sitting in silence is said to bring a safe journey.",
+   "lvl": "expert",
+   "img": "Trans-Siberian Railway",
+   "fact": "Many Russians also avoid shaking hands across a doorway, where house spirits were said to live."
+  },
+  {
+   "q": "What did the 'knocker' spirits of Cornish folklore haunt?",
+   "opts": [
+    "Forests",
+    "Lighthouses",
+    "Mines",
+    "Churches"
+   ],
+   "a": 2,
+   "why": "Miners left them bits of pasty in return for warnings and luck.",
+   "lvl": "expert",
+   "img": "Cornwall tin mine"
+  },
+  {
+   "q": "What did medieval people call the days marked as unlucky in calendars?",
+   "opts": [
+    "Moon days",
+    "Egyptian days",
+    "Saturn days",
+    "Roman days"
+   ],
+   "a": 1,
+   "why": "Two 'Egyptian days' a month were listed as bad for new ventures.",
+   "lvl": "expert",
+   "img": "Medieval calendar manuscript",
+   "bubble_ask": "Last one, no lucky charms allowed!",
+   "bubble_reveal": "That was knowledge, not luck!",
+   "fact": "The word 'dismal' comes from Latin 'dies mali', the 'evil days' of medieval calendars."
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

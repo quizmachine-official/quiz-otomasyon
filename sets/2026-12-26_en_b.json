@@ -1,0 +1,454 @@
+{
+ "screen_title": "WHICH CAME FIRST?",
+ "intro_bubble": "Time machine warmed up, hop in!",
+ "section_bubbles": {
+  "easy": "Recent history to warm up!",
+  "medium": "The centuries are blurring...",
+  "hard": "Historians hesitate here!",
+  "expert": "Time machine at full speed!"
+ },
+ "score_labels": [
+  "Your clock stopped",
+  "Time tourist",
+  "History hunter!",
+  "A living archive!"
+ ],
+ "youtube_title": "Which Came First? World History Timeline Quiz 🕰️",
+ "youtube_intro": "Oxford or the Aztecs? Nintendo or the Titanic? 30 surprising timeline questions from world history. Post your score below!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "history quiz",
+  "which came first",
+  "world history",
+  "timeline",
+  "history trivia",
+  "general knowledge",
+  "ancient history",
+  "quiz with answers"
+ ],
+ "thumb_top": "WHICH FIRST?",
+ "thumb_badge": "HISTORY WILL FOOL YOU",
+ "thumb_img": "Prague astronomical clock",
+ "reel_caption": "Think you can sort history? Drop your last answer below 🕰️ #quiz #trivia #history #whichcamefirst",
+ "carousel_caption": "Swipe, sort history, check yourself on the last slide! 🕰️ #quiz #trivia #history #timeline",
+ "questions": [
+  {
+   "q": "Which landmark was built first?",
+   "opts": [
+    "Eiffel Tower",
+    "Pyramids of Giza",
+    "Colosseum",
+    "Notre-Dame"
+   ],
+   "a": 1,
+   "why": "The Giza pyramids are about 4,500 years old.",
+   "lvl": "easy",
+   "img": "Sand dune",
+   "bubble_ask": "Fasten your seat belts!",
+   "bubble_reveal": "The pharaohs win easily!"
+  },
+  {
+   "q": "Which event happened first?",
+   "opts": [
+    "World War I",
+    "First Moon landing",
+    "World War II",
+    "Fall of the Berlin Wall"
+   ],
+   "a": 0,
+   "why": "World War I lasted from 1914 to 1918.",
+   "lvl": "easy",
+   "img": "War memorial"
+  },
+  {
+   "q": "Which happened first?",
+   "opts": [
+    "American Civil War",
+    "Woodstock festival",
+    "US independence",
+    "Titanic sinking"
+   ],
+   "a": 2,
+   "why": "The Declaration of Independence was adopted in 1776.",
+   "lvl": "easy",
+   "img": "Quill"
+  },
+  {
+   "q": "Which happened first?",
+   "opts": [
+    "First humans",
+    "End of the last Ice Age",
+    "Dinosaurs dying out",
+    "Start of farming"
+   ],
+   "a": 2,
+   "why": "The big dinosaurs died out about 66 million years ago.",
+   "lvl": "easy",
+   "img": "Ammonite"
+  },
+  {
+   "q": "Which empire rose first?",
+   "opts": [
+    "British Empire",
+    "Mongol Empire",
+    "Roman Empire",
+    "Ottoman Empire"
+   ],
+   "a": 2,
+   "why": "Augustus became the first Roman emperor in 27 BC.",
+   "lvl": "easy",
+   "img": "Ancient map"
+  },
+  {
+   "q": "Which space milestone came first?",
+   "opts": [
+    "First Moon landing",
+    "Hubble launch",
+    "Sputnik 1 launch",
+    "Gagarin's flight"
+   ],
+   "a": 2,
+   "why": "Sputnik 1 went into orbit on 4 October 1957.",
+   "lvl": "easy",
+   "img": "Baikonur Cosmodrome"
+  },
+  {
+   "q": "Which revolution came first?",
+   "opts": [
+    "Iranian Revolution",
+    "French Revolution",
+    "Cuban Revolution",
+    "Russian Revolution"
+   ],
+   "a": 1,
+   "why": "The French Revolution began in 1789.",
+   "lvl": "easy",
+   "img": "Cannon"
+  },
+  {
+   "q": "Which ruler lived first?",
+   "opts": [
+    "Napoleon",
+    "Alexander the Great",
+    "Julius Caesar",
+    "Genghis Khan"
+   ],
+   "a": 1,
+   "why": "Alexander died in 323 BC, over two centuries before Caesar's birth.",
+   "lvl": "easy",
+   "img": "Chess piece"
+  },
+  {
+   "q": "Which happened first?",
+   "opts": [
+    "Boston Tea Party",
+    "California Gold Rush",
+    "Great Fire of London",
+    "Battle of Waterloo"
+   ],
+   "a": 2,
+   "why": "The Great Fire burned in 1666.",
+   "lvl": "easy",
+   "img": "Old newspaper"
+  },
+  {
+   "q": "Which US president served first?",
+   "opts": [
+    "Theodore Roosevelt",
+    "Abraham Lincoln",
+    "Thomas Jefferson",
+    "Franklin D. Roosevelt"
+   ],
+   "a": 2,
+   "why": "Jefferson was the third US president.",
+   "lvl": "easy",
+   "img": "White House",
+   "bubble_reveal": "Fun fact: the two Roosevelts were cousins!"
+  },
+  {
+   "q": "Which event was Cleopatra's life closer to?",
+   "opts": [
+    "The first Moon landing",
+    "Building of Stonehenge",
+    "Building the Great Pyramid",
+    "Invention of writing"
+   ],
+   "a": 0,
+   "why": "She lived about 2,500 years after the pyramid, 2,000 before Apollo.",
+   "lvl": "medium",
+   "img": "Alexandria",
+   "fact": "Cleopatra ruled Egypt, but her family descended from Ptolemy, a Macedonian Greek general."
+  },
+  {
+   "q": "Which canal opened first?",
+   "opts": [
+    "Corinth Canal",
+    "Kiel Canal",
+    "Suez Canal",
+    "Panama Canal"
+   ],
+   "a": 2,
+   "why": "Suez opened in 1869, Panama in 1914.",
+   "lvl": "medium",
+   "img": "Cargo ship"
+  },
+  {
+   "q": "Which happened first?",
+   "opts": [
+    "Black Death in Europe",
+    "Luther's 95 Theses",
+    "Magna Carta sealed",
+    "Columbus's first voyage"
+   ],
+   "a": 2,
+   "why": "King John sealed Magna Carta in 1215.",
+   "lvl": "medium",
+   "img": "Quill"
+  },
+  {
+   "q": "Which structure is the oldest?",
+   "opts": [
+    "Pyramids of Giza",
+    "Parthenon",
+    "Stonehenge",
+    "Göbekli Tepe"
+   ],
+   "a": 3,
+   "why": "Göbekli Tepe in Turkey is about 11,500 years old.",
+   "lvl": "medium",
+   "img": "Archaeological excavation",
+   "bubble_ask": "Think older. No, even older!",
+   "fact": "Göbekli Tepe was built before pottery or writing, some 6,000 years before Stonehenge."
+  },
+  {
+   "q": "Which country gave women the national vote first?",
+   "opts": [
+    "Switzerland",
+    "United Kingdom",
+    "France",
+    "New Zealand"
+   ],
+   "a": 3,
+   "why": "New Zealand did it in 1893, Switzerland only in 1971.",
+   "lvl": "medium",
+   "img": "Ballot box"
+  },
+  {
+   "q": "Which battle was fought first?",
+   "opts": [
+    "Hastings",
+    "Trafalgar",
+    "Gettysburg",
+    "Agincourt"
+   ],
+   "a": 0,
+   "why": "William the Conqueror won at Hastings in 1066.",
+   "lvl": "medium",
+   "img": "Medieval sword"
+  },
+  {
+   "q": "Which happened first?",
+   "opts": [
+    "Woodstock festival",
+    "Soviet Union dissolved",
+    "Berlin Wall built",
+    "Chernobyl disaster"
+   ],
+   "a": 2,
+   "why": "Construction of the Berlin Wall began in August 1961.",
+   "lvl": "medium",
+   "img": "Newspaper"
+  },
+  {
+   "q": "Which ended first?",
+   "opts": [
+    "Byzantine Empire",
+    "Inca Empire",
+    "Western Roman Empire",
+    "Ottoman Empire"
+   ],
+   "a": 2,
+   "why": "The Western Empire fell in 476, Byzantium in 1453.",
+   "lvl": "medium",
+   "img": "Ancient map"
+  },
+  {
+   "q": "Which company was founded first?",
+   "opts": [
+    "Nintendo",
+    "Lego",
+    "Disney",
+    "Ford"
+   ],
+   "a": 0,
+   "why": "Nintendo began in 1889 making playing cards.",
+   "lvl": "medium",
+   "img": "Playing card",
+   "bubble_reveal": "Older than the Titanic!"
+  },
+  {
+   "q": "Which composer was born first?",
+   "opts": [
+    "Tchaikovsky",
+    "Mozart",
+    "Beethoven",
+    "Bach"
+   ],
+   "a": 3,
+   "why": "Johann Sebastian Bach was born in 1685.",
+   "lvl": "medium",
+   "img": "Pipe organ"
+  },
+  {
+   "q": "Which began first?",
+   "opts": [
+    "Teaching at Oxford",
+    "Machu Picchu",
+    "The Aztec capital",
+    "Printing press in Europe"
+   ],
+   "a": 0,
+   "why": "Teaching existed at Oxford by 1096; Tenochtitlan dates to 1325.",
+   "lvl": "hard",
+   "img": "Library",
+   "bubble_ask": "Don't trust your gut here!"
+  },
+  {
+   "q": "Which was founded first?",
+   "opts": [
+    "Louvre Museum",
+    "United States",
+    "Harvard University",
+    "London Underground"
+   ],
+   "a": 2,
+   "why": "Harvard dates from 1636, before Newton published his law of gravity.",
+   "lvl": "hard",
+   "img": "Lecture hall"
+  },
+  {
+   "q": "Which was patented first?",
+   "opts": [
+    "Telephone",
+    "Barbed wire",
+    "Zip fastener",
+    "Early fax machine"
+   ],
+   "a": 3,
+   "why": "Alexander Bain's fax forerunner was patented in 1843.",
+   "lvl": "hard",
+   "img": "Telegraph",
+   "fact": "An early fax-like service linked Paris and Lyon in 1865, years before the telephone."
+  },
+  {
+   "q": "Which city is the oldest?",
+   "opts": [
+    "Damascus",
+    "London",
+    "Moscow",
+    "Paris"
+   ],
+   "a": 0,
+   "why": "Damascus is among the oldest continuously inhabited cities.",
+   "lvl": "hard",
+   "img": "City wall"
+  },
+  {
+   "q": "Which of these works came first?",
+   "opts": [
+    "Beowulf",
+    "The Iliad",
+    "The Divine Comedy",
+    "The Aeneid"
+   ],
+   "a": 1,
+   "why": "Homer's epic dates from around the 8th century BC.",
+   "lvl": "hard",
+   "img": "Old book"
+  },
+  {
+   "q": "Which was built first?",
+   "opts": [
+    "Parthenon",
+    "Petra's Treasury",
+    "Terracotta Army",
+    "Stonehenge"
+   ],
+   "a": 3,
+   "why": "Stonehenge was begun around 3000 BC.",
+   "lvl": "hard",
+   "img": "Megalith"
+  },
+  {
+   "q": "Which plague came first?",
+   "opts": [
+    "Black Death",
+    "Plague of Justinian",
+    "Great Plague of London",
+    "Spanish flu"
+   ],
+   "a": 1,
+   "why": "It struck the Byzantine Empire in 541.",
+   "lvl": "expert",
+   "img": "Microscope",
+   "bubble_ask": "Expert level, hold on tight!"
+  },
+  {
+   "q": "Which ancient battle came first?",
+   "opts": [
+    "Marathon",
+    "Zama",
+    "Actium",
+    "Issus"
+   ],
+   "a": 0,
+   "why": "Marathon 490 BC, Issus 333, Zama 202, Actium 31 BC.",
+   "lvl": "expert",
+   "img": "Spear"
+  },
+  {
+   "q": "Which building was begun first?",
+   "opts": [
+    "The Alhambra",
+    "Taj Mahal",
+    "Angkor Wat",
+    "St Basil's Cathedral"
+   ],
+   "a": 2,
+   "why": "Angkor Wat dates from the first half of the 12th century.",
+   "lvl": "expert",
+   "img": "Stone carving"
+  },
+  {
+   "q": "Which traveller got home first?",
+   "opts": [
+    "Ibn Battuta",
+    "Vasco da Gama",
+    "Marco Polo",
+    "Magellan's crew"
+   ],
+   "a": 2,
+   "why": "Marco Polo was back in Venice in 1295, before Ibn Battuta was born.",
+   "lvl": "expert",
+   "img": "Caravanserai",
+   "bubble_ask": "Last stop, fold your map!",
+   "bubble_reveal": "You can keep the time machine!",
+   "fact": "Marco Polo dictated his travels to a fellow prisoner, Rustichello, while jailed in Genoa."
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

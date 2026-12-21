@@ -1,0 +1,453 @@
+{
+ "screen_title": "SPOR GÜNÜ #1",
+ "intro_bubble": "Eşofmanı giydim, ısınma başlasın!",
+ "section_bubbles": {
+  "easy": "Isınma turu!",
+  "medium": "Tempo yükseliyor...",
+  "hard": "Final maçı zorluğu!",
+  "expert": "Şampiyonluk soruları!"
+ },
+ "score_labels": [
+  "Yedekte bekliyor",
+  "Kadroya girdi",
+  "Milli sporcu!",
+  "Olimpiyat şampiyonu!"
+ ],
+ "youtube_title": "Spor Testi #1: Futbol Dışında Her Şey! 🏐 | Spor Günü",
+ "youtube_intro": "Basketbol, voleybol, tenis, F1, güreş, halter... Futbol dışındaki tüm branşlardan 30 soru. Gerçek sporsever kaçını bilir? Skorunu yaz!",
+ "tags": [
+  "quiz",
+  "spor testi",
+  "basketbol",
+  "voleybol",
+  "tenis",
+  "formula 1",
+  "güreş",
+  "halter",
+  "türk sporcular",
+  "bilgi yarışması",
+  "test"
+ ],
+ "thumb_top": "SPOR TESTİ",
+ "thumb_badge": "FUTBOL YOK, HER ŞEY VAR",
+ "thumb_img": "Istanbul Park",
+ "reel_caption": "Futbol dışında kaç soru bilirsin? Son cevabı yorumlara yaz 🏐 #quiz #spor #voleybol #basketbol",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🏐 #quiz #spor #genelkültür #türksporu",
+ "questions": [
+  {
+   "q": "Basketbolda bir takım sahada kaç oyuncuyla oynar?",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "11"
+   ],
+   "a": 0,
+   "why": "Her takımın sahada beş oyuncusu bulunur.",
+   "lvl": "easy",
+   "img": "Basketball court",
+   "bubble_ask": "Hava atışı yapıldı!",
+   "bubble_reveal": "İlk basket senden geldi!"
+  },
+  {
+   "q": "'Filenin Sultanları' hangi spor dalındaki milli takımımızdır?",
+   "opts": [
+    "Basketbol",
+    "Voleybol",
+    "Tenis",
+    "Hentbol"
+   ],
+   "a": 1,
+   "why": "Bu lakap A Milli Kadın Voleybol Takımı için kullanılır.",
+   "lvl": "easy",
+   "img": "Sports net"
+  },
+  {
+   "q": "Voleybol maçında bir ekip kaç kişiyle mücadele eder?",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": 1,
+   "why": "Üç oyuncu önde, üç oyuncu arkada dizilir.",
+   "lvl": "easy",
+   "img": "Volleyball court",
+   "fact": "Voleybolda libero farklı renk forma giyer; savunma uzmanıdır ve blok yapamaz."
+  },
+  {
+   "q": "Formula 1 yarışının bittiğini hangi bayrak gösterir?",
+   "opts": [
+    "Sarı",
+    "Siyah beyaz damalı",
+    "Mavi",
+    "Kırmızı"
+   ],
+   "a": 1,
+   "why": "Kırmızı bayrak yarışı durdurur, sarı bayrak tehlikeyi bildirir.",
+   "lvl": "easy",
+   "img": "Racing helmet"
+  },
+  {
+   "q": "Kırkpınar Yağlı Güreşleri hangi ilimizde yapılır?",
+   "opts": [
+    "Bursa",
+    "Samsun",
+    "Edirne",
+    "Antalya"
+   ],
+   "a": 2,
+   "why": "Kırkpınar, Edirne'nin Sarayiçi semtinde düzenlenir.",
+   "lvl": "easy",
+   "img": "Olive oil",
+   "fact": "Kırkpınar'ın geçmişi 14. yüzyıla uzanır; 2010'da UNESCO kültürel miras listesine alındı."
+  },
+  {
+   "q": "'12 Dev Adam' hangi milli takımımızın lakabıdır?",
+   "opts": [
+    "Hentbol",
+    "Erkek voleybol",
+    "Güreş",
+    "Erkek basketbol"
+   ],
+   "a": 3,
+   "why": "Lakap, Türkiye'nin ev sahibi olduğu 2001 Avrupa Şampiyonası'nda doğdu.",
+   "lvl": "easy",
+   "img": "Arena"
+  },
+  {
+   "q": "Teniste 'sıfır puan' için hangi İngilizce kelime kullanılır?",
+   "opts": [
+    "Blank",
+    "Zero",
+    "Love",
+    "Nil"
+   ],
+   "a": 2,
+   "why": "Teniste puanlar love, 15, 30 ve 40 diye sayılır.",
+   "lvl": "easy",
+   "img": "Tennis court"
+  },
+  {
+   "q": "Badmintonda raketle neye vurulur?",
+   "opts": [
+    "Diske",
+    "Halkaya",
+    "Tüylü topa",
+    "Lastik topa"
+   ],
+   "a": 2,
+   "why": "Tüylü top geleneksel olarak kaz tüyünden yapılır.",
+   "lvl": "easy",
+   "img": "Badminton court"
+  },
+  {
+   "q": "Judoda en üst ustalık rengi olarak bilinen kuşak hangisidir?",
+   "opts": [
+    "Yeşil",
+    "Turuncu",
+    "Siyah",
+    "Beyaz"
+   ],
+   "a": 2,
+   "why": "Judoya yeni başlayanlar beyaz kuşak takar.",
+   "lvl": "easy",
+   "img": "Dojo"
+  },
+  {
+   "q": "Yüzmede kolların aynı anda öne savrulduğu stil hangisidir?",
+   "opts": [
+    "Sırtüstü",
+    "Serbest",
+    "Kelebek",
+    "Yan yüzme"
+   ],
+   "a": 2,
+   "why": "Kelebek, yüzmenin en yorucu stillerinden sayılır.",
+   "lvl": "easy",
+   "img": "Swimming pool"
+  },
+  {
+   "q": "Wimbledon hangi zeminde oynanır?",
+   "opts": [
+    "Toprak",
+    "Halı",
+    "Sert zemin",
+    "Çim"
+   ],
+   "a": 3,
+   "why": "Wimbledon, çim kortta oynanan tek Grand Slam turnuvasıdır.",
+   "lvl": "medium",
+   "img": "Tennis racket"
+  },
+  {
+   "q": "Basketbolu 1891'de icat eden kimdir?",
+   "opts": [
+    "Pierre de Coubertin",
+    "William Morgan",
+    "Walter Camp",
+    "James Naismith"
+   ],
+   "a": 3,
+   "why": "Beden eğitimi öğretmeni Naismith, pota olarak şeftali sepeti kullandı.",
+   "lvl": "medium",
+   "img": "Peach basket",
+   "fact": "İlk basketbol sepetlerinin dibi kapalıydı; her sayıdan sonra top elle çıkarılıyordu."
+  },
+  {
+   "q": "Basketbolda pota çemberi yerden kaç metre yüksektedir?",
+   "opts": [
+    "2,75",
+    "3,05",
+    "3,35",
+    "3,50"
+   ],
+   "a": 1,
+   "why": "Bu yükseklik 10 feet'e, yani 3,05 metreye karşılık gelir.",
+   "lvl": "medium",
+   "img": "Backboard (basketball)"
+  },
+  {
+   "q": "Voleybolda ilk dört set normalde kaç sayıda biter?",
+   "opts": [
+    "15",
+    "21",
+    "25",
+    "30"
+   ],
+   "a": 2,
+   "why": "En az iki fark gerekir; beşinci set 15 sayıda biter.",
+   "lvl": "medium",
+   "img": "Volleyball net"
+  },
+  {
+   "q": "Tokyo 2020'de okçulukta altın madalya kazanan sporcumuz kim?",
+   "opts": [
+    "Yusuf Dikeç",
+    "Taha Akgül",
+    "Mete Gazoz",
+    "Ramil Guliyev"
+   ],
+   "a": 2,
+   "why": "Türkiye'nin okçuluktaki ilk olimpiyat altınıydı.",
+   "lvl": "medium",
+   "img": "Archery target",
+   "bubble_reveal": "Tam on ikiden!"
+  },
+  {
+   "q": "Roland Garros tenis turnuvası hangi zeminde oynanır?",
+   "opts": [
+    "Parke",
+    "Toprak",
+    "Halı",
+    "Çim"
+   ],
+   "a": 1,
+   "why": "Paris'teki turnuva kırmızı toprak kortlarıyla ünlüdür.",
+   "lvl": "medium",
+   "img": "Tennis ball"
+  },
+  {
+   "q": "Hangi Türk takımı EuroLeague'i kazanan ilk Türk kulübü oldu?",
+   "opts": [
+    "Fenerbahçe",
+    "Galatasaray",
+    "Anadolu Efes",
+    "Beşiktaş"
+   ],
+   "a": 0,
+   "why": "Fenerbahçe kupayı 2017'de İstanbul'da kaldırdı.",
+   "lvl": "medium",
+   "img": "Sinan Erdem Dome"
+  },
+  {
+   "q": "Türkiye'nin ilk Formula 1 yarışı hangi yıl yapıldı?",
+   "opts": [
+    "1999",
+    "2002",
+    "2005",
+    "2010"
+   ],
+   "a": 2,
+   "why": "İstanbul Park'taki ilk yarışı Kimi Räikkönen kazandı.",
+   "lvl": "medium",
+   "img": "Formula One tyres"
+  },
+  {
+   "q": "Halterde hangi iki kaldırış yapılır?",
+   "opts": [
+    "Bench ve squat",
+    "Koparma ve silkme",
+    "Çekme ve itme",
+    "Çökme ve kaldırma"
+   ],
+   "a": 1,
+   "why": "Olimpik halterde sıralama iki kaldırışın toplamıyla belirlenir.",
+   "lvl": "medium",
+   "img": "Barbell"
+  },
+  {
+   "q": "Dekatlonda sporcular kaç branşta yarışır?",
+   "opts": [
+    "5",
+    "7",
+    "10",
+    "12"
+   ],
+   "a": 2,
+   "why": "İki güne yayılan on branştan oluşur; heptatlonda ise yedi branş var.",
+   "lvl": "medium",
+   "img": "Athletics track"
+  },
+  {
+   "q": "'Fosbury flop' hangi atletizm dalının tekniğidir?",
+   "opts": [
+    "Uzun atlama",
+    "Gülle atma",
+    "Sırıkla atlama",
+    "Yüksek atlama"
+   ],
+   "a": 3,
+   "why": "Dick Fosbury 1968'de çıtayı sırtüstü geçerek altın kazandı.",
+   "lvl": "hard",
+   "img": "Athletics track",
+   "bubble_ask": "Sırtüstü düşünmek gerek!"
+  },
+  {
+   "q": "Naim dışında üst üste üç olimpiyat altını kazanan haltercimiz kimdir?",
+   "opts": [
+    "Taner Sağır",
+    "Nurcan Taylan",
+    "Halil Mutlu",
+    "Hafız Süleymanoğlu"
+   ],
+   "a": 2,
+   "why": "Mutlu 1996, 2000 ve 2004'te şampiyon oldu.",
+   "lvl": "hard",
+   "img": "Weight plates"
+  },
+  {
+   "q": "Olimpiyat altını kazanan ilk Türk kadın sporcu kimdir?",
+   "opts": [
+    "Nurcan Taylan",
+    "Busenaz Sürmeneli",
+    "Hamide Bıkçın Tosun",
+    "Yasemin Adar"
+   ],
+   "a": 0,
+   "why": "Taylan, 2004 Atina'da halterde altın madalya aldı.",
+   "lvl": "hard",
+   "img": "Panathenaic Stadium"
+  },
+  {
+   "q": "Toprak Razgatlıoğlu 2021'de hangi şampiyonada zirveye çıktı?",
+   "opts": [
+    "Formula 2",
+    "Dünya Ralli",
+    "Dünya Superbike",
+    "Motokros"
+   ],
+   "a": 2,
+   "why": "WorldSBK'da şampiyon olan ilk Türk sporcudur.",
+   "lvl": "hard",
+   "img": "Race track"
+  },
+  {
+   "q": "Dünya şampiyonu olan ilk Türk kadın güreşçi kimdir?",
+   "opts": [
+    "Evin Demirhan",
+    "Buse Tosun",
+    "Yasemin Adar",
+    "Zeynep Yetgil"
+   ],
+   "a": 2,
+   "why": "Adar bu unvanı 2017'de Paris'te kazandı.",
+   "lvl": "hard",
+   "img": "Wrestling mat",
+   "fact": "Yasemin Adar, 2020 Tokyo'da güreşte olimpiyat madalyası alan ilk Türk kadın da oldu."
+  },
+  {
+   "q": "Snookerda teorik en yüksek klasik seri kaç sayıdır?",
+   "opts": [
+    "100",
+    "147",
+    "155",
+    "180"
+   ],
+   "a": 1,
+   "why": "15 kırmızı, 15 siyah ve ardından tüm renkli toplarla ulaşılır.",
+   "lvl": "hard",
+   "img": "Snooker table"
+  },
+  {
+   "q": "'Yüzyılın Güreşçisi' seçilen grekoromen güreşçimiz kimdir?",
+   "opts": [
+    "Hamza Yerlikaya",
+    "Yaşar Doğu",
+    "Rıza Kayaalp",
+    "Mithat Bayrak"
+   ],
+   "a": 0,
+   "why": "Yerlikaya 1996 ve 2000 olimpiyatlarında altın kazandı.",
+   "lvl": "expert",
+   "img": "Wrestling",
+   "bubble_ask": "Şampiyonluk bölümü başladı!"
+  },
+  {
+   "q": "Voleybolu 1895'te icat eden William Morgan oyuna ilk ne ad verdi?",
+   "opts": [
+    "Spikeball",
+    "Fistball",
+    "Mintonette",
+    "Netball"
+   ],
+   "a": 2,
+   "why": "Oyun, topun karşılıklı 'volley' vuruşları nedeniyle yeni adını aldı.",
+   "lvl": "expert",
+   "img": "Holyoke, Massachusetts"
+  },
+  {
+   "q": "2001 Avrupa Basketbol Şampiyonası finalinde kime yenildik?",
+   "opts": [
+    "İspanya",
+    "Almanya",
+    "Yugoslavya",
+    "Litvanya"
+   ],
+   "a": 2,
+   "why": "Türkiye, İstanbul'daki turnuvayı gümüş madalyayla bitirdi.",
+   "lvl": "expert",
+   "img": "Abdi İpekçi Arena"
+  },
+  {
+   "q": "Curling taşlarının granitinin çıkarıldığı ünlü ada hangisidir?",
+   "opts": [
+    "Svalbard",
+    "Ailsa Craig",
+    "Skye",
+    "Lofoten"
+   ],
+   "a": 1,
+   "why": "İskoçya açıklarındaki bu ıssız adanın graniti çok dayanıklıdır.",
+   "lvl": "expert",
+   "img": "Curling stone",
+   "bubble_ask": "Son taş, son hamle!",
+   "bubble_reveal": "Taş tam merkeze oturdu!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

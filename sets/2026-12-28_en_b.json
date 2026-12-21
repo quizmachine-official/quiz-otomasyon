@@ -1,0 +1,453 @@
+{
+ "screen_title": "2026 IN REVIEW",
+ "intro_bubble": "I packed a whole year into 30 questions!",
+ "section_bubbles": {
+  "easy": "Remember the headlines?",
+  "medium": "Now for the details...",
+  "hard": "Were you paying attention?",
+  "expert": "For true 2026 experts!"
+ },
+ "score_labels": [
+  "Slept through 2026?",
+  "Read the headlines",
+  "News hound!",
+  "Archivist of the year!"
+ ],
+ "youtube_title": "2026 Year in Review Quiz: How Much Do You Remember? 📅",
+ "youtube_intro": "The World Cup, Artemis II, GTA VI, a total solar eclipse and more: 30 questions about the year 2026. How many do you remember?",
+ "tags": [
+  "quiz",
+  "2026",
+  "year in review",
+  "2026 quiz",
+  "trivia",
+  "world cup 2026",
+  "artemis ii",
+  "news quiz",
+  "end of year quiz",
+  "pop culture"
+ ],
+ "thumb_top": "2026 QUIZ",
+ "thumb_badge": "HOW MUCH DO YOU REMEMBER?",
+ "thumb_img": "Solar eclipse",
+ "reel_caption": "How well do you remember 2026? Drop your last answer below 📅 #quiz #2026 #trivia #yearinreview",
+ "carousel_caption": "Swipe, remember, check yourself on the last slide! 📅 #quiz #2026 #trivia #yearinreview",
+ "questions": [
+  {
+   "q": "Which country won the 2026 men's FIFA World Cup?",
+   "opts": [
+    "Argentina",
+    "France",
+    "England",
+    "Spain"
+   ],
+   "a": 3,
+   "why": "Spain beat Argentina 1-0 after extra time in the final.",
+   "lvl": "easy",
+   "img": "Football pitch",
+   "bubble_ask": "Let's rewind the year!",
+   "bubble_reveal": "Champion memory!"
+  },
+  {
+   "q": "Which long-awaited game came out on 19 November 2026?",
+   "opts": [
+    "Portal 3",
+    "Red Dead Redemption 3",
+    "Grand Theft Auto VI",
+    "Half-Life 3"
+   ],
+   "a": 2,
+   "why": "It also won Game of the Year at The Game Awards.",
+   "lvl": "easy",
+   "img": "Game controller"
+  },
+  {
+   "q": "In April 2026, Artemis II took astronauts around what?",
+   "opts": [
+    "Venus",
+    "An asteroid",
+    "Mars",
+    "The Moon"
+   ],
+   "a": 3,
+   "why": "It was the first crewed Moon mission since 1972.",
+   "lvl": "easy",
+   "img": "Kennedy Space Center"
+  },
+  {
+   "q": "Which team won Super Bowl LX in February 2026?",
+   "opts": [
+    "Seattle Seahawks",
+    "Kansas City Chiefs",
+    "New England Patriots",
+    "Philadelphia Eagles"
+   ],
+   "a": 0,
+   "why": "Seattle beat the Patriots 29-13.",
+   "lvl": "easy",
+   "img": "American football field"
+  },
+  {
+   "q": "Which country hosted the 2026 Winter Olympics?",
+   "opts": [
+    "Norway",
+    "Italy",
+    "France",
+    "Canada"
+   ],
+   "a": 1,
+   "why": "The Games were held in Milan and Cortina.",
+   "lvl": "easy",
+   "img": "Skiing piste"
+  },
+  {
+   "q": "What did people in Spain and Iceland see on 12 August 2026?",
+   "opts": [
+    "A total solar eclipse",
+    "Halley's Comet",
+    "A supernova",
+    "A transit of Venus"
+   ],
+   "a": 0,
+   "why": "The path of totality also crossed Greenland.",
+   "lvl": "easy",
+   "img": "Sky"
+  },
+  {
+   "q": "Which country won Eurovision 2026?",
+   "opts": [
+    "Austria",
+    "Romania",
+    "Bulgaria",
+    "Sweden"
+   ],
+   "a": 2,
+   "why": "Singer Dara won in Vienna with 'Bangaranga'.",
+   "lvl": "easy",
+   "img": "Concert stage"
+  },
+  {
+   "q": "Which team won the 2026 NBA championship?",
+   "opts": [
+    "New York Knicks",
+    "Boston Celtics",
+    "San Antonio Spurs",
+    "Denver Nuggets"
+   ],
+   "a": 0,
+   "why": "It was the Knicks' first title since 1973.",
+   "lvl": "easy",
+   "img": "Basketball court",
+   "bubble_reveal": "New York, New York!"
+  },
+  {
+   "q": "Which country switched to the euro on 1 January 2026?",
+   "opts": [
+    "Croatia",
+    "Poland",
+    "Bulgaria",
+    "Denmark"
+   ],
+   "a": 2,
+   "why": "It became the 21st member of the euro area.",
+   "lvl": "easy",
+   "img": "Euro coins"
+  },
+  {
+   "q": "Which Christopher Nolan epic hit cinemas in 2026?",
+   "opts": [
+    "The Odyssey",
+    "The Iliad",
+    "Gladiator III",
+    "Troy"
+   ],
+   "a": 0,
+   "why": "It is based on Homer's ancient Greek poem.",
+   "lvl": "easy",
+   "img": "Aegean Sea"
+  },
+  {
+   "q": "Which film won Best Picture at the 2026 Oscars?",
+   "opts": [
+    "One Battle After Another",
+    "Marty Supreme",
+    "Sinners",
+    "Hamnet"
+   ],
+   "a": 0,
+   "why": "Paul Thomas Anderson also won Best Director.",
+   "lvl": "medium",
+   "img": "Dolby Theatre"
+  },
+  {
+   "q": "Who won Best Actor at the 2026 Oscars?",
+   "opts": [
+    "Michael B. Jordan",
+    "Ethan Hawke",
+    "Leonardo DiCaprio",
+    "Timothée Chalamet"
+   ],
+   "a": 0,
+   "why": "He won for his double role in 'Sinners'.",
+   "lvl": "medium",
+   "img": "Red carpet"
+  },
+  {
+   "q": "Which animated film won an Oscar in 2026?",
+   "opts": [
+    "Zootopia 2",
+    "Elio",
+    "KPop Demon Hunters",
+    "Arco"
+   ],
+   "a": 2,
+   "why": "Its hit 'Golden' also won Best Original Song.",
+   "lvl": "medium",
+   "img": "Seoul",
+   "fact": "'KPop Demon Hunters' became a streaming hit first and then went on to win two Oscars."
+  },
+  {
+   "q": "Who won the Golden Boot at the 2026 World Cup?",
+   "opts": [
+    "Kylian Mbappé",
+    "Lionel Messi",
+    "Erling Haaland",
+    "Harry Kane"
+   ],
+   "a": 0,
+   "why": "The French striker scored 10 goals.",
+   "lvl": "medium",
+   "img": "Goal net football"
+  },
+  {
+   "q": "Which artist won Album of the Year at the 2026 Grammys?",
+   "opts": [
+    "Sabrina Carpenter",
+    "Lady Gaga",
+    "Bad Bunny",
+    "Kendrick Lamar"
+   ],
+   "a": 2,
+   "why": "His was the first Spanish-language album to win it.",
+   "lvl": "medium",
+   "img": "Gramophone"
+  },
+  {
+   "q": "Who won the 2026 Formula 1 drivers' title?",
+   "opts": [
+    "Lando Norris",
+    "Max Verstappen",
+    "Kimi Antonelli",
+    "George Russell"
+   ],
+   "a": 2,
+   "why": "The Mercedes driver became the youngest champion ever.",
+   "lvl": "medium",
+   "img": "Formula One steering wheel"
+  },
+  {
+   "q": "Which country won the most golds at the 2026 Winter Olympics?",
+   "opts": [
+    "Netherlands",
+    "United States",
+    "Italy",
+    "Norway"
+   ],
+   "a": 3,
+   "why": "Norway won 18, a Winter Games record.",
+   "lvl": "medium",
+   "img": "Olympic medal"
+  },
+  {
+   "q": "Who won the men's singles at Wimbledon in 2026?",
+   "opts": [
+    "Alexander Zverev",
+    "Carlos Alcaraz",
+    "Jannik Sinner",
+    "Novak Djokovic"
+   ],
+   "a": 2,
+   "why": "He beat Alexander Zverev in the final.",
+   "lvl": "medium",
+   "img": "Tennis racket",
+   "bubble_ask": "Strawberries, cream and an answer?"
+  },
+  {
+   "q": "Who won the 2026 Tour de France?",
+   "opts": [
+    "Remco Evenepoel",
+    "Jonas Vingegaard",
+    "Tadej Pogačar",
+    "Primož Roglič"
+   ],
+   "a": 2,
+   "why": "It was the Slovenian's fifth Tour victory.",
+   "lvl": "medium",
+   "img": "Alps road",
+   "fact": "Five Tour wins put Pogačar level with Anquetil, Merckx, Hinault and Indurain."
+  },
+  {
+   "q": "How many teams played at the 2026 World Cup?",
+   "opts": [
+    "24",
+    "32",
+    "48",
+    "64"
+   ],
+   "a": 2,
+   "why": "It was the first men's World Cup with more than 32 teams.",
+   "lvl": "medium",
+   "img": "Football (ball)"
+  },
+  {
+   "q": "Who won the 2026 Masters golf tournament?",
+   "opts": [
+    "Aaron Rai",
+    "Jon Rahm",
+    "Rory McIlroy",
+    "Scottie Scheffler"
+   ],
+   "a": 2,
+   "why": "He also won it the year before.",
+   "lvl": "hard",
+   "img": "Golf course"
+  },
+  {
+   "q": "Which team won the 2026 World Series?",
+   "opts": [
+    "Los Angeles Dodgers",
+    "Milwaukee Brewers",
+    "Tampa Bay Rays",
+    "New York Yankees"
+   ],
+   "a": 1,
+   "why": "The Brewers beat Tampa Bay 4-1.",
+   "lvl": "hard",
+   "img": "Baseball field",
+   "bubble_ask": "Batter up!"
+  },
+  {
+   "q": "Who won the 2026 Nobel Prize in Literature?",
+   "opts": [
+    "Anne Carson",
+    "Margaret Atwood",
+    "Salman Rushdie",
+    "Haruki Murakami"
+   ],
+   "a": 0,
+   "why": "The Canadian poet was honoured in October 2026.",
+   "lvl": "hard",
+   "img": "Stockholm City Hall"
+  },
+  {
+   "q": "Which club won the 2026 men's Champions League final?",
+   "opts": [
+    "Arsenal",
+    "Paris Saint-Germain",
+    "Bayern Munich",
+    "Real Madrid"
+   ],
+   "a": 1,
+   "why": "The final was played in Budapest on 30 May.",
+   "lvl": "hard",
+   "img": "Puskás Aréna"
+  },
+  {
+   "q": "How many golds did skier Johannes Klæbo win at the 2026 Games?",
+   "opts": [
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "a": 2,
+   "why": "He won all six of the events he entered.",
+   "lvl": "hard",
+   "img": "Cross-country skiing track",
+   "bubble_reveal": "Six out of six, robot-level!"
+  },
+  {
+   "q": "Who won the Golden Ball at the 2026 World Cup?",
+   "opts": [
+    "Kylian Mbappé",
+    "Lionel Messi",
+    "Lamine Yamal",
+    "Rodri"
+   ],
+   "a": 3,
+   "why": "The Spanish midfielder was named best player.",
+   "lvl": "hard",
+   "img": "Trophy cabinet"
+  },
+  {
+   "q": "What name did the Artemis II crew give their spacecraft?",
+   "opts": [
+    "Integrity",
+    "Odyssey",
+    "Liberty",
+    "Eagle"
+   ],
+   "a": 0,
+   "why": "Four astronauts flew in the Orion capsule.",
+   "lvl": "expert",
+   "img": "Space capsule",
+   "fact": "The Artemis II crew travelled 252,756 miles from Earth, farther than any humans before them."
+  },
+  {
+   "q": "What was the top-grossing film released in 2026, as of December?",
+   "opts": [
+    "Spider-Man: Brand New Day",
+    "Toy Story 5",
+    "Michael",
+    "The Odyssey"
+   ],
+   "a": 0,
+   "why": "It had taken over $2.5 billion worldwide by mid-December.",
+   "lvl": "expert",
+   "img": "Movie theater"
+  },
+  {
+   "q": "What is the fictional US state in Grand Theft Auto VI called?",
+   "opts": [
+    "Gloriana",
+    "San Andreas",
+    "Leonida",
+    "Florana"
+   ],
+   "a": 2,
+   "why": "It is inspired by Florida and includes Vice City.",
+   "lvl": "expert",
+   "img": "Palm trees beach"
+  },
+  {
+   "q": "In 2026, Cherie DeVaux became the first woman to train the winner of what?",
+   "opts": [
+    "Grand National",
+    "Kentucky Derby",
+    "Westminster Dog Show",
+    "Iditarod"
+   ],
+   "a": 1,
+   "why": "Her horse Golden Tempo won the race in May.",
+   "lvl": "expert",
+   "img": "Horseshoe",
+   "bubble_ask": "Final lap of 2026!",
+   "bubble_reveal": "See you in 2027, champion!",
+   "fact": "Golden Tempo went on to win the Belmont Stakes in June as well."
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

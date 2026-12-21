@@ -1,0 +1,453 @@
+{
+ "screen_title": "GELENEKLER TESTİ",
+ "intro_bubble": "Nazar boncuğumu taktım, başlayalım!",
+ "section_bubbles": {
+  "easy": "Bunları büyükler hep anlatır!",
+  "medium": "Sandıktan eski usuller çıkıyor...",
+  "hard": "Ustalık isteyen sorular!",
+  "expert": "Buraya kadar gelen gerçek bir usta!"
+ },
+ "score_labels": [
+  "Çırak",
+  "Kalfa",
+  "Usta",
+  "Ustaların ustası!"
+ ],
+ "youtube_title": "Türk Gelenekleri Testi: Nazar, Kına, Ebru ve Çini 🧿",
+ "youtube_intro": "Kız istemeden kına gecesine, ebrudan Kütahya çinisine! Türk gelenekleri ve el sanatları üzerine 30 soruluk test. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "türk gelenekleri",
+  "el sanatları",
+  "türk kültürü",
+  "nazar boncuğu",
+  "ebru",
+  "çini",
+  "bilgi yarışması",
+  "test"
+ ],
+ "thumb_top": "GELENEKLER",
+ "thumb_badge": "NAZAR, KINA, EBRU, ÇİNİ",
+ "thumb_img": "Paper marbling",
+ "reel_caption": "Geleneklerimizi ne kadar tanıyorsun? 4 soruda dene, son cevabı yorumlara yaz 🧿 #quiz #genelkültür #gelenek #türkkültürü",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🧿 #quiz #genelkültür #elsanatları #türkkültürü",
+ "questions": [
+  {
+   "q": "Kız istemeye gidildiğinde damada geleneksel olarak ne ikram edilir?",
+   "opts": [
+    "Tuzlu kahve",
+    "Acı şerbet",
+    "Sütlü çay",
+    "Şekersiz limonata"
+   ],
+   "a": 0,
+   "why": "Gelin adayının damada tuzlu kahve sunması yaygın bir gelenektir.",
+   "lvl": "easy",
+   "img": "Serving tray",
+   "bubble_ask": "Damat adayları bu soruyu iyi bilir!",
+   "bubble_reveal": "Yüzünü ekşitmeden içmek şart!"
+  },
+  {
+   "q": "Nazar boncuğu geleneksel olarak hangi malzemeden yapılır?",
+   "opts": [
+    "Ahşap",
+    "Cam",
+    "Bakır",
+    "Kemik"
+   ],
+   "a": 1,
+   "why": "Nazar boncuğu ustaları erimiş camı ocakta şekillendirir.",
+   "lvl": "easy",
+   "img": "Nazar amulet"
+  },
+  {
+   "q": "Düğünden önceki akşam yapılan geleneksel eğlencenin adı nedir?",
+   "opts": [
+    "Duvak gecesi",
+    "Gelin hamamı",
+    "Çeyiz günü",
+    "Kına gecesi"
+   ],
+   "a": 3,
+   "why": "Kına gecesinde gelinin avucuna kına yakılır.",
+   "lvl": "easy",
+   "img": "Ottoman house"
+  },
+  {
+   "q": "Yola çıkanın arkasından geleneksel olarak ne dökülür?",
+   "opts": [
+    "Tuz",
+    "Süt",
+    "Su",
+    "Pirinç"
+   ],
+   "a": 2,
+   "why": "'Su gibi git, su gibi gel' dileğiyle yolcunun ardından su dökülür.",
+   "lvl": "easy",
+   "img": "Suitcase",
+   "bubble_reveal": "Su gibi git, su gibi gel!"
+  },
+  {
+   "q": "Suyun üzerine boya serpilerek yapılan geleneksel sanat hangisidir?",
+   "opts": [
+    "Minyatür",
+    "Tezhip",
+    "Hat",
+    "Ebru"
+   ],
+   "a": 3,
+   "why": "Ebruda desen yoğunlaştırılmış suda oluşturulup kâğıda alınır.",
+   "lvl": "easy",
+   "img": "Paintbrush"
+  },
+  {
+   "q": "Karagöz'ün gölge oyunundaki arkadaşı kimdir?",
+   "opts": [
+    "Kavuklu",
+    "Hacivat",
+    "Pişekâr",
+    "Tuzsuz Deli Bekir"
+   ],
+   "a": 1,
+   "why": "Gölge oyununda okumuş Hacivat ile sözünü sakınmayan Karagöz atışır.",
+   "lvl": "easy",
+   "img": "Shadow play screen"
+  },
+  {
+   "q": "Bebeğin ilk dişi çıkınca yapılan geleneksel buğday ikramı hangisidir?",
+   "opts": [
+    "Lokma",
+    "Hedik",
+    "Aşure",
+    "Keşkek"
+   ],
+   "a": 1,
+   "why": "Haşlanmış buğdayla yapılır; 'diş hediği' ya da 'diş buğdayı' da denir.",
+   "lvl": "easy",
+   "img": "Wheat"
+  },
+  {
+   "q": "Hıdırellez her yıl hangi mevsimin gelişini kutlar?",
+   "opts": [
+    "Sonbahar",
+    "Yağmur mevsimi",
+    "Bahar",
+    "Kış"
+   ],
+   "a": 2,
+   "why": "Hıdırellez 5 Mayıs'ı 6 Mayıs'a bağlayan gece ve 6 Mayıs'ta kutlanır.",
+   "lvl": "easy",
+   "img": "Rose garden",
+   "fact": "Hıdırellez, 2017'de Türkiye ve Kuzey Makedonya adına UNESCO kültürel miras listesine girdi."
+  },
+  {
+   "q": "Kapalıçarşı'da da satılan düz dokuma yaygıya ne ad verilir?",
+   "opts": [
+    "Kilim",
+    "Kadife",
+    "Keçe",
+    "Çuha"
+   ],
+   "a": 0,
+   "why": "Kilim, halıdan farklı olarak düğümsüz ve tüysüz dokunur.",
+   "lvl": "easy",
+   "img": "Grand Bazaar, Istanbul"
+  },
+  {
+   "q": "Bayramlarda çocukların kapı kapı dolaşıp topladığı şey nedir?",
+   "opts": [
+    "Çiçek",
+    "Şeker",
+    "Boncuk",
+    "Kitap"
+   ],
+   "a": 1,
+   "why": "Bayram sabahı çocuklara şeker ve harçlık vermek yaygın bir gelenektir.",
+   "lvl": "easy",
+   "img": "Doorbell"
+  },
+  {
+   "q": "Çini sanatıyla özdeşleşmiş ilimiz hangisidir?",
+   "opts": [
+    "Rize",
+    "Kütahya",
+    "Edirne",
+    "Kars"
+   ],
+   "a": 1,
+   "why": "Kütahya, 2017'de UNESCO Yaratıcı Şehirler Ağı'na el sanatları dalında girdi.",
+   "lvl": "medium",
+   "img": "Iznik pottery",
+   "bubble_ask": "Tabaklarıyla ünlü bir şehir arıyoruz!"
+  },
+  {
+   "q": "Osmanlı döneminde 16. yüzyılda çinileriyle ünlenen ilçe hangisidir?",
+   "opts": [
+    "İznik",
+    "Şile",
+    "Safranbolu",
+    "Bergama"
+   ],
+   "a": 0,
+   "why": "İznik çinileri Süleymaniye ve Rüstem Paşa gibi camileri süsler.",
+   "lvl": "medium",
+   "img": "Rüstem Pasha Mosque tiles"
+  },
+  {
+   "q": "'Lületaşı' işçiliğiyle ünlü ilimiz hangisidir?",
+   "opts": [
+    "Çankırı",
+    "Muğla",
+    "Eskişehir",
+    "Trabzon"
+   ],
+   "a": 2,
+   "why": "Lületaşı Eskişehir'de çıkarılır; pipo, tespih ve takı yapılır.",
+   "lvl": "medium",
+   "img": "Sepiolite pipe"
+  },
+  {
+   "q": "Siyah renkli 'oltu taşı' hangi ilimizde işlenir?",
+   "opts": [
+    "Erzurum",
+    "Eskişehir",
+    "İzmir",
+    "Gaziantep"
+   ],
+   "a": 0,
+   "why": "Oltu taşı, adını Erzurum'un Oltu ilçesinden alır.",
+   "lvl": "medium",
+   "img": "Jet gemstone"
+  },
+  {
+   "q": "Gümüş telin örülüp kıvrılarak işlendiği takı sanatına ne denir?",
+   "opts": [
+    "Telkâri",
+    "Sedef işi",
+    "Savat",
+    "Kakma"
+   ],
+   "a": 0,
+   "why": "Mardin'in Midyat ilçesi telkâri ustalarıyla ünlüdür.",
+   "lvl": "medium",
+   "img": "Filigree"
+  },
+  {
+   "q": "Ahşabı deniz kabuğu parçalarıyla kakarak süsleyen ustaya ne denir?",
+   "opts": [
+    "Bakırcı",
+    "Hattat",
+    "Nakkaş",
+    "Sedefkâr"
+   ],
+   "a": 3,
+   "why": "Sedef, deniz kabuklarının parlak iç tabakasından elde edilir.",
+   "lvl": "medium",
+   "img": "Nacre"
+  },
+  {
+   "q": "'Oya' denen iğne işi geleneksel olarak nereyi süslerdi?",
+   "opts": [
+    "Çadır direğini",
+    "Halı ortasını",
+    "Yazma kenarını",
+    "Kapı üstünü"
+   ],
+   "a": 2,
+   "why": "Oyalar başörtüsü ve yazma kenarlarına işlenir.",
+   "lvl": "medium",
+   "img": "Oya (lace)"
+  },
+  {
+   "q": "Mesir macunu festivali her yıl hangi ilimizde yapılır?",
+   "opts": [
+    "Manisa",
+    "Amasya",
+    "Samsun",
+    "Konya"
+   ],
+   "a": 0,
+   "why": "Mesir macunu Manisa'da Sultan Camii'nin kubbesinden halka saçılır.",
+   "lvl": "medium",
+   "img": "Manisa Sultan Mosque",
+   "bubble_reveal": "Macun gökten yağıyor, avuçları açın!"
+  },
+  {
+   "q": "Tahta kalıplarla kumaş baskısı yapılan geleneksel sanat hangisidir?",
+   "opts": [
+    "Sedefkârlık",
+    "Yazmacılık",
+    "Kalaycılık",
+    "Hasırcılık"
+   ],
+   "a": 1,
+   "why": "Tokat, ahşap kalıp baskılı yazmalarıyla ünlüdür.",
+   "lvl": "medium",
+   "img": "Woodblock printing textiles"
+  },
+  {
+   "q": "Düğünlerde geline bağlanan kırmızı kuşak geleneksel olarak nereye takılır?",
+   "opts": [
+    "Bileğine",
+    "Beline",
+    "Ayağına",
+    "Alnına"
+   ],
+   "a": 1,
+   "why": "Kırmızı kuşağı çoğu yörede gelinin babası ya da kardeşi bağlar.",
+   "lvl": "medium",
+   "img": "Red ribbon"
+  },
+  {
+   "q": "'Tezhip' sanatında en çok hangi malzeme kullanılır?",
+   "opts": [
+    "Cam",
+    "Altın",
+    "Gümüş tel",
+    "Kil"
+   ],
+   "a": 1,
+   "why": "Tezhip, Arapça 'zeheb' yani altın sözcüğünden gelir.",
+   "lvl": "hard",
+   "img": "Illuminated manuscript Ottoman",
+   "fact": "Tezhip, 2023'te Türkiye, Azerbaycan, İran, Tacikistan ve Özbekistan adına UNESCO'ya girdi."
+  },
+  {
+   "q": "Ebruda suyu yoğunlaştırmak için geleneksel olarak ne kullanılır?",
+   "opts": [
+    "Nişasta şekeri",
+    "Kitre",
+    "Çam reçinesi",
+    "Bal mumu"
+   ],
+   "a": 1,
+   "why": "Kitre, geven bitkisinden elde edilen doğal bir zamktır.",
+   "lvl": "hard",
+   "img": "Astragalus"
+  },
+  {
+   "q": "Bakır kapların içi zehirlenmeyi önlemek için neyle kaplanır?",
+   "opts": [
+    "Çinko",
+    "Kurşun",
+    "Kalay",
+    "Nikel"
+   ],
+   "a": 2,
+   "why": "Kalaycılar bakır kapların iç yüzünü ince bir kalay tabakasıyla kaplar.",
+   "lvl": "hard",
+   "img": "Copper cookware"
+  },
+  {
+   "q": "Anadolu'da çırağın ustalığa geçişinde yapılan geleneksel tören hangisi?",
+   "opts": [
+    "Şed kuşanma",
+    "Sancak dikme",
+    "Sini çevirme",
+    "Saya gezme"
+   ],
+   "a": 0,
+   "why": "Ahilikte ustalığa yükselene törenle 'şed' denen kuşak bağlanırdı.",
+   "lvl": "hard",
+   "img": "Bazaar Turkey",
+   "bubble_ask": "Ahi teşkilatını hatırla!"
+  },
+  {
+   "q": "Türk el dokuması halıda kullanılan simetrik düğümün adı nedir?",
+   "opts": [
+    "Sine düğümü",
+    "Kör düğüm",
+    "Camadan düğümü",
+    "Gördes düğümü"
+   ],
+   "a": 3,
+   "why": "Çift düğüm de denen bu düğüm adını Manisa'nın Gördes ilçesinden alır.",
+   "lvl": "hard",
+   "img": "Anatolian rug",
+   "fact": "Bilinen en eski düğümlü halı Pazırık'tır; Altaylar'da bir kurganda buzlar içinde bulundu."
+  },
+  {
+   "q": "Köy seyirlik oyunlarında 'saya gezme' geleneği kimlere aittir?",
+   "opts": [
+    "Değirmenciler",
+    "Balıkçılar",
+    "Çobanlar",
+    "Demirciler"
+   ],
+   "a": 2,
+   "why": "Saya gezmede çobanlar kapı kapı dolaşıp mani söyler, yiyecek toplar.",
+   "lvl": "hard",
+   "img": "Shepherd's crook"
+  },
+  {
+   "q": "'Edirnekâri' süslemesi en çok hangi malzeme üzerine yapılırdı?",
+   "opts": [
+    "Ahşap",
+    "Mermer",
+    "Bakır",
+    "Cam"
+   ],
+   "a": 0,
+   "why": "Edirnekâri, ahşap üzerine boya ve lakeyle yapılan çiçekli süslemedir.",
+   "lvl": "expert",
+   "img": "Edirne Selimiye Mosque"
+  },
+  {
+   "q": "Ebruda 'hatip ebrusu' adını kimden alır?",
+   "opts": [
+    "Bir şairden",
+    "Bir padişahtan",
+    "Bir çiçekten",
+    "Bir cami hatibinden"
+   ],
+   "a": 3,
+   "why": "Ayasofya hatibi Mehmed Efendi'nin geliştirdiği desendir.",
+   "lvl": "expert",
+   "img": "Marbled paper"
+  },
+  {
+   "q": "Ortaoyununda gösteriyi açıp yöneten kişi kimdir?",
+   "opts": [
+    "Zenne",
+    "Pişekâr",
+    "Kavuklu",
+    "Meddah"
+   ],
+   "a": 1,
+   "why": "Pişekâr oyunu yönetir, Kavuklu ise baş komiktir.",
+   "lvl": "expert",
+   "img": "Topkapı Palace",
+   "fact": "Karagöz gölge oyunu 2009'da, meddahlık ise 2008'de UNESCO kültürel miras listesine alındı."
+  },
+  {
+   "q": "Selçuklu ve Osmanlı'da cilt kapağının kitabı saran üçgen parçası nedir?",
+   "opts": [
+    "Mikleb",
+    "Şirâze",
+    "Zencirek",
+    "Salbek"
+   ],
+   "a": 0,
+   "why": "Mikleb, sayfaları korur ve okunan yeri işaretlemeye de yarar.",
+   "lvl": "expert",
+   "img": "Islamic bookbinding",
+   "bubble_ask": "Son soru, kitap kurtlarına!",
+   "bubble_reveal": "Bunu bilen gerçek hazine avcısı!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

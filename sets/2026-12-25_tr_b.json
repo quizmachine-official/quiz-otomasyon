@@ -1,0 +1,453 @@
+{
+ "screen_title": "EMOJİDEN DİZİ BUL",
+ "intro_bubble": "Kumanda bende, ipuçları sende!",
+ "section_bubbles": {
+  "easy": "Reklam arası bile vermeden bulursun!",
+  "medium": "İpuçları şifreli yayında...",
+  "hard": "Nostalji kanalına geçiyoruz!",
+  "expert": "Final bölümü başlıyor!"
+ },
+ "score_labels": [
+  "Kanal değiştir",
+  "Dizi izleyicisi",
+  "Dizi kurdu!",
+  "Senarist olmalısın!"
+ ],
+ "youtube_title": "Emoji İpuçlarından Diziyi Bul: 30 Türk Dizisi 📺",
+ "youtube_intro": "Baklava, bayrak, gelin... Hangi dizi? Emoji ipuçlarından 30 efsane Türk dizisini tahmin et. Kaçını buldun, yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "türk dizileri",
+  "emojiden diziyi bul",
+  "dizi testi",
+  "diziler",
+  "tahmin et",
+  "popüler kültür",
+  "bilgi yarışması",
+  "nostalji",
+  "test"
+ ],
+ "thumb_top": "HANGİ DİZİ?",
+ "thumb_badge": "EMOJİDEN DİZİYİ BUL",
+ "thumb_img": "Television set",
+ "reel_caption": "Emoji ipuçlarından diziyi bul! Son cevabı yorumlara yaz 📺 #quiz #dizi #türkdizileri #emoji",
+ "carousel_caption": "Kaydır, diziyi tahmin et, son sayfada kontrol et! 📺 #quiz #dizi #türkdizileri #tahminet",
+ "questions": [
+  {
+   "q": "Emojiler: kırmızı elma, yasak işareti. Hangi dizi?",
+   "opts": [
+    "Güneşin Kızları",
+    "Aşk-ı Memnu",
+    "Kiraz Mevsimi",
+    "Yasak Elma"
+   ],
+   "a": 3,
+   "why": "Yasak Elma 2018'de yayına başladı.",
+   "lvl": "easy",
+   "img": "Red apple",
+   "bubble_ask": "Kumandayı kap, ilk ipucu geliyor!",
+   "bubble_reveal": "Isırmadan bildin!"
+  },
+  {
+   "q": "Emojiler: kurt, vadi, siyah takım elbise. Hangi dizi?",
+   "opts": [
+    "Çukur",
+    "Arka Sokaklar",
+    "Kurtlar Vadisi",
+    "Ezel"
+   ],
+   "a": 2,
+   "why": "Kurtlar Vadisi'nin ilk bölümü 2003'te yayınlandı.",
+   "lvl": "easy",
+   "img": "Valley"
+  },
+  {
+   "q": "Emojiler: kılıç, at, çadır, ok. Hangi dizi?",
+   "opts": [
+    "Diriliş: Ertuğrul",
+    "Kara Sevda",
+    "Asmalı Konak",
+    "Muhteşem Yüzyıl"
+   ],
+   "a": 0,
+   "why": "2014-2019 arasında TRT 1'de yayınlandı, pek çok ülkede izlendi.",
+   "lvl": "easy",
+   "img": "Yurt"
+  },
+  {
+   "q": "Emojiler: iki çocuk, kulak, susma işareti. Hangi dizi?",
+   "opts": [
+    "Sihirli Annem",
+    "Süper Baba",
+    "Bizimkiler",
+    "Çocuklar Duymasın"
+   ],
+   "a": 3,
+   "why": "'Taş fırın erkeği' Haluk'un atışmaları çok tutuldu.",
+   "lvl": "easy",
+   "img": "Living room"
+  },
+  {
+   "q": "Emojiler: taç, saray, 100 sayısı. Hangi dizi?",
+   "opts": [
+    "Muhteşem Yüzyıl",
+    "Diriliş: Ertuğrul",
+    "Yedi Numara",
+    "Bir İstanbul Masalı"
+   ],
+   "a": 0,
+   "why": "Dizi, Kanuni Sultan Süleyman dönemini konu alıyordu.",
+   "lvl": "easy",
+   "img": "Topkapı Palace"
+  },
+  {
+   "q": "Emojiler: düşen yapraklar, ağaç, kalabalık aile. Hangi dizi?",
+   "opts": [
+    "Asmalı Konak",
+    "Bizimkiler",
+    "Yaprak Dökümü",
+    "Kavak Yelleri"
+   ],
+   "a": 2,
+   "why": "Reşat Nuri Güntekin'in romanından uyarlandı.",
+   "lvl": "easy",
+   "img": "Autumn leaves"
+  },
+  {
+   "q": "Emojiler: çöl, kalp, bir kadın, bir erkek. Hangi dizi?",
+   "opts": [
+    "Kiralık Aşk",
+    "Leyla ile Mecnun",
+    "Medcezir",
+    "Ezel"
+   ],
+   "a": 1,
+   "why": "Absürt komedi TRT 1'de 2011'de başladı.",
+   "lvl": "easy",
+   "img": "Desert"
+  },
+  {
+   "q": "Emojiler: polis arabası, siren, sokak. Hangi dizi?",
+   "opts": [
+    "Ekmek Teknesi",
+    "Kuzey Güney",
+    "Arka Sokaklar",
+    "Avrupa Yakası"
+   ],
+   "a": 2,
+   "why": "2006'da başladı, Türkiye'nin en uzun soluklu dizilerinden biri.",
+   "lvl": "easy",
+   "img": "Alley"
+  },
+  {
+   "q": "Emojiler: pusula, yukarı ok, aşağı ok. Hangi dizi?",
+   "opts": [
+    "Medcezir",
+    "Avrupa Yakası",
+    "Kuzey Güney",
+    "Çukur"
+   ],
+   "a": 2,
+   "why": "Dizi, birbirine zıt iki kardeşin öyküsünü anlatır.",
+   "lvl": "easy",
+   "img": "Compass",
+   "bubble_reveal": "Pusulan şaşmadı!"
+  },
+  {
+   "q": "Emojiler: dalga, dolunay, deniz. Hangi dizi?",
+   "opts": [
+    "Kış Güneşi",
+    "Medcezir",
+    "Ezel",
+    "Kavak Yelleri"
+   ],
+   "a": 1,
+   "why": "Medcezir, Amerikan dizisi The O.C.'nin uyarlamasıdır.",
+   "lvl": "easy",
+   "img": "Tide",
+   "fact": "'Medcezir' gelgit demektir: Arapça med (kabarma) ve cezir (çekilme) sözcüklerinden oluşur."
+  },
+  {
+   "q": "Emojiler: baklava, Yunan bayrağı, gelin. Hangi dizi?",
+   "opts": [
+    "Yabancı Damat",
+    "Ekmek Teknesi",
+    "Yedi Numara",
+    "İkinci Bahar"
+   ],
+   "a": 0,
+   "why": "Gaziantepli Nazlı ile Yunan Niko'nun aşkını anlatıyordu.",
+   "lvl": "medium",
+   "img": "Baklava",
+   "bubble_ask": "Tatlı bir ipucu bu!"
+  },
+  {
+   "q": "Emojiler: kalp, para, kira sözleşmesi. Hangi dizi?",
+   "opts": [
+    "Kara Para Aşk",
+    "Kiralık Aşk",
+    "Yasak Elma",
+    "Aşk-ı Memnu"
+   ],
+   "a": 1,
+   "why": "Dizi, 2015'te yayına başladı.",
+   "lvl": "medium",
+   "img": "Key (lock)"
+  },
+  {
+   "q": "Emojiler: siyah kare, banknot, kalp. Hangi dizi?",
+   "opts": [
+    "Ezel",
+    "Kiralık Aşk",
+    "Kara Para Aşk",
+    "Kara Sevda"
+   ],
+   "a": 2,
+   "why": "Başrollerinde Engin Akyürek ve Tuba Büyüküstün vardı.",
+   "lvl": "medium",
+   "img": "Banknote"
+  },
+  {
+   "q": "Emojiler: üzüm asması, taş konak, peribacası. Hangi dizi?",
+   "opts": [
+    "Yaprak Dökümü",
+    "İkinci Bahar",
+    "Asmalı Konak",
+    "Sıla"
+   ],
+   "a": 2,
+   "why": "2002'de başlayan dizi, Kapadokya'nın Ürgüp ilçesinde geçiyordu.",
+   "lvl": "medium",
+   "img": "Ürgüp"
+  },
+  {
+   "q": "Emojiler: sihirli değnek, anne, peri. Hangi dizi?",
+   "opts": [
+    "Bez Bebek",
+    "Çocuklar Duymasın",
+    "Sihirli Annem",
+    "Selena"
+   ],
+   "a": 2,
+   "why": "Perilerle insanların bir arada yaşadığı fantastik bir komedidir.",
+   "lvl": "medium",
+   "img": "Magic wand"
+  },
+  {
+   "q": "Emojiler: iskambil, zar, intikam, yeni yüz. Hangi dizi?",
+   "opts": [
+    "Kurtlar Vadisi",
+    "Ezel",
+    "Kuzey Güney",
+    "Çukur"
+   ],
+   "a": 1,
+   "why": "Monte Kristo Kontu'ndan esinlenen dizi 2009'da başladı.",
+   "lvl": "medium",
+   "img": "Playing cards"
+  },
+  {
+   "q": "Emojiler: apartman, melek yüzü, sabun. Hangi dizi?",
+   "opts": [
+    "Yedi Numara",
+    "Bizimkiler",
+    "Masumlar Apartmanı",
+    "Kırmızı Oda"
+   ],
+   "a": 2,
+   "why": "Gülseren Budayıcıoğlu'nun kitabından uyarlandı.",
+   "lvl": "medium",
+   "img": "Soap"
+  },
+  {
+   "q": "Emojiler: kırmızı kapı, koltuk, not defteri. Hangi dizi?",
+   "opts": [
+    "Masumlar Apartmanı",
+    "Kırmızı Oda",
+    "Hayat Bilgisi",
+    "Yasak Elma"
+   ],
+   "a": 1,
+   "why": "Dizi, bir psikiyatri kliniğinde anlatılan hikâyelere dayanır.",
+   "lvl": "medium",
+   "img": "Armchair"
+  },
+  {
+   "q": "Emojiler: köprü, dergi, kahkaha, Nişantaşı. Hangi dizi?",
+   "opts": [
+    "Çocuklar Duymasın",
+    "Kavak Yelleri",
+    "Avrupa Yakası",
+    "Bir İstanbul Masalı"
+   ],
+   "a": 2,
+   "why": "Gülse Birsel'in yazdığı dizi 2004-2009 arasında yayınlandı.",
+   "lvl": "medium",
+   "img": "Bosphorus Bridge"
+  },
+  {
+   "q": "Emojiler: ekmek, tekne, mahalle kahvesi. Hangi dizi?",
+   "opts": [
+    "Ekmek Teknesi",
+    "İkinci Bahar",
+    "Perihan Abla",
+    "Süper Baba"
+   ],
+   "a": 0,
+   "why": "Fırıncı Nusrettin Baba'nın mahallesinde geçer.",
+   "lvl": "medium",
+   "img": "Bread",
+   "bubble_ask": "Karnın acıktıysa suç bende değil!",
+   "fact": "'Ekmek teknesi', aslında hamur yoğrulan kaptır; deyim olarak geçim kaynağı demektir."
+  },
+  {
+   "q": "Emojiler: ağaç, rüzgâr, sahil, dört genç. Hangi dizi?",
+   "opts": [
+    "Medcezir",
+    "Kavak Yelleri",
+    "Hayat Bilgisi",
+    "Yaprak Dökümü"
+   ],
+   "a": 1,
+   "why": "2007'de başladı; gençler İzmir'in Urla ilçesinde yaşıyordu.",
+   "lvl": "hard",
+   "img": "Populus nigra"
+  },
+  {
+   "q": "Emojiler: kebap, 2 sayısı, çiçek açan dal. Hangi dizi?",
+   "opts": [
+    "Yabancı Damat",
+    "İkinci Bahar",
+    "Ekmek Teknesi",
+    "Süper Baba"
+   ],
+   "a": 1,
+   "why": "Türkan Şoray ve Şener Şen'li dizi Samatya'da geçiyordu.",
+   "lvl": "hard",
+   "img": "Kebab"
+  },
+  {
+   "q": "Emojiler: okul, kadın öğretmen, kitap. Hangi dizi?",
+   "opts": [
+    "Selena",
+    "Kavak Yelleri",
+    "Yedi Numara",
+    "Hayat Bilgisi"
+   ],
+   "a": 3,
+   "why": "Afet Hoca'yı Perran Kutman canlandırdı.",
+   "lvl": "hard",
+   "img": "Blackboard"
+  },
+  {
+   "q": "Emojiler: kum saati, eski takvim, gemi. Hangi dizi?",
+   "opts": [
+    "Öyle Bir Geçer Zaman ki",
+    "Muhteşem Yüzyıl",
+    "Bir İstanbul Masalı",
+    "Süper Baba"
+   ],
+   "a": 0,
+   "why": "Gemici Ali Kaptan'ın ailesini 1960'lardan itibaren anlatır.",
+   "lvl": "hard",
+   "img": "Hourglass"
+  },
+  {
+   "q": "Emojiler: pelerin, baba, üç çocuk, Çengelköy. Hangi dizi?",
+   "opts": [
+    "Bizimkiler",
+    "Çocuklar Duymasın",
+    "Süper Baba",
+    "Ekmek Teknesi"
+   ],
+   "a": 2,
+   "why": "Şevket Altuğ'un başrolünde olduğu dizi 1993'te başladı.",
+   "lvl": "hard",
+   "img": "Bosphorus",
+   "bubble_reveal": "Müziği hâlâ kulaklarda!"
+  },
+  {
+   "q": "Emojiler: 7 sayısı, kapı, üniversiteli gençler. Hangi dizi?",
+   "opts": [
+    "Avrupa Yakası",
+    "Selena",
+    "Hayat Bilgisi",
+    "Yedi Numara"
+   ],
+   "a": 3,
+   "why": "Aynı evde yaşayan öğrencileri anlatan komedi 2000'de başladı.",
+   "lvl": "hard",
+   "img": "Door"
+  },
+  {
+   "q": "Emojiler: apartman, kapıcı, yönetici, pazar günü. Hangi dizi?",
+   "opts": [
+    "Masumlar Apartmanı",
+    "Bizimkiler",
+    "Süper Baba",
+    "Perihan Abla"
+   ],
+   "a": 1,
+   "why": "1989'dan 2002'ye uzanan dizinin yazarı Umur Bugay'dı.",
+   "lvl": "expert",
+   "img": "Apartment building",
+   "fact": "Bizimkiler'in yazarı Umur Bugay, Kemal Sunal'lı 'Kapıcılar Kralı' filminin de senaristidir."
+  },
+  {
+   "q": "Emojiler: polis, siren, Ankara, 'Ç' harfi. Hangi dizi?",
+   "opts": [
+    "Arka Sokaklar",
+    "Çukur",
+    "Behzat Ç.",
+    "Ezel"
+   ],
+   "a": 2,
+   "why": "Emrah Serbes'in polisiye romanlarından uyarlandı.",
+   "lvl": "expert",
+   "img": "Ankara Castle"
+  },
+  {
+   "q": "Emojiler: kadın, mahalle, Kuzguncuk, 1980'ler. Hangi dizi?",
+   "opts": [
+    "İkinci Bahar",
+    "Süper Baba",
+    "Bizimkiler",
+    "Perihan Abla"
+   ],
+   "a": 3,
+   "why": "Perran Kutman'lı dizi 1986'da TRT'de başladı.",
+   "lvl": "expert",
+   "img": "Kuzguncuk",
+   "fact": "Perihan Abla'nın çekildiği Kuzguncuk'ta, dizinin adını taşıyan bir sokak vardır."
+  },
+  {
+   "q": "Emojiler: kar tanesi, güneş, ikiz kardeşler. Hangi dizi?",
+   "opts": [
+    "Kış Güneşi",
+    "Kara Sevda",
+    "Medcezir",
+    "Güneşin Kızları"
+   ],
+   "a": 0,
+   "why": "2016'da yayınlanan dizi, ayrı büyüyen ikizleri anlatıyordu.",
+   "lvl": "expert",
+   "img": "Winter sun",
+   "bubble_ask": "Sezon finali sorusu!",
+   "bubble_reveal": "Dizi kurdu olduğun kesinleşti!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

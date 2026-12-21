@@ -1,0 +1,453 @@
+{
+ "screen_title": "NORSE MYTHOLOGY",
+ "intro_bubble": "Horned helmet on! (Vikings didn't, though)",
+ "section_bubbles": {
+  "easy": "Easy ones from Midgard!",
+  "medium": "Crossing the rainbow bridge...",
+  "hard": "The giants are getting closer!",
+  "expert": "Ragnarok level begins!"
+ },
+ "score_labels": [
+  "Lost in Midgard",
+  "Shield-bearer",
+  "Hero of Asgard!",
+  "Wise as Odin!"
+ ],
+ "youtube_title": "Norse Mythology Quiz: Gods, Giants and Ragnarok 🪓",
+ "youtube_intro": "Loki's children, Thor's hammer and the end of the world: 30 questions on Norse gods, giants and monsters. Post your score below!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "norse mythology",
+  "mythology quiz",
+  "odin",
+  "thor",
+  "loki",
+  "vikings",
+  "ragnarok",
+  "quiz with answers"
+ ],
+ "thumb_top": "NORSE GODS",
+ "thumb_badge": "GODS, GIANTS, RAGNAROK",
+ "thumb_img": "Borgund Stave Church",
+ "reel_caption": "Would Odin let you in? Try 4 questions and drop your last answer below 🪓 #quiz #trivia #mythology #norse",
+ "carousel_caption": "Swipe, answer, check yourself on the last slide! 🪓 #quiz #trivia #mythology #vikings",
+ "questions": [
+  {
+   "q": "Which Norse god is famous for tricks and mischief?",
+   "opts": [
+    "Tyr",
+    "Balder",
+    "Heimdall",
+    "Loki"
+   ],
+   "a": 3,
+   "why": "Loki helps the gods one day and ruins them the next.",
+   "lvl": "easy",
+   "img": "Runestone",
+   "bubble_ask": "Beware of tricks in this one!",
+   "bubble_reveal": "No fooling you!"
+  },
+  {
+   "q": "What is the name of Thor's hammer?",
+   "opts": [
+    "Gungnir",
+    "Gram",
+    "Excalibur",
+    "Mjölnir"
+   ],
+   "a": 3,
+   "why": "Small Mjölnir pendants were worn in the Viking Age.",
+   "lvl": "easy",
+   "img": "Mjölnir"
+  },
+  {
+   "q": "Which weekday is named after Thor?",
+   "opts": [
+    "Tuesday",
+    "Friday",
+    "Thursday",
+    "Sunday"
+   ],
+   "a": 2,
+   "why": "Thursday comes from 'Thor's day'.",
+   "lvl": "easy",
+   "img": "Calendar"
+  },
+  {
+   "q": "What is the home of the gods called?",
+   "opts": [
+    "Olympus",
+    "Asgard",
+    "Midgard",
+    "Avalon"
+   ],
+   "a": 1,
+   "why": "Asgard is linked to the human world by a bridge.",
+   "lvl": "easy",
+   "img": "Aurora"
+  },
+  {
+   "q": "Odin gave up which body part to gain wisdom?",
+   "opts": [
+    "A foot",
+    "An eye",
+    "A hand",
+    "An ear"
+   ],
+   "a": 1,
+   "why": "He paid with it for a drink from Mimir's well.",
+   "lvl": "easy",
+   "img": "Water well"
+  },
+  {
+   "q": "What is the end of the world called in Norse myth?",
+   "opts": [
+    "Yule",
+    "Ragnarok",
+    "Armageddon",
+    "Samhain"
+   ],
+   "a": 1,
+   "why": "Many gods die, but a new green world rises afterwards.",
+   "lvl": "easy",
+   "img": "Volcanic eruption Iceland"
+  },
+  {
+   "q": "What is the bridge between gods and humans made of?",
+   "opts": [
+    "A rainbow",
+    "Tree roots",
+    "Gold",
+    "Ice"
+   ],
+   "a": 0,
+   "why": "The burning rainbow bridge is called Bifrost.",
+   "lvl": "easy",
+   "img": "Arch bridge"
+  },
+  {
+   "q": "What kind of animals are Odin's companions Huginn and Muninn?",
+   "opts": [
+    "Bears",
+    "Ravens",
+    "Wolves",
+    "Snakes"
+   ],
+   "a": 1,
+   "why": "Their names mean 'thought' and 'memory'.",
+   "lvl": "easy",
+   "img": "Feather",
+   "fact": "Odin's two wolves were called Geri and Freki. Both names mean roughly 'the greedy one'."
+  },
+  {
+   "q": "What is Midgard?",
+   "opts": [
+    "Odin's hall",
+    "The land of the dead",
+    "The world of humans",
+    "A sea monster"
+   ],
+   "a": 2,
+   "why": "The name means 'middle enclosure'.",
+   "lvl": "easy",
+   "img": "Norwegian fjord"
+  },
+  {
+   "q": "Fenrir, a child of Loki, is what kind of creature?",
+   "opts": [
+    "A dragon",
+    "A giant wolf",
+    "A giant eagle",
+    "An octopus"
+   ],
+   "a": 1,
+   "why": "He is fated to swallow Odin at Ragnarok.",
+   "lvl": "easy",
+   "img": "Forest at night"
+  },
+  {
+   "q": "Who carries slain warriors from the battlefield to Odin?",
+   "opts": [
+    "Norns",
+    "Elves",
+    "Dwarves",
+    "Valkyries"
+   ],
+   "a": 3,
+   "why": "Their name means 'choosers of the slain'.",
+   "lvl": "medium",
+   "img": "Picture stone Gotland"
+  },
+  {
+   "q": "Which plant was used to kill the beloved god Balder?",
+   "opts": [
+    "Mistletoe",
+    "Oak",
+    "Ivy",
+    "Holly"
+   ],
+   "a": 0,
+   "why": "It was the one thing that had not sworn to spare him.",
+   "lvl": "medium",
+   "img": "Winter forest",
+   "bubble_reveal": "Not so romantic any more!"
+  },
+  {
+   "q": "What pulls the chariot of the goddess Freyja?",
+   "opts": [
+    "Horses",
+    "Goats",
+    "Cats",
+    "Swans"
+   ],
+   "a": 2,
+   "why": "Two large cats draw her chariot.",
+   "lvl": "medium",
+   "img": "Chariot"
+  },
+  {
+   "q": "What pulls Thor's chariot?",
+   "opts": [
+    "Wolves",
+    "Reindeer",
+    "Bears",
+    "Goats"
+   ],
+   "a": 3,
+   "why": "He could eat them at night and revive them the next morning.",
+   "lvl": "medium",
+   "img": "Thunderstorm"
+  },
+  {
+   "q": "The Midgard Serpent circles what?",
+   "opts": [
+    "Valhalla",
+    "The human world",
+    "Odin's throne",
+    "The Moon"
+   ],
+   "a": 1,
+   "why": "Jörmungandr is so long that it bites its own tail.",
+   "lvl": "medium",
+   "img": "Ouroboros"
+  },
+  {
+   "q": "Which god stands guard with the horn Gjallarhorn?",
+   "opts": [
+    "Njord",
+    "Bragi",
+    "Freyr",
+    "Heimdall"
+   ],
+   "a": 3,
+   "why": "He will blow it to warn the gods of Ragnarok.",
+   "lvl": "medium",
+   "img": "Lur"
+  },
+  {
+   "q": "Which god lost his hand binding the wolf Fenrir?",
+   "opts": [
+    "Tyr",
+    "Thor",
+    "Loki",
+    "Balder"
+   ],
+   "a": 0,
+   "why": "Tuesday is named after Tyr.",
+   "lvl": "medium",
+   "img": "Rune stone",
+   "bubble_ask": "Give this one a hand!"
+  },
+  {
+   "q": "Hel, ruler of the underworld, is the daughter of whom?",
+   "opts": [
+    "Odin",
+    "Thor",
+    "Freyr",
+    "Loki"
+   ],
+   "a": 3,
+   "why": "Her siblings are Fenrir and the Midgard Serpent.",
+   "lvl": "medium",
+   "img": "Lava field Iceland"
+  },
+  {
+   "q": "Which goddess guards the apples that keep the gods young?",
+   "opts": [
+    "Sif",
+    "Skadi",
+    "Idun",
+    "Frigg"
+   ],
+   "a": 2,
+   "why": "When a giant kidnapped her, the gods began to age.",
+   "lvl": "medium",
+   "img": "Apple orchard"
+  },
+  {
+   "q": "From whose body was the world made in Norse myth?",
+   "opts": [
+    "Surtr",
+    "Mimir",
+    "Ymir",
+    "Fafnir"
+   ],
+   "a": 2,
+   "why": "His blood became the sea and his skull the sky.",
+   "lvl": "medium",
+   "img": "Glacier"
+  },
+  {
+   "q": "What is the name of Odin's spear?",
+   "opts": [
+    "Gungnir",
+    "Gjallarhorn",
+    "Gleipnir",
+    "Mjölnir"
+   ],
+   "a": 0,
+   "why": "It was forged by dwarves and never missed its mark.",
+   "lvl": "hard",
+   "img": "Spearhead"
+  },
+  {
+   "q": "Who is Thor's golden-haired wife?",
+   "opts": [
+    "Sif",
+    "Idun",
+    "Frigg",
+    "Freyja"
+   ],
+   "a": 0,
+   "why": "Loki once cut off her hair, and dwarves made her a golden wig.",
+   "lvl": "hard",
+   "img": "Wheat field"
+  },
+  {
+   "q": "Which animal runs up and down Yggdrasil carrying insults?",
+   "opts": [
+    "A mouse",
+    "A squirrel",
+    "A fox",
+    "A hawk"
+   ],
+   "a": 1,
+   "why": "Ratatoskr gossips between an eagle and a dragon.",
+   "lvl": "hard",
+   "img": "Ash tree",
+   "bubble_ask": "The world's first internet troll!",
+   "fact": "The dragon Nidhogg gnaws at the roots of the world tree, while four stags eat its leaves."
+  },
+  {
+   "q": "Who wrote the 'Prose Edda' in 13th-century Iceland?",
+   "opts": [
+    "Snorri Sturluson",
+    "Saxo Grammaticus",
+    "Egil Skallagrimsson",
+    "Leif Erikson"
+   ],
+   "a": 0,
+   "why": "It is one of our main sources for Norse myths.",
+   "lvl": "hard",
+   "img": "Reykholt"
+  },
+  {
+   "q": "Which hero kills the dragon Fafnir?",
+   "opts": [
+    "Leif",
+    "Ragnar",
+    "Sigurd",
+    "Beowulf"
+   ],
+   "a": 2,
+   "why": "Tasting the dragon's blood let him understand birds.",
+   "lvl": "hard",
+   "img": "Ramsund carving",
+   "fact": "J.R.R. Tolkien borrowed the names Gandalf and Thorin from an old Norse poem listing dwarves."
+  },
+  {
+   "q": "Which goddess is linked with skis, winter and mountains?",
+   "opts": [
+    "Hel",
+    "Skadi",
+    "Freyja",
+    "Idun"
+   ],
+   "a": 1,
+   "why": "She chose her husband Njord by looking only at his feet.",
+   "lvl": "hard",
+   "img": "Skis"
+  },
+  {
+   "q": "What is the ship Naglfar built from?",
+   "opts": [
+    "Frozen tears",
+    "Dragon scales",
+    "Whale bones",
+    "Fingernails of the dead"
+   ],
+   "a": 3,
+   "why": "It sets sail at Ragnarok.",
+   "lvl": "expert",
+   "img": "Oseberg Ship",
+   "bubble_ask": "Ready to feel a little queasy?"
+  },
+  {
+   "q": "Which unbreakable ribbon binds the wolf Fenrir?",
+   "opts": [
+    "Gungnir",
+    "Draupnir",
+    "Gleipnir",
+    "Skidbladnir"
+   ],
+   "a": 2,
+   "why": "It was made of impossible things, like the sound of a cat's step.",
+   "lvl": "expert",
+   "img": "Silk ribbon",
+   "fact": "Gleipnir's ingredients also included the roots of a mountain and the breath of a fish."
+  },
+  {
+   "q": "Which cow licked the first god Buri out of the ice?",
+   "opts": [
+    "Heidrun",
+    "Sæhrimnir",
+    "Hildisvini",
+    "Audhumla"
+   ],
+   "a": 3,
+   "why": "Her milk also fed the giant Ymir.",
+   "lvl": "expert",
+   "img": "Icelandic cattle"
+  },
+  {
+   "q": "Who were the first man and woman, made from trees?",
+   "opts": [
+    "Lif and Lifthrasir",
+    "Ask and Embla",
+    "Sol and Mani",
+    "Vili and Ve"
+   ],
+   "a": 1,
+   "why": "Odin and his brothers found them as driftwood on the shore.",
+   "lvl": "expert",
+   "img": "Driftwood",
+   "bubble_ask": "Final question, choose wisely!",
+   "bubble_reveal": "Odin would save you a seat!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

@@ -1,0 +1,453 @@
+{
+ "screen_title": "WHICH IS BIGGER?",
+ "intro_bubble": "Tape measure ready, let's compare!",
+ "section_bubbles": {
+  "easy": "Trust your eyes on these!",
+  "medium": "Maps love to trick you...",
+  "hard": "No guessing from here on!",
+  "expert": "Even geographers pause here!"
+ },
+ "score_labels": [
+  "Pocket-sized score",
+  "Medium fit",
+  "Extra large!",
+  "Absolutely gigantic!"
+ ],
+ "youtube_title": "Which Is Bigger? 30 Comparisons That Fool Everyone 📏",
+ "youtube_intro": "Greenland or Mexico? Uranus or Neptune? Alaska or Texas? 30 size comparisons where the map can fool you. Post your score below!",
+ "tags": [
+  "quiz",
+  "trivia",
+  "which is bigger",
+  "geography quiz",
+  "comparison quiz",
+  "countries compared",
+  "general knowledge",
+  "map quiz",
+  "world geography",
+  "quiz with answers"
+ ],
+ "thumb_top": "BIGGER?",
+ "thumb_badge": "THE MAP IS LYING TO YOU",
+ "thumb_img": "Mercator projection",
+ "reel_caption": "The map is lying to you! Try 4 questions and drop your last answer below 📏 #quiz #trivia #geography #whichisbigger",
+ "carousel_caption": "Swipe, guess, check yourself on the last slide! 📏 #quiz #trivia #geography #maps",
+ "questions": [
+  {
+   "q": "Which US state is bigger?",
+   "opts": [
+    "California",
+    "Texas",
+    "Montana",
+    "Alaska"
+   ],
+   "a": 3,
+   "why": "Alaska is more than twice the size of Texas.",
+   "lvl": "easy",
+   "img": "United States map",
+   "bubble_ask": "Tape measures out!",
+   "bubble_reveal": "Sorry, Texas!"
+  },
+  {
+   "q": "Which planet is bigger?",
+   "opts": [
+    "Venus",
+    "Mars",
+    "Earth",
+    "Saturn"
+   ],
+   "a": 3,
+   "why": "Saturn is about nine times as wide as Earth.",
+   "lvl": "easy",
+   "img": "Solar System"
+  },
+  {
+   "q": "Which continent is bigger?",
+   "opts": [
+    "Africa",
+    "Antarctica",
+    "Europe",
+    "South America"
+   ],
+   "a": 0,
+   "why": "Africa covers about 30 million square km.",
+   "lvl": "easy",
+   "img": "World map"
+  },
+  {
+   "q": "Which building is taller?",
+   "opts": [
+    "Burj Khalifa",
+    "Eiffel Tower",
+    "Empire State Building",
+    "Big Ben"
+   ],
+   "a": 0,
+   "why": "Dubai's Burj Khalifa stands 828 metres tall.",
+   "lvl": "easy",
+   "img": "Skyscraper"
+  },
+  {
+   "q": "Which animal is taller?",
+   "opts": [
+    "Horse",
+    "Elephant",
+    "Ostrich",
+    "Giraffe"
+   ],
+   "a": 3,
+   "why": "Adult giraffes can reach about 5.5 metres.",
+   "lvl": "easy",
+   "img": "African savanna"
+  },
+  {
+   "q": "Which sea is bigger?",
+   "opts": [
+    "Black Sea",
+    "Red Sea",
+    "Mediterranean Sea",
+    "Baltic Sea"
+   ],
+   "a": 2,
+   "why": "The Mediterranean covers about 2.5 million square km.",
+   "lvl": "easy",
+   "img": "Lighthouse"
+  },
+  {
+   "q": "Which country is bigger?",
+   "opts": [
+    "Ireland",
+    "Switzerland",
+    "Portugal",
+    "Spain"
+   ],
+   "a": 3,
+   "why": "Spain covers about 506,000 square km.",
+   "lvl": "easy",
+   "img": "Peninsula"
+  },
+  {
+   "q": "Which ball is bigger?",
+   "opts": [
+    "Baseball",
+    "Basketball",
+    "Tennis ball",
+    "Golf ball"
+   ],
+   "a": 1,
+   "why": "A men's basketball is about 75 cm around.",
+   "lvl": "easy",
+   "img": "Sports equipment"
+  },
+  {
+   "q": "Which ocean is smaller?",
+   "opts": [
+    "Arctic Ocean",
+    "Indian Ocean",
+    "Pacific Ocean",
+    "Atlantic Ocean"
+   ],
+   "a": 0,
+   "why": "The Arctic is both the smallest and the shallowest ocean.",
+   "lvl": "easy",
+   "img": "Ocean waves"
+  },
+  {
+   "q": "Which country has a longer coastline?",
+   "opts": [
+    "Brazil",
+    "Canada",
+    "South Africa",
+    "Italy"
+   ],
+   "a": 1,
+   "why": "Thousands of Arctic islands give Canada the world's longest coast.",
+   "lvl": "easy",
+   "img": "Coast"
+  },
+  {
+   "q": "Which of the Great Lakes is bigger?",
+   "opts": [
+    "Erie",
+    "Huron",
+    "Superior",
+    "Michigan"
+   ],
+   "a": 2,
+   "why": "Superior is the largest freshwater lake in the world by area.",
+   "lvl": "medium",
+   "img": "Great Lakes"
+  },
+  {
+   "q": "Which country has more people?",
+   "opts": [
+    "Spain",
+    "Vietnam",
+    "Australia",
+    "Canada"
+   ],
+   "a": 1,
+   "why": "Vietnam is home to around 100 million people.",
+   "lvl": "medium",
+   "img": "Rice terrace",
+   "bubble_ask": "Think people, not land!"
+  },
+  {
+   "q": "Don't trust the map: which is bigger?",
+   "opts": [
+    "Mongolia",
+    "Greenland",
+    "Egypt",
+    "Peru"
+   ],
+   "a": 1,
+   "why": "Greenland is about 2.17 million square km, far less than maps suggest.",
+   "lvl": "medium",
+   "img": "Mercator projection",
+   "fact": "On many maps Greenland looks as big as Africa, but Africa is about 14 times larger."
+  },
+  {
+   "q": "Which Mediterranean island is bigger?",
+   "opts": [
+    "Cyprus",
+    "Crete",
+    "Sicily",
+    "Malta"
+   ],
+   "a": 2,
+   "why": "Sicily is the largest island in the Mediterranean.",
+   "lvl": "medium",
+   "img": "Mediterranean island"
+  },
+  {
+   "q": "Which world is smaller than our Moon?",
+   "opts": [
+    "Pluto",
+    "Venus",
+    "Mars",
+    "Mercury"
+   ],
+   "a": 0,
+   "why": "Pluto is about 2,377 km wide, the Moon about 3,474 km.",
+   "lvl": "medium",
+   "img": "Lunar surface"
+  },
+  {
+   "q": "Which waterfall is taller?",
+   "opts": [
+    "Victoria Falls",
+    "Iguazu Falls",
+    "Niagara Falls",
+    "Angel Falls"
+   ],
+   "a": 3,
+   "why": "Venezuela's Angel Falls drops 979 metres in total.",
+   "lvl": "medium",
+   "img": "Waterfall",
+   "fact": "Angel Falls is about 19 times taller than Niagara Falls. Its water often turns to mist mid-air."
+  },
+  {
+   "q": "Which country is smaller than France?",
+   "opts": [
+    "Egypt",
+    "Nigeria",
+    "Japan",
+    "Turkey"
+   ],
+   "a": 2,
+   "why": "Japan covers about 378,000 square km.",
+   "lvl": "medium",
+   "img": "Atlas"
+  },
+  {
+   "q": "Which US state is smaller?",
+   "opts": [
+    "Delaware",
+    "New Jersey",
+    "Connecticut",
+    "Rhode Island"
+   ],
+   "a": 3,
+   "why": "Rhode Island is the smallest US state by area.",
+   "lvl": "medium",
+   "img": "New England"
+  },
+  {
+   "q": "Which country is bigger?",
+   "opts": [
+    "Netherlands",
+    "Cuba",
+    "Denmark",
+    "New Zealand"
+   ],
+   "a": 3,
+   "why": "New Zealand covers about 268,000 square km.",
+   "lvl": "medium",
+   "img": "Pacific island aerial",
+   "bubble_reveal": "Kiwis win this one!"
+  },
+  {
+   "q": "Which bird has a wider wingspan?",
+   "opts": [
+    "Bald eagle",
+    "Grey heron",
+    "Mute swan",
+    "Wandering albatross"
+   ],
+   "a": 3,
+   "why": "Its wingspan can exceed 3 metres.",
+   "lvl": "medium",
+   "img": "Southern Ocean"
+  },
+  {
+   "q": "Which planet is wider?",
+   "opts": [
+    "Earth",
+    "Venus",
+    "Uranus",
+    "Neptune"
+   ],
+   "a": 2,
+   "why": "Uranus is slightly wider, though Neptune is heavier.",
+   "lvl": "hard",
+   "img": "Voyager 2",
+   "bubble_ask": "This one is very close!"
+  },
+  {
+   "q": "Which country lies wholly in Europe and is the largest of these?",
+   "opts": [
+    "Poland",
+    "Ukraine",
+    "Spain",
+    "Sweden"
+   ],
+   "a": 1,
+   "why": "Ukraine covers about 603,000 square km.",
+   "lvl": "hard",
+   "img": "Europe map"
+  },
+  {
+   "q": "Which African country is bigger?",
+   "opts": [
+    "South Africa",
+    "Kenya",
+    "DR Congo",
+    "Nigeria"
+   ],
+   "a": 2,
+   "why": "DR Congo is second in Africa only to Algeria.",
+   "lvl": "hard",
+   "img": "River",
+   "fact": "DR Congo is so big that it is roughly the size of Western Europe."
+  },
+  {
+   "q": "Which sea is shallower?",
+   "opts": [
+    "Black Sea",
+    "North Sea",
+    "Baltic Sea",
+    "Sea of Azov"
+   ],
+   "a": 3,
+   "why": "The Sea of Azov is only about 14 metres deep at its deepest.",
+   "lvl": "hard",
+   "img": "Sea shore"
+  },
+  {
+   "q": "Which country is smaller?",
+   "opts": [
+    "Andorra",
+    "San Marino",
+    "Malta",
+    "Liechtenstein"
+   ],
+   "a": 1,
+   "why": "San Marino is only about 61 square km.",
+   "lvl": "hard",
+   "img": "Microstate"
+  },
+  {
+   "q": "Which Asian island is bigger?",
+   "opts": [
+    "Borneo",
+    "Honshu",
+    "Sumatra",
+    "Java"
+   ],
+   "a": 0,
+   "why": "Borneo is the third-largest island in the world.",
+   "lvl": "hard",
+   "img": "Rainforest",
+   "fact": "Borneo is the only island shared by three countries: Indonesia, Malaysia and Brunei."
+  },
+  {
+   "q": "Which country is bigger?",
+   "opts": [
+    "Saudi Arabia",
+    "Mexico",
+    "Kazakhstan",
+    "Argentina"
+   ],
+   "a": 3,
+   "why": "About 2.78 million square km against Kazakhstan's 2.72 million.",
+   "lvl": "expert",
+   "img": "Steppe",
+   "bubble_ask": "This one is a photo finish!"
+  },
+  {
+   "q": "Which desert is bigger?",
+   "opts": [
+    "Mojave",
+    "Atacama",
+    "Gobi",
+    "Kalahari"
+   ],
+   "a": 2,
+   "why": "The Gobi stretches over more than 1 million square km.",
+   "lvl": "expert",
+   "img": "Sand dune"
+  },
+  {
+   "q": "Which US state reaches further north?",
+   "opts": [
+    "Maine",
+    "Montana",
+    "Washington",
+    "Minnesota"
+   ],
+   "a": 3,
+   "why": "Minnesota's Northwest Angle pokes above the 49th parallel.",
+   "lvl": "expert",
+   "img": "Canada–United States border"
+  },
+  {
+   "q": "Which country uses more time zones?",
+   "opts": [
+    "France",
+    "United States",
+    "Australia",
+    "Russia"
+   ],
+   "a": 0,
+   "why": "France uses 12, thanks to its overseas territories.",
+   "lvl": "expert",
+   "img": "World clock",
+   "bubble_ask": "Last question, watch the clock!",
+   "bubble_reveal": "Somewhere, it's always French o'clock!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

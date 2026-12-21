@@ -1,0 +1,454 @@
+{
+ "screen_title": "SPORTS SUNDAY #1",
+ "intro_bubble": "Tracksuit on, let's warm up!",
+ "section_bubbles": {
+  "easy": "Easy stretches first!",
+  "medium": "The pace is picking up...",
+  "hard": "Championship pressure!",
+  "expert": "Hall of Fame level!"
+ },
+ "score_labels": [
+  "On the bench",
+  "Made the team",
+  "All-star!",
+  "Hall of Famer!"
+ ],
+ "youtube_title": "Sports Quiz #1: Everything but Football! 🏀 | Sports Sunday",
+ "youtube_intro": "Basketball, tennis, golf, F1, cricket, darts and more: 30 questions from every sport except football. Post your score below!",
+ "tags": [
+  "quiz",
+  "sports quiz",
+  "trivia",
+  "basketball",
+  "tennis",
+  "formula 1",
+  "golf",
+  "cricket",
+  "baseball",
+  "sports trivia",
+  "quiz with answers"
+ ],
+ "thumb_top": "SPORTS QUIZ",
+ "thumb_badge": "ALL SPORTS, ONE QUIZ",
+ "thumb_img": "Curling stone",
+ "reel_caption": "How well do you know your sports? Drop your last answer below 🏀 #quiz #sports #trivia #basketball",
+ "carousel_caption": "Swipe, answer, check yourself on the last slide! 🏀 #quiz #sports #trivia #tennis",
+ "questions": [
+  {
+   "q": "How many players per team are on court in basketball?",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": 0,
+   "why": "Each side has five players on the court at a time.",
+   "lvl": "easy",
+   "img": "Basketball court",
+   "bubble_ask": "Tip-off time!",
+   "bubble_reveal": "Nothing but net!"
+  },
+  {
+   "q": "In golf, what is a score of one under par called?",
+   "opts": [
+    "Bogey",
+    "Par",
+    "Birdie",
+    "Eagle"
+   ],
+   "a": 2,
+   "why": "An eagle is two under par, a bogey is one over.",
+   "lvl": "easy",
+   "img": "Golf course"
+  },
+  {
+   "q": "In tennis, what word is used for a score of zero?",
+   "opts": [
+    "Duck",
+    "Blank",
+    "Love",
+    "Nil"
+   ],
+   "a": 2,
+   "why": "Points go love, 15, 30, 40.",
+   "lvl": "easy",
+   "img": "Tennis court"
+  },
+  {
+   "q": "Which flag ends a Formula 1 race?",
+   "opts": [
+    "Chequered",
+    "Blue",
+    "Red",
+    "Yellow"
+   ],
+   "a": 0,
+   "why": "A red flag stops the session, yellow warns of danger.",
+   "lvl": "easy",
+   "img": "Racing helmet"
+  },
+  {
+   "q": "What do players hit over the net in badminton?",
+   "opts": [
+    "A puck",
+    "A bean bag",
+    "A disc",
+    "A shuttlecock"
+   ],
+   "a": 3,
+   "why": "Traditional shuttlecocks are made with goose feathers.",
+   "lvl": "easy",
+   "img": "Badminton court"
+  },
+  {
+   "q": "In baseball, how many strikes make an out?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 1,
+   "why": "Three strikes and the batter is out.",
+   "lvl": "easy",
+   "img": "Baseball field"
+  },
+  {
+   "q": "Which sport uses a puck?",
+   "opts": [
+    "Ice hockey",
+    "Squash",
+    "Lacrosse",
+    "Cricket"
+   ],
+   "a": 0,
+   "why": "A puck is made of hard rubber and frozen before games.",
+   "lvl": "easy",
+   "img": "Arena"
+  },
+  {
+   "q": "What is the score for knocking down all ten bowling pins at once?",
+   "opts": [
+    "Split",
+    "Spare",
+    "Gutter",
+    "Strike"
+   ],
+   "a": 3,
+   "why": "A strike with your first ball ends the frame.",
+   "lvl": "easy",
+   "img": "Bowling pins"
+  },
+  {
+   "q": "In which sport would you perform a slam dunk?",
+   "opts": [
+    "Handball",
+    "Volleyball",
+    "Tennis",
+    "Basketball"
+   ],
+   "a": 3,
+   "why": "The NBA has held a Slam Dunk Contest since 1984.",
+   "lvl": "easy",
+   "img": "Sports equipment"
+  },
+  {
+   "q": "Which US city hosts the Kentucky Derby?",
+   "opts": [
+    "Nashville",
+    "Lexington",
+    "Louisville",
+    "Cincinnati"
+   ],
+   "a": 2,
+   "why": "The horse race is run at Churchill Downs.",
+   "lvl": "easy",
+   "img": "Horse racing",
+   "bubble_reveal": "And they're off!"
+  },
+  {
+   "q": "Wimbledon is played on which surface?",
+   "opts": [
+    "Grass",
+    "Carpet",
+    "Clay",
+    "Hard court"
+   ],
+   "a": 0,
+   "why": "It is the only Grand Slam still played on grass.",
+   "lvl": "medium",
+   "img": "Strawberries and cream",
+   "fact": "Wimbledon players must wear almost entirely white, right down to the soles of their shoes."
+  },
+  {
+   "q": "Who invented basketball in 1891?",
+   "opts": [
+    "James Naismith",
+    "Walter Camp",
+    "William Morgan",
+    "Abner Doubleday"
+   ],
+   "a": 0,
+   "why": "The PE teacher nailed up two peach baskets as goals.",
+   "lvl": "medium",
+   "img": "Peach basket",
+   "fact": "Early basketball baskets had closed bottoms: someone had to fetch the ball after each score."
+  },
+  {
+   "q": "How high is a basketball rim above the floor?",
+   "opts": [
+    "9 feet",
+    "10 feet",
+    "11 feet",
+    "12 feet"
+   ],
+   "a": 1,
+   "why": "That is 3.05 metres, the same height Naismith started with.",
+   "lvl": "medium",
+   "img": "Basketball hoop"
+  },
+  {
+   "q": "What colour jersey does the Tour de France leader wear?",
+   "opts": [
+    "White",
+    "Yellow",
+    "Pink",
+    "Green"
+   ],
+   "a": 1,
+   "why": "The yellow jersey is called the 'maillot jaune'.",
+   "lvl": "medium",
+   "img": "French Alps road"
+  },
+  {
+   "q": "In cricket, what is it called when a batter scores zero?",
+   "opts": [
+    "A love",
+    "A goose",
+    "A blank",
+    "A duck"
+   ],
+   "a": 3,
+   "why": "Getting out first ball is known as a golden duck.",
+   "lvl": "medium",
+   "img": "Cricket field"
+  },
+  {
+   "q": "How many players does a rugby union team have on the pitch?",
+   "opts": [
+    "11",
+    "13",
+    "15",
+    "16"
+   ],
+   "a": 2,
+   "why": "Rugby league teams have thirteen.",
+   "lvl": "medium",
+   "img": "Rugby ball"
+  },
+  {
+   "q": "The 'All Blacks' represent which country in rugby?",
+   "opts": [
+    "South Africa",
+    "Australia",
+    "Wales",
+    "New Zealand"
+   ],
+   "a": 3,
+   "why": "They are famous for performing the haka before matches.",
+   "lvl": "medium",
+   "img": "Rugby stadium"
+  },
+  {
+   "q": "Sumo wrestling comes from which country?",
+   "opts": [
+    "China",
+    "Mongolia",
+    "Korea",
+    "Japan"
+   ],
+   "a": 3,
+   "why": "The ring is called a dohyō.",
+   "lvl": "medium",
+   "img": "Ryōgoku Kokugikan"
+  },
+  {
+   "q": "What is the highest score with three darts?",
+   "opts": [
+    "150",
+    "170",
+    "180",
+    "200"
+   ],
+   "a": 2,
+   "why": "Three treble twenties make 180.",
+   "lvl": "medium",
+   "img": "Dartboard",
+   "bubble_ask": "Grab a calculator and a dart!"
+  },
+  {
+   "q": "Which race is run on 26.2 miles of road?",
+   "opts": [
+    "Triathlon",
+    "Marathon",
+    "Steeplechase",
+    "Half marathon"
+   ],
+   "a": 1,
+   "why": "The distance was first run at the 1908 London Olympics.",
+   "lvl": "medium",
+   "img": "Road running"
+  },
+  {
+   "q": "The Ashes is a cricket series between England and which country?",
+   "opts": [
+    "South Africa",
+    "India",
+    "New Zealand",
+    "Australia"
+   ],
+   "a": 3,
+   "why": "The name comes from a mock newspaper obituary in 1882.",
+   "lvl": "hard",
+   "img": "Lord's",
+   "fact": "The Ashes 'trophy' is a tiny terracotta urn, only about 11 cm (4 inches) tall."
+  },
+  {
+   "q": "What is the maximum classic break in snooker?",
+   "opts": [
+    "100",
+    "147",
+    "167",
+    "180"
+   ],
+   "a": 1,
+   "why": "It takes 15 reds, 15 blacks and then all the colours.",
+   "lvl": "hard",
+   "img": "Snooker table"
+  },
+  {
+   "q": "The 'Fosbury flop' changed which athletics event?",
+   "opts": [
+    "Pole vault",
+    "Long jump",
+    "Triple jump",
+    "High jump"
+   ],
+   "a": 3,
+   "why": "Dick Fosbury won Olympic gold with it in 1968.",
+   "lvl": "hard",
+   "img": "Athletics track",
+   "bubble_reveal": "Flipped it backwards!"
+  },
+  {
+   "q": "Which trophy is given to the champions of the NHL?",
+   "opts": [
+    "Stanley Cup",
+    "Claret Jug",
+    "Davis Cup",
+    "Ryder Cup"
+   ],
+   "a": 0,
+   "why": "It was first awarded in 1893.",
+   "lvl": "hard",
+   "img": "Ice hockey rink"
+  },
+  {
+   "q": "Which Grand Slam tennis tournament is played on clay?",
+   "opts": [
+    "French Open",
+    "Australian Open",
+    "Wimbledon",
+    "US Open"
+   ],
+   "a": 0,
+   "why": "It is held at Roland Garros in Paris.",
+   "lvl": "hard",
+   "img": "Tennis racket"
+  },
+  {
+   "q": "How many events are in a decathlon?",
+   "opts": [
+    "7",
+    "8",
+    "10",
+    "12"
+   ],
+   "a": 2,
+   "why": "The ten events are spread across two days.",
+   "lvl": "hard",
+   "img": "Athletics track"
+  },
+  {
+   "q": "Volleyball was first given what name in 1895?",
+   "opts": [
+    "Fistball",
+    "Netball",
+    "Spikeball",
+    "Mintonette"
+   ],
+   "a": 3,
+   "why": "William Morgan invented it in Holyoke, Massachusetts.",
+   "lvl": "expert",
+   "img": "Volleyball net",
+   "bubble_ask": "Expert round, no time-outs!"
+  },
+  {
+   "q": "Granite for Olympic curling stones comes from which island?",
+   "opts": [
+    "Orkney",
+    "Iona",
+    "Skye",
+    "Ailsa Craig"
+   ],
+   "a": 3,
+   "why": "The uninhabited island lies off the west coast of Scotland.",
+   "lvl": "expert",
+   "img": "Curling"
+  },
+  {
+   "q": "Which driver won five F1 titles in the 1950s?",
+   "opts": [
+    "Alberto Ascari",
+    "Jack Brabham",
+    "Juan Manuel Fangio",
+    "Stirling Moss"
+   ],
+   "a": 2,
+   "why": "Fangio took the titles with four different teams.",
+   "lvl": "expert",
+   "img": "Alfa Romeo 159",
+   "fact": "Stirling Moss never won an F1 title: he finished runner-up four years in a row, 1955 to 1958."
+  },
+  {
+   "q": "The Davis Cup is a team competition in which sport?",
+   "opts": [
+    "Tennis",
+    "Sailing",
+    "Badminton",
+    "Golf"
+   ],
+   "a": 0,
+   "why": "It began in 1900 as a match between the USA and Britain.",
+   "lvl": "expert",
+   "img": "Silver trophy",
+   "bubble_ask": "Match point!",
+   "bubble_reveal": "Game, set and match!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

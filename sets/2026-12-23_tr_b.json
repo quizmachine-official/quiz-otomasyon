@@ -1,0 +1,453 @@
+{
+ "screen_title": "HANGİSİ DAHA BÜYÜK?",
+ "intro_bubble": "Cetvelimi aldım, ölçmeye geldim!",
+ "section_bubbles": {
+  "easy": "Gözüne güven, bunlar kolay!",
+  "medium": "Harita seni kandırabilir...",
+  "hard": "Tahminle değil, bilgiyle!",
+  "expert": "Coğrafya öğretmenleri bile düşünür!"
+ },
+ "score_labels": [
+  "Mikroskobik skor",
+  "Orta boy",
+  "Büyük beden!",
+  "Dev gibi skor!"
+ ],
+ "youtube_title": "Hangisi Daha Büyük? Türkiye ve Dünya Karşılaştırmaları 📏",
+ "youtube_intro": "Grönland mı büyük, Meksika mı? Sivas mı, Ankara mı? Türkiye'den ve dünyadan 30 şaşırtıcı karşılaştırma. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "hangisi daha büyük",
+  "coğrafya testi",
+  "karşılaştırma",
+  "türkiye",
+  "dünya",
+  "bilgi yarışması",
+  "harita",
+  "test"
+ ],
+ "thumb_top": "HANGİSİ BÜYÜK?",
+ "thumb_badge": "HARİTA SENİ KANDIRIYOR",
+ "thumb_img": "1915 Çanakkale Bridge",
+ "reel_caption": "Harita seni kandırıyor olabilir! 4 soruda dene, son cevabı yorumlara yaz 📏 #quiz #genelkültür #coğrafya #hangisi",
+ "carousel_caption": "Kaydır, tahmin et, son sayfada kontrol et! 📏 #quiz #genelkültür #coğrafya #bilgi",
+ "questions": [
+  {
+   "q": "Hangi ilimizin yüzölçümü daha büyüktür?",
+   "opts": [
+    "İzmir",
+    "Konya",
+    "Bursa",
+    "İstanbul"
+   ],
+   "a": 1,
+   "why": "Konya, yüzölçümü en büyük ilimizdir.",
+   "lvl": "easy",
+   "img": "Wheat field",
+   "bubble_ask": "Cetveller hazır mı?",
+   "bubble_reveal": "Buğday ambarı açık ara önde!"
+  },
+  {
+   "q": "Hangi göl daha büyüktür?",
+   "opts": [
+    "Van Gölü",
+    "Eğirdir Gölü",
+    "Sapanca Gölü",
+    "İznik Gölü"
+   ],
+   "a": 0,
+   "why": "Van Gölü yaklaşık 3.700 km² ile Türkiye'nin en büyük gölüdür.",
+   "lvl": "easy",
+   "img": "Lake"
+  },
+  {
+   "q": "Hangi kıta daha küçüktür?",
+   "opts": [
+    "Antarktika",
+    "Avrupa",
+    "Afrika",
+    "Kuzey Amerika"
+   ],
+   "a": 1,
+   "why": "Avrupa yaklaşık 10 milyon km² ile bu dörtlünün en küçüğüdür.",
+   "lvl": "easy",
+   "img": "World map"
+  },
+  {
+   "q": "Hangi gezegen daha büyüktür?",
+   "opts": [
+    "Dünya",
+    "Satürn",
+    "Mars",
+    "Venüs"
+   ],
+   "a": 1,
+   "why": "Satürn'ün çapı Dünya'nınkinin yaklaşık 9 katıdır.",
+   "lvl": "easy",
+   "img": "Solar System"
+  },
+  {
+   "q": "Hangi hayvan daha ağırdır?",
+   "opts": [
+    "Afrika fili",
+    "Gergedan",
+    "Zürafa",
+    "Su aygırı"
+   ],
+   "a": 0,
+   "why": "Erkek Afrika fili 6 tona ulaşabilir; karanın en ağır hayvanıdır.",
+   "lvl": "easy",
+   "img": "African savanna"
+  },
+  {
+   "q": "Hangi deniz daha büyüktür?",
+   "opts": [
+    "Karadeniz",
+    "Akdeniz",
+    "Ege Denizi",
+    "Marmara Denizi"
+   ],
+   "a": 1,
+   "why": "Akdeniz yaklaşık 2,5 milyon km², Karadeniz'in beş katından büyüktür.",
+   "lvl": "easy",
+   "img": "Lighthouse Mediterranean"
+  },
+  {
+   "q": "Hangi coğrafi bölgemiz daha geniştir?",
+   "opts": [
+    "Marmara",
+    "Ege",
+    "Güneydoğu Anadolu",
+    "Doğu Anadolu"
+   ],
+   "a": 3,
+   "why": "Doğu Anadolu, yüzölçümü en büyük coğrafi bölgemizdir.",
+   "lvl": "easy",
+   "img": "Anatolia landscape"
+  },
+  {
+   "q": "Hangi komşumuzun yüzölçümü daha büyüktür?",
+   "opts": [
+    "Suriye",
+    "İran",
+    "Bulgaristan",
+    "Irak"
+   ],
+   "a": 1,
+   "why": "İran yaklaşık 1,65 milyon km² ile Türkiye'nin iki katından büyüktür.",
+   "lvl": "easy",
+   "img": "Border crossing Turkey"
+  },
+  {
+   "q": "Hangi bina daha yüksektir?",
+   "opts": [
+    "Burç Halife",
+    "Empire State Binası",
+    "Eyfel Kulesi",
+    "Pisa Kulesi"
+   ],
+   "a": 0,
+   "why": "Dubai'deki Burç Halife 828 metredir; Eyfel yaklaşık 330 metredir.",
+   "lvl": "easy",
+   "img": "Skyscraper",
+   "bubble_reveal": "Eyfel'i üst üste koysan zor yetişir!"
+  },
+  {
+   "q": "Hangi top daha büyüktür?",
+   "opts": [
+    "Voleybol topu",
+    "Basketbol topu",
+    "Tenis topu",
+    "Hentbol topu"
+   ],
+   "a": 1,
+   "why": "Basketbol topunun çevresi yaklaşık 75 cm'dir.",
+   "lvl": "easy",
+   "img": "Sports equipment"
+  },
+  {
+   "q": "Türkiye sınırları içinde hangi nehir daha uzun yol alır?",
+   "opts": [
+    "Sakarya",
+    "Seyhan",
+    "Kızılırmak",
+    "Gediz"
+   ],
+   "a": 2,
+   "why": "Kızılırmak 1.355 km ile tamamı Türkiye'de akan en uzun nehirdir.",
+   "lvl": "medium",
+   "img": "Meander"
+  },
+  {
+   "q": "Hangi adamız daha büyüktür?",
+   "opts": [
+    "Gökçeada",
+    "Bozcaada",
+    "Büyükada",
+    "Heybeliada"
+   ],
+   "a": 0,
+   "why": "Çanakkale'ye bağlı Gökçeada, Türkiye'nin en büyük adasıdır.",
+   "lvl": "medium",
+   "img": "Aegean Sea"
+  },
+  {
+   "q": "Hangi köprünün kuleleri arası açıklığı daha fazladır?",
+   "opts": [
+    "Osmangazi",
+    "15 Temmuz Şehitler",
+    "1915 Çanakkale",
+    "Yavuz Sultan Selim"
+   ],
+   "a": 2,
+   "why": "Orta açıklığı 2.023 metredir; sayı Cumhuriyet'in 100. yılını simgeler.",
+   "lvl": "medium",
+   "img": "Suspension bridge",
+   "fact": "1915 Çanakkale Köprüsü'nün kule yüksekliği 318 metredir: 18 Mart'a, yani 3. ayın 18'ine gönderme."
+  },
+  {
+   "q": "Akdeniz'in hangi adası daha büyüktür?",
+   "opts": [
+    "Rodos",
+    "Girit",
+    "Kıbrıs",
+    "Sicilya"
+   ],
+   "a": 3,
+   "why": "Sicilya yaklaşık 25.700 km² ile Akdeniz'in en büyük adasıdır.",
+   "lvl": "medium",
+   "img": "Mediterranean island"
+  },
+  {
+   "q": "Hangi ülkenin yüzölçümü Türkiye'den küçüktür?",
+   "opts": [
+    "Mısır",
+    "Kolombiya",
+    "Nijerya",
+    "Almanya"
+   ],
+   "a": 3,
+   "why": "Almanya yaklaşık 357 bin km², Türkiye ise 783 bin km²'dir.",
+   "lvl": "medium",
+   "img": "Compass map",
+   "bubble_ask": "Haritayı gözünün önüne getir!"
+  },
+  {
+   "q": "Hangi okyanus daha küçüktür?",
+   "opts": [
+    "Arktik Okyanusu",
+    "Büyük Okyanus",
+    "Hint Okyanusu",
+    "Atlas Okyanusu"
+   ],
+   "a": 0,
+   "why": "Arktik, okyanusların hem en küçüğü hem de en sığıdır.",
+   "lvl": "medium",
+   "img": "Ocean waves"
+  },
+  {
+   "q": "Hangi ülkeyle kara sınırımız daha uzundur?",
+   "opts": [
+    "İran",
+    "Irak",
+    "Yunanistan",
+    "Suriye"
+   ],
+   "a": 3,
+   "why": "Suriye sınırı yaklaşık 911 km ile en uzun kara sınırımızdır.",
+   "lvl": "medium",
+   "img": "Milestone"
+  },
+  {
+   "q": "Hangi ülkenin nüfusu daha fazladır?",
+   "opts": [
+    "İspanya",
+    "Kanada",
+    "Avustralya",
+    "Vietnam"
+   ],
+   "a": 3,
+   "why": "Vietnam'ın nüfusu yaklaşık 100 milyondur.",
+   "lvl": "medium",
+   "img": "Rice terrace"
+  },
+  {
+   "q": "Hangi ülkenin kıyı şeridi daha uzundur?",
+   "opts": [
+    "Kanada",
+    "Brezilya",
+    "Avustralya",
+    "İtalya"
+   ],
+   "a": 0,
+   "why": "Binlerce Arktik adası sayesinde Kanada dünyada ilk sıradadır.",
+   "lvl": "medium",
+   "img": "Coast"
+  },
+  {
+   "q": "Hangi gök cismi Ay'dan daha küçüktür?",
+   "opts": [
+    "Merkür",
+    "Plüton",
+    "Mars",
+    "Venüs"
+   ],
+   "a": 1,
+   "why": "Ay'ın çapı 3.474 km, Plüton'unki ise yaklaşık 2.377 km'dir.",
+   "lvl": "medium",
+   "img": "Lunar surface",
+   "fact": "Plüton'un yüzölçümü yaklaşık 17,7 milyon km²: Rusya'nın yüzölçümünden sadece biraz fazla!"
+  },
+  {
+   "q": "Bu illerden hangisi daha geniş topraklara sahiptir?",
+   "opts": [
+    "Van",
+    "Ankara",
+    "Sivas",
+    "Antalya"
+   ],
+   "a": 2,
+   "why": "Sivas yaklaşık 28.500 km² ile Konya'dan sonra ikinci sıradadır.",
+   "lvl": "hard",
+   "img": "Anatolian Plateau",
+   "bubble_ask": "Başkente aldanma!"
+  },
+  {
+   "q": "Harita kandırmasın: hangisi daha geniştir?",
+   "opts": [
+    "Peru",
+    "Mısır",
+    "Moğolistan",
+    "Grönland"
+   ],
+   "a": 3,
+   "why": "Grönland yaklaşık 2,17 milyon km²; haritada görünenden çok küçüktür.",
+   "lvl": "hard",
+   "img": "Mercator projection"
+  },
+  {
+   "q": "Tamamı Avrupa'da olan hangi ülke daha büyüktür?",
+   "opts": [
+    "İspanya",
+    "Polonya",
+    "İsveç",
+    "Ukrayna"
+   ],
+   "a": 3,
+   "why": "Ukrayna'nın yüzölçümü yaklaşık 603 bin km²'dir.",
+   "lvl": "hard",
+   "img": "Europe map"
+  },
+  {
+   "q": "Hangi gezegenin çapı daha büyüktür?",
+   "opts": [
+    "Venüs",
+    "Dünya",
+    "Neptün",
+    "Uranüs"
+   ],
+   "a": 3,
+   "why": "Uranüs az farkla daha geniştir ama Neptün'ün kütlesi daha fazladır.",
+   "lvl": "hard",
+   "img": "Voyager 2"
+  },
+  {
+   "q": "Hangi deniz daha sığdır?",
+   "opts": [
+    "Karadeniz",
+    "Azak Denizi",
+    "Marmara Denizi",
+    "Ege Denizi"
+   ],
+   "a": 1,
+   "why": "Azak Denizi'nin en derin yeri yaklaşık 14 metredir.",
+   "lvl": "hard",
+   "img": "Sea shore",
+   "fact": "Marmara Denizi küçük ama derindir: çukurlarında derinlik 1.300 metreyi bulur."
+  },
+  {
+   "q": "Hangi ülke daha küçüktür?",
+   "opts": [
+    "San Marino",
+    "Malta",
+    "Andorra",
+    "Lihtenştayn"
+   ],
+   "a": 0,
+   "why": "San Marino yaklaşık 61 km²'dir; Lihtenştayn 160 km².",
+   "lvl": "hard",
+   "img": "Microstate"
+  },
+  {
+   "q": "Hangi ülkenin yüzölçümü daha büyüktür?",
+   "opts": [
+    "Suudi Arabistan",
+    "Meksika",
+    "Arjantin",
+    "Kazakistan"
+   ],
+   "a": 2,
+   "why": "Arjantin yaklaşık 2,78 milyon, Kazakistan 2,72 milyon km²'dir.",
+   "lvl": "expert",
+   "img": "Steppe",
+   "bubble_ask": "Fark küçük, ülke büyük!"
+  },
+  {
+   "q": "Hangi ada daha büyüktür?",
+   "opts": [
+    "Sumatra",
+    "Madagaskar",
+    "Borneo",
+    "Büyük Britanya"
+   ],
+   "a": 2,
+   "why": "Borneo yaklaşık 743 bin km² ile dünyanın üçüncü büyük adasıdır.",
+   "lvl": "expert",
+   "img": "Rainforest",
+   "fact": "Borneo, üç ülkenin paylaştığı tek adadır: Endonezya, Malezya ve Brunei."
+  },
+  {
+   "q": "Hangi çöl daha geniştir?",
+   "opts": [
+    "Atakama",
+    "Kalahari",
+    "Gobi",
+    "Karakum"
+   ],
+   "a": 2,
+   "why": "Gobi, Moğolistan ve Çin'e yayılır; 1 milyon km²'yi aşar.",
+   "lvl": "expert",
+   "img": "Sand dune"
+  },
+  {
+   "q": "Hangi ülke daha çok saat dilimi kullanır?",
+   "opts": [
+    "Fransa",
+    "Rusya",
+    "ABD",
+    "Çin"
+   ],
+   "a": 0,
+   "why": "Denizaşırı toprakları sayesinde Fransa 12 saat dilimi kullanır.",
+   "lvl": "expert",
+   "img": "World clock",
+   "bubble_ask": "Son soru: saatine bakmak serbest!",
+   "bubble_reveal": "Dünyanın her yerinde Fransa saati!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

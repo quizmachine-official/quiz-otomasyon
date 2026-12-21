@@ -1,0 +1,453 @@
+{
+ "screen_title": "GUESS THE MOVIE",
+ "intro_bubble": "Popcorn ready? Let's decode some clues!",
+ "section_bubbles": {
+  "easy": "Blockbusters first!",
+  "medium": "The plot thickens...",
+  "hard": "Director's cut difficulty!",
+  "expert": "Only true film buffs left!"
+ },
+ "score_labels": [
+  "Fell asleep early",
+  "Matinee regular",
+  "Film buff!",
+  "Give them an Oscar!"
+ ],
+ "youtube_title": "Guess the Movie from Emoji Clues: 30 Famous Films 🍿",
+ "youtube_intro": "Clownfish, magnifying glass, ocean: which movie? Guess 30 famous films from emoji clues and post your score below!",
+ "tags": [
+  "quiz",
+  "movie quiz",
+  "guess the movie",
+  "emoji quiz",
+  "movies",
+  "films",
+  "trivia",
+  "pop culture",
+  "quiz with answers",
+  "guess the film"
+ ],
+ "thumb_top": "GUESS THE MOVIE",
+ "thumb_badge": "30 EMOJI CLUES",
+ "thumb_img": "Popcorn",
+ "reel_caption": "Can you guess the movie from the emojis? Drop your last answer below 🍿 #quiz #movies #emoji #guessthemovie",
+ "carousel_caption": "Swipe, guess the movie, check yourself on the last slide! 🍿 #quiz #movies #trivia #film",
+ "questions": [
+  {
+   "q": "Emojis: clownfish, magnifying glass, ocean. Which movie?",
+   "opts": [
+    "Finding Nemo",
+    "The Little Mermaid",
+    "Moana",
+    "Jaws"
+   ],
+   "a": 0,
+   "why": "Marlin searches the ocean for his missing son.",
+   "lvl": "easy",
+   "img": "Coral reef",
+   "bubble_ask": "Lights, camera, first question!",
+   "bubble_reveal": "Just keep swimming!"
+  },
+  {
+   "q": "Emojis: lion, crown, sunrise. Which movie?",
+   "opts": [
+    "The Jungle Book",
+    "The Lion King",
+    "Madagascar",
+    "Zootopia"
+   ],
+   "a": 1,
+   "why": "The 1994 Disney film was inspired in part by Hamlet.",
+   "lvl": "easy",
+   "img": "African savanna"
+  },
+  {
+   "q": "Emojis: ship, iceberg, broken heart. Which movie?",
+   "opts": [
+    "Titanic",
+    "Cast Away",
+    "The Perfect Storm",
+    "Life of Pi"
+   ],
+   "a": 0,
+   "why": "James Cameron's film won 11 Academy Awards.",
+   "lvl": "easy",
+   "img": "Iceberg"
+  },
+  {
+   "q": "Emojis: shark, beach, a bigger boat. Which movie?",
+   "opts": [
+    "Jaws",
+    "Aquaman",
+    "Free Willy",
+    "Deep Blue Sea"
+   ],
+   "a": 0,
+   "why": "Steven Spielberg's 1975 film is often called the first blockbuster.",
+   "lvl": "easy",
+   "img": "Beach"
+  },
+  {
+   "q": "Emojis: snowman, snowflake, two sisters. Which movie?",
+   "opts": [
+    "Ice Age",
+    "Brave",
+    "Tangled",
+    "Frozen"
+   ],
+   "a": 3,
+   "why": "Elsa and Anna's story drew on Andersen's 'The Snow Queen'.",
+   "lvl": "easy",
+   "img": "Snowflake"
+  },
+  {
+   "q": "Emojis: spider, web, tall buildings. Which movie?",
+   "opts": [
+    "Spider-Man",
+    "Batman Begins",
+    "Superman",
+    "Ant-Man"
+   ],
+   "a": 0,
+   "why": "Peter Parker first appeared in comics in 1962.",
+   "lvl": "easy",
+   "img": "Spider web"
+  },
+  {
+   "q": "Emojis: cowboy hat, space suit, toy box. Which movie?",
+   "opts": [
+    "Lightyear",
+    "Toy Story",
+    "WALL-E",
+    "Cars"
+   ],
+   "a": 1,
+   "why": "Woody and Buzz start as rivals and end up as best friends.",
+   "lvl": "easy",
+   "img": "Cowboy hat",
+   "fact": "Pixar's 'Toy Story' (1995) got a special Oscar as the first computer-animated feature film."
+  },
+  {
+   "q": "Emojis: T. rex, island, amber. Which movie?",
+   "opts": [
+    "Godzilla",
+    "Ice Age",
+    "Jurassic Park",
+    "King Kong"
+   ],
+   "a": 2,
+   "why": "The 1993 film is based on Michael Crichton's novel.",
+   "lvl": "easy",
+   "img": "Amber"
+  },
+  {
+   "q": "Emojis: rat, chef's hat, Eiffel Tower. Which movie?",
+   "opts": [
+    "Stuart Little",
+    "Chef",
+    "Ratatouille",
+    "Flushed Away"
+   ],
+   "a": 2,
+   "why": "Remy the rat becomes a secret chef in Paris.",
+   "lvl": "easy",
+   "img": "Roofs of Paris"
+  },
+  {
+   "q": "Emojis: old man, house, many balloons. Which movie?",
+   "opts": [
+    "Big",
+    "Up",
+    "Paddington",
+    "Coco"
+   ],
+   "a": 1,
+   "why": "Carl flies his house to Paradise Falls in South America.",
+   "lvl": "easy",
+   "img": "Toy balloon",
+   "bubble_reveal": "That answer was uplifting!"
+  },
+  {
+   "q": "Emojis: sports car, lightning, clock tower. Which movie?",
+   "opts": [
+    "Back to the Future",
+    "The Time Machine",
+    "Ghostbusters",
+    "Cars"
+   ],
+   "a": 0,
+   "why": "The time machine was built out of a DeLorean.",
+   "lvl": "medium",
+   "img": "DeLorean"
+  },
+  {
+   "q": "Emojis: ghost, forbidden sign, proton pack. Which movie?",
+   "opts": [
+    "The Sixth Sense",
+    "Casper",
+    "Beetlejuice",
+    "Ghostbusters"
+   ],
+   "a": 3,
+   "why": "The 1984 comedy is set in New York City.",
+   "lvl": "medium",
+   "img": "Fire station New York"
+  },
+  {
+   "q": "Emojis: box of chocolates, running shoes, bench. Which movie?",
+   "opts": [
+    "Rain Man",
+    "Forrest Gump",
+    "Rocky",
+    "Big Fish"
+   ],
+   "a": 1,
+   "why": "Tom Hanks won an Oscar for the title role.",
+   "lvl": "medium",
+   "img": "Bench Savannah Georgia",
+   "bubble_ask": "Take a seat and think!"
+  },
+  {
+   "q": "Emojis: boxing glove, stairs, raw eggs. Which movie?",
+   "opts": [
+    "Creed II",
+    "Raging Bull",
+    "Rocky",
+    "Fight Club"
+   ],
+   "a": 2,
+   "why": "Sylvester Stallone also wrote the screenplay.",
+   "lvl": "medium",
+   "img": "Philadelphia Museum of Art"
+  },
+  {
+   "q": "Emojis: ogre, donkey, swamp. Which movie?",
+   "opts": [
+    "Labyrinth",
+    "The Hobbit",
+    "Shrek",
+    "Trolls"
+   ],
+   "a": 2,
+   "why": "It won the first Oscar for Best Animated Feature.",
+   "lvl": "medium",
+   "img": "Swamp"
+  },
+  {
+   "q": "Emojis: guitar, skull, marigold petals. Which movie?",
+   "opts": [
+    "Coco",
+    "The Book of Life",
+    "School of Rock",
+    "Encanto"
+   ],
+   "a": 0,
+   "why": "Pixar's film is set during Mexico's Day of the Dead.",
+   "lvl": "medium",
+   "img": "Tagetes erecta"
+  },
+  {
+   "q": "Emojis: robot, plant, rubbish piles, space. Which movie?",
+   "opts": [
+    "Big Hero 6",
+    "I, Robot",
+    "WALL-E",
+    "Robots"
+   ],
+   "a": 2,
+   "why": "The little robot collects trash on an abandoned Earth.",
+   "lvl": "medium",
+   "img": "Landfill"
+  },
+  {
+   "q": "Emojis: volcano, ring, small bare feet. Which movie?",
+   "opts": [
+    "Warcraft",
+    "The Lord of the Rings",
+    "The NeverEnding Story",
+    "Dante's Peak"
+   ],
+   "a": 1,
+   "why": "The trilogy was filmed in New Zealand.",
+   "lvl": "medium",
+   "img": "Mount Ngauruhoe",
+   "fact": "The final 'Lord of the Rings' film won all 11 Oscars it was nominated for, a clean sweep."
+  },
+  {
+   "q": "Emojis: red pill, blue pill, green code. Which movie?",
+   "opts": [
+    "The Matrix",
+    "Tron",
+    "Limitless",
+    "Inception"
+   ],
+   "a": 0,
+   "why": "The 1999 film made slow-motion 'bullet time' famous.",
+   "lvl": "medium",
+   "img": "Capsule (pharmacy)"
+  },
+  {
+   "q": "Emojis: parcel, volleyball face, island. Which movie?",
+   "opts": [
+    "The Beach",
+    "Cast Away",
+    "Robinson Crusoe",
+    "Lost in Space"
+   ],
+   "a": 1,
+   "why": "Wilson the volleyball keeps Tom Hanks company.",
+   "lvl": "medium",
+   "img": "Deserted island"
+  },
+  {
+   "q": "Emojis: spinning top, bed, folding city. Which movie?",
+   "opts": [
+    "The Prestige",
+    "Interstellar",
+    "Shutter Island",
+    "Inception"
+   ],
+   "a": 3,
+   "why": "Christopher Nolan's 2010 film is about shared dreams.",
+   "lvl": "hard",
+   "img": "Spinning top",
+   "bubble_reveal": "Are we still dreaming?"
+  },
+  {
+   "q": "Emojis: cornfield, black hole, bookshelf. Which movie?",
+   "opts": [
+    "Gravity",
+    "Signs",
+    "Contact",
+    "Interstellar"
+   ],
+   "a": 3,
+   "why": "Physicist Kip Thorne advised on the black hole.",
+   "lvl": "hard",
+   "img": "Maize field",
+   "fact": "The black hole made for 'Interstellar' was so accurate that it led to scientific papers."
+  },
+  {
+   "q": "Emojis: lamb, moth, chianti glass. Which movie?",
+   "opts": [
+    "Seven",
+    "The Mothman Prophecies",
+    "Psycho",
+    "The Silence of the Lambs"
+   ],
+   "a": 3,
+   "why": "It won all five of the top Oscars in 1992.",
+   "lvl": "hard",
+   "img": "Death's-head hawkmoth"
+  },
+  {
+   "q": "Emojis: tiger, lifeboat, vast ocean. Which movie?",
+   "opts": [
+    "The Jungle Book",
+    "Cast Away",
+    "Life of Pi",
+    "Moby Dick"
+   ],
+   "a": 2,
+   "why": "The tiger's name is Richard Parker.",
+   "lvl": "hard",
+   "img": "Lifeboat"
+  },
+  {
+   "q": "Emojis: shower, knife, lonely motel. Which movie?",
+   "opts": [
+    "Psycho",
+    "The Shining",
+    "Vertigo",
+    "Halloween"
+   ],
+   "a": 0,
+   "why": "Alfred Hitchcock's classic was released in 1960.",
+   "lvl": "hard",
+   "img": "Motel"
+  },
+  {
+   "q": "Emojis: jazz piano, star, city skyline, tap shoes. Which movie?",
+   "opts": [
+    "La La Land",
+    "Moulin Rouge!",
+    "Chicago",
+    "Whiplash"
+   ],
+   "a": 0,
+   "why": "Its dance on the hill was shot in Griffith Park, Los Angeles.",
+   "lvl": "hard",
+   "img": "Los Angeles skyline"
+  },
+  {
+   "q": "Emojis: maze, axe, twin girls, snowy hotel. Which movie?",
+   "opts": [
+    "The Shining",
+    "Labyrinth",
+    "Misery",
+    "The Others"
+   ],
+   "a": 0,
+   "why": "Stanley Kubrick's film is based on a Stephen King novel.",
+   "lvl": "expert",
+   "img": "Hedge maze",
+   "bubble_ask": "Expert reel, no spoilers!"
+  },
+  {
+   "q": "Emojis: origami unicorn, neon rain, flying car. Which movie?",
+   "opts": [
+    "Minority Report",
+    "The Fifth Element",
+    "Total Recall",
+    "Blade Runner"
+   ],
+   "a": 3,
+   "why": "Ridley Scott's 1982 film adapts a Philip K. Dick novel.",
+   "lvl": "expert",
+   "img": "Neon sign"
+  },
+  {
+   "q": "Emojis: peach, stone, basement stairs. Which movie?",
+   "opts": [
+    "Snowpiercer",
+    "Shoplifters",
+    "Parasite",
+    "Oldboy"
+   ],
+   "a": 2,
+   "why": "The first film not in English to win the Best Picture Oscar.",
+   "lvl": "expert",
+   "img": "Peach"
+  },
+  {
+   "q": "Emojis: sled, newspaper, snow globe. Which movie?",
+   "opts": [
+    "Casablanca",
+    "It's a Wonderful Life",
+    "All the President's Men",
+    "Citizen Kane"
+   ],
+   "a": 3,
+   "why": "Orson Welles co-wrote, directed and starred in it at 25.",
+   "lvl": "expert",
+   "img": "Snow globe",
+   "bubble_ask": "Last clue, film historians only!",
+   "bubble_reveal": "Rosebud would be proud!",
+   "fact": "'Citizen Kane' (1941) was the very first feature film Orson Welles ever directed."
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}

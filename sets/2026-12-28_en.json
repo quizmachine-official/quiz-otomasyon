@@ -1,0 +1,323 @@
+{
+ "screen_title": "CHARLIE CHAPLIN",
+ "intro_bubble": "No sound needed, just your brain!",
+ "section_bubbles": {
+  "easy": "The Tramp says hello!",
+  "medium": "Reel two is rolling...",
+  "hard": "Behind the camera now!",
+  "expert": "True film historians only!"
+ },
+ "score_labels": [
+  "Silent score",
+  "Matinee fan",
+  "Silver screen star!",
+  "Standing ovation!"
+ ],
+ "youtube_title": "Charlie Chaplin Quiz: Only True Fans Get 20/20 🎬 | Movie Stars Series",
+ "youtube_intro": "From The Tramp to The Great Dictator: 20 questions on the films and career of Charlie Chaplin. Can you get 20/20? Post your score below!",
+ "tags": [
+  "quiz",
+  "charlie chaplin",
+  "charlie chaplin quiz",
+  "silent movies",
+  "the tramp",
+  "modern times",
+  "classic films",
+  "movie stars series",
+  "film trivia",
+  "trivia"
+ ],
+ "thumb_top": "Charlie Chaplin",
+ "thumb_badge": "ONLY TRUE FANS 20/20",
+ "thumb_img": "Bowler hat",
+ "thumb_style": "film",
+ "reel_caption": "How well do you know Charlie Chaplin? Drop your last answer below 🎬 #quiz #charliechaplin #movies #classicfilm",
+ "carousel_caption": "Swipe, answer, check yourself on the last slide! 🎬 #quiz #charliechaplin #movies #trivia",
+ "questions": [
+  {
+   "q": "What is the name of Chaplin's most famous character?",
+   "opts": [
+    "The Sailor",
+    "The Professor",
+    "The Tramp",
+    "The Clown"
+   ],
+   "a": 2,
+   "why": "He first appeared on screen in 1914.",
+   "lvl": "easy",
+   "img": "Walking stick",
+   "bubble_ask": "Hats off, here we go!",
+   "bubble_reveal": "A gentleman's answer!"
+  },
+  {
+   "q": "What kind of hat did Chaplin's famous character wear?",
+   "opts": [
+    "Top hat",
+    "Bowler hat",
+    "Fedora",
+    "Beret"
+   ],
+   "a": 1,
+   "why": "It went with baggy trousers, big shoes and a tiny moustache.",
+   "lvl": "easy",
+   "img": "Hat shop"
+  },
+  {
+   "q": "In which city was Charlie Chaplin born?",
+   "opts": [
+    "New York",
+    "London",
+    "Paris",
+    "Dublin"
+   ],
+   "a": 1,
+   "why": "He was born in 1889 and grew up in south London.",
+   "lvl": "easy",
+   "img": "Music hall"
+  },
+  {
+   "q": "Chaplin became a star in which type of films?",
+   "opts": [
+    "Silent comedies",
+    "Horror films",
+    "Musicals",
+    "Westerns"
+   ],
+   "a": 0,
+   "why": "He kept making silent films even after sound had arrived.",
+   "lvl": "easy",
+   "img": "Movie projector"
+  },
+  {
+   "q": "In 'Modern Times', where does Chaplin's character work at first?",
+   "opts": [
+    "In a factory",
+    "On a farm",
+    "On a train",
+    "In a bank"
+   ],
+   "a": 0,
+   "why": "He is famously pulled through the giant gears of a machine.",
+   "lvl": "easy",
+   "img": "Clock"
+  },
+  {
+   "q": "In 'The Gold Rush', what does the hungry hero famously eat?",
+   "opts": [
+    "A newspaper",
+    "His shoe",
+    "His hat",
+    "A candle"
+   ],
+   "a": 1,
+   "why": "The prop boot was made of liquorice.",
+   "lvl": "easy",
+   "img": "Gold panning",
+   "fact": "In the same film, Chaplin makes two bread rolls on forks dance like a pair of little feet."
+  },
+  {
+   "q": "Which prop did Chaplin's best-known character twirl?",
+   "opts": [
+    "An umbrella",
+    "A pocket watch",
+    "A baton",
+    "A bamboo cane"
+   ],
+   "a": 3,
+   "why": "The cane became part of one of cinema's best-known outlines.",
+   "lvl": "easy",
+   "img": "Shoe"
+  },
+  {
+   "q": "Which 1921 film paired Chaplin with a small boy?",
+   "opts": [
+    "City Lights",
+    "The Gold Rush",
+    "The Circus",
+    "The Kid"
+   ],
+   "a": 3,
+   "why": "Child actor Jackie Coogan played the boy.",
+   "lvl": "medium",
+   "img": "Film reel"
+  },
+  {
+   "q": "Which 1940 film was Chaplin's satire of Adolf Hitler?",
+   "opts": [
+    "The Great Dictator",
+    "Limelight",
+    "Modern Times",
+    "The Pilgrim"
+   ],
+   "a": 0,
+   "why": "It was also his first true talking picture.",
+   "lvl": "medium",
+   "img": "Globe"
+  },
+  {
+   "q": "In 'City Lights', the hero falls in love with a blind girl who sells what?",
+   "opts": [
+    "Apples",
+    "Newspapers",
+    "Flowers",
+    "Matches"
+   ],
+   "a": 2,
+   "why": "The 1931 film is often ranked among the greatest ever made.",
+   "lvl": "medium",
+   "img": "Street light",
+   "bubble_reveal": "Say it with flowers!"
+  },
+  {
+   "q": "Chaplin co-founded which film studio in 1919?",
+   "opts": [
+    "Warner Bros.",
+    "Paramount",
+    "United Artists",
+    "Universal"
+   ],
+   "a": 2,
+   "why": "It let the artists control their own films.",
+   "lvl": "medium",
+   "img": "Hollywood",
+   "fact": "His co-founders at United Artists were Mary Pickford, Douglas Fairbanks and D. W. Griffith."
+  },
+  {
+   "q": "In which country did Chaplin spend his final years?",
+   "opts": [
+    "Switzerland",
+    "Canada",
+    "Italy",
+    "France"
+   ],
+   "a": 0,
+   "why": "He lived in Corsier-sur-Vevey, near Lake Geneva.",
+   "lvl": "medium",
+   "img": "Suitcase"
+  },
+  {
+   "q": "Besides acting and directing, what did Chaplin do for his films?",
+   "opts": [
+    "Composed the music",
+    "Painted posters",
+    "Built cameras",
+    "Sold tickets"
+   ],
+   "a": 0,
+   "why": "He wrote the scores for many of them, starting with 'City Lights'.",
+   "lvl": "medium",
+   "img": "Film reel"
+  },
+  {
+   "q": "The melody of the song 'Smile' comes from which Chaplin film?",
+   "opts": [
+    "The Kid",
+    "The Circus",
+    "Modern Times",
+    "Limelight"
+   ],
+   "a": 2,
+   "why": "Chaplin wrote the tune; the lyrics were added in 1954.",
+   "lvl": "hard",
+   "img": "Sheet music",
+   "bubble_ask": "Smile, it's a hard one!"
+  },
+  {
+   "q": "Which actress starred with Chaplin in 'Modern Times'?",
+   "opts": [
+    "Paulette Goddard",
+    "Edna Purviance",
+    "Claire Bloom",
+    "Mabel Normand"
+   ],
+   "a": 0,
+   "why": "She also appeared in 'The Great Dictator'.",
+   "lvl": "hard",
+   "img": "Open road"
+  },
+  {
+   "q": "What is the name of the dictator Chaplin plays in the 1940 film?",
+   "opts": [
+    "Otto Kringelein",
+    "Adenoid Hynkel",
+    "Benzino Napaloni",
+    "Rufus Firefly"
+   ],
+   "a": 1,
+   "why": "He plays the ruler and a Jewish barber who looks just like him.",
+   "lvl": "hard",
+   "img": "Microphone"
+  },
+  {
+   "q": "Chaplin received an honorary Oscar in 1972. How long was the ovation?",
+   "opts": [
+    "About 30 seconds",
+    "About 12 minutes",
+    "About 2 minutes",
+    "About 1 hour"
+   ],
+   "a": 1,
+   "why": "It is often called the longest standing ovation in Oscar history.",
+   "lvl": "hard",
+   "img": "Dolby Theatre",
+   "bubble_reveal": "The applause is still going!"
+  },
+  {
+   "q": "Which silent comedy great appears with Chaplin in 'Limelight'?",
+   "opts": [
+    "Harold Lloyd",
+    "Buster Keaton",
+    "Stan Laurel",
+    "Oliver Hardy"
+   ],
+   "a": 1,
+   "why": "The 1952 film brought the two legends together on screen.",
+   "lvl": "expert",
+   "img": "Theatre stage lights"
+  },
+  {
+   "q": "In what film did Chaplin make his screen debut in 1914?",
+   "opts": [
+    "Making a Living",
+    "The Tramp",
+    "The Immigrant",
+    "Easy Street"
+   ],
+   "a": 0,
+   "why": "It was made at Mack Sennett's Keystone studio.",
+   "lvl": "expert",
+   "img": "Clapperboard",
+   "bubble_ask": "The very first reel!"
+  },
+  {
+   "q": "Marlon Brando starred in which film, the last Chaplin directed?",
+   "opts": [
+    "A Countess from Hong Kong",
+    "A King in New York",
+    "Monsieur Verdoux",
+    "A Woman of Paris"
+   ],
+   "a": 0,
+   "why": "The 1967 film also starred Sophia Loren.",
+   "lvl": "expert",
+   "img": "Ocean liner",
+   "bubble_ask": "One last scene!",
+   "bubble_reveal": "Curtain down, take a bow!",
+   "fact": "'Limelight' won Chaplin an Oscar for its music in 1973, more than 20 years after its premiere."
+  }
+ ],
+ "reel_picks": [
+  5,
+  10,
+  14,
+  18
+ ],
+ "carousel_picks": [
+  2,
+  6,
+  9,
+  13,
+  16
+ ],
+ "story_pick": 3
+}

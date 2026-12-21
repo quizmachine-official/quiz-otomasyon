@@ -1,0 +1,453 @@
+{
+ "screen_title": "HANGİSİ ÖNCE OLDU?",
+ "intro_bubble": "Zaman makinem ısındı, atla!",
+ "section_bubbles": {
+  "easy": "Isınma turu, yakın geçmiş!",
+  "medium": "Yüzyıllar birbirine karışıyor...",
+  "hard": "Tarihçiler bile duraksar!",
+  "expert": "Zaman makinesi son hızda!"
+ },
+ "score_labels": [
+  "Saatin durmuş",
+  "Zaman yolcusu",
+  "Tarih kurdu!",
+  "Yaşayan arşiv!"
+ ],
+ "youtube_title": "Hangisi Önce Oldu? Dünya Tarihi Zaman Çizelgesi Testi 🕰️",
+ "youtube_intro": "Oxford mu eski, Aztek başkenti mi? Kleopatra hangi olaya daha yakındı? Dünya tarihinden 30 şaşırtıcı sıralama sorusu. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "tarih testi",
+  "hangisi önce",
+  "dünya tarihi",
+  "zaman çizelgesi",
+  "kronoloji",
+  "bilgi yarışması",
+  "osmanlı tarihi",
+  "test"
+ ],
+ "thumb_top": "HANGİSİ ÖNCE?",
+ "thumb_badge": "TARİH SIRALAMASI",
+ "thumb_img": "Prague astronomical clock",
+ "reel_caption": "Tarihi sıralamak sandığın kadar kolay değil! Son cevabı yorumlara yaz 🕰️ #quiz #genelkültür #tarih #hangisiönce",
+ "carousel_caption": "Kaydır, sırala, son sayfada kontrol et! 🕰️ #quiz #genelkültür #tarih #dünyatarihi",
+ "questions": [
+  {
+   "q": "Bu yapılardan hangisi önce inşa edildi?",
+   "opts": [
+    "Kolezyum",
+    "Eyfel Kulesi",
+    "Gize Piramitleri",
+    "Ayasofya"
+   ],
+   "a": 2,
+   "why": "Gize piramitleri yaklaşık 4.500 yıl önce, MÖ 26. yüzyılda yapıldı.",
+   "lvl": "easy",
+   "img": "Sand dune",
+   "bubble_ask": "Zaman makinesi kalkıyor!",
+   "bubble_reveal": "Firavunlar açık ara önde!"
+  },
+  {
+   "q": "Hangisi önce yaşandı?",
+   "opts": [
+    "Mohaç Savaşı",
+    "Preveze Deniz Savaşı",
+    "Malazgirt Savaşı",
+    "Çanakkale Savaşı"
+   ],
+   "a": 2,
+   "why": "Malazgirt 1071'de, Preveze 1538'de, Mohaç 1526'da yapıldı.",
+   "lvl": "easy",
+   "img": "Medieval sword"
+  },
+  {
+   "q": "Hangisi önce gerçekleşti?",
+   "opts": [
+    "II. Dünya Savaşı",
+    "Berlin Duvarı'nın yıkılışı",
+    "Ay'a ilk iniş",
+    "I. Dünya Savaşı"
+   ],
+   "a": 3,
+   "why": "I. Dünya Savaşı 1914-1918 yılları arasında sürdü.",
+   "lvl": "easy",
+   "img": "War memorial"
+  },
+  {
+   "q": "Hangisi önce oldu?",
+   "opts": [
+    "Harf Devrimi",
+    "Soyadı Kanunu",
+    "Cumhuriyet'in ilanı",
+    "TBMM'nin açılması"
+   ],
+   "a": 3,
+   "why": "TBMM 23 Nisan 1920'de açıldı; Cumhuriyet 1923'te ilan edildi.",
+   "lvl": "easy",
+   "img": "Ankara"
+  },
+  {
+   "q": "Hangisi önce yaşandı?",
+   "opts": [
+    "İlk insanların görülmesi",
+    "Son Buzul Çağı'nın bitişi",
+    "Dinozorların yok oluşu",
+    "Tarımın başlaması"
+   ],
+   "a": 2,
+   "why": "Dinozorlar yaklaşık 66 milyon yıl önce yok oldu.",
+   "lvl": "easy",
+   "img": "Ammonite"
+  },
+  {
+   "q": "Hangi devlet önce kuruldu?",
+   "opts": [
+    "Büyük Selçuklu Devleti",
+    "ABD",
+    "Osmanlı Devleti",
+    "Türkiye Cumhuriyeti"
+   ],
+   "a": 0,
+   "why": "Büyük Selçuklu Devleti 11. yüzyılda kuruldu.",
+   "lvl": "easy",
+   "img": "Caravanserai"
+  },
+  {
+   "q": "Hangisi önce gerçekleşti?",
+   "opts": [
+    "Rus Devrimi",
+    "II. Dünya Savaşı",
+    "Titanik'in batışı",
+    "Fransız İhtilali"
+   ],
+   "a": 3,
+   "why": "Fransız İhtilali 1789'da başladı.",
+   "lvl": "easy",
+   "img": "Cannon"
+  },
+  {
+   "q": "İstanbul'da hangi yapı önce yapıldı?",
+   "opts": [
+    "Dolmabahçe Sarayı",
+    "Topkapı Sarayı",
+    "Ayasofya",
+    "Sultanahmet Camii"
+   ],
+   "a": 2,
+   "why": "Ayasofya 537'de tamamlandı; diğerleri Osmanlı eseridir.",
+   "lvl": "easy",
+   "img": "Istanbul skyline"
+  },
+  {
+   "q": "Uzay yarışında hangisi önce oldu?",
+   "opts": [
+    "Gagarin'in uçuşu",
+    "Sputnik 1'in fırlatılması",
+    "Ay'a ilk iniş",
+    "Hubble'ın fırlatılması"
+   ],
+   "a": 1,
+   "why": "İlk yapay uydu Sputnik 1, 4 Ekim 1957'de fırlatıldı.",
+   "lvl": "easy",
+   "img": "Baikonur Cosmodrome"
+  },
+  {
+   "q": "Hangisi önce yıkıldı ya da dağıldı?",
+   "opts": [
+    "Batı Roma İmparatorluğu",
+    "Osmanlı İmparatorluğu",
+    "Bizans İmparatorluğu",
+    "Sovyetler Birliği"
+   ],
+   "a": 0,
+   "why": "Batı Roma 476'da, Bizans ise neredeyse bin yıl sonra son buldu.",
+   "lvl": "easy",
+   "img": "Ancient map"
+  },
+  {
+   "q": "Bu liderlerden hangisi önce yaşadı?",
+   "opts": [
+    "Attila",
+    "Cengiz Han",
+    "Büyük İskender",
+    "Julius Sezar"
+   ],
+   "a": 2,
+   "why": "İskender MÖ 4. yüzyılda yaşadı; Sezar ondan yaklaşık 250 yıl sonra.",
+   "lvl": "medium",
+   "img": "Chess piece"
+  },
+  {
+   "q": "Kleopatra'nın yaşadığı dönem hangisine daha yakındır?",
+   "opts": [
+    "Tekerleğin icadına",
+    "Yazının icadına",
+    "Ay'a ilk inişe",
+    "Gize Piramidi'nin yapımına"
+   ],
+   "a": 2,
+   "why": "Kleopatra, piramitten yaklaşık 2.500, Ay'a inişten 2.000 yıl uzaktı.",
+   "lvl": "medium",
+   "img": "Alexandria",
+   "bubble_reveal": "Tarih böyle şaşırtır işte!",
+   "fact": "Kleopatra Mısır'ı yönetiyordu ama ailesi Büyük İskender'in generali Ptolemaios'tan geliyordu."
+  },
+  {
+   "q": "Hangisi daha eskidir?",
+   "opts": [
+    "Göbeklitepe",
+    "Truva kenti",
+    "Stonehenge",
+    "Gize Piramitleri"
+   ],
+   "a": 0,
+   "why": "Göbeklitepe yaklaşık 11.500 yıl öncesine uzanır.",
+   "lvl": "medium",
+   "img": "Archaeological excavation"
+  },
+  {
+   "q": "Osmanlı tarihinde hangisi önce oldu?",
+   "opts": [
+    "Çaldıran Savaşı",
+    "Ankara Savaşı",
+    "Mohaç Savaşı",
+    "II. Viyana Kuşatması"
+   ],
+   "a": 1,
+   "why": "Ankara Savaşı 1402'de Yıldırım Bayezid ile Timur arasında yapıldı.",
+   "lvl": "medium",
+   "img": "Sabre"
+  },
+  {
+   "q": "Kadınlar genel seçimlerde oy hakkını önce hangi ülkede kazandı?",
+   "opts": [
+    "Türkiye",
+    "İsviçre",
+    "Fransa",
+    "İtalya"
+   ],
+   "a": 0,
+   "why": "Türkiye'de 1934, Fransa'da 1944, İsviçre'de 1971'de tanındı.",
+   "lvl": "medium",
+   "img": "Ballot box",
+   "bubble_ask": "Tarihleri iyi düşün!"
+  },
+  {
+   "q": "Hangi kanal önce açıldı?",
+   "opts": [
+    "Süveyş Kanalı",
+    "Korint Kanalı",
+    "Kiel Kanalı",
+    "Panama Kanalı"
+   ],
+   "a": 0,
+   "why": "Süveyş 1869'da, Korint 1893'te, Panama ise 1914'te açıldı.",
+   "lvl": "medium",
+   "img": "Cargo ship"
+  },
+  {
+   "q": "Hangisi önce gerçekleşti?",
+   "opts": [
+    "Kara Ölüm salgını",
+    "Luther'in 95 tezi",
+    "Kolomb'un ilk seferi",
+    "Magna Carta"
+   ],
+   "a": 3,
+   "why": "Magna Carta, 1215'te İngiltere'de mühürlendi.",
+   "lvl": "medium",
+   "img": "Quill"
+  },
+  {
+   "q": "Hangi anlaşma daha eskidir?",
+   "opts": [
+    "Lozan Antlaşması",
+    "Karlofça Antlaşması",
+    "Kadeş Antlaşması",
+    "Vestfalya Barışı"
+   ],
+   "a": 2,
+   "why": "Hitit-Mısır Kadeş Antlaşması MÖ 13. yüzyıla aittir.",
+   "lvl": "medium",
+   "img": "Clay tablet",
+   "fact": "Kadeş Antlaşması'nın bir kopyası New York'taki Birleşmiş Milletler binasında sergilenir."
+  },
+  {
+   "q": "20. yüzyılda hangisi önce oldu?",
+   "opts": [
+    "Berlin Duvarı'nın yapılışı",
+    "Ay'a ilk iniş",
+    "Çernobil kazası",
+    "SSCB'nin dağılması"
+   ],
+   "a": 0,
+   "why": "Berlin Duvarı'nın yapımına Ağustos 1961'de başlandı.",
+   "lvl": "medium",
+   "img": "Newspaper"
+  },
+  {
+   "q": "Hangi savaş daha önce yapıldı?",
+   "opts": [
+    "Kösedağ Savaşı",
+    "Dandanakan Savaşı",
+    "Miryokefalon Savaşı",
+    "Talas Savaşı"
+   ],
+   "a": 3,
+   "why": "Talas 751'de, Dandanakan 1040'ta yapıldı.",
+   "lvl": "medium",
+   "img": "Tian Shan"
+  },
+  {
+   "q": "Hangisi önce başladı?",
+   "opts": [
+    "Matbaanın Avrupa'ya gelişi",
+    "Oxford'da eğitim",
+    "Aztek başkentinin kuruluşu",
+    "Machu Picchu'nun yapımı"
+   ],
+   "a": 1,
+   "why": "Oxford'da 1096'dan beri ders veriliyor; Aztek başkenti 1325'te kuruldu.",
+   "lvl": "hard",
+   "img": "Library",
+   "bubble_ask": "Sezgine güvenme, tarihe güven!"
+  },
+  {
+   "q": "Osmanlı'da hangisi önce ilan edildi?",
+   "opts": [
+    "Kanun-i Esasi",
+    "Tanzimat Fermanı",
+    "Islahat Fermanı",
+    "II. Meşrutiyet"
+   ],
+   "a": 1,
+   "why": "Tanzimat 1839, Islahat 1856, Kanun-i Esasi 1876, II. Meşrutiyet 1908.",
+   "lvl": "hard",
+   "img": "Gülhane Park"
+  },
+  {
+   "q": "Hangisi önce kuruldu?",
+   "opts": [
+    "Darülfünun",
+    "Harvard Üniversitesi",
+    "ABD",
+    "Louvre Müzesi"
+   ],
+   "a": 1,
+   "why": "Harvard 1636'da, ABD'nin bağımsızlığından 140 yıl önce kuruldu.",
+   "lvl": "hard",
+   "img": "Lecture hall"
+  },
+  {
+   "q": "Hangisi önce kuruldu?",
+   "opts": [
+    "Lego",
+    "Nintendo",
+    "Ford",
+    "Disney"
+   ],
+   "a": 1,
+   "why": "Nintendo 1889'da oyun kartı üreticisi olarak kuruldu.",
+   "lvl": "hard",
+   "img": "Playing card",
+   "fact": "Nintendo kurulduğunda Osmanlı tahtında II. Abdülhamid vardı; Wright kardeşler henüz uçmamıştı."
+  },
+  {
+   "q": "Hangisi önce patent aldı?",
+   "opts": [
+    "Telefon",
+    "Dinamit",
+    "Faks makinesi",
+    "Dikenli tel"
+   ],
+   "a": 2,
+   "why": "Alexander Bain'in faks öncüsü 1843'te patent aldı, telefon 1876'da.",
+   "lvl": "hard",
+   "img": "Telegraph"
+  },
+  {
+   "q": "Hangi yapı daha eskidir?",
+   "opts": [
+    "Petra'nın Hazinesi",
+    "Parthenon",
+    "Stonehenge",
+    "Çin Seddi"
+   ],
+   "a": 2,
+   "why": "Stonehenge'in yapımı MÖ 3000 dolaylarında başladı.",
+   "lvl": "hard",
+   "img": "Megalith"
+  },
+  {
+   "q": "Hangi salgın önce yaşandı?",
+   "opts": [
+    "İspanyol Gribi",
+    "Kara Ölüm",
+    "Justinianus Vebası",
+    "Büyük Londra Vebası"
+   ],
+   "a": 2,
+   "why": "Justinianus Vebası 541'de Bizans döneminde başladı.",
+   "lvl": "expert",
+   "img": "Microscope",
+   "bubble_ask": "Son dörtlü, kemerleri bağla!"
+  },
+  {
+   "q": "Antik Çağ'da hangi savaş önce yapıldı?",
+   "opts": [
+    "Maraton",
+    "İssos",
+    "Zama",
+    "Aktium"
+   ],
+   "a": 0,
+   "why": "Maraton MÖ 490, İssos 333, Zama 202, Aktium ise MÖ 31.",
+   "lvl": "expert",
+   "img": "Greek hoplite helmet",
+   "fact": "Aktium'da Octavianus, Antonius ile Kleopatra'yı yendi; ardından ilk Roma imparatoru oldu."
+  },
+  {
+   "q": "Hangi yapının inşası önce başladı?",
+   "opts": [
+    "Angkor Wat",
+    "Elhamra Sarayı",
+    "Aziz Vasil Katedrali",
+    "Tac Mahal"
+   ],
+   "a": 0,
+   "why": "Angkor Wat 12. yüzyılın ilk yarısında yapıldı.",
+   "lvl": "expert",
+   "img": "Stone carving"
+  },
+  {
+   "q": "Hangi yolculuk daha önce tamamlandı?",
+   "opts": [
+    "Zheng He'nin seferleri",
+    "Marco Polo'nun Çin gezisi",
+    "İbn Battuta'nın seyahati",
+    "Macellan seferi"
+   ],
+   "a": 1,
+   "why": "Marco Polo 1295'te Venedik'e döndü; İbn Battuta 1304'te doğdu.",
+   "lvl": "expert",
+   "img": "Caravanserai",
+   "bubble_ask": "Son durak, haritayı katla!",
+   "bubble_reveal": "Zaman makinesini sana emanet edebilirim!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  3,
+  9,
+  15,
+  21,
+  27
+ ],
+ "story_pick": 2
+}
