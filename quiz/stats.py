@@ -319,7 +319,7 @@ def main():
     data["calendar"] = [{"date": r["date"], "series": r["series"], "tr": r["tr_theme"], "en": r["en_theme"],
                          "special": r.get("special"), "instagram": r.get("instagram"),
                          "playlist_tr": r.get("playlist_tr"), "playlist_en": r.get("playlist_en"), "questions": r.get("questions")}
-                        for r in rows if "2026-12-09" <= r["date"] <= str(today + timedelta(days=13))]
+                        for r in rows if "2026-12-09" <= r["date"] <= str(today + timedelta(days=50))]
     tp = os.path.join(ROOT, "config", "todos.yaml")
     data["todos"] = yaml.safe_load(open(tp, encoding="utf-8")) if os.path.exists(tp) else []
     sets = sorted(os.path.basename(p)[:10] for p in glob.glob(os.path.join(ROOT, "sets", "*_tr.json")))
