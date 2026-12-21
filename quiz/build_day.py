@@ -148,8 +148,13 @@ def render_all(S, day, outdir, row, log=log):
         S.pop("_vod", None); S["intro_note"] = S.pop("_note0", S["intro_note"])  # Shorts/Reel şimdilik eski (seslendirmesiz) zamanlamayla
     files["video"] = p("video.mp4")
     log(f"[{lang}] kapak")
-    thumb.main(m.get("thumb_top") or S["title"], s["thumb_n"].format(n=len(S["questions"])),
-               m.get("thumb_badge") or s["thumb_badge_default"], p("thumbnail.png")); files["thumbnail"] = p("thumbnail.png")
+    try:  # Pro+ kapak (soru fotoğrafı ya da emoji ile)
+        import thumb_pro
+        thumb_pro.make(S, p("thumbnail.jpg"), lang); files["thumbnail"] = p("thumbnail.jpg")
+    except Exception as e:
+        log(f"[{lang}] yeni kapak üretilemedi ({e!s:.120}), eski şablon kullanılıyor")
+        thumb.main(m.get("thumb_top") or S["title"], s["thumb_n"].format(n=len(S["questions"])),
+                   m.get("thumb_badge") or s["thumb_badge_default"], p("thumbnail.png")); files["thumbnail"] = p("thumbnail.png")
     log(f"[{lang}] reel/shorts")
     voice = None
     if CFG.get("voiceover", {}).get("enabled"):
@@ -163,6 +168,19 @@ def render_all(S, day, outdir, row, log=log):
         if not (reuse and os.path.exists(p(f"short_{lv}.mp4"))):
             reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=m.get("reel_picks") or (), voice=voice)
         files[f"short_{lv}"] = p(f"short_{lv}.mp4")
+    for er in ch["instagram"].get("extra_reels", []) if ch["instagram"].get("enabled") else []:
+        lv = er["level"]; src = files.get(f"short_{lv}")
+        if not src: continue
+        try:  # aynı Shorts videosu Instagram'a uygun kodlanır; 46 sn'yi aşarsa atlanır
+            import shutil, subprocess
+            dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log)
+            d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],
+                                     capture_output=True, text=True).stdout or 0)
+            if d > 46:
+                log(f"[{lang}] ek reel ({lv}) {d:.0f} sn, Instagram sınırını aşıyor, atlandı"); continue
+            files[f"reel_{lv}"] = dst
+        except Exception as e:
+            log(f"[{lang}] ek reel ({lv}) hazırlanamadı: {e!s:.120}")
     log(f"[{lang}] story'ler")
     ig = ch["instagram"]; picks = story_picks(S, ch); n = len(picks)
     qt, atime = ig["story_question_time"], ig["story_answer_time"]
@@ -216,6 +234,16 @@ def manifest_entries(S, files, day, row):
         rc = images.credit_block(S, m.get("reel_picks") or [], lang)
         if rc: cap = (cap + "\n\n" + rc)[:2150]
         E.append(dict(platform="instagram", channel=lang, kind="reel", file=files["reel"], caption=cap, publish_at=at(day, ig["reel_time"])))
+        for er in ig.get("extra_reels", []):
+            lv = er["level"]
+            if not files.get(f"reel_{lv}"): continue
+            lvn = s["levels"][lv]
+            ecap = (f'{S["title"]} · {lvn.capitalize() if lang == "en" else lvn.title()} '
+                    + ("seviye turu! Kaç tane bildin? 👇" if lang == "tr" else "level round! How many did you get? 👇")
+                    + "\n" + s["reel_tail"])
+            if cr: ecap += "\n\n" + ("Görsel kaynakları ve lisansları YouTube'daki ana videonun açıklamasında." if lang == "tr" else "Image sources and licences are in the main YouTube video's description.")
+            E.append(dict(platform="instagram", channel=lang, kind="reel", sub=lv, file=files[f"reel_{lv}"],
+                          caption=ecap, publish_at=at(day, er["time"])))
         n = int(ig.get("story_questions", 1))
         for k, (sub, t) in enumerate(story_slots(ig, n), 1):
             E.append(dict(platform="instagram", channel=lang, kind="story", sub=sub, file=files[f"story{k}"], publish_at=at(day, t)))

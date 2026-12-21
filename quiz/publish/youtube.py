@@ -44,7 +44,7 @@ def upload(entry, log=print):
     log(f"[youtube/{entry['channel']}] {entry['kind']} yüklendi: {vid} (yayın: {entry['publish_at']})")
     if entry.get("thumbnail"):
         try:
-            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(entry["thumbnail"], mimetype="image/png")).execute()
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(entry["thumbnail"], mimetype="image/jpeg" if entry["thumbnail"].endswith(".jpg") else "image/png")).execute()
         except Exception as e:  # kanal telefonla doğrulanmadıysa kapak yüklenemez
             log(f"[youtube/{entry['channel']}] kapak yüklenemedi: {e}")
     return vid

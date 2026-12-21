@@ -16,7 +16,7 @@ def send(subject, body, attachments=()):
     msg.set_content(body)
     for p in attachments:
         if os.path.exists(p):
-            msg.add_attachment(open(p, "rb").read(), maintype="image", subtype="png", filename=os.path.basename(p))
+            msg.add_attachment(open(p, "rb").read(), maintype="image", subtype="jpeg" if p.endswith(".jpg") else "png", filename=os.path.basename(p))
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(user, pw); s.send_message(msg)
 
@@ -34,7 +34,10 @@ def preview(day):
         for i, q in enumerate(S["questions"], 1):
             lines.append(f"{i:2}. {q['q']}  →  {q['opts'][q['a']]}")
         lines.append("")
-        thumbs.append(os.path.join(base, f"{day}_{lang}_thumbnail.png"))
+        for ext in ("jpg", "png"):
+            tp = os.path.join(base, f"{day}_{lang}_thumbnail.{ext}")
+            if os.path.exists(tp):
+                thumbs.append(tp); break
     lines += ["Paylaşım saatleri:"] + [f"- {e['publish_at'][11:16]}  {e['platform']} / {e['channel']} / {e['kind']}" for e in m["entries"]]
     lines += ["", "Bir şeyi beğenmediyseniz bu günü iptal etmek için:",
               f"https://github.com/{repo}/actions/workflows/cancel.yml  →  'Run workflow'  →  tarih: {day}"]

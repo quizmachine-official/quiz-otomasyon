@@ -225,7 +225,7 @@ def main():
     S = json.load(open(src, encoding="utf-8"))
     render_reel(S, picks, out, frames="--frames" in sys.argv)
 
-def render_level_short(S, level, out, n=4, avoid=(), frames=False, voice=None):
+def render_level_short(S, level, out, n=2, avoid=(), frames=False, voice=None):
     """Uzun videonun bir zorluk bölümünden dikey Shorts: '<SEVİYE> TUR', n soru (hepsi cevaplı), sonda 'tamamı kanalda' kartı."""
     idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == level]
     pick = [i for i in idx if i not in avoid][:n]

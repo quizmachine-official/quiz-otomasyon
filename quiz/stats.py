@@ -86,6 +86,13 @@ def youtube_analytics(ch, errors):
             n = q(90, "views"); key = "views"
         out["shorts_views_90"] = int(sum(v.get(key, 0) for k, v in n.items() if k.lower() == "shorts"))
         out["shorts_metric"] = key
+        try:  # video başına izlenme oranı (son 90 gün, en çok izlenen 50)
+            r = ya.reports().query(ids="channel==MINE", startDate=str(end - timedelta(days=90)), endDate=str(end),
+                                   metrics="views,averageViewDuration,averageViewPercentage", dimensions="video",
+                                   sort="-views", maxResults=50).execute()
+            out["videos"] = {row[0]: {"avd": round(row[2]), "avp": round(row[3], 1)} for row in r.get("rows", []) or []}
+        except Exception as e:
+            errors.append(f"YouTube Analytics {ch.upper()} (video): {e!s:.120}")
         return out
     except Exception as e:
         det = getattr(e, "content", b"")

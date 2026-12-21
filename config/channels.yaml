@@ -34,6 +34,9 @@ channels:
     instagram:
       enabled: true
       reel_time: "20:00"
+      extra_reels:                # seviye Shorts'larından ek Reels (takipçi kazandıran format)
+        - {level: medium, time: "+1 13:00"}
+        - {level: hard, time: "+1 17:00"}
       story_question_time: "10:00"
       story_questions: 3            # arka arkaya soru hikâyesi (1 dk arayla); cevaplar tek hikâyede
       story_answer_time: "14:00"
@@ -55,6 +58,9 @@ channels:
     instagram:
       enabled: true
       reel_time: "02:00"
+      extra_reels:
+        - {level: medium, time: "+1 18:00"}
+        - {level: hard, time: "+1 23:00"}
       story_question_time: "16:00"
       story_questions: 3            # arka arkaya soru hikâyesi (1 dk arayla); cevaplar tek hikâyede
       story_answer_time: "22:00"
