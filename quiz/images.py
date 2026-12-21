@@ -47,6 +47,27 @@ def find(query, min_w=800):
         if info["width"] < min_w: continue
         if BAD_WORDS.search(info["title"]) or BAD_WORDS.search(info["desc"]): continue  # insan içeren görselleri ele
         return info
+    return find_commons(query, min_w)
+
+
+def find_commons(query, min_w=800):
+    """Yedek: Vikipedi maddesinde uygun görsel yoksa doğrudan Wikimedia Commons'ta ara."""
+    p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{query} filetype:bitmap",
+         "gsrnamespace": 6, "gsrlimit": 10, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1400}
+    try:
+        r = requests.get(API, params=p, headers=UA, timeout=30); r.raise_for_status()
+    except Exception:
+        return None
+    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
+    for pg in pages:
+        ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata") or {}
+        lic = _clean((md.get("LicenseShortName") or {}).get("value"))
+        title = pg.get("title", ""); desc = _clean((md.get("ImageDescription") or {}).get("value"))[:300]
+        if not OK_LIC.match(lic or "") or ii.get("width", 0) < min_w: continue
+        if BAD_WORDS.search(title) or BAD_WORDS.search(desc): continue
+        return {"url": ii.get("thumburl") or ii["url"], "license": lic, "width": ii.get("width", 0), "height": ii.get("height", 1),
+                "credit": _clean((md.get("Artist") or {}).get("value"))[:80] or "Wikimedia Commons",
+                "page": ii.get("descriptionurl", ""), "title": title, "desc": desc}
     return None
 
 
