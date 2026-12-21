@@ -1,34 +1,46 @@
-# Ünlüler Serisi sırası (haftada 1, pazartesi). Türk kanalında yerli ve Türkiye'de çok tanınan yabancı isimler karışık.
-# Liste bitince aynı ölçütlerle (bir oyuncu bir sporcu) yeni isimler ekle.
-tr:
-  - {ad: "Kemal Sunal", stil: "film"}
+# Ünlüler Serisi (oyuncular, pazartesi) ve Sporcular Serisi (perşembe), haftada birer. Kullanıcı isteğiyle ayrıldı.
+# Türk kanalında yerli ve Türkiye'de çok tanınan yabancı isimler karışık. Liste bitince aynı ölçütlerle yeni isimler ekle.
+tr_unluler:
+  - "Kemal Sunal"
+  - "Türkan Şoray"
+  - "Charlie Chaplin"
+  - "Cüneyt Arkın"
+  - "Jackie Chan"
+  - "Adile Naşit"
+  - "Tom Hanks"
+  - "Şener Şen"
+  - "Tarık Akan"
+  - "Fatma Girik"
+tr_sporcular:
   - {ad: "Naim Süleymanoğlu", stil: "spor:halter"}
-  - {ad: "Charlie Chaplin", stil: "film"}
   - {ad: "Hidayet Türkoğlu", stil: "spor:basketbol"}
-  - {ad: "Türkan Şoray", stil: "film"}
   - {ad: "Lionel Messi", stil: "spor:futbol"}
-  - {ad: "Cüneyt Arkın", stil: "film"}
   - {ad: "Arda Güler", stil: "spor:futbol"}
-  - {ad: "Jackie Chan", stil: "film"}
+  - {ad: "Muhammad Ali", stil: "spor:boks"}
   - {ad: "Eda Erdem", stil: "spor:voleybol"}
-  - {ad: "Adile Naşit", stil: "film"}
-  - {ad: "Muhammad Ali", stil: "spor:boks"}
-  - {ad: "Şener Şen", stil: "film"}
   - {ad: "Rıza Kayaalp", stil: "spor:güreş"}
-  - {ad: "Tom Hanks", stil: "film"}
   - {ad: "Cristiano Ronaldo", stil: "spor:futbol"}
-  - {ad: "Tarık Akan", stil: "film"}
   - {ad: "Michael Jordan", stil: "spor:basketbol"}
-en:
+  - {ad: "Hakan Şükür", stil: "spor:futbol"}
+en_stars:
+  - "Charlie Chaplin"
+  - "Audrey Hepburn"
+  - "Tom Hanks"
+  - "Marilyn Monroe"
+  - "Jackie Chan"
+  - "Meryl Streep"
+  - "Bruce Lee"
+  - "Leonardo DiCaprio"
+  - "Morgan Freeman"
+  - "Julia Roberts"
+en_athletes:
   - {ad: "Michael Jordan", stil: "spor:basketbol"}
-  - {ad: "Charlie Chaplin", stil: "film"}
   - {ad: "Usain Bolt", stil: "spor:atletizm"}
-  - {ad: "Audrey Hepburn", stil: "film"}
   - {ad: "Muhammad Ali", stil: "spor:boks"}
-  - {ad: "Tom Hanks", stil: "film"}
   - {ad: "Serena Williams", stil: "spor:tenis"}
-  - {ad: "Marilyn Monroe", stil: "film"}
   - {ad: "Michael Phelps", stil: "spor:yüzme"}
-  - {ad: "Jackie Chan", stil: "film"}
   - {ad: "Ayrton Senna", stil: "spor:f1"}
-  - {ad: "Meryl Streep", stil: "film"}
+  - {ad: "Lionel Messi", stil: "spor:futbol"}
+  - {ad: "Roger Federer", stil: "spor:tenis"}
+  - {ad: "LeBron James", stil: "spor:basketbol"}
+  - {ad: "Pelé", stil: "spor:futbol"}

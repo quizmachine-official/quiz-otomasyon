@@ -325,7 +325,7 @@ def make_celeb(S, out, lang):
         while max(d.textlength(l1, font=anton(size)), d.textlength(l2, font=anton(size))) > 1160: size -= 6
         white_text(im, ((W - d.textlength(l1, font=anton(size))) / 2, 170), l1, anton(size))
         gold_text(im, ((W - d.textlength(l2, font=anton(size))) / 2, 170 + size * 1.1), l2, anton(size))
-    kick = "ÜNLÜLER SERİSİ" if lang == "tr" else "LEGENDS SERIES"
+    kick = ("SPORCULAR SERİSİ" if sport else "ÜNLÜLER SERİSİ") if lang == "tr" else ("SPORTS LEGENDS" if sport else "MOVIE STARS")
     f = mont(24, 800); kicker(im, (W - d.textlength(kick, font=f) - 48) / 2, 150, kick)
     c1 = f"{len(S.get('questions') or [])} SORU" if lang == "tr" else f"{len(S.get('questions') or [])} QUESTIONS"
     c2 = (m.get("thumb_badge") or (f"SADECE GERÇEK HAYRANLAR {len(S.get('questions') or [])}/{len(S.get('questions') or [])}" if lang == "tr" else f"ONLY TRUE FANS GET {len(S.get('questions') or [])}/{len(S.get('questions') or [])}")).strip()
@@ -339,7 +339,7 @@ def make_celeb(S, out, lang):
 def make(S, out, lang=None):
     lang = lang or S.get("lang", "tr"); m = S.get("meta") or {}
     th = (S.get("theme") or "").replace("İ", "i").lower()
-    if "ünlüler serisi" in th or "legends series" in th:
+    if any(k in th for k in ("ünlüler serisi", "sporcular serisi", "movie stars series", "sports legends series", "legends series")):
         return make_celeb(S, out, lang)
     raw = (m.get("thumb_top") or S.get("title") or "").strip()
     top = raw.replace("i", "İ").upper() if lang == "tr" else raw.upper()

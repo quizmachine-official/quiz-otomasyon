@@ -21,7 +21,7 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
    - Siyaset, din tartışması, saldırgan içerik yok. Türk kanalında milli ve dini konulara saygılı dil.
    - Uzunluk: soru ≤ 80 karakter, şık ≤ 26, açıklama (why) ≤ 85, bilgi kartı (fact) ≤ 105.
    - Soru sayısı (kullanıcı isteği, video süresini kısaltmak için): **81 İl, Ülkeler, Takımlar, Topluluklar ve
-     Ünlüler serileri 20 soru** (7 kolay, 6 orta, 4 zor, 3 uzman; ~9-10 dk video). Diğer konular 30 soru
+     Ünlüler ve Sporcular serileri 20 soru** (7 kolay, 6 orta, 4 zor, 3 uzman; ~9-10 dk video). Diğer konular 30 soru
      (10 kolay, 10 orta, 6 zor, 4 uzman; ~14 dk). Bu sırayla (`lvl`: easy/medium/hard/expert). 20 soruluk
      setlerde Q-Bot yorumu 4-8 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-19 arası.
    - (30 soruluk setlerde) Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
@@ -58,16 +58,18 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
 - **Topluluklar Serisi** (iki haftada 1): halklar ve topluluklar (ör. Yörükler, Türk dünyası halkları; İngilizcede
   Vikingler, Maya gibi). Sadece kültür, tarih, gelenek, dil, mutfak. Saygılı dil; siyaset, kalıp yargı, gruplar
   arası kıyas YOK.
-- **Ünlüler Serisi** (haftada 1, pazartesi, kullanıcı isteği): `config/unluler.yaml` sırasıyla (Türk kanalında
-  yerli isimlerin arasına Türkiye'de de çok tanınan yabancı isimler serpiştirilmiştir); `stil` alanı
-  `thumb_style` olarak yazılır. Liste biterse aynı ölçütlerle yeni isimler ekle. Sırayla bir oyuncu bir sporcu.
+- **Ünlüler Serisi** (oyuncular, haftada 1, pazartesi) ve **Sporcular Serisi** (haftada 1, perşembe) AYRI serilerdir
+  (kullanıcı isteği). Sıra `config/unluler.yaml`: tr_unluler / tr_sporcular, en_stars / en_athletes (İngilizce
+  kanalda "Movie Stars Series" ve "Sports Legends Series"). Türk kanalında yerli isimlerin arasına Türkiye'de de çok
+  tanınan yabancı isimler serpiştirilmiştir. Sporcularda `stil` alanı `thumb_style` olarak yazılır, oyuncularda
+  `thumb_style` "film". Liste biterse aynı ölçütlerle yeni isimler ekle.
   Türk kanalında öncelik Türk sinemasının, dizilerinin ve sporunun sevilen isimleri (Kemal Sunal, Naim
   Süleymanoğlu, Hidayet Türkoğlu, Arda Güler gibi); İngilizcede dünya çapında tanınan isimler. Sadece kariyer,
   eserler, başarılar, rekorlar (yaşayan kişilerde değişebilecek sayıları "... yılına kadar" gibi tarihleyerek ya da
   hiç sormadan). Özel hayat, ilişkiler, sağlık, dedikodu, siyasi görüşler, tartışmalı olaylar YOK; kişiyi küçük
   düşüren ya da alay eden soru/yorum YOK. Kişi fotoğrafı KULLANILMAZ: `img` ve `thumb_img` için kişinin kendisini
   değil, ilgili yer/nesneyi seç (stadyum, spor salonu, film şehri, şehir manzarası; afiş ve logo değil).
-  Tema: "Ünlüler Serisi: İsim"; başlık "... | Ünlüler Serisi". Bu setlerde `thumb_top` sadece kişinin adı olsun
+  Tema: "Ünlüler Serisi: İsim" ya da "Sporcular Serisi: İsim"; başlık "... | Ünlüler Serisi" / "... | Sporcular Serisi". Bu setlerde `thumb_top` sadece kişinin adı olsun
   (ör. "Kemal Sunal"), `thumb_style` oyuncular için "film", sporcular için "spor:<dal>" (dal şunlardan biri: futbol, basketbol,
   voleybol, tenis, güreş, halter, yüzme, atletizm, boks, f1). Kapakta o spora özel saha/zemin çizilir; bu
   listede olmayan bir dalın sporcusunu seçme; `thumb_badge` kısa bir merak
