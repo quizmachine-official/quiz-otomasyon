@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:37:44.838399+03:00",
+ "updated": "2026-12-21T09:54:11.479916+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -960,7 +960,189 @@
     "long_watch_hours_365": 0.4,
     "long_views_365": 32,
     "shorts_views_90": 1608,
-    "shorts_metric": "engagedViews"
+    "shorts_metric": "engagedViews",
+    "videos": {
+     "OzRhra-lzZo": {
+      "avd": 34,
+      "avp": 41.4
+     },
+     "QEwy0Fe_98U": {
+      "avd": 29,
+      "avp": 34.8
+     },
+     "exrRA4HJuxc": {
+      "avd": 28,
+      "avp": 30.8
+     },
+     "xNSUYZzIInY": {
+      "avd": 31,
+      "avp": 36.9
+     },
+     "qQij8lsqsLI": {
+      "avd": 25,
+      "avp": 30.5
+     },
+     "tPzh-lRK_B8": {
+      "avd": 19,
+      "avp": 53.8
+     },
+     "MG-M8N9YnpY": {
+      "avd": 28,
+      "avp": 33.3
+     },
+     "DogOuo1pCPs": {
+      "avd": 36,
+      "avp": 44.5
+     },
+     "B_QS7-MsQFE": {
+      "avd": 28,
+      "avp": 33.1
+     },
+     "umF7xVJO6V0": {
+      "avd": 30,
+      "avp": 37.4
+     },
+     "qVM6VhgIbcs": {
+      "avd": 178,
+      "avp": 212.7
+     },
+     "xw_P4knIsJ8": {
+      "avd": 33,
+      "avp": 37.2
+     },
+     "ywNjFrcgRBY": {
+      "avd": 18,
+      "avp": 19.0
+     },
+     "2Oc6kwPCFMY": {
+      "avd": 14,
+      "avp": 39.1
+     },
+     "o-6xqo2T98s": {
+      "avd": 24,
+      "avp": 66.2
+     },
+     "inawpUz-rBU": {
+      "avd": 30,
+      "avp": 33.4
+     },
+     "32wixQGqKdk": {
+      "avd": 10,
+      "avp": 29.3
+     },
+     "ltydHM6Rz3U": {
+      "avd": 14,
+      "avp": 38.7
+     },
+     "U3OXvAjtf7g": {
+      "avd": 21,
+      "avp": 57.4
+     },
+     "eCy_cuna68k": {
+      "avd": 16,
+      "avp": 44.9
+     },
+     "j0aazNxN6cA": {
+      "avd": 24,
+      "avp": 66.9
+     },
+     "dTLOt8Y3OJo": {
+      "avd": 12,
+      "avp": 34.9
+     },
+     "UBYoc90VVUk": {
+      "avd": 14,
+      "avp": 40.2
+     },
+     "6E_6alb7Qhs": {
+      "avd": 16,
+      "avp": 45.5
+     },
+     "UAuUZVnpCwQ": {
+      "avd": 31,
+      "avp": 84.2
+     },
+     "wpxwOYlqr4Q": {
+      "avd": 10,
+      "avp": 29.6
+     },
+     "n5n_Qfya6Jo": {
+      "avd": 21,
+      "avp": 58.8
+     },
+     "KQtlRl3oi_s": {
+      "avd": 8,
+      "avp": 26.2
+     },
+     "Q44hTQUcN24": {
+      "avd": 12,
+      "avp": 3.3
+     },
+     "tLorMEtasQw": {
+      "avd": 53,
+      "avp": 13.7
+     },
+     "318EE4nvMyg": {
+      "avd": 85,
+      "avp": 95.6
+     },
+     "EVIjRZaqePE": {
+      "avd": 38,
+      "avp": 103.6
+     },
+     "OZw1YUM_QuQ": {
+      "avd": 0,
+      "avp": 0
+     },
+     "aB9I0myMq-g": {
+      "avd": 135,
+      "avp": 34.9
+     },
+     "lAZbBYSyqYU": {
+      "avd": 5,
+      "avp": 0.6
+     },
+     "8_EHY0gb_1w": {
+      "avd": 9,
+      "avp": 24.9
+     },
+     "kvVTqt_V4QE": {
+      "avd": 1,
+      "avp": 2.7
+     },
+     "nOrnANe6vBU": {
+      "avd": 23,
+      "avp": 6.1
+     },
+     "s1fsY4S9x-A": {
+      "avd": 9,
+      "avp": 26.8
+     },
+     "v0y0W-WrgcA": {
+      "avd": 28,
+      "avp": 75.9
+     },
+     "1tA3xpwfk0c": {
+      "avd": 0,
+      "avp": 0.1
+     },
+     "IFv41smt5nY": {
+      "avd": 39,
+      "avp": 4.6
+     },
+     "JFDUnOfH5Rk": {
+      "avd": 10,
+      "avp": 2.6
+     },
+     "kJuYrqXRPIM": {
+      "avd": 350,
+      "avp": 44.0
+     },
+     "m8QUNDunIR0": {
+      "avd": 3,
+      "avp": 0.8
+     }
+    }
    }
   },
   "en": {
@@ -1904,7 +2086,173 @@
     "long_watch_hours_365": 0.0,
     "long_views_365": 8,
     "shorts_views_90": 191,
-    "shorts_metric": "engagedViews"
+    "shorts_metric": "engagedViews",
+    "videos": {
+     "pAo_N0FvlQU": {
+      "avd": 20,
+      "avp": 54.1
+     },
+     "E_SIqx6d09w": {
+      "avd": 38,
+      "avp": 42.1
+     },
+     "F4H5s3zspbw": {
+      "avd": 53,
+      "avp": 55.9
+     },
+     "akxETLMtPcE": {
+      "avd": 15,
+      "avp": 41.5
+     },
+     "7S07JcWPzWU": {
+      "avd": 8,
+      "avp": 22.4
+     },
+     "pT_mWkUYrxw": {
+      "avd": 52,
+      "avp": 52.4
+     },
+     "Ptg6zquicEs": {
+      "avd": 26,
+      "avp": 72.9
+     },
+     "hKlVIMvmyZ4": {
+      "avd": 10,
+      "avp": 27.6
+     },
+     "4ihnucfJYms": {
+      "avd": 82,
+      "avp": 84.2
+     },
+     "uKVFfh6k1tg": {
+      "avd": 18,
+      "avp": 49.0
+     },
+     "QWwgj9HsuwE": {
+      "avd": 0,
+      "avp": 0
+     },
+     "UaVeuFySSdU": {
+      "avd": 33,
+      "avp": 36.5
+     },
+     "DLHXLRlxoTQ": {
+      "avd": 29,
+      "avp": 81
+     },
+     "44OqXVNH_cI": {
+      "avd": 57,
+      "avp": 59.0
+     },
+     "FpISPR9XBG4": {
+      "avd": 24,
+      "avp": 65.5
+     },
+     "Y8i7OR1-Ndo": {
+      "avd": 33,
+      "avp": 35.0
+     },
+     "sRih0PPj0uM": {
+      "avd": 1,
+      "avp": 5.0
+     },
+     "uP72FAtbIkI": {
+      "avd": 28,
+      "avp": 26
+     },
+     "gZ1qnBxeAkE": {
+      "avd": 42,
+      "avp": 114.3
+     },
+     "Yk7yUzURo0U": {
+      "avd": 31,
+      "avp": 32.9
+     },
+     "toHHOmVgfKw": {
+      "avd": 36,
+      "avp": 31.3
+     },
+     "X4wBBJZ5iow": {
+      "avd": 87,
+      "avp": 96.5
+     },
+     "TS_yD88h4OE": {
+      "avd": 0,
+      "avp": 0
+     },
+     "Ubw1lCEViuE": {
+      "avd": 12,
+      "avp": 34.3
+     },
+     "oECDqxdnW2c": {
+      "avd": 73,
+      "avp": 71.5
+     },
+     "FU8D0RqD2OM": {
+      "avd": 17,
+      "avp": 47.8
+     },
+     "w22cJB8DhTU": {
+      "avd": 6,
+      "avp": 18.5
+     },
+     "907D8dW-P4I": {
+      "avd": 0,
+      "avp": 0
+     },
+     "NCKFWpTMBY4": {
+      "avd": 40,
+      "avp": 108.4
+     },
+     "fllbODA_M54": {
+      "avd": 15,
+      "avp": 41.3
+     },
+     "3Aakt2LItGk": {
+      "avd": 0,
+      "avp": 0
+     },
+     "EeK-0vuZAsI": {
+      "avd": 0,
+      "avp": 0
+     },
+     "FJhQjz2k5ag": {
+      "avd": 6,
+      "avp": 1.8
+     },
+     "h7-esOxJmts": {
+      "avd": 0,
+      "avp": 0
+     },
+     "UzKfN3YCS1E": {
+      "avd": 0,
+      "avp": 0
+     },
+     "dngbm1eU1zg": {
+      "avd": 0,
+      "avp": 0
+     },
+     "wJIJm8U1Z90": {
+      "avd": 2,
+      "avp": 6.2
+     },
+     "ED1CUkwY_u4": {
+      "avd": 0,
+      "avp": 0
+     },
+     "Lteryvu63Nc": {
+      "avd": 0,
+      "avp": 0
+     },
+     "l5GKEucM68M": {
+      "avd": 0,
+      "avp": 0
+     },
+     "vn687t_CFo0": {
+      "avd": 0,
+      "avp": 0
+     }
+    }
    }
   }
  },
@@ -2894,26 +3242,26 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-21T06:36:32Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50744287194"
+    "at": "2026-12-21T06:53:00Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50746530493"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 870,
+   "used": 872,
    "limit": 2000,
-   "used_usd": 5.13,
+   "used_usd": 5.14,
    "limit_usd": 12.0,
-   "per_day_usd": 0.487,
+   "per_day_usd": 0.488,
    "projected_usd": 10.36,
-   "per_month_usd": 15.1,
-   "per_day": 83,
-   "projected": 1763,
-   "per_month_at_pace": 2582,
+   "per_month_usd": 15.12,
+   "per_day": 84,
+   "projected": 1767,
+   "per_month_at_pace": 2591,
    "by_workflow": {
     "Günlük üretim": 446,
     "Instagram paylaşımları": 220,
-    "İstatistik": 84,
+    "İstatistik": 86,
     "Seslendirmeli video testi": 46,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
@@ -2948,8 +3296,8 @@
  },
  "goals": {
   "ypp_subs": 1000,
-  "ypp_watch_hours": 4000,
-  "ypp_short_views_90d": 10000000,
+  "ypp_watch_hours": 8000,
+  "ypp_short_views_90d": 20000000,
   "ypp_lite": {
    "subs": 500,
    "uploads_90d": 3,
