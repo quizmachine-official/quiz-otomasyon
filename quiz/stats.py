@@ -88,7 +88,11 @@ def youtube_analytics(ch, errors):
         out["shorts_metric"] = key
         return out
     except Exception as e:
-        errors.append(f"YouTube Analytics {ch.upper()}: {e!s:.200}")
+        det = getattr(e, "content", b"")
+        det = det.decode("utf-8", "ignore") if isinstance(det, bytes) else str(det)
+        import re as _re
+        m = _re.search(r'"message":\s*"([^"]+)"', det)
+        errors.append(f"YouTube Analytics {ch.upper()}: {(m.group(1) if m else str(e))[:300]}")
         return None
 
 
