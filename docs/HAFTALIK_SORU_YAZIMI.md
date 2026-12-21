@@ -40,8 +40,11 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
   bir sonrakini yaz. Tema: "81 İl Serisi NN: İlAdı"; başlık: "İlAdı Testi: ... | 81 İl Serisi #NN".
   Sorular: ilin tarihi, coğrafyası, yemekleri, ünlü yapıları, ilçeleri, gelenekleri, ekonomisi (kalıcı bilgiler).
   İngilizce kanalda aynı günler **US States Series** (alfabetik sırayla bir sonraki eyalet).
-- **Ülkeler Serisi** (haftada 1): ülkenin tarihi, coğrafyası, mutfağı, kültürü. Türk kanalında Türk dünyası ve
-  Türkiye'nin ilgisini çeken ülkeleri öne al.
+- **Ülkeler Serisi** (haftada 1, kullanıcı isteği): BM üyesi 193 ülke ALFABETİK sırayla. Türk kanalı Türkçe
+  adlarla Türk alfabesine göre (Afganistan, Almanya, Amerika Birleşik Devletleri, Andorra, Angola, ...), İngilizce
+  kanal İngilizce adlarla (Afghanistan, Albania, Algeria, Andorra, ...). Son yazılan ülkeyi takvimden bulup bir
+  sonrakini yaz. Tema: "Ülkeler Serisi NN: ÜlkeAdı"; başlık "... | Ülkeler Serisi #NN". Ülkenin coğrafyası,
+  tarihi, mutfağı, kültürü; güncel siyaset, savaş ve çatışma konuları YOK.
 - **Takımlar Serisi** (haftada 1): Süper Lig kulüpleri kuruluş yılı sırasıyla (Beşiktaş 1903, Galatasaray 1905,
   Fenerbahçe 1907, ...); İngilizcede Premier League kulüpleri alfabetik. Sadece kalıcı bilgiler: kuruluş, renkler,
   stadyum, tarihî başarılar. Güncel kadro, puan durumu yok; rakip kulüplere laf atma yok.
