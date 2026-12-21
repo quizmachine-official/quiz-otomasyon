@@ -23,16 +23,14 @@ channels:
       video_time: "18:00"
       # Günde 2 uzun video: ana video (calendar.csv) + ikinci video (calendar_b.csv, *_b ayarları).
       # YouTube API (Kasım/Aralık 2026 kuralı): videos.insert için ayrı kota, günde 100 yükleme; diğer işlemler
-      # 10.000 puan. Günde 2 video + 6 Shorts = 8 yükleme, rahat sınır içinde.
+      # 10.000 puan. Kullanıcı kararı (21 Ara): günde 2 video + 4 Shorts (her videodan 2).
       # Shorts uzun videodan SONRA çıkar (açıklamadaki tam video bağlantısı çalışsın).
       shorts:
         - {level: medium, time: "19:30"}
         - {level: hard, time: "+1 09:30"}
-        - {level: expert, time: "+1 11:30"}
       video_time_b: "13:00"
       shorts_b:
-        - {level: easy, time: "14:30"}
-        - {level: medium, time: "15:30"}
+        - {level: medium, time: "15:00"}
         - {level: hard, time: "17:00"}
       category_id: "27"           # Eğitim
       default_language: tr
@@ -60,11 +58,9 @@ channels:
       shorts:                     # video 00:00'da (ertesi gün) çıkar; Shorts ondan sonra
         - {level: medium, time: "+1 14:00"}
         - {level: hard, time: "+1 17:00"}
-        - {level: expert, time: "+1 19:00"}
       video_time_b: "20:00"       # ABD doğu 12:00
       shorts_b:
-        - {level: easy, time: "21:00"}
-        - {level: medium, time: "22:30"}
+        - {level: medium, time: "21:30"}
         - {level: hard, time: "+1 12:00"}
       category_id: "27"
       default_language: en
