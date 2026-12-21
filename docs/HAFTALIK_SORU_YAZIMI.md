@@ -36,7 +36,7 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
 ## Haftalık düzen ve seriler
 Kanal verisine göre en iyi giden konular: Türk kültürü ve özel günler, mitoloji, karşılaştırma ("hangisi daha
 büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvanlar, dağlar. Takvim boşsa bu düzeni izle:
-- **81 İl Serisi** (haftada 1 gün, kullanıcı isteği): plaka sırasıyla devam et. Son yazılan ilin plakasını takvimden/`sets/`ten bul,
+- **81 İl Serisi** (haftada 1 gün, salı, kullanıcı isteği): plaka sırasıyla devam et. Son yazılan ilin plakasını takvimden/`sets/`ten bul,
   bir sonrakini yaz. Tema: "81 İl Serisi NN: İlAdı"; başlık: "İlAdı Testi: ... | 81 İl Serisi #NN".
   Sorular: ilin tarihi, coğrafyası, yemekleri, ünlü yapıları, ilçeleri, gelenekleri, ekonomisi (kalıcı bilgiler).
   İngilizce kanalda aynı günler **US States Series** (alfabetik sırayla bir sonraki eyalet).
@@ -53,7 +53,8 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
 - **Topluluklar Serisi** (iki haftada 1): halklar ve topluluklar (ör. Yörükler, Türk dünyası halkları; İngilizcede
   Vikingler, Maya gibi). Sadece kültür, tarih, gelenek, dil, mutfak. Saygılı dil; siyaset, kalıp yargı, gruplar
   arası kıyas YOK.
-- **Ünlüler Serisi** (haftada 1, kullanıcı isteği): ünlü oyuncular ve sporcular, sırayla bir oyuncu bir sporcu.
+- **Ünlüler Serisi** (haftada 1, pazartesi, kullanıcı isteği): `config/unluler.yaml` sırasıyla; `stil` alanı
+  `thumb_style` olarak yazılır. Liste biterse aynı ölçütlerle yeni isimler ekle. Sırayla bir oyuncu bir sporcu.
   Türk kanalında öncelik Türk sinemasının, dizilerinin ve sporunun sevilen isimleri (Kemal Sunal, Naim
   Süleymanoğlu, Hidayet Türkoğlu, Arda Güler gibi); İngilizcede dünya çapında tanınan isimler. Sadece kariyer,
   eserler, başarılar, rekorlar (yaşayan kişilerde değişebilecek sayıları "... yılına kadar" gibi tarihleyerek ya da

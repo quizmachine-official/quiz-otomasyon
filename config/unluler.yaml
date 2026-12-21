@@ -1,0 +1,27 @@
+# Ünlüler Serisi sırası (haftada 1, pazartesi). Liste bitince aynı ölçütlerle (bir oyuncu bir sporcu) yeni isimler ekle.
+tr:
+  - {ad: "Kemal Sunal", stil: "film"}
+  - {ad: "Naim Süleymanoğlu", stil: "spor:halter"}
+  - {ad: "Türkan Şoray", stil: "film"}
+  - {ad: "Hidayet Türkoğlu", stil: "spor:basketbol"}
+  - {ad: "Cüneyt Arkın", stil: "film"}
+  - {ad: "Arda Güler", stil: "spor:futbol"}
+  - {ad: "Adile Naşit", stil: "film"}
+  - {ad: "Eda Erdem", stil: "spor:voleybol"}
+  - {ad: "Şener Şen", stil: "film"}
+  - {ad: "Rıza Kayaalp", stil: "spor:güreş"}
+  - {ad: "Tarık Akan", stil: "film"}
+  - {ad: "Hakan Şükür", stil: "spor:futbol"}
+en:
+  - {ad: "Michael Jordan", stil: "spor:basketbol"}
+  - {ad: "Charlie Chaplin", stil: "film"}
+  - {ad: "Usain Bolt", stil: "spor:atletizm"}
+  - {ad: "Audrey Hepburn", stil: "film"}
+  - {ad: "Muhammad Ali", stil: "spor:boks"}
+  - {ad: "Tom Hanks", stil: "film"}
+  - {ad: "Serena Williams", stil: "spor:tenis"}
+  - {ad: "Marilyn Monroe", stil: "film"}
+  - {ad: "Michael Phelps", stil: "spor:yüzme"}
+  - {ad: "Jackie Chan", stil: "film"}
+  - {ad: "Ayrton Senna", stil: "spor:f1"}
+  - {ad: "Meryl Streep", stil: "film"}
