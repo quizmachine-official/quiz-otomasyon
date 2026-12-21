@@ -54,7 +54,8 @@ def motif_for(theme):
 def assemble(G, lang, series, theme):
     """Üretilen içerik + sabit metinler → video şablonunun beklediği set."""
     s = STR[lang]; n = len(G["questions"])
-    rows = [["0–10", ""], ["11–20", ""], ["21–26", ""], ["27–30", ""]]
+    rows = ([["0–10", ""], ["11–20", ""], ["21–26", ""], ["27–30", ""]] if n > 20
+            else [["0–7", ""], ["8–13", ""], ["14–17", ""], ["18–20", ""]])
     for r, lab in zip(rows, G.get("score_labels", [])): r[1] = lab
     S = {
         "lang": lang, "theme": theme, "brand": CFG["channels"][lang]["brand"], "title": G.get("screen_title", theme.upper())[:24],
@@ -226,7 +227,7 @@ def manifest_entries(S, files, day, row):
             lv = sh["level"]
             stitle = f'{base_t} | {s["short_round"].format(lv=s["levels"][lv].capitalize() if lang == "en" else s["levels"][lv].title())} #shorts'
             E.append(dict(platform="youtube", channel=lang, kind="short", level=lv, file=files[f"short_{lv}"],
-                          title=stitle[:100], description=s["short_desc"] + "\n{video_url}\n\n" + " ".join(s["hashtags"][:4])
+                          title=stitle[:100], description=s["short_desc"].format(n=len(S["questions"])) + "\n{video_url}\n\n" + " ".join(s["hashtags"][:4])
                           + (("\n\n" + ("Görsel kaynakları ve lisansları ana videonun açıklamasında." if lang == "tr" else "Image sources and licences are in the main video's description.")) if cr else ""),
                           tags=tags, category_id=yt["category_id"], language=yt["default_language"], publish_at=at(day, sh["time"])))
     if ig.get("enabled"):

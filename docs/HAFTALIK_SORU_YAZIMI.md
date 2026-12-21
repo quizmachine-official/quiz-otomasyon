@@ -18,9 +18,12 @@ soru setlerini iki dilde yazar ve `sets/` klasörüne kaydeder. Günlük üretim
    - `data/kliseler.txt` listesindeki klişeler ve `data/used_questions.jsonl` içindeki kullanılmış sorular tekrar edilmez.
    - Siyaset, din tartışması, saldırgan içerik yok. Türk kanalında milli ve dini konulara saygılı dil.
    - Uzunluk: soru ≤ 80 karakter, şık ≤ 26, açıklama (why) ≤ 85, bilgi kartı (fact) ≤ 105.
-   - 30 soru: 10 kolay, 10 orta, 6 zor, 4 uzman, bu sırayla (`lvl`: easy/medium/hard/expert).
-   - Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
-   - Tam 4 soruda `fact` (bilgi kartı).
+   - Soru sayısı (kullanıcı isteği, video süresini kısaltmak için): **81 İl, Ülkeler, Takımlar, Topluluklar ve
+     Ünlüler serileri 20 soru** (7 kolay, 6 orta, 4 zor, 3 uzman; ~9-10 dk video). Diğer konular 30 soru
+     (10 kolay, 10 orta, 6 zor, 4 uzman; ~14 dk). Bu sırayla (`lvl`: easy/medium/hard/expert). 20 soruluk
+     setlerde Q-Bot yorumu 4-8 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-19 arası.
+   - (30 soruluk setlerde) Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
+   - (30 soruluk setlerde) tam 4 soruda `fact` (bilgi kartı).
    - Görseller: her soruya `img` alanı ekle: Vikipedi'de (İngilizce) aranacak 1-4 kelimelik İngilizce arama
      ifadesi (ör. "Pizza margherita", "Mount Nemrut", "Seyhan River"). Görsel soruyla ilgili olmalı ama CEVABI
      ELE VERMEMELİ (ör. "Pizza hangi ülkenin?" → "Pizza margherita" olur, "Italy" olmaz). Görselde insan olacak
@@ -53,7 +56,8 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
 - **Topluluklar Serisi** (iki haftada 1): halklar ve topluluklar (ör. Yörükler, Türk dünyası halkları; İngilizcede
   Vikingler, Maya gibi). Sadece kültür, tarih, gelenek, dil, mutfak. Saygılı dil; siyaset, kalıp yargı, gruplar
   arası kıyas YOK.
-- **Ünlüler Serisi** (haftada 1, pazartesi, kullanıcı isteği): `config/unluler.yaml` sırasıyla; `stil` alanı
+- **Ünlüler Serisi** (haftada 1, pazartesi, kullanıcı isteği): `config/unluler.yaml` sırasıyla (Türk kanalında
+  yerli isimlerin arasına Türkiye'de de çok tanınan yabancı isimler serpiştirilmiştir); `stil` alanı
   `thumb_style` olarak yazılır. Liste biterse aynı ölçütlerle yeni isimler ekle. Sırayla bir oyuncu bir sporcu.
   Türk kanalında öncelik Türk sinemasının, dizilerinin ve sporunun sevilen isimleri (Kemal Sunal, Naim
   Süleymanoğlu, Hidayet Türkoğlu, Arda Güler gibi); İngilizcede dünya çapında tanınan isimler. Sadece kariyer,

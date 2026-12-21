@@ -5,6 +5,12 @@ from . import ai, db
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVELS = ["easy"] * 10 + ["medium"] * 10 + ["hard"] * 6 + ["expert"] * 4
+LEVELS_20 = ["easy"] * 7 + ["medium"] * 6 + ["hard"] * 4 + ["expert"] * 3  # dar konulu seriler için kısa format
+
+
+def levels_for(n):
+    """Soru sayısına göre seviye dizisi (20 ya da 30 soru)."""
+    return LEVELS_20 if n <= 20 else LEVELS
 LANG_NAME = {"tr": "Türkçe", "en": "English"}
 CHANNEL_NAME = {"tr": "Quiz Makinesi (Türk izleyiciler)", "en": "Quiz Machine (global, English-speaking audience)"}
 
@@ -106,7 +112,9 @@ def check_set(S, lang):
 def normalize(S):
     """Seviyeleri sabitler, yorum ve bilgi kartı sayısını sınırlar, cevap harflerini dengeli karıştırır."""
     qs = S["questions"][:30]
-    for q, lvl in zip(qs, LEVELS):
+    if 20 <= len(qs) < 30: qs = qs[:20]
+    LV = levels_for(len(qs)); n = len(qs)
+    for q, lvl in zip(qs, LV):
         q["lvl"] = lvl
     # en fazla 8 yorumlu soru, en fazla 4 bilgi kartı
     commented = [i for i, q in enumerate(qs) if q.get("bubble_ask") or q.get("bubble_reveal")]
@@ -123,15 +131,15 @@ def normalize(S):
             if not all(str(x)[:1].isdigit() for x in q["opts"]): rng.shuffle(o)
             orders.append(o)
         cnt = Counter(o.index(q["a"]) for o, q in zip(orders, qs))
-        if max(cnt.values()) <= 9: break
+        if max(cnt.values()) <= (9 if n > 20 else 6): break
     for o, q in zip(orders, qs):
         q["opts"] = [q["opts"][i] for i in o]; q["a"] = o.index(q["a"])
     S["questions"] = qs
     # seçim indekslerini sınırla
-    S["reel_picks"] = [i for i in S.get("reel_picks", []) if 0 <= i < 30][:4] or [7, 14, 21, 26]
-    S["carousel_picks"] = [i for i in S.get("carousel_picks", []) if 0 <= i < 30][:5] or [3, 9, 15, 21, 27]
+    S["reel_picks"] = [i for i in S.get("reel_picks", []) if 0 <= i < n][:4] or ([7, 14, 21, 26] if n > 20 else [5, 10, 14, 18])
+    S["carousel_picks"] = [i for i in S.get("carousel_picks", []) if 0 <= i < n][:5] or ([3, 9, 15, 21, 27] if n > 20 else [2, 6, 10, 14, 18])
     sp = S.get("story_pick", 2)
-    S["story_pick"] = sp if isinstance(sp, int) and 0 <= sp < 30 and sp not in S["reel_picks"] else 2
+    S["story_pick"] = sp if isinstance(sp, int) and 0 <= sp < n and sp not in S["reel_picks"] else 2
     return S
 
 def generate(lang, theme, special, series, model):

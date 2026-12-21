@@ -328,7 +328,7 @@ def make_celeb(S, out, lang):
     kick = "ÜNLÜLER SERİSİ" if lang == "tr" else "LEGENDS SERIES"
     f = mont(24, 800); kicker(im, (W - d.textlength(kick, font=f) - 48) / 2, 150, kick)
     c1 = f"{len(S.get('questions') or [])} SORU" if lang == "tr" else f"{len(S.get('questions') or [])} QUESTIONS"
-    c2 = (m.get("thumb_badge") or ("SADECE GERÇEK HAYRANLAR 30/30" if lang == "tr" else "ONLY TRUE FANS GET 30/30")).strip()
+    c2 = (m.get("thumb_badge") or (f"SADECE GERÇEK HAYRANLAR {len(S.get('questions') or [])}/{len(S.get('questions') or [])}" if lang == "tr" else f"ONLY TRUE FANS GET {len(S.get('questions') or [])}/{len(S.get('questions') or [])}")).strip()
     c2 = c2.replace("i", "İ").upper() if lang == "tr" else c2.upper()
     fw = mont(24, 800); wid = d.textlength(c1, font=fw) + 40 + 14 + d.textlength(c2, font=fw) + 40
     x = chip(im, (W - wid) / 2, 570, c1) + 14; chip(im, x, 570, c2, fill=True)

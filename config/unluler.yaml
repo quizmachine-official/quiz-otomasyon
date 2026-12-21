@@ -1,17 +1,24 @@
-# Ünlüler Serisi sırası (haftada 1, pazartesi). Liste bitince aynı ölçütlerle (bir oyuncu bir sporcu) yeni isimler ekle.
+# Ünlüler Serisi sırası (haftada 1, pazartesi). Türk kanalında yerli ve Türkiye'de çok tanınan yabancı isimler karışık.
+# Liste bitince aynı ölçütlerle (bir oyuncu bir sporcu) yeni isimler ekle.
 tr:
   - {ad: "Kemal Sunal", stil: "film"}
   - {ad: "Naim Süleymanoğlu", stil: "spor:halter"}
-  - {ad: "Türkan Şoray", stil: "film"}
+  - {ad: "Charlie Chaplin", stil: "film"}
   - {ad: "Hidayet Türkoğlu", stil: "spor:basketbol"}
+  - {ad: "Türkan Şoray", stil: "film"}
+  - {ad: "Lionel Messi", stil: "spor:futbol"}
   - {ad: "Cüneyt Arkın", stil: "film"}
   - {ad: "Arda Güler", stil: "spor:futbol"}
-  - {ad: "Adile Naşit", stil: "film"}
+  - {ad: "Jackie Chan", stil: "film"}
   - {ad: "Eda Erdem", stil: "spor:voleybol"}
+  - {ad: "Adile Naşit", stil: "film"}
+  - {ad: "Muhammad Ali", stil: "spor:boks"}
   - {ad: "Şener Şen", stil: "film"}
   - {ad: "Rıza Kayaalp", stil: "spor:güreş"}
+  - {ad: "Tom Hanks", stil: "film"}
+  - {ad: "Cristiano Ronaldo", stil: "spor:futbol"}
   - {ad: "Tarık Akan", stil: "film"}
-  - {ad: "Hakan Şükür", stil: "spor:futbol"}
+  - {ad: "Michael Jordan", stil: "spor:basketbol"}
 en:
   - {ad: "Michael Jordan", stil: "spor:basketbol"}
   - {ad: "Charlie Chaplin", stil: "film"}

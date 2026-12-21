@@ -13,18 +13,18 @@ STATE = os.path.join(ROOT, "state")
 
 FIRST = {
     ("tr", "video"): ["Kaç puan aldın? 🎯 Skorunu yaz; seni en çok hangi soru zorladı?",
-                      "30 sorudan kaçını bildin? 👇 Skorunu yaz, bakalım kim birinci!",
+                      "Kaç soru bildin? 👇 Skorunu yaz, bakalım kim birinci!",
                       "Skorun kaç? 🎯 Bir sonraki testte hangi konuyu görmek istersin?"],
     ("tr", "short"): ["Bu turda kaç doğru yaptın? 2/2 yapanlar yorumlara! 👇",
-                      "Kaçını bildin? 👇 30 soruluk testin tamamı kanalda!"],
+                      "Kaçını bildin? 👇 Testin tamamı kanalda!"],
     ("tr", "reel"): ["Son sorunun cevabı sence hangisi? A, B, C, D… yorumlara yaz! 👇",
                      "4 sorudan kaçını bildin? Son sorunun cevabını yaz, yarın açıklıyoruz! 👇"],
     ("tr", "carousel"): ["Kaç doğru yaptın? 5/5 yapanlar yorumlara! 👇"],
     ("en", "video"): ["What was your score? 🎯 Drop it below, which question got you?",
-                      "How many out of 30? 👇 Post your score and see who wins!",
+                      "What was your score? 👇 Post it and see who wins!",
                       "Your score? 🎯 Which topic should the next quiz cover?"],
     ("en", "short"): ["How many did you get this round? 2/2 club, comment below! 👇",
-                      "How many did you get? 👇 The full 30-question quiz is on the channel!"],
+                      "How many did you get? 👇 The full quiz is on the channel!"],
     ("en", "reel"): ["What's your answer to the last one? A, B, C or D, comment below! 👇",
                      "How many of the 4 did you get? Drop your answer to the last one! 👇"],
     ("en", "carousel"): ["How many did you get right? 5/5 club, comment below! 👇"],
@@ -115,7 +115,7 @@ def first_comments(log=print):
                 long_id = next((d.get("id") for kk, d in st.get("done", {}).items()
                                 if kk.startswith(f"youtube:{ch}:video:") and d.get("id") and not d.get("deleted")), None)
                 if long_id:
-                    text += ("\n▶ Testin tamamı (30 soru): " if ch == "tr" else "\n▶ Full 30-question quiz: ") + f"https://youtu.be/{long_id}"
+                    text += ("\n▶ Testin tamamı: " if ch == "tr" else "\n▶ Full quiz: ") + f"https://youtu.be/{long_id}"
             try:
                 if platform == "youtube":
                     youtube.service(ch).commentThreads().insert(part="snippet", body={"snippet": {
