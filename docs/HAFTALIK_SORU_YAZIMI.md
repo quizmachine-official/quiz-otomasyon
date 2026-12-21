@@ -48,6 +48,12 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
 7. Commit ve push: `git add sets && git commit -m "Haftalık soru setleri ..." && git push`.
 
 ## Haftalık düzen ve seriler
+**Sabit seri günleri (kullanıcı isteği, ana video 20:00):** Pazartesi Ünlüler · Salı 81 İl · Çarşamba Ülkeler ·
+Perşembe Sporcular · Cuma Topluluklar (iki haftada bir; diğer cuma serbest) · Cumartesi serbest · Pazar Takımlar.
+Ayda bir cuma "Bu Ülkeleri Duydun mu?" serbest cumanın yerine geçer. Özel gün (bayram, yılbaşı, anma günü vb.) bir
+seri gününe denk gelirse özel gün 20:00 ana videoya, o günün serisi 12:00 ikinci videoya (calendar_b.csv) kayar.
+İkinci video (12:00) diğer günlerde serbest konudur.
+
 Kanal verisine göre en iyi giden konular: Türk kültürü ve özel günler, mitoloji, karşılaştırma ("hangisi daha
 büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvanlar, dağlar. Takvim boşsa bu düzeni izle:
 - **81 İl Serisi** (haftada 1 gün, salı, kullanıcı isteği): plaka sırasıyla devam et. Son yazılan ilin plakasını takvimden/`sets/`ten bul,

@@ -1,4 +1,4 @@
-# Ünlüler Serisi (oyuncular, pazartesi) ve Sporcular Serisi (perşembe), haftada birer. Kullanıcı isteğiyle ayrıldı.
+# Ünlüler Serisi (oyuncular, pazartesi) ve Sporcular Serisi (perşembe), haftada birer. Takvimde kullanılan isimler atlanır. Kullanıcı isteğiyle ayrıldı.
 # Türk kanalında yerli ve Türkiye'de çok tanınan yabancı isimler karışık. Liste bitince aynı ölçütlerle yeni isimler ekle.
 tr_unluler:
   - "Kemal Sunal"
