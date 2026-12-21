@@ -93,30 +93,61 @@ def fetch(query, out_dir):
         return None
 
 
+def _alt_queries(q):
+    """Bulunamayan arama için sırayla denenecek daha genel ifadeler."""
+    w = [x for x in re.split(r"[\s,()\-]+", q or "") if len(x) > 2]
+    out = []
+    if len(w) > 1:
+        out += [" ".join(w[:-1]), " ".join(w[1:])]
+        out += sorted(w, key=len, reverse=True)
+    return [x for x in dict.fromkeys(out) if x and x != q]
+
+
 def attach(S, out_dir, log=print):
-    """Setteki 'img' / 'img_reveal' alanları için görselleri indirir, soru içine _img/_img_r yolunu yazar.
-    Dönüş: açıklamaya eklenecek atıf satırları."""
+    """Her soruya MUTLAKA bir görsel bağlar (kullanıcı isteği). Sıra: sorunun 'img' araması → Commons yedeği →
+    daha genel ifadeler → setin kapak görseli → aynı setteki başka bir sorunun görseli.
+    Soruya _img (yol) ve _credit (atıf) yazar."""
+    def credit_of(info):
+        return f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
     credits = []
-    for q in S["questions"]:
-        for fld, dst in (("img", "_img"),):
-            info = fetch(q.get(fld), out_dir)
-            if info:
-                q[dst] = info["path"]
-                c = f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
-                if fld == "img": q["_credit"] = c
-                if c not in credits: credits.append(c)
     tq = (S.get("meta") or {}).get("thumb_img") or S.get("thumb_img")
-    if tq:  # kapak için merak uyandıran ayrı görsel
-        info = fetch(tq, out_dir)
+    tinfo = fetch(tq, out_dir) if tq else None
+    if tinfo:
+        S["_thumb_img"] = tinfo["path"]; S["_thumb_credit"] = credit_of(tinfo)
+    elif tq:
+        log(f"[görsel] kapak görseli bulunamadı: \"{tq}\"")
+    fallback_used = []
+    for i, q in enumerate(S["questions"]):
+        info = fetch(q.get("img"), out_dir) if q.get("img") else None
+        if not info and q.get("img"):
+            for alt in _alt_queries(q["img"]):
+                info = fetch(alt, out_dir)
+                if info:
+                    fallback_used.append(f'{i + 1}. soru: "{q["img"]}" → "{alt}"'); break
         if info:
-            S["_thumb_img"] = info["path"]
-            S["_thumb_credit"] = f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
-        else:
-            log(f"[görsel] kapak görseli bulunamadı: \"{tq}\"")
-    miss = [f'{i + 1}. soru ("{q["img"]}")' for i, q in enumerate(S["questions"]) if q.get("img") and not q.get("_img")]
-    if miss: log(f"[görsel] bulunamadı: {', '.join(miss)}")
+            q["_img"] = info["path"]; q["_credit"] = credit_of(info)
+    # hâlâ görselsiz soru kalırsa: kapak görseli ya da setteki diğer görseller (sırayla, komşu tekrarı olmadan)
+    pool = [(S["_thumb_img"], S["_thumb_credit"])] if S.get("_thumb_img") else []
+    pool += [(q["_img"], q["_credit"]) for q in S["questions"] if q.get("_img")]
+    pool = list(dict.fromkeys(pool))
+    k = 0
+    for i, q in enumerate(S["questions"]):
+        if q.get("_img") or not pool:
+            continue
+        prev = S["questions"][i - 1].get("_img") if i else None
+        for _ in range(len(pool)):
+            cand = pool[k % len(pool)]; k += 1
+            if cand[0] != prev or len(pool) == 1:
+                break
+        q["_img"], q["_credit"] = cand
+        fallback_used.append(f'{i + 1}. soru: setin başka bir görseli')
+    for q in S["questions"]:
+        if q.get("_credit") and q["_credit"] not in credits: credits.append(q["_credit"])
+    if fallback_used: log(f"[görsel] yedek kullanıldı: {'; '.join(fallback_used)}")
     n = sum(1 for q in S["questions"] if q.get("_img"))
     log(f"[görsel] {n}/{len(S['questions'])} soruya görsel eklendi")
+    if n < len(S["questions"]):
+        log("[görsel] UYARI: bazı sorular görselsiz (hiç görsel bulunamadı)")
     return credits
 
 

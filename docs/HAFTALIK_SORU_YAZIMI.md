@@ -36,11 +36,12 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
      setlerde Q-Bot yorumu 4-8 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-19 arası.
    - (30 soruluk setlerde) Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
    - (30 soruluk setlerde) tam 4 soruda `fact` (bilgi kartı).
-   - Görseller: her soruya `img` alanı ekle: Vikipedi'de (İngilizce) aranacak 1-4 kelimelik İngilizce arama
+   - Görseller (kullanıcı isteği: HER SORUDA görsel olmalı): her soruya istisnasız `img` alanı ekle: Vikipedi'de (İngilizce) aranacak 1-4 kelimelik İngilizce arama
      ifadesi (ör. "Pizza margherita", "Mount Nemrut", "Seyhan River"). Görsel soruyla ilgili olmalı ama CEVABI
-     ELE VERMEMELİ (ör. "Pizza hangi ülkenin?" → "Pizza margherita" olur, "Italy" olmaz). Görselde insan olacak
-     konular (kişiler, ünlüler, sanatçılar, futbolcular, topluluk insanları) için `img` YAZMA; yer, nesne, yapı,
-     yemek, doğa, stadyum, bayrak gibi konular seç. Logo, film/dizi afişi, albüm kapağı isteme.
+     ELE VERMEMELİ (ör. "Pizza hangi ülkenin?" → "Pizza margherita" olur, "Italy" olmaz). Kişi konulu sorularda bile
+     `img` yaz ama kişinin kendisini değil ilgili yer/nesneyi seç (stadyum, enstrüman, kitap, şehir, film makarası,
+     kupa gibi); insan görünen görsel seçme. Vikipedi'de kendi maddesi olan, yaygın İngilizce adlar kullan (ör.
+     "Couscous" değil "Moroccan couscous" gibi belirsiz ifadeler yerine maddenin tam adı); çok nadir ifadelerden kaçın. Logo, film/dizi afişi, albüm kapağı isteme.
    - Kapak: sete `thumb_img` alanı ekle: kapakta merak uyandıracak, alışılmadık ama konuyla ilgili bir görselin
      İngilizce arama ifadesi (ör. dünya mutfakları için pizza değil "Mole poblano"; futbol için "Estadio Centenario").
      İnsan içeren görsel seçme.
