@@ -22,10 +22,10 @@ jobs:
           blender --version | head -1
           pip install -q -r requirements.txt opencv-python-headless
       - name: Simülasyon ve render
-        env: { MODE: "${{ inputs.mode }}", SECONDS: "${{ inputs.seconds }}", SEED: "${{ inputs.seed }}", OUT: simout, DEBUG: "${{ inputs.debug }}" }
+        env: { MODE: "${{ inputs.mode }}", SECONDS: "${{ inputs.seconds }}", SEED: "${{ inputs.seed }}", OUT: simout, DEBUG: "${{ inputs.debug }}", MOUTHS: "${{ inputs.mouth }}" }
         run: |
           if [ -n "$DEBUG" ]; then
-            for sd in $(echo "$SEED" | tr ',' ' '); do SEED=$sd blender -b -P sim/jars.py 2>&1 | grep -E "\[özet\]|\[dbg\]|Error"; done
+            for mo in $(echo "$MOUTHS" | tr ',' ' '); do for sd in $(echo "$SEED" | tr ',' ' '); do MOUTH=$mo SEED=$sd blender -b -P sim/jars.py 2>&1 | grep -E "özet|Error" | sed "s/^/ağız=$mo /"; done; done
           else
             MOUTH=${{ inputs.mouth }} blender -b -P sim/jars.py 2>&1 | grep -vE "^(Fra:|Saved:| Time:|Append frame)" | tail -60
           fi
