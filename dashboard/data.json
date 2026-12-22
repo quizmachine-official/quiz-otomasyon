@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:29:28.659749+03:00",
+ "updated": "2026-12-22T23:03:38.322440+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -8,20 +8,124 @@
    "youtube": {
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
-    "subs": 15,
-    "views": 12412,
-    "videos": 62,
+    "subs": 17,
+    "views": 12531,
+    "videos": 64,
     "verified": true,
     "list": [
+     {
+      "id": "AJwuzV2I9E8",
+      "title": "HANGİSİ BÜYÜK? | Zor Seviye Turu #shorts",
+      "published": "2026-12-22T19:32:45Z",
+      "publish_at": "2026-12-23T13:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 39,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=AJwuzV2I9E8"
+     },
+     {
+      "id": "Je_1lia9jRU",
+      "title": "HANGİSİ BÜYÜK? | Orta Seviye Turu #shorts",
+      "published": "2026-12-22T19:32:42Z",
+      "publish_at": "2026-12-23T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 35,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Je_1lia9jRU"
+     },
+     {
+      "id": "LBe14I4zAPA",
+      "title": "Hangisi Daha Büyük? Türkiye ve Dünya Karşılaştırmaları 📏",
+      "published": "2026-12-22T19:32:36Z",
+      "publish_at": "2026-12-23T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 844,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=LBe14I4zAPA"
+     },
+     {
+      "id": "xkW-ZD7NI-k",
+      "title": "HANGİSİ ÖNCE? | Zor Seviye Turu #shorts",
+      "published": "2026-12-22T19:32:14Z",
+      "publish_at": "2026-12-24T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=xkW-ZD7NI-k"
+     },
+     {
+      "id": "8hjsY3URAv0",
+      "title": "HANGİSİ ÖNCE? | Orta Seviye Turu #shorts",
+      "published": "2026-12-22T19:32:11Z",
+      "publish_at": "2026-12-23T18:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=8hjsY3URAv0"
+     },
+     {
+      "id": "Yd7UV_af1mY",
+      "title": "Hangisi Önce İcat Edildi? Şaşırtan Zaman Çizelgesi ⏳",
+      "published": "2026-12-22T19:32:05Z",
+      "publish_at": "2026-12-23T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 844,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=Yd7UV_af1mY"
+     },
+     {
+      "id": "d754SenkeeM",
+      "title": "DÜNYA MUTFAKLARI | Orta Seviye Turu #shorts",
+      "published": "2026-12-22T18:30:17Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 22,
+      "likes": 0,
+      "comments": 1,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=d754SenkeeM"
+     },
+     {
+      "id": "mweTj0vCtp0",
+      "title": "Dünya Mutfakları Testi: Bu Yemek Nereden? 🍜",
+      "published": "2026-12-22T17:00:22Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "duration": 833,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=mweTj0vCtp0"
+     },
      {
       "id": "vgjl3jEk9fo",
       "title": "UZAY TESTİ | Uzman Seviye Turu #shorts",
       "published": "2026-12-22T12:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 50,
-      "likes": 0,
-      "comments": 0,
+      "views": 265,
+      "likes": 1,
+      "comments": 1,
       "duration": 89,
       "short": true,
       "url": "https://www.youtube.com/watch?v=vgjl3jEk9fo"
@@ -32,7 +136,7 @@
       "published": "2026-12-22T09:00:19Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 45,
+      "views": 148,
       "likes": 0,
       "comments": 1,
       "duration": 96,
@@ -45,8 +149,8 @@
       "published": "2026-12-22T06:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 24,
-      "likes": 0,
+      "views": 153,
+      "likes": 3,
       "comments": 1,
       "duration": 92,
       "short": true,
@@ -66,38 +170,12 @@
       "url": "https://www.youtube.com/watch?v=N67haICd5aI"
      },
      {
-      "id": "d754SenkeeM",
-      "title": "DÜNYA MUTFAKLARI | Orta Seviye Turu #shorts",
-      "published": "2026-12-21T19:05:03Z",
-      "publish_at": "2026-12-22T18:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 36,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=d754SenkeeM"
-     },
-     {
-      "id": "mweTj0vCtp0",
-      "title": "Dünya Mutfakları Testi: Bu Yemek Nereden? 🍜",
-      "published": "2026-12-21T19:04:57Z",
-      "publish_at": "2026-12-22T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 833,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=mweTj0vCtp0"
-     },
-     {
       "id": "umLLKMP8zwM",
       "title": "UZAY TESTİ | Kolay Seviye Turu #shorts",
       "published": "2026-12-21T16:30:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 517,
+      "views": 658,
       "likes": 6,
       "comments": 2,
       "duration": 87,
@@ -110,7 +188,7 @@
       "published": "2026-12-21T15:00:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "duration": 864,
@@ -123,7 +201,7 @@
       "published": "2026-12-21T12:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 379,
+      "views": 404,
       "likes": 6,
       "comments": 1,
       "duration": 88,
@@ -136,7 +214,7 @@
       "published": "2026-12-21T09:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 167,
+      "views": 186,
       "likes": 0,
       "comments": 1,
       "duration": 86,
@@ -149,7 +227,7 @@
       "published": "2026-12-21T06:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 148,
+      "views": 150,
       "likes": 1,
       "comments": 1,
       "duration": 87,
@@ -162,7 +240,7 @@
       "published": "2026-12-20T16:30:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 412,
+      "views": 414,
       "likes": 1,
       "comments": 2,
       "duration": 82,
@@ -175,7 +253,7 @@
       "published": "2026-12-20T15:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 1,
       "comments": 1,
       "duration": 822,
@@ -188,7 +266,7 @@
       "published": "2026-12-20T12:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 392,
+      "views": 394,
       "likes": 3,
       "comments": 3,
       "duration": 86,
@@ -201,7 +279,7 @@
       "published": "2026-12-20T09:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 779,
+      "views": 780,
       "likes": 2,
       "comments": 2,
       "duration": 82,
@@ -227,7 +305,7 @@
       "published": "2026-12-19T16:30:12Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 996,
+      "views": 1002,
       "likes": 5,
       "comments": 3,
       "duration": 82,
@@ -240,7 +318,7 @@
       "published": "2026-12-19T15:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 817,
@@ -253,7 +331,7 @@
       "published": "2026-12-19T12:00:40Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 242,
+      "views": 245,
       "likes": 1,
       "comments": 1,
       "duration": 92,
@@ -266,7 +344,7 @@
       "published": "2026-12-19T09:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 241,
+      "views": 242,
       "likes": 1,
       "comments": 1,
       "duration": 89,
@@ -279,7 +357,7 @@
       "published": "2026-12-19T06:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 149,
+      "views": 150,
       "likes": 0,
       "comments": 1,
       "duration": 89,
@@ -292,7 +370,7 @@
       "published": "2026-12-18T16:30:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 317,
+      "views": 318,
       "likes": 0,
       "comments": 1,
       "duration": 86,
@@ -318,7 +396,7 @@
       "published": "2026-12-18T12:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 133,
+      "views": 134,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -331,7 +409,7 @@
       "published": "2026-12-18T09:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 176,
+      "views": 177,
       "likes": 0,
       "comments": 1,
       "duration": 95,
@@ -344,7 +422,7 @@
       "published": "2026-12-18T06:00:02Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 184,
+      "views": 185,
       "likes": 1,
       "comments": 1,
       "duration": 89,
@@ -357,7 +435,7 @@
       "published": "2026-12-17T16:30:22Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 477,
+      "views": 478,
       "likes": 1,
       "comments": 1,
       "duration": 87,
@@ -448,7 +526,7 @@
       "published": "2026-12-16T12:00:09Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 940,
+      "views": 941,
       "likes": 4,
       "comments": 1,
       "duration": 84,
@@ -461,7 +539,7 @@
       "published": "2026-12-16T09:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 135,
+      "views": 137,
       "likes": 2,
       "comments": 2,
       "duration": 81,
@@ -500,7 +578,7 @@
       "published": "2026-12-15T15:00:16Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 7,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "duration": 796,
@@ -630,7 +708,7 @@
       "published": "2026-12-13T15:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -864,8 +942,17 @@
     "username": "quizmakinesi",
     "followers": 2,
     "following": 0,
-    "posts": 17,
+    "posts": 18,
     "list": [
+     {
+      "id": "18120907366839844",
+      "type": "FEED",
+      "caption": "Kaydır, tahmin et, son sayfada kontrol et! 🍜 #quiz #genelkültür #yemek #gastronomi",
+      "time": "2026-12-22T13:54:19+0000",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhQNO3Qj41u/"
+     },
      {
       "id": "18098756285278572",
       "type": "FEED",
@@ -1021,215 +1108,7 @@
      }
     ]
    },
-   "ypp": {
-    "as_of": "2026-12-20",
-    "long_watch_hours_365": 0.4,
-    "long_views_365": 36,
-    "shorts_views_90": 2050,
-    "shorts_metric": "engagedViews",
-    "videos": {
-     "OzRhra-lzZo": {
-      "avd": 34,
-      "avp": 41.4
-     },
-     "exrRA4HJuxc": {
-      "avd": 29,
-      "avp": 31.6
-     },
-     "QEwy0Fe_98U": {
-      "avd": 29,
-      "avp": 34.6
-     },
-     "TKE8xnMwqy4": {
-      "avd": 36,
-      "avp": 44.5
-     },
-     "xNSUYZzIInY": {
-      "avd": 31,
-      "avp": 36.8
-     },
-     "qQij8lsqsLI": {
-      "avd": 25,
-      "avp": 30.5
-     },
-     "MG-M8N9YnpY": {
-      "avd": 29,
-      "avp": 34.0
-     },
-     "tPzh-lRK_B8": {
-      "avd": 19,
-      "avp": 53.8
-     },
-     "DogOuo1pCPs": {
-      "avd": 36,
-      "avp": 44.0
-     },
-     "B_QS7-MsQFE": {
-      "avd": 27,
-      "avp": 31.8
-     },
-     "L9irLUAZRJA": {
-      "avd": 15,
-      "avp": 17.9
-     },
-     "W9BQu8WlWU0": {
-      "avd": 24,
-      "avp": 27
-     },
-     "xw_P4knIsJ8": {
-      "avd": 32,
-      "avp": 36.9
-     },
-     "ywNjFrcgRBY": {
-      "avd": 19,
-      "avp": 20.1
-     },
-     "umF7xVJO6V0": {
-      "avd": 29,
-      "avp": 36.5
-     },
-     "qVM6VhgIbcs": {
-      "avd": 171,
-      "avp": 204.0
-     },
-     "inawpUz-rBU": {
-      "avd": 23,
-      "avp": 26.1
-     },
-     "318EE4nvMyg": {
-      "avd": 26,
-      "avp": 30.1
-     },
-     "2Oc6kwPCFMY": {
-      "avd": 14,
-      "avp": 39.1
-     },
-     "o-6xqo2T98s": {
-      "avd": 24,
-      "avp": 66.2
-     },
-     "75cR-lHyDE4": {
-      "avd": 41,
-      "avp": 49.8
-     },
-     "32wixQGqKdk": {
-      "avd": 10,
-      "avp": 29.3
-     },
-     "ltydHM6Rz3U": {
-      "avd": 14,
-      "avp": 38.7
-     },
-     "U3OXvAjtf7g": {
-      "avd": 21,
-      "avp": 57.4
-     },
-     "eCy_cuna68k": {
-      "avd": 16,
-      "avp": 44.9
-     },
-     "j0aazNxN6cA": {
-      "avd": 24,
-      "avp": 66.9
-     },
-     "dTLOt8Y3OJo": {
-      "avd": 12,
-      "avp": 34.9
-     },
-     "UBYoc90VVUk": {
-      "avd": 14,
-      "avp": 40.2
-     },
-     "6E_6alb7Qhs": {
-      "avd": 16,
-      "avp": 45.5
-     },
-     "UAuUZVnpCwQ": {
-      "avd": 31,
-      "avp": 84.2
-     },
-     "wpxwOYlqr4Q": {
-      "avd": 10,
-      "avp": 29.6
-     },
-     "n5n_Qfya6Jo": {
-      "avd": 21,
-      "avp": 58.8
-     },
-     "KQtlRl3oi_s": {
-      "avd": 8,
-      "avp": 26.2
-     },
-     "Q44hTQUcN24": {
-      "avd": 12,
-      "avp": 3.3
-     },
-     "tLorMEtasQw": {
-      "avd": 53,
-      "avp": 13.7
-     },
-     "EVIjRZaqePE": {
-      "avd": 38,
-      "avp": 103.6
-     },
-     "OZw1YUM_QuQ": {
-      "avd": 0,
-      "avp": 0
-     },
-     "aB9I0myMq-g": {
-      "avd": 135,
-      "avp": 34.9
-     },
-     "lAZbBYSyqYU": {
-      "avd": 5,
-      "avp": 0.6
-     },
-     "8_EHY0gb_1w": {
-      "avd": 9,
-      "avp": 24.9
-     },
-     "MYbvnLWjNhk": {
-      "avd": 31,
-      "avp": 3.9
-     },
-     "kJuYrqXRPIM": {
-      "avd": 181,
-      "avp": 22.8
-     },
-     "kvVTqt_V4QE": {
-      "avd": 1,
-      "avp": 2.7
-     },
-     "nOrnANe6vBU": {
-      "avd": 23,
-      "avp": 6.1
-     },
-     "s1fsY4S9x-A": {
-      "avd": 9,
-      "avp": 26.8
-     },
-     "v0y0W-WrgcA": {
-      "avd": 28,
-      "avp": 75.9
-     },
-     "1tA3xpwfk0c": {
-      "avd": 0,
-      "avp": 0.1
-     },
-     "IFv41smt5nY": {
-      "avd": 39,
-      "avp": 4.6
-     },
-     "JFDUnOfH5Rk": {
-      "avd": 10,
-      "avp": 2.6
-     },
-     "m8QUNDunIR0": {
-      "avd": 3,
-      "avp": 0.8
-     }
-    }
-   },
+   "ypp": null,
    "retention": {}
   },
   "en": {
@@ -1240,19 +1119,123 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 792,
-    "videos": 59,
+    "views": 814,
+    "videos": 62,
     "verified": true,
     "list": [
+     {
+      "id": "bFQ2k6DNq2A",
+      "title": "WHICH CAME FIRST? | Expert Level Round #shorts",
+      "published": "2026-12-22T19:32:33Z",
+      "publish_at": "2026-12-24T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=bFQ2k6DNq2A"
+     },
+     {
+      "id": "MmUN2xY0w-M",
+      "title": "WHICH CAME FIRST? | Hard Level Round #shorts",
+      "published": "2026-12-22T19:32:30Z",
+      "publish_at": "2026-12-24T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 39,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=MmUN2xY0w-M"
+     },
+     {
+      "id": "kYwUl_L10c4",
+      "title": "WHICH CAME FIRST? | Medium Level Round #shorts",
+      "published": "2026-12-22T19:32:27Z",
+      "publish_at": "2026-12-24T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=kYwUl_L10c4"
+     },
+     {
+      "id": "6uxuktHaFck",
+      "title": "WHICH CAME FIRST? | Easy Level Round #shorts",
+      "published": "2026-12-22T19:32:25Z",
+      "publish_at": "2026-12-24T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=6uxuktHaFck"
+     },
+     {
+      "id": "q-0ouXlGJtI",
+      "title": "Which Came First? Inventions Timeline Quiz ⏳",
+      "published": "2026-12-22T19:32:17Z",
+      "publish_at": "2026-12-23T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 915,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=q-0ouXlGJtI"
+     },
+     {
+      "id": "Ie0H3_LRuPo",
+      "title": "SPACE QUIZ | Expert Level Round #shorts",
+      "published": "2026-12-22T18:00:21Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 99,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Ie0H3_LRuPo"
+     },
+     {
+      "id": "7M74Ke6Ub-8",
+      "title": "SPACE QUIZ | Hard Level Round #shorts",
+      "published": "2026-12-22T16:00:33Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 5,
+      "likes": 0,
+      "comments": 1,
+      "duration": 98,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=7M74Ke6Ub-8"
+     },
+     {
+      "id": "gjueiuM3blA",
+      "title": "SPACE QUIZ | Medium Level Round #shorts",
+      "published": "2026-12-22T14:00:00Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 100,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=gjueiuM3blA"
+     },
      {
       "id": "w6X5dhsdnPo",
       "title": "SPACE QUIZ | Easy Level Round #shorts",
       "published": "2026-12-22T11:00:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 16,
+      "likes": 1,
+      "comments": 1,
       "duration": 95,
       "short": true,
       "url": "https://www.youtube.com/watch?v=w6X5dhsdnPo"
@@ -1341,7 +1324,7 @@
       "published": "2026-12-21T18:00:08Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 100,
@@ -1399,45 +1382,6 @@
       "duration": 907,
       "short": false,
       "url": "https://www.youtube.com/watch?v=drwwN8ssnIs"
-     },
-     {
-      "id": "Ie0H3_LRuPo",
-      "title": "SPACE QUIZ | Expert Level Round #shorts",
-      "published": "2026-12-20T19:18:35Z",
-      "publish_at": "2026-12-22T18:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 99,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=Ie0H3_LRuPo"
-     },
-     {
-      "id": "7M74Ke6Ub-8",
-      "title": "SPACE QUIZ | Hard Level Round #shorts",
-      "published": "2026-12-20T19:18:30Z",
-      "publish_at": "2026-12-22T16:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 98,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=7M74Ke6Ub-8"
-     },
-     {
-      "id": "gjueiuM3blA",
-      "title": "SPACE QUIZ | Medium Level Round #shorts",
-      "published": "2026-12-20T19:18:26Z",
-      "publish_at": "2026-12-22T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 100,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=gjueiuM3blA"
      },
      {
       "id": "MVtC4SDr-6Y",
@@ -1991,7 +1935,7 @@
       "published": "2026-12-12T14:00:19Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -2121,8 +2065,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 13,
+    "posts": 14,
     "list": [
+     {
+      "id": "18122829634798468",
+      "type": "FEED",
+      "caption": "Swipe, guess, check on the last page! 🍜 #quiz #trivia #food #worldcuisine",
+      "time": "2026-12-22T16:39:32+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/p/DhQgI0skxO6/"
+     },
      {
       "id": "18124333084964600",
       "type": "REELS",
@@ -2246,7 +2199,7 @@
     "as_of": "2026-12-20",
     "long_watch_hours_365": 0.0,
     "long_views_365": 8,
-    "shorts_views_90": 208,
+    "shorts_views_90": 242,
     "shorts_metric": "engagedViews",
     "videos": {
      "pAo_N0FvlQU": {
@@ -2293,13 +2246,25 @@
       "avd": 0,
       "avp": 0
      },
+     "dV01RU47bkE": {
+      "avd": 48,
+      "avp": 53.3
+     },
      "UaVeuFySSdU": {
       "avd": 33,
       "avp": 36.5
      },
+     "MVtC4SDr-6Y": {
+      "avd": 35,
+      "avp": 37.9
+     },
      "44OqXVNH_cI": {
       "avd": 57,
       "avp": 59.0
+     },
+     "yRv4IQTrzjI": {
+      "avd": 55,
+      "avp": 59.2
      },
      "DLHXLRlxoTQ": {
       "avd": 29,
@@ -2312,6 +2277,10 @@
      "FpISPR9XBG4": {
       "avd": 24,
       "avp": 65.5
+     },
+     "RfGjInAyh1g": {
+      "avd": 60,
+      "avp": 64.6
      },
      "Y8i7OR1-Ndo": {
       "avd": 33,
@@ -2333,13 +2302,21 @@
       "avd": 42,
       "avp": 114.3
      },
-     "RfGjInAyh1g": {
-      "avd": 65,
-      "avp": 70.2
+     "DU-6sZ3nGm8": {
+      "avd": 52,
+      "avp": 57.8
      },
      "TS_yD88h4OE": {
       "avd": 4,
       "avp": 11.5
+     },
+     "6nFUCmspWWw": {
+      "avd": 54,
+      "avp": 53.4
+     },
+     "TSTNv0RSU9c": {
+      "avd": 50,
+      "avp": 48.5
      },
      "X4wBBJZ5iow": {
       "avd": 87,
@@ -2353,17 +2330,9 @@
       "avd": 12,
       "avp": 34.3
      },
-     "6nFUCmspWWw": {
-      "avd": 64,
-      "avp": 62.7
-     },
      "FU8D0RqD2OM": {
       "avd": 17,
       "avp": 47.8
-     },
-     "TSTNv0RSU9c": {
-      "avd": 79,
-      "avp": 76.2
      },
      "w22cJB8DhTU": {
       "avd": 6,
@@ -2438,7 +2407,9 @@
    "retention": {}
   }
  },
- "errors": [],
+ "errors": [
+  "YouTube Analytics TR: Unable to find the server at oauth2.googleapis.com"
+ ],
  "history": [
   {
    "date": "2026-12-09",
@@ -2641,20 +2612,20 @@
   },
   {
    "date": "2026-12-22",
-   "tr_yt_subs": 15,
-   "tr_yt_views": 12412,
-   "tr_yt_short_views": 12596,
-   "tr_yt_long_views": 54,
+   "tr_yt_subs": 17,
+   "tr_yt_views": 12531,
+   "tr_yt_short_views": 13276,
+   "tr_yt_long_views": 68,
    "tr_watch_hours": 0.4,
    "tr_shorts_90": 2050,
    "tr_ig_followers": 2,
    "tr_ig_likes": 8,
    "en_yt_subs": 3,
-   "en_yt_views": 792,
-   "en_yt_short_views": 806,
+   "en_yt_views": 814,
+   "en_yt_short_views": 827,
    "en_yt_long_views": 8,
    "en_watch_hours": 0.0,
-   "en_shorts_90": 208,
+   "en_shorts_90": 242,
    "en_ig_followers": 0,
    "en_ig_likes": 0
   }
@@ -2793,8 +2764,8 @@
      "sub": "soru 1/3",
      "theme": "Food: World Cuisines",
      "at": "2026-12-22T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18125392216951806",
      "error": null
     },
     {
@@ -2804,8 +2775,8 @@
      "sub": "soru 2/3",
      "theme": "Food: World Cuisines",
      "at": "2026-12-22T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18139797685708328",
      "error": null
     },
     {
@@ -2815,8 +2786,8 @@
      "sub": "soru 3/3",
      "theme": "Food: World Cuisines",
      "at": "2026-12-22T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17913498756327779",
      "error": null
     },
     {
@@ -2826,7 +2797,7 @@
      "sub": "Zor",
      "theme": "Space & the Night Sky",
      "at": "2026-12-22T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "gjueiuM3blA",
      "error": null
     },
@@ -2837,8 +2808,8 @@
      "sub": null,
      "theme": "Food: World Cuisines",
      "at": "2026-12-22T19:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18122829634798468",
      "error": null
     },
     {
@@ -2848,7 +2819,7 @@
      "sub": "Uzman",
      "theme": "Space & the Night Sky",
      "at": "2026-12-22T20:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -2859,7 +2830,7 @@
      "sub": null,
      "theme": "Yemek: Dünya Mutfakları",
      "at": "2026-12-22T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "mweTj0vCtp0",
      "error": null
     },
@@ -2870,8 +2841,8 @@
      "sub": "yeni video",
      "theme": "Yemek: Dünya Mutfakları",
      "at": "2026-12-22T20:15:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18123454850003737",
      "error": null
     },
     {
@@ -2881,9 +2852,9 @@
      "sub": null,
      "theme": "Yemek: Dünya Mutfakları",
      "at": "2026-12-22T21:00:00+03:00",
-     "status": "bekliyor",
+     "status": "hata",
      "id": null,
-     "error": null
+     "error": "Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
      "lang": "tr",
@@ -2892,7 +2863,7 @@
      "sub": "Orta",
      "theme": "Yemek: Dünya Mutfakları",
      "at": "2026-12-22T21:30:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "d754SenkeeM",
      "error": null
     },
@@ -2903,8 +2874,8 @@
      "sub": "cevaplar",
      "theme": "Food: World Cuisines",
      "at": "2026-12-22T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17891956551500784",
      "error": null
     }
    ]
@@ -3086,8 +3057,8 @@
      "sub": null,
      "theme": "İcatlar ve Keşifler",
      "at": "2026-12-23T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "Yd7UV_af1mY",
      "error": null
     },
     {
@@ -3119,8 +3090,8 @@
      "sub": "Orta",
      "theme": "İcatlar ve Keşifler",
      "at": "2026-12-23T21:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "8hjsY3URAv0",
      "error": null
     },
     {
@@ -3922,43 +3893,44 @@
  "system": {
   "sets_ready_until": "2026-12-28",
   "sets_ahead_days": 6,
-  "questions_used": 840,
+  "questions_used": 930,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-21T18:29:35Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/50869708378"
+    "at": "2026-12-22T18:31:12Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51136903101"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-22T11:28:38Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51045939879"
+    "at": "2026-12-22T19:42:37Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51152237636"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-22T13:28:35Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51069569664"
+    "at": "2026-12-22T20:02:53Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51156501488"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 1005,
+   "used": 1298,
    "limit": 2000,
-   "used_usd": 5.68,
+   "used_usd": 7.34,
    "limit_usd": 12.0,
-   "per_day_usd": 0.467,
-   "projected_usd": 10.09,
-   "per_month_usd": 14.49,
-   "per_day": 86,
-   "projected": 1819,
-   "per_month_at_pace": 2675,
+   "per_day_usd": 0.663,
+   "projected_usd": 13.41,
+   "per_month_usd": 20.56,
+   "per_day": 121,
+   "projected": 2410,
+   "per_month_at_pace": 3760,
    "by_workflow": {
-    "Günlük üretim": 483,
-    "Instagram paylaşımları": 259,
-    "İstatistik": 109,
+    "Günlük üretim": 545,
+    "Instagram paylaşımları": 282,
+    "Simülasyon deneme": 206,
+    "İstatistik": 111,
     "Seslendirmeli video testi": 55,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
@@ -3977,16 +3949,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 3.76,
+   "gemini_usd": 4.31,
    "cap_usd": 20.0,
-   "gemini_min": 247.8,
+   "gemini_min": 283.8,
    "chirp_chars": 243,
    "chirp_free": 1000000,
    "fallbacks": 5,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 296.24
+   "trial_credit_left_est": 295.69
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
