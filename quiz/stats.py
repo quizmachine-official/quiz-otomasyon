@@ -107,7 +107,7 @@ def youtube_retention(ch, yt_list, errors, n=10):
     """Uzun videolarda izleyicinin videonun neresinde çıktığı (YouTube Analytics 'audience retention').
     Dönüş: {video_id: [[konum oranı 0-1, izlemeye devam eden oran], ...]}. Az izlenen videolarda YouTube veri vermez."""
     from quiz.publish import youtube
-    vids = [v for v in (yt_list or []) if not v.get("short") and v.get("privacy") == "public" and (v.get("views") or 0) >= 5]
+    vids = [v for v in (yt_list or []) if not v.get("short") and v.get("privacy") == "public" and (v.get("views") or 0) >= 1]
     vids = sorted(vids, key=lambda v: v.get("publish_at") or v.get("published") or "", reverse=True)[:n]
     out = {}
     if not vids:
@@ -124,6 +124,14 @@ def youtube_retention(ch, yt_list, errors, n=10):
                     out[v["id"]] = [[round(a, 2), round(b, 3)] for a, b in rows]
             except Exception as e:
                 errors.append(f"İzleyici tutma {ch.upper()} {v['id']}: {e!s:.100}")
+        try:  # tüm uzun videoların birleşik eğrisi (tek tek veri az olduğunda)
+            r = ya.reports().query(ids="channel==MINE", startDate="2026-12-01", endDate=str(end),
+                                   metrics="audienceWatchRatio", dimensions="elapsedVideoTimeRatio",
+                                   filters="video==" + ",".join(v["id"] for v in vids)).execute()
+            rows = r.get("rows") or []
+            if rows: out["_all"] = [[round(a, 2), round(b, 3)] for a, b in rows]
+        except Exception as e:
+            errors.append(f"İzleyici tutma {ch.upper()} (birleşik): {e!s:.120}")
     except Exception as e:
         errors.append(f"İzleyici tutma {ch.upper()}: {e!s:.120}")
     return out
