@@ -65,7 +65,7 @@ def smooth(o):
     o.select_set(False)
 
 # ---------------- merdiven, rampa, zemin
-stone = mat("Tas", (0.55, 0.52, 0.50), 0.6)
+stone = mat("Ahsap", (0.22, 0.12, 0.06), 0.45)
 dark = mat("Zemin", (0.06, 0.06, 0.08), 0.3)
 for i in range(N_STEPS):
     h = (N_STEPS - i) * RISE
@@ -140,12 +140,41 @@ def light(name, loc, rot, energy, size, color=(1, 1, 1)):
 light("Ana", (5.5, -3.5, 6.5), (math.radians(40), math.radians(35), math.radians(30)), 650, 4)
 light("Dolgu", (6.5, 4, 3), (math.radians(65), 0, math.radians(130)), 160, 5, (0.8, 0.85, 1.0))
 light("Arka", (-4, 0, 6), (0, math.radians(-50), 0), 450, 3, (1.0, 0.85, 0.7))
-cam_d = bpy.data.cameras.new("Kamera"); cam_d.lens = 42; cam_d.sensor_fit = "VERTICAL"; cam_d.sensor_height = 36
+cam_d = bpy.data.cameras.new("Kamera"); cam_d.lens = 32; cam_d.sensor_fit = "VERTICAL"; cam_d.sensor_height = 36
 cam = bpy.data.objects.new("Kamera", cam_d); sc.collection.objects.link(cam); sc.camera = cam
 cam.location = (7.6, 1.1, 1.55)
 target = Vector((0.9, 0.0, 1.55)); cam.rotation_euler = (target - cam.location).to_track_quat("-Z", "Y").to_euler()
 
-# ---------------- simülasyon (sırayla kare ilerlet) + çarpışma olayları
+# ---------------- render
+r = sc.render; r.engine = "CYCLES"; sc.cycles.device = "CPU"
+full = MODE == "full"
+r.resolution_x, r.resolution_y = (720, 1280); r.resolution_percentage = 100 if full else 50
+sc.cycles.samples = 48 if full else 12
+try: sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.04
+except Exception: pass
+sc.cycles.use_denoising = True
+try: sc.cycles.denoiser = "OPENIMAGEDENOISE"
+except Exception: pass
+sc.cycles.max_bounces = 10; sc.cycles.transmission_bounces = 10; sc.cycles.glossy_bounces = 4
+sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False
+try: sc.cycles.blur_glossy = 1.0
+except Exception: pass
+r.use_persistent_data = True
+r.image_settings.file_format = "PNG"; r.image_settings.color_mode = "RGB"
+try: sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
+except Exception:
+    try: sc.view_settings.view_transform = "Filmic"; sc.view_settings.look = "Medium High Contrast"
+    except Exception: pass
+
+STEP = 1 if full else 30
+def cam_follow(f, state={}):
+    c = sum((o.matrix_world.translation for o in jars), Vector()) / 3
+    c.y *= 0.3; c.z = max(c.z, 0.5)
+    sm = state.get("c", c); sm = sm.lerp(c, 0.06 if f > 1 else 1.0); state["c"] = sm
+    cam.location = sm + Vector((3.3, 2.0, 1.0))
+    cam.rotation_euler = ((sm + Vector((0, 0, -0.15))) - cam.location).to_track_quat("-Z", "Y").to_euler()
+
+# ---------------- simülasyon (sırayla kare ilerlet) + çarpışma olayları + aynı anda render
 objs = [("jar", j, o) for j, o in enumerate(jars)] + [("ball", j, o) for j, o in balls]
 prev_v = {o.name: Vector() for _, _, o in objs}; prev_p = {}; mind = 99.0
 events = []
@@ -162,6 +191,9 @@ for f in range(1, END + 1):
             prev_v[o.name] = v
         prev_p[o.name] = p
     if f % 60 == 0: print(f"[sim] kare {f}/{END}, olay {len(events)}")
+    cam_follow(f)
+    if not os.environ.get("DEBUG") and (f - 1) % STEP == 0:
+        r.filepath = os.path.join(OUT, "frames", f"{f:04d}.png"); bpy.ops.render.render(write_still=True)
     for a in range(3):
         for b2 in range(a + 1, 3):
             mind = min(mind, (jars[a].matrix_world.translation - jars[b2].matrix_world.translation).length)
@@ -189,27 +221,4 @@ if os.environ.get("DEBUG"):
     for o in bpy.data.objects:
         if o.rigid_body and o.rigid_body.type == "PASSIVE": print("[dbg] pasif", o.name, tuple(round(v,2) for v in o.location), tuple(round(v,2) for v in o.dimensions))
     raise SystemExit(0)
-# ---------------- render
-r = sc.render; r.engine = "CYCLES"; sc.cycles.device = "CPU"
-full = MODE == "full"
-r.resolution_x, r.resolution_y = (720, 1280); r.resolution_percentage = 100 if full else 50
-sc.cycles.samples = 48 if full else 12
-try: sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.04
-except Exception: pass
-sc.cycles.use_denoising = True
-try: sc.cycles.denoiser = "OPENIMAGEDENOISE"
-except Exception: pass
-sc.cycles.max_bounces = 10; sc.cycles.transmission_bounces = 10; sc.cycles.glossy_bounces = 4
-sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False
-try: sc.cycles.blur_glossy = 1.0
-except Exception: pass
-r.use_persistent_data = True
-r.image_settings.file_format = "PNG"; r.image_settings.color_mode = "RGB"
-try: sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
-except Exception:
-    try: sc.view_settings.view_transform = "Filmic"; sc.view_settings.look = "Medium High Contrast"
-    except Exception: pass
-r.filepath = os.path.join(OUT, "frames", "")
-sc.frame_step = 1 if full else 30
-bpy.ops.render.render(animation=True)
 print("[render] bitti")
