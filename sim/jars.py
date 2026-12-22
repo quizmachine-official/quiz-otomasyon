@@ -95,7 +95,8 @@ for j, ((cname, col), (x0, y0)) in enumerate(zip(COLORS, starts)):
     smooth(jar); jar.data.materials.append(glass)
     # yan yatır: ağız +Y ya da -Y yönünde
     flip = 1 if j % 2 == 0 else -1
-    jar.rotation_euler = (flip * math.radians(90), 0, math.radians(random.uniform(-6, 6)))
+    jar.rotation_euler = (flip * math.radians(90), 0, math.radians(random.uniform(-10, 10)))
+    x0 += random.uniform(-0.15, 0.15)
     zc = top + (-x0) * math.tan(ang) + JAR_R + WALL + 0.02
     jar.location = (x0, y0, zc)
     bpy.context.view_layer.update()
@@ -139,7 +140,7 @@ target = Vector((0.9, 0.0, 1.55)); cam.rotation_euler = (target - cam.location).
 
 # ---------------- simülasyon (sırayla kare ilerlet) + çarpışma olayları
 objs = [("jar", j, o) for j, o in enumerate(jars)] + [("ball", j, o) for j, o in balls]
-prev_v = {o.name: Vector() for _, _, o in objs}; prev_p = {}
+prev_v = {o.name: Vector() for _, _, o in objs}; prev_p = {}; mind = 99.0
 events = []
 for f in range(1, END + 1):
     sc.frame_set(f)
@@ -154,7 +155,10 @@ for f in range(1, END + 1):
             prev_v[o.name] = v
         prev_p[o.name] = p
     if f % 60 == 0: print(f"[sim] kare {f}/{END}, olay {len(events)}")
-    if os.environ.get("DEBUG") and (f <= 10 or f % 15 == 0):
+    for a in range(3):
+        for b2 in range(a + 1, 3):
+            mind = min(mind, (jars[a].matrix_world.translation - jars[b2].matrix_world.translation).length)
+    if os.environ.get("DEBUG") == "2" and (f <= 10 or f % 15 == 0):
         js = " | ".join(f"{tuple(round(v, 2) for v in o.matrix_world.translation)}" for o in jars)
         b0 = balls[0][1].matrix_world.translation
         print(f"[dbg] f{f} kavanoz {js} top0 {tuple(round(v, 2) for v in b0)}")
@@ -171,6 +175,8 @@ for j, jar in enumerate(jars):
 json.dump(counts, open(os.path.join(OUT, "counts.json"), "w"), ensure_ascii=False)
 json.dump({"fps": FPS, "end": END, "events": events}, open(os.path.join(OUT, "events.json"), "w"))
 print("[sonuç]", counts)
+far = max(abs(j.matrix_world.translation.y) for j in jars) < WIDTH / 2 and all(j.matrix_world.translation.z > 0 for j in jars)
+print(f"[özet] seed={SEED} kalan={[c['kept'] for c in counts]} min_mesafe={mind:.2f} sahnede={far}")
 
 if os.environ.get("DEBUG"):
     for o in bpy.data.objects:

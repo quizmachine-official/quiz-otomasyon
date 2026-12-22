@@ -22,7 +22,12 @@ jobs:
           pip install -q -r requirements.txt opencv-python-headless
       - name: Simülasyon ve render
         env: { MODE: "${{ inputs.mode }}", SECONDS: "${{ inputs.seconds }}", SEED: "${{ inputs.seed }}", OUT: simout, DEBUG: "${{ inputs.debug }}" }
-        run: blender -b -P sim/jars.py 2>&1 | grep -vE "^(Fra:|Saved:| Time:|Append frame)" | tail -60
+        run: |
+          if [ -n "$DEBUG" ]; then
+            for sd in $(echo "$SEED" | tr ',' ' '); do SEED=$sd blender -b -P sim/jars.py 2>&1 | grep -E "\[özet\]|\[dbg\]|Error"; done
+          else
+            blender -b -P sim/jars.py 2>&1 | grep -vE "^(Fra:|Saved:| Time:|Append frame)" | tail -60
+          fi
       - name: Yazı ve ses
         if: inputs.debug == ''
         run: |
