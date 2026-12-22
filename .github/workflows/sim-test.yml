@@ -5,6 +5,7 @@ on:
       mode: {description: "preview | full", default: "preview"}
       seconds: {description: "Simülasyon süresi (sn)", default: "15"}
       seed: {description: "Rastgelelik tohumu", default: "7"}
+      debug: {description: "1 = sadece fizik konumlarını yazdır", default: ""}
 permissions:
   contents: write
 jobs:
@@ -20,9 +21,10 @@ jobs:
           blender --version | head -1
           pip install -q -r requirements.txt opencv-python-headless
       - name: Simülasyon ve render
-        env: { MODE: "${{ inputs.mode }}", SECONDS: "${{ inputs.seconds }}", SEED: "${{ inputs.seed }}", OUT: simout }
+        env: { MODE: "${{ inputs.mode }}", SECONDS: "${{ inputs.seconds }}", SEED: "${{ inputs.seed }}", OUT: simout, DEBUG: "${{ inputs.debug }}" }
         run: blender -b -P sim/jars.py 2>&1 | grep -vE "^(Fra:|Saved:| Time:|Append frame)" | tail -60
       - name: Yazı ve ses
+        if: inputs.debug == ''
         run: |
           mkdir -p out && ls simout/frames | wc -l
           if [ "${{ inputs.mode }}" = "full" ]; then python sim/post.py simout out/kavanoz.mp4; else
@@ -37,6 +39,7 @@ jobs:
           fi
           cp simout/counts.json out/kavanoz_counts.json
       - name: Sonucu ayrı dala koy
+        if: inputs.debug == ''
         run: |
           cp out/kavanoz* /tmp/
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com

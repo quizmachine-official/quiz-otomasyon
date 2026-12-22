@@ -148,6 +148,10 @@ for f in range(1, END + 1):
             prev_v[o.name] = v
         prev_p[o.name] = p
     if f % 60 == 0: print(f"[sim] kare {f}/{END}, olay {len(events)}")
+    if os.environ.get("DEBUG") and (f <= 10 or f % 15 == 0):
+        js = " | ".join(f"{tuple(round(v, 2) for v in o.matrix_world.translation)}" for o in jars)
+        b0 = balls[0][1].matrix_world.translation
+        print(f"[dbg] f{f} kavanoz {js} top0 {tuple(round(v, 2) for v in b0)}")
 
 # kavanozda kalan toplar (son karede kavanoz yerel koordinatında silindirin içinde mi?)
 counts = []
@@ -162,6 +166,10 @@ json.dump(counts, open(os.path.join(OUT, "counts.json"), "w"), ensure_ascii=Fals
 json.dump({"fps": FPS, "end": END, "events": events}, open(os.path.join(OUT, "events.json"), "w"))
 print("[sonuç]", counts)
 
+if os.environ.get("DEBUG"):
+    for o in bpy.data.objects:
+        if o.rigid_body and o.rigid_body.type == "PASSIVE": print("[dbg] pasif", o.name, tuple(round(v,2) for v in o.location), tuple(round(v,2) for v in o.dimensions))
+    raise SystemExit(0)
 # ---------------- render
 r = sc.render; r.engine = "CYCLES"; sc.cycles.device = "CPU"
 full = MODE == "full"
