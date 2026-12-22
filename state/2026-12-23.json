@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-23",
+ "done": {
+  "youtube:tr:video:2026-12-23T20:00:00+03:00": {
+   "id": "Yd7UV_af1mY",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-22T22:32:10.499197+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-23T21:30:00+03:00": {
+   "id": "8hjsY3URAv0",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-22T22:32:13.736018+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-24T10:00:00+03:00": {
+   "id": "xkW-ZD7NI-k",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-22T22:32:16.286651+03:00",
+   "playlisted": true
+  },
+  "youtube:en:video:2026-12-24T01:00:00+03:00": {
+   "id": "q-0ouXlGJtI",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-22T22:32:24.460395+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-24T12:00:00+03:00": {
+   "id": "6uxuktHaFck",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-22T22:32:26.675749+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-24T14:00:00+03:00": {
+   "id": "kYwUl_L10c4",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-22T22:32:30.207567+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-24T17:00:00+03:00": {
+   "id": "MmUN2xY0w-M",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-22T22:32:33.019324+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-24T20:00:00+03:00": {
+   "id": "bFQ2k6DNq2A",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-22T22:32:36.098507+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:video:2026-12-23T12:00:00+03:00": {
+   "id": "LBe14I4zAPA",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-22T22:32:41.513275+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-23T14:00:00+03:00": {
+   "id": "Je_1lia9jRU",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-22T22:32:44.287433+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-23T16:00:00+03:00": {
+   "id": "AJwuzV2I9E8",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-22T22:32:47.036808+03:00",
+   "playlisted": true
+  }
+ },
+ "errors": [],
+ "cancelled": false
+}

@@ -1,9 +1,9 @@
 {
  "2026-12": {
-  "gemini_sec": 14866.839,
-  "gemini_usd": 3.7587,
+  "gemini_sec": 17030.322,
+  "gemini_usd": 4.3062,
   "chirp_chars": 243,
-  "calls": 1839,
+  "calls": 2112,
   "fallbacks": 5,
   "engine": "gemini"
  }
