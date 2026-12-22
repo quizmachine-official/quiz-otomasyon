@@ -76,11 +76,27 @@
    "id": "18206459239382791",
    "channel": "tr",
    "at": "2026-12-22T14:29:17.803270+03:00"
+  },
+  "instagram:en:story:2026-12-22T16:00:00+03:00": {
+   "id": "18125392216951806",
+   "channel": "en",
+   "at": "2026-12-22T16:50:32.489722+03:00"
+  },
+  "instagram:en:story:2026-12-22T16:00:01+03:00": {
+   "id": "18139797685708328",
+   "channel": "en",
+   "at": "2026-12-22T16:50:32.489722+03:00"
+  },
+  "instagram:en:story:2026-12-22T16:00:02+03:00": {
+   "id": "17913498756327779",
+   "channel": "en",
+   "at": "2026-12-22T16:50:32.489722+03:00"
   }
  },
  "errors": [
   "instagram:tr:carousel:2026-12-22T12:00:00+03:00: Instagram API hatası 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Topluluğumuzu korumak için bazı hareketleri kısıtlıyoruz. Hata yaptığımızı düşünüyorsan bize bildir.\",\"error_user_title\":\"eylem engellendi\",\"fbtrace_id\":\"AgQiGqOlCDJU8-n7lTLdxJn\"}}",
-  "instagram:tr:carousel:2026-12-22T12:00:00+03:00: Instagram API hatası 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Topluluğumuzu korumak için bazı hareketleri kısıtlıyoruz. Hata yaptığımızı düşünüyorsan bize bildir.\",\"error_user_title\":\"eylem engellendi\",\"fbtrace_id\":\"ACO5qelUb33kIzpQjjUpHSP\"}}"
+  "instagram:tr:carousel:2026-12-22T12:00:00+03:00: Instagram API hatası 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Topluluğumuzu korumak için bazı hareketleri kısıtlıyoruz. Hata yaptığımızı düşünüyorsan bize bildir.\",\"error_user_title\":\"eylem engellendi\",\"fbtrace_id\":\"ACO5qelUb33kIzpQjjUpHSP\"}}",
+  "instagram:tr:carousel:2026-12-22T12:00:00+03:00: Instagram API hatası 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Topluluğumuzu korumak için bazı hareketleri kısıtlıyoruz. Hata yaptığımızı düşünüyorsan bize bildir.\",\"error_user_title\":\"eylem engellendi\",\"fbtrace_id\":\"AvcgzPNRtZ9qVfNe2CJ0Zqc\"}}"
  ],
  "cancelled": false
 }
