@@ -6,6 +6,7 @@ on:
       seconds: {description: "Simülasyon süresi (sn)", default: "15"}
       seed: {description: "Rastgelelik tohumu", default: "7"}
       debug: {description: "1 = sadece fizik konumlarını yazdır", default: ""}
+      mouth: {description: "Kavanoz ağız yarıçapı (virgülle birden fazla)", default: "0.15"}
 permissions:
   contents: write
 jobs:
@@ -26,7 +27,7 @@ jobs:
           if [ -n "$DEBUG" ]; then
             for sd in $(echo "$SEED" | tr ',' ' '); do SEED=$sd blender -b -P sim/jars.py 2>&1 | grep -E "\[özet\]|\[dbg\]|Error"; done
           else
-            blender -b -P sim/jars.py 2>&1 | grep -vE "^(Fra:|Saved:| Time:|Append frame)" | tail -60
+            MOUTH=${{ inputs.mouth }} blender -b -P sim/jars.py 2>&1 | grep -vE "^(Fra:|Saved:| Time:|Append frame)" | tail -60
           fi
       - name: Yazı ve ses
         if: inputs.debug == ''

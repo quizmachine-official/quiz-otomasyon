@@ -73,13 +73,20 @@ for i in range(N_STEPS):
 top = N_STEPS * RISE; ang = math.radians(14); L = 2.8
 box("Rampa", (-L / 2 * math.cos(ang), 0, top + L / 2 * math.sin(ang) - 0.1), (L, WIDTH, 0.2), rot=(0, ang, 0), material=stone)
 box("Zemin", (6, 0, -0.1), (30, 30, 0.2), material=dark)
+acryl = mat("Akrilik", (0.85, 0.92, 1.0), 0.05, glass=True)
+for yd in (-WIDTH / 6, WIDTH / 6):   # şerit ayırıcılar: basamak profilini izleyen şeffaf akrilik
+    for i in range(N_STEPS):
+        h = (N_STEPS - i) * RISE + 0.42
+        box(f"Ayirici{yd:.1f}_{i}", (i * TREAD + TREAD / 2, yd, h / 2), (TREAD + 0.002, 0.03, h), material=acryl)
+    box(f"AyiriciR{yd:.1f}", (-L / 2 * math.cos(ang), yd, top + L / 2 * math.sin(ang) + 0.2), (L, 0.03, 0.62), rot=(0, ang, 0), material=acryl)
+    box(f"AyiriciZ{yd:.1f}", (4.0, yd, 0.21), (5.2, 0.03, 0.42), material=acryl)
 box("Tampon", (6.4, 0, 0.75), (0.4, 9, 1.5), render=False)          # kavanozlar kameraya kaçmasın
 for s in (-1, 1): box(f"Yan{s}", (2.5, s * (WIDTH / 2 + 0.1), 3), (12, 0.2, 6), render=False)
 
 # ---------------- kavanozlar ve toplar
 glass = mat("Cam", (0.92, 0.97, 1.0), 0.02, glass=True)
 jars, balls = [], []
-starts = [(-1.15, -1.15), (-1.35, 0.0), (-1.0, 1.15)]
+starts = [(-1.15, -WIDTH / 3), (-1.35, 0.0), (-1.0, WIDTH / 3)]
 for j, ((cname, col), (x0, y0)) in enumerate(zip(COLORS, starts)):
     bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=JAR_R, depth=JAR_H, location=(0, 0, 0))
     jar = bpy.context.object; jar.name = f"Kavanoz{j}"
