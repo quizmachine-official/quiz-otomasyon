@@ -51,7 +51,8 @@ def box(name, loc, size, rot=(0, 0, 0), material=None, passive=True, render=True
     bpy.ops.mesh.primitive_cube_add(size=1, location=loc, rotation=rot); o = bpy.context.object
     o.name = name; o.scale = size; bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     if material: o.data.materials.append(material)
-    if passive: add_rb(o, "PASSIVE", "BOX", fr=0.7, rest=0.2)
+    if passive:
+        add_rb(o, "PASSIVE", "BOX", fr=0.7, rest=0.2); o.rigid_body.collision_collections = [True] * 20
     o.hide_render = not render
     return o
 
@@ -78,7 +79,7 @@ for s in (-1, 1): box(f"Yan{s}", (2.5, s * (WIDTH / 2 + 0.1), 3), (12, 0.2, 6), 
 # ---------------- kavanozlar ve toplar
 glass = mat("Cam", (0.92, 0.97, 1.0), 0.02, glass=True)
 jars, balls = [], []
-starts = [(-1.15, -0.85), (-1.35, 0.0), (-1.0, 0.85)]
+starts = [(-1.15, -1.15), (-1.35, 0.0), (-1.0, 1.15)]
 for j, ((cname, col), (x0, y0)) in enumerate(zip(COLORS, starts)):
     bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=JAR_R, depth=JAR_H, location=(0, 0, 0))
     jar = bpy.context.object; jar.name = f"Kavanoz{j}"
@@ -100,6 +101,7 @@ for j, ((cname, col), (x0, y0)) in enumerate(zip(COLORS, starts)):
     bpy.context.view_layer.update()
     add_rb(jar, "ACTIVE", "MESH", mass=1.2, fr=0.55, rest=0.25, margin=0.002, lin=0.06, ang=0.25)
     jar.rigid_body.mesh_source = "BASE"
+    jar.rigid_body.collision_collections = [i == j + 1 for i in range(20)]
     jars.append(jar)
     bmat = mat(f"Top{j}", col, 0.22)
     # topları kavanozun iç hacmine ızgara ile yerleştir (yerel koordinat: eksen Z)
@@ -117,6 +119,7 @@ for j, ((cname, col), (x0, y0)) in enumerate(zip(COLORS, starts)):
         bpy.ops.mesh.primitive_uv_sphere_add(segments=20, ring_count=10, radius=BALL_R, location=w)
         b = bpy.context.object; b.name = f"Top{j}_{k}"; smooth(b); b.data.materials.append(bmat)
         add_rb(b, "ACTIVE", "SPHERE", mass=0.03, fr=0.35, rest=0.55, margin=0.003, lin=0.05, ang=0.2)
+        b.rigid_body.collision_collections = [i == j + 1 for i in range(20)]
         balls.append((j, b))
     print(f"[sahne] kavanoz {cname}: {len(pts)} top")
 
