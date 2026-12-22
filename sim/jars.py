@@ -48,7 +48,7 @@ def add_rb(o, kind="ACTIVE", shape="CONVEX_HULL", mass=1.0, fr=0.5, rest=0.3, ma
 
 def box(name, loc, size, rot=(0, 0, 0), material=None, passive=True, render=True):
     bpy.ops.mesh.primitive_cube_add(size=1, location=loc, rotation=rot); o = bpy.context.object
-    o.name = name; o.scale = size; bpy.ops.object.transform_apply(scale=True)
+    o.name = name; o.scale = size; bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     if material: o.data.materials.append(material)
     if passive: add_rb(o, "PASSIVE", "BOX", fr=0.7, rest=0.2)
     o.hide_render = not render
@@ -63,8 +63,8 @@ def smooth(o):
     o.select_set(False)
 
 # ---------------- merdiven, rampa, zemin
-stone = mat("Tas", (0.78, 0.74, 0.70), 0.55)
-dark = mat("Zemin", (0.16, 0.16, 0.19), 0.35)
+stone = mat("Tas", (0.55, 0.52, 0.50), 0.6)
+dark = mat("Zemin", (0.06, 0.06, 0.08), 0.3)
 for i in range(N_STEPS):
     h = (N_STEPS - i) * RISE
     box(f"Basamak{i}", (i * TREAD + TREAD / 2, 0, h / 2), (TREAD, WIDTH, h), material=stone)
@@ -123,13 +123,13 @@ bg = world.node_tree.nodes["Background"]; bg.inputs[0].default_value = (0.035, 0
 def light(name, loc, rot, energy, size, color=(1, 1, 1)):
     d = bpy.data.lights.new(name, "AREA"); d.energy = energy; d.size = size; d.color = color
     o = bpy.data.objects.new(name, d); o.location = loc; o.rotation_euler = rot; sc.collection.objects.link(o)
-light("Ana", (5.5, -3.5, 6.5), (math.radians(40), math.radians(35), math.radians(30)), 2600, 4)
-light("Dolgu", (6.5, 4, 3), (math.radians(65), 0, math.radians(130)), 700, 5, (0.8, 0.85, 1.0))
-light("Arka", (-4, 0, 6), (0, math.radians(-50), 0), 1800, 3, (1.0, 0.85, 0.7))
-cam_d = bpy.data.cameras.new("Kamera"); cam_d.lens = 30; cam_d.sensor_fit = "VERTICAL"; cam_d.sensor_height = 36
+light("Ana", (5.5, -3.5, 6.5), (math.radians(40), math.radians(35), math.radians(30)), 650, 4)
+light("Dolgu", (6.5, 4, 3), (math.radians(65), 0, math.radians(130)), 160, 5, (0.8, 0.85, 1.0))
+light("Arka", (-4, 0, 6), (0, math.radians(-50), 0), 450, 3, (1.0, 0.85, 0.7))
+cam_d = bpy.data.cameras.new("Kamera"); cam_d.lens = 42; cam_d.sensor_fit = "VERTICAL"; cam_d.sensor_height = 36
 cam = bpy.data.objects.new("Kamera", cam_d); sc.collection.objects.link(cam); sc.camera = cam
-cam.location = (9.2, 0.9, 2.1)
-target = Vector((1.0, 0.0, 1.45)); cam.rotation_euler = (target - cam.location).to_track_quat("-Z", "Y").to_euler()
+cam.location = (7.6, 1.1, 1.55)
+target = Vector((0.9, 0.0, 1.55)); cam.rotation_euler = (target - cam.location).to_track_quat("-Z", "Y").to_euler()
 
 # ---------------- simülasyon (sırayla kare ilerlet) + çarpışma olayları
 objs = [("jar", j, o) for j, o in enumerate(jars)] + [("ball", j, o) for j, o in balls]
