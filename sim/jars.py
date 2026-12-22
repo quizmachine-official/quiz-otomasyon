@@ -1,0 +1,188 @@
+"""Blender (arka planda) fizik sahnesi: toplarla dolu üç açık cam kavanoz merdivenden yuvarlanır.
+Çalıştırma: blender -b -P sim/jars.py   (ortam: MODE=preview|full, OUT=klasör, SEED=sayı)
+Çıktılar: OUT/frames/####.png, OUT/events.json (çarpışmalar), OUT/counts.json (kavanozda kalan toplar)."""
+import bpy, bmesh, json, math, os, random
+from mathutils import Vector, Matrix
+
+MODE = os.environ.get("MODE", "preview"); OUT = os.path.abspath(os.environ.get("OUT", "simout"))
+SEED = int(os.environ.get("SEED", "7")); random.seed(SEED)
+FPS = 30; SECONDS = float(os.environ.get("SECONDS", "15")); END = int(FPS * SECONDS)
+N_STEPS, TREAD, RISE, WIDTH = 8, 0.45, 0.33, 4.0
+JAR_R, JAR_H, WALL = 0.24, 0.52, 0.028
+BALL_R, PER_JAR = 0.042, 35
+COLORS = [("KIRMIZI", (0.90, 0.08, 0.10)), ("TURKUAZ", (0.02, 0.75, 0.70)), ("SARI", (1.0, 0.72, 0.02))]
+os.makedirs(os.path.join(OUT, "frames"), exist_ok=True)
+
+# ---------------- temiz sahne
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene
+sc.render.fps = FPS; sc.frame_start = 1; sc.frame_end = END
+bpy.ops.rigidbody.world_add()
+rw = sc.rigidbody_world
+try: rw.substeps_per_frame = 20
+except Exception: rw.steps_per_second = 600
+rw.solver_iterations = 30
+rw.point_cache.frame_start = 1; rw.point_cache.frame_end = END
+
+
+def mat(name, color=(0.8, 0.8, 0.8), rough=0.5, metal=0.0, glass=False, emit=None):
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    b = m.node_tree.nodes.get("Principled BSDF")
+    def setin(keys, v):
+        for k in keys:
+            if k in b.inputs: b.inputs[k].default_value = v; return
+    setin(["Base Color"], (*color, 1)); setin(["Roughness"], rough); setin(["Metallic"], metal)
+    if glass:
+        setin(["Transmission Weight", "Transmission"], 1.0); setin(["IOR"], 1.45)
+    if emit:
+        setin(["Emission Color", "Emission"], (*emit, 1)); setin(["Emission Strength"], 2.0)
+    return m
+
+def add_rb(o, kind="ACTIVE", shape="CONVEX_HULL", mass=1.0, fr=0.5, rest=0.3, margin=0.004, lin=0.04, ang=0.1):
+    bpy.context.view_layer.objects.active = o; o.select_set(True)
+    bpy.ops.rigidbody.object_add(); rb = o.rigid_body
+    rb.type = kind; rb.collision_shape = shape; rb.friction = fr; rb.restitution = rest
+    rb.use_margin = True; rb.collision_margin = margin
+    if kind == "ACTIVE": rb.mass = mass; rb.linear_damping = lin; rb.angular_damping = ang
+    o.select_set(False); return rb
+
+def box(name, loc, size, rot=(0, 0, 0), material=None, passive=True, render=True):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=loc, rotation=rot); o = bpy.context.object
+    o.name = name; o.scale = size; bpy.ops.object.transform_apply(scale=True)
+    if material: o.data.materials.append(material)
+    if passive: add_rb(o, "PASSIVE", "BOX", fr=0.7, rest=0.2)
+    o.hide_render = not render
+    return o
+
+def smooth(o):
+    bpy.context.view_layer.objects.active = o; o.select_set(True)
+    try: bpy.ops.object.shade_smooth_by_angle()
+    except Exception:
+        bpy.ops.object.shade_smooth()
+        if hasattr(o.data, "use_auto_smooth"): o.data.use_auto_smooth = True
+    o.select_set(False)
+
+# ---------------- merdiven, rampa, zemin
+stone = mat("Tas", (0.78, 0.74, 0.70), 0.55)
+dark = mat("Zemin", (0.16, 0.16, 0.19), 0.35)
+for i in range(N_STEPS):
+    h = (N_STEPS - i) * RISE
+    box(f"Basamak{i}", (i * TREAD + TREAD / 2, 0, h / 2), (TREAD, WIDTH, h), material=stone)
+top = N_STEPS * RISE; ang = math.radians(9); L = 2.8
+box("Rampa", (-L / 2 * math.cos(ang), 0, top + L / 2 * math.sin(ang) - 0.1), (L, WIDTH, 0.2), rot=(0, ang, 0), material=stone)
+box("Zemin", (6, 0, -0.1), (30, 30, 0.2), material=dark)
+box("Tampon", (7.4, 0, 0.25), (0.3, 8, 0.5), render=False)          # kavanozlar kameraya kaçmasın
+for s in (-1, 1): box(f"Yan{s}", (2, s * (WIDTH / 2 + 0.6), 2), (14, 0.2, 4), render=False)
+
+# ---------------- kavanozlar ve toplar
+glass = mat("Cam", (0.92, 0.97, 1.0), 0.02, glass=True)
+jars, balls = [], []
+starts = [(-2.05, -1.05), (-2.35, 0.0), (-1.85, 1.05)]
+for j, ((cname, col), (x0, y0)) in enumerate(zip(COLORS, starts)):
+    bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=JAR_R, depth=JAR_H, location=(0, 0, 0))
+    jar = bpy.context.object; jar.name = f"Kavanoz{j}"
+    bm = bmesh.new(); bm.from_mesh(jar.data)
+    bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.normal.z > 0.9], context="FACES")
+    bm.to_mesh(jar.data); bm.free()
+    sol = jar.modifiers.new("kalinlik", "SOLIDIFY"); sol.thickness = WALL; sol.offset = 1.0
+    bpy.context.view_layer.objects.active = jar; bpy.ops.object.modifier_apply(modifier="kalinlik")
+    bev = jar.modifiers.new("yumusat", "BEVEL"); bev.width = 0.006; bev.segments = 2
+    bpy.ops.object.modifier_apply(modifier="yumusat")
+    smooth(jar); jar.data.materials.append(glass)
+    # yan yatır: ağız +Y ya da -Y yönünde
+    flip = 1 if j % 2 == 0 else -1
+    jar.rotation_euler = (flip * math.radians(90), 0, math.radians(random.uniform(-6, 6)))
+    zc = top + (-x0) * math.tan(ang) + JAR_R + WALL + 0.02
+    jar.location = (x0, y0, zc)
+    bpy.context.view_layer.update()
+    add_rb(jar, "ACTIVE", "MESH", mass=1.2, fr=0.55, rest=0.25, margin=0.002, lin=0.06, ang=0.25)
+    jar.rigid_body.mesh_source = "BASE"
+    jars.append(jar)
+    bmat = mat(f"Top{j}", col, 0.22)
+    # topları kavanozun iç hacmine ızgara ile yerleştir (yerel koordinat: eksen Z)
+    pts, sp = [], BALL_R * 2.15
+    rin = JAR_R - BALL_R - 0.012
+    z = -JAR_H / 2 + WALL + BALL_R + 0.01
+    while len(pts) < PER_JAR and z < JAR_H / 2 - BALL_R - 0.05:
+        for xx in [k * sp for k in range(-5, 6)]:
+            for yy in [k * sp for k in range(-5, 6)]:
+                if xx * xx + yy * yy <= rin * rin and len(pts) < PER_JAR:
+                    pts.append(Vector((xx + random.uniform(-0.003, 0.003), yy, z)))
+        z += sp
+    for k, p in enumerate(pts):
+        w = jar.matrix_world @ p
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=20, ring_count=10, radius=BALL_R, location=w)
+        b = bpy.context.object; b.name = f"Top{j}_{k}"; smooth(b); b.data.materials.append(bmat)
+        add_rb(b, "ACTIVE", "SPHERE", mass=0.03, fr=0.35, rest=0.55, margin=0.003, lin=0.05, ang=0.2)
+        balls.append((j, b))
+    print(f"[sahne] kavanoz {cname}: {len(pts)} top")
+
+# ---------------- ışık, kamera, dünya
+world = bpy.data.worlds.new("Dunya"); sc.world = world; world.use_nodes = True
+bg = world.node_tree.nodes["Background"]; bg.inputs[0].default_value = (0.035, 0.04, 0.07, 1); bg.inputs[1].default_value = 1.0
+def light(name, loc, rot, energy, size, color=(1, 1, 1)):
+    d = bpy.data.lights.new(name, "AREA"); d.energy = energy; d.size = size; d.color = color
+    o = bpy.data.objects.new(name, d); o.location = loc; o.rotation_euler = rot; sc.collection.objects.link(o)
+light("Ana", (5.5, -3.5, 6.5), (math.radians(40), math.radians(35), math.radians(30)), 2600, 4)
+light("Dolgu", (6.5, 4, 3), (math.radians(65), 0, math.radians(130)), 700, 5, (0.8, 0.85, 1.0))
+light("Arka", (-4, 0, 6), (0, math.radians(-50), 0), 1800, 3, (1.0, 0.85, 0.7))
+cam_d = bpy.data.cameras.new("Kamera"); cam_d.lens = 30; cam_d.sensor_fit = "VERTICAL"; cam_d.sensor_height = 36
+cam = bpy.data.objects.new("Kamera", cam_d); sc.collection.objects.link(cam); sc.camera = cam
+cam.location = (9.2, 0.9, 2.1)
+target = Vector((1.0, 0.0, 1.45)); cam.rotation_euler = (target - cam.location).to_track_quat("-Z", "Y").to_euler()
+
+# ---------------- simülasyon (sırayla kare ilerlet) + çarpışma olayları
+objs = [("jar", j, o) for j, o in enumerate(jars)] + [("ball", j, o) for j, o in balls]
+prev_v = {o.name: Vector() for _, _, o in objs}; prev_p = {}
+events = []
+for f in range(1, END + 1):
+    sc.frame_set(f)
+    for kind, j, o in objs:
+        p = o.matrix_world.translation.copy()
+        if o.name in prev_p:
+            v = (p - prev_p[o.name]) * FPS
+            dv = (v - prev_v[o.name]).length
+            thr = 0.9 if kind == "ball" else 0.7
+            if dv > thr and f > 3:
+                events.append({"f": f, "k": kind, "j": j, "m": round(dv, 3), "x": round(p.x, 2)})
+            prev_v[o.name] = v
+        prev_p[o.name] = p
+    if f % 60 == 0: print(f"[sim] kare {f}/{END}, olay {len(events)}")
+
+# kavanozda kalan toplar (son karede kavanoz yerel koordinatında silindirin içinde mi?)
+counts = []
+for j, jar in enumerate(jars):
+    inv = jar.matrix_world.inverted(); n = 0
+    for jj, b in balls:
+        if jj != j: continue
+        q = inv @ b.matrix_world.translation
+        if (q.x * q.x + q.y * q.y) <= (JAR_R + 0.01) ** 2 and -JAR_H / 2 - 0.01 <= q.z <= JAR_H / 2 + 0.01: n += 1
+    counts.append({"name": COLORS[j][0], "color": COLORS[j][1], "kept": n, "total": PER_JAR})
+json.dump(counts, open(os.path.join(OUT, "counts.json"), "w"), ensure_ascii=False)
+json.dump({"fps": FPS, "end": END, "events": events}, open(os.path.join(OUT, "events.json"), "w"))
+print("[sonuç]", counts)
+
+# ---------------- render
+r = sc.render; r.engine = "CYCLES"; sc.cycles.device = "CPU"
+full = MODE == "full"
+r.resolution_x, r.resolution_y = (720, 1280); r.resolution_percentage = 100 if full else 50
+sc.cycles.samples = 48 if full else 12
+try: sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.04
+except Exception: pass
+sc.cycles.use_denoising = True
+try: sc.cycles.denoiser = "OPENIMAGEDENOISE"
+except Exception: pass
+sc.cycles.max_bounces = 10; sc.cycles.transmission_bounces = 10; sc.cycles.glossy_bounces = 4
+sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False
+try: sc.cycles.blur_glossy = 1.0
+except Exception: pass
+r.use_persistent_data = True
+r.image_settings.file_format = "PNG"; r.image_settings.color_mode = "RGB"
+try: sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
+except Exception:
+    try: sc.view_settings.view_transform = "Filmic"; sc.view_settings.look = "Medium High Contrast"
+    except Exception: pass
+r.filepath = os.path.join(OUT, "frames", "")
+sc.frame_step = 1 if full else 30
+bpy.ops.render.render(animation=True)
+print("[render] bitti")

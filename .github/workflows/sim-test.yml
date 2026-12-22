@@ -1,0 +1,44 @@
+name: Simülasyon deneme
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: "preview | full", default: "preview"}
+      seconds: {description: "Simülasyon süresi (sn)", default: "15"}
+      seed: {description: "Rastgelelik tohumu", default: "7"}
+permissions:
+  contents: write
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg blender >/dev/null
+          blender --version | head -1
+          pip install -q -r requirements.txt opencv-python-headless
+      - name: Simülasyon ve render
+        env: { MODE: "${{ inputs.mode }}", SECONDS: "${{ inputs.seconds }}", SEED: "${{ inputs.seed }}", OUT: simout }
+        run: blender -b -P sim/jars.py 2>&1 | grep -vE "^(Fra:|Saved:| Time:|Append frame)" | tail -60
+      - name: Yazı ve ses
+        run: |
+          mkdir -p out && ls simout/frames | wc -l
+          if [ "${{ inputs.mode }}" = "full" ]; then python sim/post.py simout out/kavanoz.mp4; else
+            python - <<'PY'
+          import glob
+          from PIL import Image
+          fs=sorted(glob.glob('simout/frames/*.png')); ims=[Image.open(f).resize((180,320)) for f in fs]
+          g=Image.new('RGB',(180*min(8,len(ims)),320*((len(ims)+7)//8)))
+          for i,im in enumerate(ims): g.paste(im,((i%8)*180,(i//8)*320))
+          g.save('out/kavanoz_onizleme.jpg',quality=85)
+          PY
+          fi
+          cp simout/counts.json out/kavanoz_counts.json
+      - name: Sonucu ayrı dala koy
+        run: |
+          cp out/kavanoz* /tmp/
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          git checkout --orphan voice-test && git rm -rq --cached . && git clean -fdq -e out -e simout
+          cp /tmp/kavanoz* . && git add kavanoz* && git commit -qm "Simülasyon deneme" && git push -qf origin voice-test
