@@ -103,6 +103,32 @@ def youtube_analytics(ch, errors):
         return None
 
 
+def youtube_retention(ch, yt_list, errors, n=10):
+    """Uzun videolarda izleyicinin videonun neresinde çıktığı (YouTube Analytics 'audience retention').
+    Dönüş: {video_id: [[konum oranı 0-1, izlemeye devam eden oran], ...]}. Az izlenen videolarda YouTube veri vermez."""
+    from quiz.publish import youtube
+    vids = [v for v in (yt_list or []) if not v.get("short") and v.get("privacy") == "public" and (v.get("views") or 0) >= 5]
+    vids = sorted(vids, key=lambda v: v.get("publish_at") or v.get("published") or "", reverse=True)[:n]
+    out = {}
+    if not vids:
+        return out
+    try:
+        ya = youtube.service(ch, ("youtubeAnalytics", "v2")); end = now().date()
+        for v in vids:
+            try:
+                r = ya.reports().query(ids="channel==MINE", startDate="2026-12-01", endDate=str(end),
+                                       metrics="audienceWatchRatio", dimensions="elapsedVideoTimeRatio",
+                                       filters=f"video=={v['id']}").execute()
+                rows = r.get("rows") or []
+                if rows:
+                    out[v["id"]] = [[round(a, 2), round(b, 3)] for a, b in rows]
+            except Exception as e:
+                errors.append(f"İzleyici tutma {ch.upper()} {v['id']}: {e!s:.100}")
+    except Exception as e:
+        errors.append(f"İzleyici tutma {ch.upper()}: {e!s:.120}")
+    return out
+
+
 def instagram_stats(ch, errors):
     import requests
     from quiz.publish import instagram as ig
@@ -290,6 +316,7 @@ def main():
     for lang in ("tr", "en"):
         data["channels"][lang] = {**CH[lang], "youtube": youtube_stats(lang, errors), "instagram": instagram_stats(lang, errors),
                                   "ypp": youtube_analytics(lang, errors)}
+        data["channels"][lang]["retention"] = youtube_retention(lang, (data["channels"][lang]["youtube"] or {}).get("list"), errors)
 
     # günlük geçmiş (her gün tek satır, gün içinde güncellenir)
     hp = os.path.join(OUT, "history.json")
