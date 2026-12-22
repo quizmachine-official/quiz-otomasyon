@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:03:38.322440+03:00",
+ "updated": "2026-12-22T23:15:45.083183+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -97,7 +97,7 @@
       "published": "2026-12-22T18:30:17Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 22,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "duration": 36,
@@ -110,7 +110,7 @@
       "published": "2026-12-22T17:00:22Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 833,
@@ -123,7 +123,7 @@
       "published": "2026-12-22T12:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 265,
+      "views": 267,
       "likes": 1,
       "comments": 1,
       "duration": 89,
@@ -136,7 +136,7 @@
       "published": "2026-12-22T09:00:19Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 148,
+      "views": 147,
       "likes": 0,
       "comments": 1,
       "duration": 96,
@@ -149,7 +149,7 @@
       "published": "2026-12-22T06:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 153,
+      "views": 156,
       "likes": 3,
       "comments": 1,
       "duration": 92,
@@ -175,7 +175,7 @@
       "published": "2026-12-21T16:30:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 658,
+      "views": 662,
       "likes": 6,
       "comments": 2,
       "duration": 87,
@@ -188,7 +188,7 @@
       "published": "2026-12-21T15:00:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 10,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 864,
@@ -201,7 +201,7 @@
       "published": "2026-12-21T12:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 404,
+      "views": 399,
       "likes": 6,
       "comments": 1,
       "duration": 88,
@@ -214,7 +214,7 @@
       "published": "2026-12-21T09:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 186,
+      "views": 188,
       "likes": 0,
       "comments": 1,
       "duration": 86,
@@ -227,7 +227,7 @@
       "published": "2026-12-21T06:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 150,
+      "views": 151,
       "likes": 1,
       "comments": 1,
       "duration": 87,
@@ -318,7 +318,7 @@
       "published": "2026-12-19T15:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "duration": 817,
@@ -617,7 +617,7 @@
       "published": "2026-12-15T06:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 103,
+      "views": 105,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -1108,7 +1108,215 @@
      }
     ]
    },
-   "ypp": null,
+   "ypp": {
+    "as_of": "2026-12-20",
+    "long_watch_hours_365": 0.9,
+    "long_views_365": 45,
+    "shorts_views_90": 2686,
+    "shorts_metric": "engagedViews",
+    "videos": {
+     "OzRhra-lzZo": {
+      "avd": 34,
+      "avp": 41.4
+     },
+     "exrRA4HJuxc": {
+      "avd": 29,
+      "avp": 31.6
+     },
+     "TKE8xnMwqy4": {
+      "avd": 37,
+      "avp": 45.2
+     },
+     "QEwy0Fe_98U": {
+      "avd": 28,
+      "avp": 34.4
+     },
+     "tXunxP_wP-4": {
+      "avd": 37,
+      "avp": 46.1
+     },
+     "xNSUYZzIInY": {
+      "avd": 30,
+      "avp": 36.3
+     },
+     "75cR-lHyDE4": {
+      "avd": 41,
+      "avp": 49.2
+     },
+     "qQij8lsqsLI": {
+      "avd": 25,
+      "avp": 30.5
+     },
+     "MG-M8N9YnpY": {
+      "avd": 29,
+      "avp": 34.0
+     },
+     "tPzh-lRK_B8": {
+      "avd": 19,
+      "avp": 53.8
+     },
+     "DogOuo1pCPs": {
+      "avd": 36,
+      "avp": 44.0
+     },
+     "zfTOvFTYFJo": {
+      "avd": 35,
+      "avp": 43.7
+     },
+     "B_QS7-MsQFE": {
+      "avd": 27,
+      "avp": 32.3
+     },
+     "mr5XZotd-Hc": {
+      "avd": 39,
+      "avp": 45.6
+     },
+     "L9irLUAZRJA": {
+      "avd": 21,
+      "avp": 24.5
+     },
+     "W9BQu8WlWU0": {
+      "avd": 27,
+      "avp": 29.6
+     },
+     "xw_P4knIsJ8": {
+      "avd": 34,
+      "avp": 39.2
+     },
+     "ywNjFrcgRBY": {
+      "avd": 21,
+      "avp": 22.3
+     },
+     "318EE4nvMyg": {
+      "avd": 29,
+      "avp": 33
+     },
+     "umF7xVJO6V0": {
+      "avd": 29,
+      "avp": 36.5
+     },
+     "inawpUz-rBU": {
+      "avd": 25,
+      "avp": 27.5
+     },
+     "qVM6VhgIbcs": {
+      "avd": 171,
+      "avp": 204.0
+     },
+     "2Oc6kwPCFMY": {
+      "avd": 14,
+      "avp": 39.1
+     },
+     "o-6xqo2T98s": {
+      "avd": 24,
+      "avp": 66.2
+     },
+     "32wixQGqKdk": {
+      "avd": 11,
+      "avp": 31.2
+     },
+     "ltydHM6Rz3U": {
+      "avd": 14,
+      "avp": 38.7
+     },
+     "U3OXvAjtf7g": {
+      "avd": 21,
+      "avp": 57.4
+     },
+     "eCy_cuna68k": {
+      "avd": 16,
+      "avp": 44.9
+     },
+     "j0aazNxN6cA": {
+      "avd": 24,
+      "avp": 66.9
+     },
+     "dTLOt8Y3OJo": {
+      "avd": 12,
+      "avp": 34.9
+     },
+     "UBYoc90VVUk": {
+      "avd": 14,
+      "avp": 40.2
+     },
+     "6E_6alb7Qhs": {
+      "avd": 16,
+      "avp": 45.5
+     },
+     "UAuUZVnpCwQ": {
+      "avd": 31,
+      "avp": 84.2
+     },
+     "wpxwOYlqr4Q": {
+      "avd": 10,
+      "avp": 29.6
+     },
+     "n5n_Qfya6Jo": {
+      "avd": 21,
+      "avp": 58.8
+     },
+     "KQtlRl3oi_s": {
+      "avd": 8,
+      "avp": 26.2
+     },
+     "Q44hTQUcN24": {
+      "avd": 12,
+      "avp": 3.3
+     },
+     "tLorMEtasQw": {
+      "avd": 53,
+      "avp": 13.7
+     },
+     "EVIjRZaqePE": {
+      "avd": 38,
+      "avp": 103.6
+     },
+     "OZw1YUM_QuQ": {
+      "avd": 0,
+      "avp": 0
+     },
+     "kJuYrqXRPIM": {
+      "avd": 310,
+      "avp": 39.0
+     },
+     "lAZbBYSyqYU": {
+      "avd": 10,
+      "avp": 1.2
+     },
+     "aB9I0myMq-g": {
+      "avd": 135,
+      "avp": 34.9
+     },
+     "8_EHY0gb_1w": {
+      "avd": 9,
+      "avp": 24.9
+     },
+     "9hrBow4svIk": {
+      "avd": 30,
+      "avp": 3.8
+     },
+     "JFDUnOfH5Rk": {
+      "avd": 47,
+      "avp": 12.3
+     },
+     "MYbvnLWjNhk": {
+      "avd": 31,
+      "avp": 3.9
+     },
+     "s1-sJ1xEQiI": {
+      "avd": 23,
+      "avp": 27.1
+     },
+     "kvVTqt_V4QE": {
+      "avd": 1,
+      "avp": 2.7
+     },
+     "nOrnANe6vBU": {
+      "avd": 23,
+      "avp": 6.1
+     }
+    }
+   },
    "retention": {}
   },
   "en": {
@@ -1233,7 +1441,7 @@
       "published": "2026-12-22T11:00:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 16,
+      "views": 19,
       "likes": 1,
       "comments": 1,
       "duration": 95,
@@ -1324,7 +1532,7 @@
       "published": "2026-12-21T18:00:08Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 100,
@@ -2407,9 +2615,7 @@
    "retention": {}
   }
  },
- "errors": [
-  "YouTube Analytics TR: Unable to find the server at oauth2.googleapis.com"
- ],
+ "errors": [],
  "history": [
   {
    "date": "2026-12-09",
@@ -2614,15 +2820,15 @@
    "date": "2026-12-22",
    "tr_yt_subs": 17,
    "tr_yt_views": 12531,
-   "tr_yt_short_views": 13276,
-   "tr_yt_long_views": 68,
-   "tr_watch_hours": 0.4,
-   "tr_shorts_90": 2050,
+   "tr_yt_short_views": 13286,
+   "tr_yt_long_views": 70,
+   "tr_watch_hours": 0.9,
+   "tr_shorts_90": 2686,
    "tr_ig_followers": 2,
    "tr_ig_likes": 8,
    "en_yt_subs": 3,
    "en_yt_views": 814,
-   "en_yt_short_views": 827,
+   "en_yt_short_views": 829,
    "en_yt_long_views": 8,
    "en_watch_hours": 0.0,
    "en_shorts_90": 242,
@@ -3910,27 +4116,27 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-22T20:02:53Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51156501488"
+    "at": "2026-12-22T20:14:56Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51159097563"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 1298,
+   "used": 1300,
    "limit": 2000,
    "used_usd": 7.34,
    "limit_usd": 12.0,
-   "per_day_usd": 0.663,
-   "projected_usd": 13.41,
-   "per_month_usd": 20.56,
+   "per_day_usd": 0.661,
+   "projected_usd": 13.39,
+   "per_month_usd": 20.5,
    "per_day": 121,
-   "projected": 2410,
-   "per_month_at_pace": 3760,
+   "projected": 2409,
+   "per_month_at_pace": 3755,
    "by_workflow": {
     "Günlük üretim": 545,
     "Instagram paylaşımları": 282,
     "Simülasyon deneme": 206,
-    "İstatistik": 111,
+    "İstatistik": 113,
     "Seslendirmeli video testi": 55,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
