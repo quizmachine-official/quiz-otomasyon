@@ -1,0 +1,26 @@
+name: Listemetre örnek video
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt opencv-python-headless
+      - run: mkdir -p out/vt && python -m quiz.listemetre_demo out/vt/listemetre_demo.mp4
+        env:
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      - name: Sonucu ayrı dala koy
+        run: |
+          cp out/vt/listemetre_demo* /tmp/
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          git checkout --orphan voice-test && git rm -rq --cached . && git clean -fdq -e out
+          cp /tmp/listemetre_demo* . && git add listemetre_demo* && git commit -qm "Listemetre demo" && git push -qf origin voice-test
