@@ -182,14 +182,17 @@ def _run(job):
 
 
 # ---------------- görseller
-def pool_images(queries, d, need):
+def pool_images(queries, d, need, files=()):
+    """Önce elle seçilmiş Commons dosyaları (insan/logo içermediği kontrol edilmiş), yetmezse arama."""
     from quiz import images
     import requests
     out, seen = [], set()
-    for q in queries:
+    for q in [("file", f) for f in files] + [("q", q) for q in queries]:
         if len(out) >= need: break
+        kind, q = q
         try:
-            info = images.find(q)
+            info = images._commons_info(q) if kind == "file" else images.find(q)
+            if info and (q.lower().endswith(".svg") or not images.OK_LIC.match(info.get("license") or "")): continue
             if not info or info["url"] in seen: continue
             p = os.path.join(d, f"pool_{len(out)}.jpg")
             r = requests.get(info["url"], headers=images.UA, timeout=60); r.raise_for_status(); open(p, "wb").write(r.content)
@@ -205,10 +208,15 @@ def main(cfg_path, out):
     items = sorted(C["items"], key=lambda x: -x["rank"]); C["n"] = len(items)
     tmp = tempfile.mkdtemp(prefix="lm_")
     try:
-        pool = pool_images(C["img_pool"], tmp, 2 * len(items) + 3)
+        pool = pool_images(C.get("img_pool", []), tmp, 2 * len(items) + 3, C.get("img_files", []))
     except Exception as e:
         print("[görsel]", e); pool = []
     pics = [cover(p, W, H) for p, _ in pool] or [placeholder(s) for s in range(6)]
+    try:  # kontrol için tüm görsellerin küçük önizlemesi
+        cs = Image.new("RGB", (6 * 320, ((len(pics) + 5) // 6) * 180))
+        for i, im in enumerate(pics): cs.paste(im.resize((320, 180)), ((i % 6) * 320, (i // 6) * 180))
+        cs.save(out.replace(".mp4", "_pool.jpg"), quality=80)
+    except Exception as e: print("[önizleme]", e)
     credits = [f"{info.get('credit','')} ({info.get('license','')}) {info.get('page','')}" for _, info in pool]
     pic = lambda k: pics[k % len(pics)]
     # seslendirme
@@ -262,7 +270,7 @@ def main(cfg_path, out):
     # bölümler (açıklama için)
     chap = []
     for key, start, off in plan:
-        lab = "Giriş" if key == "intro" else ("Bonus: " + C["bonus"]["title"].title() if key == "bonus" else ("Tam liste" if key == "outro" else
+        lab = "Giriş" if key == "intro" else (C["bonus"].get("chapter", "Bonus") if key == "bonus" else ("Tam liste" if key == "outro" else
               next(f"#{it['rank']} {it['title']} – {it['sub']}" for it in items if it["rank"] == key)))
         chap.append(f"{int(start)//60}:{int(start)%60:02d} {lab}")
     open(out.replace(".mp4", "_info.txt"), "w").write("Bölümler:\n" + "\n".join(chap) + "\n\nGörseller (Wikimedia Commons):\n" + "\n".join(credits))
