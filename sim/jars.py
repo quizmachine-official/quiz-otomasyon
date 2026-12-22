@@ -77,9 +77,9 @@ acryl = mat("Akrilik", (0.85, 0.92, 1.0), 0.05, glass=True)
 for yd in (-WIDTH / 6, WIDTH / 6):   # şerit ayırıcılar: basamak profilini izleyen şeffaf akrilik
     for i in range(N_STEPS):
         h = (N_STEPS - i) * RISE + 0.42
-        box(f"Ayirici{yd:.1f}_{i}", (i * TREAD + TREAD / 2, yd, h / 2), (TREAD + 0.002, 0.03, h), material=acryl)
-    box(f"AyiriciR{yd:.1f}", (-L / 2 * math.cos(ang), yd, top + L / 2 * math.sin(ang) + 0.2), (L, 0.03, 0.62), rot=(0, ang, 0), material=acryl)
-    box(f"AyiriciZ{yd:.1f}", (4.0, yd, 0.21), (5.2, 0.03, 0.42), material=acryl)
+        box(f"Ayirici{yd:.1f}_{i}", (i * TREAD + TREAD / 2, yd, h / 2), (TREAD + 0.002, 0.03, h), material=acryl).visible_shadow = False
+    box(f"AyiriciR{yd:.1f}", (-L / 2 * math.cos(ang), yd, top + L / 2 * math.sin(ang) + 0.2), (L, 0.03, 0.62), rot=(0, ang, 0), material=acryl).visible_shadow = False
+    box(f"AyiriciZ{yd:.1f}", (4.0, yd, 0.21), (5.2, 0.03, 0.42), material=acryl).visible_shadow = False
 box("Tampon", (6.4, 0, 0.75), (0.4, 9, 1.5), render=False)          # kavanozlar kameraya kaçmasın
 for s in (-1, 1): box(f"Yan{s}", (2.5, s * (WIDTH / 2 + 0.1), 3), (12, 0.2, 6), render=False)
 
@@ -110,6 +110,7 @@ for j, ((cname, col), (x0, y0)) in enumerate(zip(COLORS, starts)):
     add_rb(jar, "ACTIVE", "MESH", mass=1.2, fr=0.55, rest=0.25, margin=0.002, lin=0.06, ang=0.25)
     jar.rigid_body.mesh_source = "BASE"
     jar.rigid_body.collision_collections = [i == j + 1 for i in range(20)]
+    jar.visible_shadow = False
     jars.append(jar)
     bmat = mat(f"Top{j}", col, 0.22)
     # topları kavanozun iç hacmine ızgara ile yerleştir (yerel koordinat: eksen Z)
@@ -140,7 +141,7 @@ def light(name, loc, rot, energy, size, color=(1, 1, 1)):
 light("Ana", (5.5, -3.5, 6.5), (math.radians(40), math.radians(35), math.radians(30)), 650, 4)
 light("Dolgu", (6.5, 4, 3), (math.radians(65), 0, math.radians(130)), 160, 5, (0.8, 0.85, 1.0))
 light("Arka", (-4, 0, 6), (0, math.radians(-50), 0), 450, 3, (1.0, 0.85, 0.7))
-cam_d = bpy.data.cameras.new("Kamera"); cam_d.lens = 32; cam_d.sensor_fit = "VERTICAL"; cam_d.sensor_height = 36
+cam_d = bpy.data.cameras.new("Kamera"); cam_d.lens = 26; cam_d.sensor_fit = "VERTICAL"; cam_d.sensor_height = 36
 cam = bpy.data.objects.new("Kamera", cam_d); sc.collection.objects.link(cam); sc.camera = cam
 cam.location = (7.6, 1.1, 1.55)
 target = Vector((0.9, 0.0, 1.55)); cam.rotation_euler = (target - cam.location).to_track_quat("-Z", "Y").to_euler()
@@ -171,7 +172,7 @@ def cam_follow(f, state={}):
     c = sum((o.matrix_world.translation for o in jars), Vector()) / 3
     c.y *= 0.3; c.z = max(c.z, 0.5)
     sm = state.get("c", c); sm = sm.lerp(c, 0.06 if f > 1 else 1.0); state["c"] = sm
-    cam.location = sm + Vector((3.3, 2.0, 1.0))
+    cam.location = sm + Vector((4.0, 1.4, 1.25))
     cam.rotation_euler = ((sm + Vector((0, 0, -0.15))) - cam.location).to_track_quat("-Z", "Y").to_euler()
 
 # ---------------- simülasyon (sırayla kare ilerlet) + çarpışma olayları + aynı anda render
