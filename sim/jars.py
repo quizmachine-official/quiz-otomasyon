@@ -9,6 +9,7 @@ SEED = int(os.environ.get("SEED", "7")); random.seed(SEED)
 FPS = 30; SECONDS = float(os.environ.get("SECONDS", "15")); END = int(FPS * SECONDS)
 N_STEPS, TREAD, RISE, WIDTH = 8, 0.45, 0.33, 4.0
 JAR_R, JAR_H, WALL = 0.24, 0.52, 0.028
+MOUTH_R = float(os.environ.get("MOUTH", "0.115"))
 BALL_R, PER_JAR = 0.042, 35
 COLORS = [("KIRMIZI", (0.90, 0.08, 0.10)), ("TURKUAZ", (0.02, 0.75, 0.70)), ("SARI", (1.0, 0.72, 0.02))]
 os.makedirs(os.path.join(OUT, "frames"), exist_ok=True)
@@ -68,21 +69,23 @@ dark = mat("Zemin", (0.06, 0.06, 0.08), 0.3)
 for i in range(N_STEPS):
     h = (N_STEPS - i) * RISE
     box(f"Basamak{i}", (i * TREAD + TREAD / 2, 0, h / 2), (TREAD, WIDTH, h), material=stone)
-top = N_STEPS * RISE; ang = math.radians(9); L = 2.8
+top = N_STEPS * RISE; ang = math.radians(14); L = 2.8
 box("Rampa", (-L / 2 * math.cos(ang), 0, top + L / 2 * math.sin(ang) - 0.1), (L, WIDTH, 0.2), rot=(0, ang, 0), material=stone)
 box("Zemin", (6, 0, -0.1), (30, 30, 0.2), material=dark)
-box("Tampon", (7.4, 0, 0.25), (0.3, 8, 0.5), render=False)          # kavanozlar kameraya kaçmasın
-for s in (-1, 1): box(f"Yan{s}", (2, s * (WIDTH / 2 + 0.6), 2), (14, 0.2, 4), render=False)
+box("Tampon", (6.4, 0, 0.75), (0.4, 9, 1.5), render=False)          # kavanozlar kameraya kaçmasın
+for s in (-1, 1): box(f"Yan{s}", (2.5, s * (WIDTH / 2 + 0.1), 3), (12, 0.2, 6), render=False)
 
 # ---------------- kavanozlar ve toplar
 glass = mat("Cam", (0.92, 0.97, 1.0), 0.02, glass=True)
 jars, balls = [], []
-starts = [(-2.05, -1.05), (-2.35, 0.0), (-1.85, 1.05)]
+starts = [(-1.15, -0.85), (-1.35, 0.0), (-1.0, 0.85)]
 for j, ((cname, col), (x0, y0)) in enumerate(zip(COLORS, starts)):
     bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=JAR_R, depth=JAR_H, location=(0, 0, 0))
     jar = bpy.context.object; jar.name = f"Kavanoz{j}"
     bm = bmesh.new(); bm.from_mesh(jar.data)
-    bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.normal.z > 0.9], context="FACES")
+    topf = [f for f in bm.faces if f.normal.z > 0.9]
+    res = bmesh.ops.inset_region(bm, faces=topf, thickness=JAR_R - MOUTH_R, depth=0.0)   # dar ağız (omuz)
+    bmesh.ops.delete(bm, geom=topf, context="FACES")
     bm.to_mesh(jar.data); bm.free()
     sol = jar.modifiers.new("kalinlik", "SOLIDIFY"); sol.thickness = WALL; sol.offset = 1.0
     bpy.context.view_layer.objects.active = jar; bpy.ops.object.modifier_apply(modifier="kalinlik")
