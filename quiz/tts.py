@@ -90,8 +90,50 @@ def _chirp(text, lang, voice, speed=1.06):
     return x
 
 
+_BIR = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
+_ON = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
+
+
+def _tr3(n):
+    y, o, b = n // 100, n // 10 % 10, n % 10
+    return " ".join(w for w in [("" if y == 1 else _BIR[y]) + (" yüz" if y else ""), _ON[o], _BIR[b]] if w.strip()).strip()
+
+
+def sayi_tr(n):
+    """Tam sayıyı Türkçe okunuşa çevirir: 1206 → 'bin iki yüz altı'."""
+    if n == 0: return "sıfır"
+    parts = []
+    for val, ad in ((10 ** 9, "milyar"), (10 ** 6, "milyon"), (1000, "bin")):
+        k = n // val; n %= val
+        if k: parts.append("bin" if (val == 1000 and k == 1) else f"{_tr3(k)} {ad}")
+    if n: parts.append(_tr3(n))
+    return " ".join(parts).replace("  ", " ")
+
+
+def rakamlari_oku(text):
+    """Seslendirmede rakamlar parça parça okunmasın (1206 → 'on iki sıfır altı' değil): sayıları yazıya çevir.
+    8.849 → binlik ayraç; 2,5 → 'iki virgül beş'; 1206'da → 'bin iki yüz altıda'."""
+    import re
+    def sira(m):  # 3. → üçüncü
+        w = sayi_tr(int(m.group(1))); son = w.split()[-1]
+        ek = {"bir": "inci", "iki": "nci", "üç": "üncü", "dört": "üncü", "beş": "inci", "altı": "ncı", "yedi": "nci", "sekiz": "inci",
+              "dokuz": "uncu", "on": "uncu", "yirmi": "nci", "otuz": "uncu", "kırk": "ıncı", "elli": "nci", "altmış": "ıncı", "yetmiş": "inci",
+              "seksen": "inci", "doksan": "ıncı", "yüz": "üncü", "bin": "inci", "milyon": "uncu", "milyar": "ıncı"}.get(son, "inci")
+        if son == "dört": w = w[:-4] + "dörd"
+        return w + ek
+    text = re.sub(r"%\s?(\d)", r"yüzde \1", text)
+    text = re.sub(r"(?<![\d.])(\d{1,2})[:.](\d{2})(?![\d])", lambda m: sayi_tr(int(m.group(1))) + " " + (sayi_tr(int(m.group(2))) if int(m.group(2)) else "sıfır sıfır"), text)
+    text = re.sub(r"(?<![\w.,])(\d+)\.(?=\s+[a-zçğıöşü])", sira, text)
+    def rep(m):
+        num = m.group(1).replace(".", ""); dec = m.group(2); suf = m.group(3) or ""
+        w = sayi_tr(int(num)) + (f" virgül {sayi_tr(int(dec))}" if dec else "")
+        return w + suf
+    return re.sub(r"(?<![\w.,])(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?(?:['’]([a-zçğıöşü]+))?(?![\w])", rep, text)
+
+
 def speak(text, lang, role="host"):
     """Metni seslendirir, 44.1 kHz mono float dizi döndürür. Gemini iki kez denenir, olmazsa Chirp."""
+    if lang == "tr": text = rakamlari_oku(text)
     g, c = VOICES[lang][role]
     if os.environ.get("GEMINI_TTS_KEY") and month_spend() < MONTHLY_CAP_USD:
         for attempt in range(2):
