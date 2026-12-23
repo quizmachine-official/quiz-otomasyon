@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:04:44.040909+03:00",
+ "updated": "2026-12-23T09:22:13.693348+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -97,7 +97,7 @@
       "published": "2026-12-22T18:30:17Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 93,
+      "views": 95,
       "likes": 0,
       "comments": 1,
       "duration": 36,
@@ -123,7 +123,7 @@
       "published": "2026-12-22T12:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 302,
+      "views": 303,
       "likes": 1,
       "comments": 1,
       "duration": 89,
@@ -175,7 +175,7 @@
       "published": "2026-12-21T16:30:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 713,
+      "views": 716,
       "likes": 6,
       "comments": 2,
       "duration": 87,
@@ -2857,7 +2857,7 @@
    "date": "2026-12-23",
    "tr_yt_subs": 17,
    "tr_yt_views": 13648,
-   "tr_yt_short_views": 13584,
+   "tr_yt_short_views": 13590,
    "tr_yt_long_views": 97,
    "tr_watch_hours": 0.9,
    "tr_shorts_90": 2686,
@@ -4142,13 +4142,13 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-23T06:02:50Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51261866828"
+    "at": "2026-12-23T06:19:13Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51264584782"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 1309,
+   "used": 1312,
    "limit": 2000,
    "used_usd": 7.36,
    "limit_usd": 12.0,
@@ -4156,13 +4156,13 @@
    "projected_usd": 13.12,
    "per_month_usd": 20.42,
    "per_day": 122,
-   "projected": 2372,
-   "per_month_at_pace": 3769,
+   "projected": 2376,
+   "per_month_at_pace": 3778,
    "by_workflow": {
     "Günlük üretim": 545,
     "Instagram paylaşımları": 289,
     "Simülasyon deneme": 206,
-    "İstatistik": 115,
+    "İstatistik": 118,
     "Seslendirmeli video testi": 55,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
