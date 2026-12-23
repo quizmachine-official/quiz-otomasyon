@@ -54,7 +54,8 @@
    "channel": "en",
    "slot": "",
    "at": "2026-12-21T22:05:21.796482+03:00",
-   "playlisted": true
+   "playlisted": true,
+   "commented": "2026-12-23T19:36:02.339675+03:00"
   },
   "youtube:en:short:2026-12-23T20:00:00+03:00": {
    "id": "AmjPaqkuBKY",
@@ -143,7 +144,8 @@
   "instagram:tr:reel:2026-12-23T11:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_hard.mp4'",
   "instagram:tr:reel:2026-12-23T09:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_medium.mp4'",
   "instagram:tr:reel:2026-12-23T11:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_hard.mp4'",
-  "instagram:tr:reel:2026-12-23T11:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_hard.mp4'"
+  "instagram:tr:reel:2026-12-23T11:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_hard.mp4'",
+  "instagram:en:reel:2026-12-23T18:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_en_reel_medium.mp4'"
  ],
  "cancelled": false
 }
