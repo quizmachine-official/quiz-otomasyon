@@ -35,6 +35,8 @@ def upload(entry, log=print):
         "status": {"privacyStatus": "private", "publishAt": publish_at, "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": False},
     }
+    if datetime.fromisoformat(entry["publish_at"]).astimezone(timezone.utc) < datetime.now(timezone.utc).replace(microsecond=0):
+        body["status"].pop("publishAt"); body["status"]["privacyStatus"] = "public"  # saati geçmiş (yeniden yükleme): hemen yayınla
     media = MediaFileUpload(entry["file"], chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
     resp = None

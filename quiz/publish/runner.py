@@ -125,10 +125,25 @@ def do_cancel(day):
                 st["errors"].append(f"silinemedi {k}: {ex}")
     save_state(st); log(f"{day} iptal edildi")
 
+def do_redo(day, slot=""):
+    """Bir yuvanın YouTube videolarını siler ve durumdan çıkarır; ardından --youtube ile yenileri yüklenir. Instagram'a dokunmaz."""
+    from . import youtube
+    st = load_state(day)
+    for k, v in list(st["done"].items()):
+        if k.startswith("youtube:") and (v.get("slot") or "") == slot:
+            try:
+                youtube.delete(v["channel"], v["id"], log)
+            except Exception as ex:
+                log("silinemedi", k, ex)
+            st.setdefault("replaced", {})[k] = v["id"]; del st["done"][k]
+    save_state(st)
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--youtube"); ap.add_argument("--due", action="store_true"); ap.add_argument("--cancel")
+    ap.add_argument("--redo"); ap.add_argument("--slot", default="")
     a = ap.parse_args()
     if a.youtube: do_youtube(a.youtube)
     if a.due: do_due()
     if a.cancel: do_cancel(a.cancel)
+    if a.redo: do_redo(a.redo, a.slot)

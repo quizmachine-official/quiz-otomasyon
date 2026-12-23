@@ -44,7 +44,8 @@
    "why": "Tekerlekli arabalar binlerce yıl önce kullanılmaya başlandı.",
    "lvl": "easy",
    "bubble_ask": "Zaman makinesi hazır, ilk durak!",
-   "bubble_reveal": "Tekerlek her şeyin başı!"
+   "bubble_reveal": "Tekerlek her şeyin başı!",
+   "img": "Horse-drawn carriage"
   },
   {
    "q": "İletişimde hangisi önce icat edildi?",
@@ -56,7 +57,8 @@
    ],
    "a": 0,
    "why": "Elektrikli telgraf 1830'larda kullanılmaya başlandı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Telegraph key"
   },
   {
    "q": "Evleri aydınlatmak için hangisi önce kullanıldı?",
@@ -68,7 +70,8 @@
    ],
    "a": 0,
    "why": "Yağ kandilleri antik çağlardan beri kullanılır.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Oil lamp"
   },
   {
    "q": "Müzik dinlemek için hangisi önce çıktı?",
@@ -80,7 +83,8 @@
    ],
    "a": 0,
    "why": "Gramofon 1880'lerde icat edildi.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Gramophone"
   },
   {
    "q": "Yazı için hangisi önce kullanıldı?",
@@ -92,7 +96,8 @@
    ],
    "a": 0,
    "why": "Sümerler yazıyı yaklaşık 5000 yıl önce kil tabletlere yazdı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Cuneiform clay tablet"
   },
   {
    "q": "Fotoğraf çekmek için hangisi önce kullanıldı?",
@@ -104,7 +109,8 @@
    ],
    "a": 0,
    "why": "Rulo filmli Kodak makinesi 1888'de tanıtıldı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Film camera"
   },
   {
    "q": "Bilgi yaymada hangisi önce geldi?",
@@ -116,7 +122,8 @@
    ],
    "a": 0,
    "why": "Gutenberg'in matbaası 1450'lerde kitap basmaya başladı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Printing press"
   },
   {
    "q": "Mutfakta hangisi önce kullanıldı?",
@@ -128,7 +135,8 @@
    ],
    "a": 0,
    "why": "Toprak kaplar binlerce yıl önce yapılmaya başlandı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Earthenware pottery"
   },
   {
    "q": "Zamanı ölçmek için hangisi önce kullanıldı?",
@@ -140,7 +148,8 @@
    ],
    "a": 0,
    "why": "Güneş saatleri antik Mısır'da bile kullanılıyordu.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Sundial"
   },
   {
    "q": "Denizde hangisi önce kullanıldı?",
@@ -153,7 +162,8 @@
    "a": 0,
    "why": "Yelkenli gemiler binlerce yıldır denizlerde.",
    "lvl": "easy",
-   "bubble_reveal": "Rüzgâr bedava, yelken fora!"
+   "bubble_reveal": "Rüzgâr bedava, yelken fora!",
+   "img": "Sailing ship"
   },
   {
    "q": "19. yüzyıl icatlarından hangisi önce geldi?",
@@ -165,7 +175,8 @@
    ],
    "a": 0,
    "why": "İlk kalıcı fotoğraf 1820'lerde çekildi.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Daguerreotype camera"
   },
   {
    "q": "Raylı ulaşımda hangisi önce ortaya çıktı?",
@@ -177,7 +188,8 @@
    ],
    "a": 0,
    "why": "İlk buharlı lokomotif 1804'te raylarda çalıştı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Steam locomotive"
   },
   {
    "q": "Gökyüzüne çıkışta hangisi önce gerçekleşti?",
@@ -189,7 +201,8 @@
    ],
    "a": 0,
    "why": "Montgolfier kardeşlerin balonu 1783'te havalandı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Hot air balloon"
   },
   {
    "q": "Tıpta hangisi önce kullanılmaya başlandı?",
@@ -201,7 +214,8 @@
    ],
    "a": 0,
    "why": "Edward Jenner çiçek aşısını 1796'da geliştirdi.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Vaccine vial"
   },
   {
    "q": "Görmeye yardımcı aletlerden hangisi önce çıktı?",
@@ -213,7 +227,8 @@
    ],
    "a": 0,
    "why": "Gözlük 13. yüzyılın sonlarında İtalya'da ortaya çıktı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Antique spectacles"
   },
   {
    "q": "Hesap yapmak için hangisi önce kullanıldı?",
@@ -225,7 +240,8 @@
    ],
    "a": 0,
    "why": "Abaküs binlerce yıldır hesap için kullanılıyor.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Abacus"
   },
   {
    "q": "Kalemler arasında hangisi önce kullanıldı?",
@@ -237,7 +253,8 @@
    ],
    "a": 0,
    "why": "Tüy kalemler Orta Çağ boyunca yaygın biçimde kullanıldı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Quill pen"
   },
   {
    "q": "Ev aletlerinden hangisi önce icat edildi?",
@@ -249,7 +266,8 @@
    ],
    "a": 0,
    "why": "Dikiş makinesi 1800'lerin ilk yarısında geliştirildi.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Antique sewing machine"
   },
   {
    "q": "Oyunlardan hangisi en eskidir?",
@@ -262,7 +280,8 @@
    "a": 0,
    "why": "Satrancın kökeni yaklaşık 1500 yıl öncesine dayanır.",
    "lvl": "medium",
-   "bubble_ask": "Şah mı, mat mı?"
+   "bubble_ask": "Şah mı, mat mı?",
+   "img": "Chess pieces"
   },
   {
    "q": "Bilimde hangisi önce keşfedildi?",
@@ -274,7 +293,8 @@
    ],
    "a": 0,
    "why": "William Harvey kan dolaşımını 1628'de tanımladı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Anatomy heart drawing"
   },
   {
    "q": "Çin kökenli bu buluşlardan hangisi en eskidir?",
@@ -287,7 +307,8 @@
    "a": 0,
    "why": "Kâğıt Çin'de MÖ 2. yüzyılda bile üretiliyordu.",
    "lvl": "hard",
-   "fact": "Çin kaynakları kâğıt yapımını geliştiren kişi olarak MS 105 yılında Cai Lun'u anar."
+   "fact": "Çin kaynakları kâğıt yapımını geliştiren kişi olarak MS 105 yılında Cai Lun'u anar.",
+   "img": "Papermaking"
   },
   {
    "q": "Coğrafi keşiflerden hangisi önce gerçekleşti?",
@@ -300,7 +321,8 @@
    "a": 0,
    "why": "Kolomb 1492'de Amerika kıtasına ulaştı.",
    "lvl": "hard",
-   "bubble_reveal": "Kolomb erken kalkmış!"
+   "bubble_reveal": "Kolomb erken kalkmış!",
+   "img": "Santa María replica"
   },
   {
    "q": "Kimyada hangi element önce keşfedildi?",
@@ -313,7 +335,8 @@
    "a": 0,
    "why": "Oksijen 1770'lerde keşfedildi.",
    "lvl": "hard",
-   "fact": "Helyum önce Güneş ışığında, 1868'deki bir tutulma sırasında fark edildi; Dünya'da sonra bulundu."
+   "fact": "Helyum önce Güneş ışığında, 1868'deki bir tutulma sırasında fark edildi; Dünya'da sonra bulundu.",
+   "img": "Oxygen tank"
   },
   {
    "q": "Elektrikle ilgili icatlardan hangisi önce geldi?",
@@ -325,7 +348,8 @@
    ],
    "a": 0,
    "why": "Benjamin Franklin paratoneri 1750'lerde geliştirdi.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Lightning rod"
   },
   {
    "q": "Giyimde hangisi önce kullanıldı?",
@@ -337,7 +361,8 @@
    ],
    "a": 0,
    "why": "Düğme yüzyıllardır kullanılırken fermuar 1910'larda çıktı.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Buttons"
   },
   {
    "q": "Dikkat: bu tıbbi buluşlardan hangisi EN YENİDİR?",
@@ -350,7 +375,8 @@
    "a": 0,
    "why": "İlk insandan insana kalp nakli 1967'de yapıldı.",
    "lvl": "hard",
-   "bubble_ask": "Bu sefer tersten soruyorum!"
+   "bubble_ask": "Bu sefer tersten soruyorum!",
+   "img": "Operating theatre"
   },
   {
    "q": "Bunlardan hangisi önce ortaya çıktı?",
@@ -363,7 +389,8 @@
    "a": 0,
    "why": "Elisha Otis güvenlik frenli asansörünü 1850'lerde tanıttı.",
    "lvl": "expert",
-   "fact": "Otis, 1854'te New York'ta asansörün halatını kestirip frenin çalıştığını herkesin önünde gösterdi."
+   "fact": "Otis, 1854'te New York'ta asansörün halatını kestirip frenin çalıştığını herkesin önünde gösterdi.",
+   "img": "Otis elevator"
   },
   {
    "q": "Görüntü teknolojilerinden hangisi önce geldi?",
@@ -375,7 +402,8 @@
    ],
    "a": 0,
    "why": "Lumière kardeşler sinematografı 1895'te tanıttı.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Cinématographe"
   },
   {
    "q": "1860-1880 arası icatlardan hangisi en önce geldi?",
@@ -387,7 +415,8 @@
    ],
    "a": 0,
    "why": "Sholes ve Glidden'in daktilosu 1868'de patentlendi.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Antique typewriter"
   },
   {
    "q": "Bu bilgin ve mucitlerden hangisi en önce yaşadı?",
@@ -402,7 +431,8 @@
    "lvl": "expert",
    "bubble_ask": "Son soru, robotların atası geliyor!",
    "bubble_reveal": "Zaman çizelgesini tamamladın!",
-   "fact": "El-Cezerî'nin 1206'da bitirdiği kitapta su saatleri ve otomatik makineler anlatılır."
+   "fact": "El-Cezerî'nin 1206'da bitirdiği kitapta su saatleri ve otomatik makineler anlatılır.",
+   "img": "Elephant clock al-Jazari"
   }
  ],
  "reel_picks": [

@@ -300,10 +300,10 @@ def manifest_entries(S, files, day, row):
         e["slot"] = S.get("_slot", "")
     return E
 
-def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True):
+def build(day, langs=("tr", "en"), offline_sets=None, out_root=None, record=True, slots=("", "b")):
     out = os.path.join(out_root or os.path.join(ROOT, "out"), str(day)); os.makedirs(out, exist_ok=True)
     manifest = None
-    for slot in ("", "b"):  # günün ana videosu + ikinci video (calendar_b.csv / sets/*_b.json)
+    for slot in slots:  # günün ana videosu + ikinci video (calendar_b.csv / sets/*_b.json)
         row = calendar_row(day, slot)
         if row is None:
             continue
@@ -387,12 +387,13 @@ def main():
     ap.add_argument("--date"); ap.add_argument("--langs", default="tr,en")
     ap.add_argument("--offline-set", action="append", default=[], help="yapay zekasız test için hazır set (dil dosya adından)")
     ap.add_argument("--out"); ap.add_argument("--no-record", action="store_true")
+    ap.add_argument("--slots", default=",b", help='üretilecek yuvalar: "" = ana video, "b" = ikinci video (ör. --slots "")')
     a = ap.parse_args()
     day = date.fromisoformat(a.date) if a.date else (datetime.now(TZ) + timedelta(days=CFG["review"]["build_days_ahead"])).date()
     offline = {}
     for pth in a.offline_set:
         offline["en" if "_en" in os.path.basename(pth) else "tr"] = pth
-    build(day, tuple(a.langs.split(",")), offline or None, a.out, record=not a.no_record)
+    build(day, tuple(a.langs.split(",")), offline or None, a.out, record=not a.no_record, slots=tuple(a.slots.split(",")))
 
 if __name__ == "__main__":
     main()
