@@ -72,7 +72,10 @@ def frame_hook(t, S, T, n):
 def frame_q(t, S, T, q, idx, n, reveal, final, R=0.0):
     t_anim = t; t = t - R  # R: seslendirmede soru okunurken sayaç bekler
     has_img = bool(q.get("_img"))
-    img = (Q.blur_bg(q["_img"], (W, H), 0.3) if has_img else BG).copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    hide = 1.0 if (t < T_ASK or final) else max(0.0, 1 - ease((t - T_ASK) / 0.5))  # cevap gelene kadar fotoğraf gizli
+    img = (Q.blur_bg(q["_img"], (W, H), 0.3) if has_img else BG).copy()
+    if has_img and hide > 0: img = Image.blend(img, BG.copy().convert(img.mode), 0.7 * hide)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     header(img, d, S)
     # soru etiketi
     lvl = MODE["level"]
@@ -83,7 +86,7 @@ def frame_q(t, S, T, q, idx, n, reveal, final, R=0.0):
     # soru
     if has_img:  # fotoğraf üstte, sayaç fotoğrafın sağ alt köşesinde, soru altında
         z = 0 if (t < T_ASK or final) else 14 * ease((t - T_ASK) / 0.4)
-        Q.photo_panel(img, (int(90 - z), int(400 - z), int(990 + z), int(900 + z)), q["_img"], None, ease(t_anim / 0.45), 0)
+        Q.photo_panel(img, (int(90 - z), int(400 - z), int(990 + z), int(900 + z)), q["_img"], None, ease(t_anim / 0.45), 0, hide)
         fq = font(F_BOLD, 62); lines = wrap(d, q["q"], fq, 900)
         while len(lines) > 3 and fq.size > 44: fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, 900)
         k = ease(t_anim / 0.35); y = 960

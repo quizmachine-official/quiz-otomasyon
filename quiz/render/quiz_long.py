@@ -240,6 +240,17 @@ def _photo(path, size):
         _PHOTO[k] = im.crop((x, y, x + w, y + h)).convert("RGBA")
     return _PHOTO[k]
 
+_HID = {}
+
+def _hidden(path, size):
+    """Soru sorulurken fotoğraf cevabı ele vermesin: çok bulanık + karartılmış hali (cevapta netleşir)."""
+    k = (path, size)
+    if k not in _HID:
+        w, h = size; ph = _photo(path, size).convert("RGB")
+        sm = ph.resize((max(2, w // 50), max(2, h // 50)), Image.BILINEAR).resize((w, h), Image.BICUBIC).filter(ImageFilter.GaussianBlur(10))
+        _HID[k] = Image.blend(sm, Image.new("RGB", (w, h), (8, 12, 30)), 0.45).convert("RGBA")
+    return _HID[k]
+
 _BLUR = {}
 
 def blur_bg(path, size, dark=0.35):
@@ -254,18 +265,24 @@ def blur_bg(path, size, dark=0.35):
         _BLUR[k] = ImageEnhance.Brightness(im).enhance(dark).convert("RGBA")
     return _BLUR[k]
 
-def photo_panel(img, box, path, path_r, a, rev):
+def photo_panel(img, box, path, path_r, a, rev, hide=0.0):
     """Yuvarlak köşeli fotoğraf çerçevesi; cevapta (rev) varsa cevap görseline geçer."""
     x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0
     if a <= 0: return
     ph = _photo(path, (w, h))
     if path_r and rev > 0:
         ph = Image.blend(ph, _photo(path_r, (w, h)), min(1.0, rev))
+    if hide > 0:
+        ph = Image.blend(ph, _hidden(path, (w, h)), min(1.0, hide))
     m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 34, fill=int(255 * a))
     sh = Image.new("RGBA", (w + 80, h + 80), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((40, 52, w + 40, h + 52), 34, fill=(0, 0, 0, int(150 * a)))
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (x0 - 40, y0 - 40))
     img.paste(ph, (x0, y0), m)
-    fr = Image.new("RGBA", (w, h), (0, 0, 0, 0)); ImageDraw.Draw(fr).rounded_rectangle((0, 0, w - 1, h - 1), 34, outline=(255, 255, 255, int(200 * a)), width=4)
+    fr = Image.new("RGBA", (w, h), (0, 0, 0, 0)); fd = ImageDraw.Draw(fr)
+    fd.rounded_rectangle((0, 0, w - 1, h - 1), 34, outline=(255, 255, 255, int(200 * a)), width=4)
+    if hide > 0:  # ortada büyük soru işareti
+        fqm = font(F_BOLD, int(min(w, h) * 0.55)); al = int(235 * a * min(1.0, hide))
+        fd.text((w / 2, h / 2), "?", font=fqm, fill=(255, 255, 255, al), anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0, int(al * 0.5)))
     img.alpha_composite(fr, (x0, y0))
 
 def frame_question(t, S, qi, R=0.0, TA=None):
@@ -275,13 +292,16 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     TA = TA or T_ASK; tm = t - R
     voiced = bool(S.get("_vod"))
     has_img = bool(q.get("_img"))
-    img = (blur_bg(q["_img"], (W, H)) if has_img else BG).copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    top_bar(img, d, S, qi, q["lvl"])
     asking = tm < TA
+    hide = 1.0 if asking else max(0.0, 1 - ease((tm - TA) / 0.5))  # cevap gelene kadar fotoğraf gizli
+    img = (blur_bg(q["_img"], (W, H)) if has_img else BG).copy()
+    if has_img and hide > 0: img = Image.blend(img, BG.copy().convert(img.mode), 0.7 * hide)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    top_bar(img, d, S, qi, q["lvl"])
 
     if has_img:  # görselli düzen: arkada bulanık fotoğraf, solda net fotoğraf, sağda soru + sayaç, altta şıklar
         z = 0 if asking else 20 * ease((tm - TA) / 0.4)  # cevapta fotoğraf hafifçe büyür (değişmez)
-        photo_panel(img, (int(110 - z), int(190 - z * 0.8), int(880 + z), int(680 + z * 0.8)), q["_img"], None, ease(t / 0.45), 0)
+        photo_panel(img, (int(110 - z), int(190 - z * 0.8), int(880 + z), int(680 + z * 0.8)), q["_img"], None, ease(t / 0.45), 0, hide)
         fq = font(F_BOLD, 54); lines = wrap(d, q["q"], fq, 860)
         while len(lines) > 4 and fq.size > 40:
             fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, 860)
