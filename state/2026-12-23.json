@@ -78,7 +78,8 @@
    "channel": "tr",
    "slot": "b",
    "at": "2026-12-22T22:32:47.036808+03:00",
-   "playlisted": true
+   "playlisted": true,
+   "commented": "2026-12-23T16:49:52.454951+03:00"
   },
   "instagram:tr:story:2026-12-23T10:00:00+03:00": {
    "id": "18120530444036768",
@@ -105,8 +106,25 @@
    "id": "18120923752830647",
    "channel": "tr",
    "at": "2026-12-23T14:30:42.142738+03:00"
+  },
+  "instagram:en:story:2026-12-23T16:00:00+03:00": {
+   "id": "18384959152245286",
+   "channel": "en",
+   "at": "2026-12-23T16:48:02.708186+03:00"
+  },
+  "instagram:en:story:2026-12-23T16:00:01+03:00": {
+   "id": "18084977018389545",
+   "channel": "en",
+   "at": "2026-12-23T16:48:02.708186+03:00"
+  },
+  "instagram:en:story:2026-12-23T16:00:02+03:00": {
+   "id": "18125639348516757",
+   "channel": "en",
+   "at": "2026-12-23T16:48:02.708186+03:00"
   }
  },
- "errors": [],
+ "errors": [
+  "instagram:tr:reel:2026-12-23T16:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-23/2026-12-23_tr_b_reel_medium.mp4'"
+ ],
  "cancelled": false
 }
