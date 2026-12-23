@@ -44,7 +44,8 @@
    "why": "18 + 25 = 43.",
    "lvl": "easy",
    "bubble_ask": "Calculators away, let's go!",
-   "bubble_reveal": "Warmed up!"
+   "bubble_reveal": "Warmed up!",
+   "img": "Abacus"
   },
   {
    "q": "What is 6 × 8?",
@@ -56,7 +57,8 @@
    ],
    "a": 2,
    "why": "6 × 8 = 48.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Electronic calculator"
   },
   {
    "q": "What is 100 − 64?",
@@ -68,7 +70,8 @@
    ],
    "a": 1,
    "why": "100 − 64 = 36.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Chalkboard equations"
   },
   {
    "q": "What is 63 ÷ 7?",
@@ -80,7 +83,8 @@
    ],
    "a": 2,
    "why": "7 × 9 = 63, so the answer is 9.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Soroban"
   },
   {
    "q": "What is 50 × 4?",
@@ -92,7 +96,8 @@
    ],
    "a": 2,
    "why": "Four fifties make 200.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Multiplication table"
   },
   {
    "q": "What is 14 + 16 + 9?",
@@ -104,7 +109,8 @@
    ],
    "a": 1,
    "why": "14 + 16 = 30, plus 9 is 39.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Dice"
   },
   {
    "q": "What is half of 86?",
@@ -116,7 +122,8 @@
    ],
    "a": 1,
    "why": "Half of 80 is 40, half of 6 is 3: 43.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Rubik's Cube"
   },
   {
    "q": "What is 500 − 125?",
@@ -128,7 +135,8 @@
    ],
    "a": 2,
    "why": "500 − 125 = 375.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Coins"
   },
   {
    "q": "How many minutes are in three quarters of an hour?",
@@ -141,7 +149,8 @@
    "a": 2,
    "why": "A quarter hour is 15 minutes; 3 × 15 = 45.",
    "lvl": "easy",
-   "bubble_reveal": "Perfect time for a tea break!"
+   "bubble_reveal": "Perfect time for a tea break!",
+   "img": "Clock face"
   },
   {
    "q": "What is 12 × 11?",
@@ -153,7 +162,8 @@
    ],
    "a": 2,
    "why": "12 × 10 = 120, plus 12 is 132.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Ruler"
   },
   {
    "q": "What is 25 × 25?",
@@ -166,7 +176,8 @@
    "a": 2,
    "why": "25 × 25 = 625.",
    "lvl": "medium",
-   "bubble_ask": "Squares incoming, ready?"
+   "bubble_ask": "Squares incoming, ready?",
+   "img": "Compass drawing tool"
   },
   {
    "q": "What is 168 ÷ 12?",
@@ -178,7 +189,8 @@
    ],
    "a": 1,
    "why": "12 × 14 = 168.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Protractor"
   },
   {
    "q": "What is 20% of 90?",
@@ -190,7 +202,8 @@
    ],
    "a": 1,
    "why": "10% of 90 is 9, so 20% is 18.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Graph paper"
   },
   {
    "q": "What is 46 + 37 + 54?",
@@ -202,7 +215,8 @@
    ],
    "a": 2,
    "why": "46 + 54 = 100, plus 37 is 137.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Tally marks"
   },
   {
    "q": "What is 6² + 8²?",
@@ -214,7 +228,8 @@
    ],
    "a": 2,
    "why": "36 + 64 = 100.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Pythagorean theorem"
   },
   {
    "q": "What is two-thirds of 75?",
@@ -226,7 +241,8 @@
    ],
    "a": 1,
    "why": "75 ÷ 3 = 25, and 25 × 2 = 50.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Pizza slices"
   },
   {
    "q": "What is 1001 − 99?",
@@ -238,7 +254,8 @@
    ],
    "a": 1,
    "why": "1001 − 100 = 901, plus 1 is 902.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Sudoku"
   },
   {
    "q": "What is 35 × 4?",
@@ -250,7 +267,8 @@
    ],
    "a": 2,
    "why": "35 × 2 = 70, doubled is 140.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Hourglass"
   },
   {
    "q": "A train goes 80 km/h for 1.5 hours. How far does it travel, in km?",
@@ -262,7 +280,8 @@
    ],
    "a": 2,
    "why": "80 km in one hour plus 40 km in half an hour: 120.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Speedometer"
   },
   {
    "q": "What is 3⁵?",
@@ -275,7 +294,8 @@
    "a": 2,
    "why": "3 × 3 × 3 × 3 × 3 = 243.",
    "lvl": "medium",
-   "bubble_reveal": "Powerful work!"
+   "bubble_reveal": "Powerful work!",
+   "img": "Chessboard"
   },
   {
    "q": "What is 250 × 16?",
@@ -288,7 +308,8 @@
    "a": 1,
    "why": "250 × 4 = 1000, so 250 × 16 = 4000.",
    "lvl": "hard",
-   "fact": "250 is a quarter of 1,000, so multiplying by 250 is the same as multiplying by 1,000 and dividing by 4."
+   "fact": "250 is a quarter of 1,000, so multiplying by 250 is the same as multiplying by 1,000 and dividing by 4.",
+   "img": "Slide rule"
   },
   {
    "q": "What is 19 × 7?",
@@ -300,7 +321,8 @@
    ],
    "a": 2,
    "why": "20 × 7 = 140, minus 7 is 133.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Pascal's triangle"
   },
   {
    "q": "What is the sum of all whole numbers from 1 to 20?",
@@ -313,7 +335,8 @@
    "a": 2,
    "why": "20 × 21 ÷ 2 = 210.",
    "lvl": "hard",
-   "fact": "The sum 1 to n equals n × (n + 1) ÷ 2, a shortcut credited to the young Carl Friedrich Gauss."
+   "fact": "The sum 1 to n equals n × (n + 1) ÷ 2, a shortcut credited to the young Carl Friedrich Gauss.",
+   "img": "Tangram"
   },
   {
    "q": "What is 55 × 11?",
@@ -326,7 +349,8 @@
    "a": 2,
    "why": "55 × 10 = 550, plus 55 is 605.",
    "lvl": "hard",
-   "fact": "Quick trick for ×11 with two digits: add the digits and put the sum in the middle, carrying if needed."
+   "fact": "Quick trick for ×11 with two digits: add the digits and put the sum in the middle, carrying if needed.",
+   "img": "Euclid's Elements"
   },
   {
    "q": "An $80 jacket is 25% off. What is the sale price, in dollars?",
@@ -338,7 +362,8 @@
    ],
    "a": 1,
    "why": "25% of 80 is 20, and 80 − 20 = 60.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Price tag"
   },
   {
    "q": "Add one quarter and two thirds (1/4 + 2/3). What do you get?",
@@ -351,7 +376,8 @@
    "a": 2,
    "why": "Use twelfths: 3/12 + 8/12 = 11/12.",
    "lvl": "hard",
-   "bubble_ask": "Fractions! Find a common denominator!"
+   "bubble_ask": "Fractions! Find a common denominator!",
+   "img": "Measuring cups"
   },
   {
    "q": "What is 101 × 99?",
@@ -364,7 +390,8 @@
    "a": 2,
    "why": "(100 + 1)(100 − 1) = 10000 − 1 = 9999.",
    "lvl": "expert",
-   "fact": "(a + b)(a − b) = a² − b², which makes products like 101 × 99 easy to do in your head."
+   "fact": "(a + b)(a − b) = a² − b², which makes products like 101 × 99 easy to do in your head.",
+   "img": "Nautilus shell"
   },
   {
    "q": "What is 16 × 24?",
@@ -376,7 +403,8 @@
    ],
    "a": 2,
    "why": "16 × 24 = 20² − 4² = 400 − 16 = 384.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Arithmometer"
   },
   {
    "q": "If 5x − 8 = 37, what is x?",
@@ -388,7 +416,8 @@
    ],
    "a": 2,
    "why": "5x = 45, so x = 9.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Parthenon"
   },
   {
    "q": "What is 2¹⁰?",
@@ -402,7 +431,8 @@
    "why": "Doubling 2 ten times gives 1,024.",
    "lvl": "expert",
    "bubble_ask": "Final question, biggest number!",
-   "bubble_reveal": "You're a human calculator!"
+   "bubble_reveal": "You're a human calculator!",
+   "img": "Mathematical Bridge"
   }
  ],
  "reel_picks": [

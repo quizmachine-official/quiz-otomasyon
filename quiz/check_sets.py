@@ -32,6 +32,12 @@ def main(paths):
             if any(db.jaccard(k, o) >= 0.6 for o in week[lang]):
                 errs.append(f"haftanın başka bir setiyle tekrar: {q.get('q')}")
             week[lang].append(k)
+        qs = G.get("questions") or []
+        noimg = [i + 1 for i, q in enumerate(qs) if not (q.get("img") or "").strip()]
+        if noimg: errs.append(f"görsel aramasız (img) sorular: {noimg} — her soruya farklı bir img yazılmalı")
+        imgs = [q.get("img", "").strip().lower() for q in qs if q.get("img")]
+        if len(imgs) - len(set(imgs)) > 2: errs.append("img aramalarının çoğu tekrar ediyor; her soruya ayrı görsel seç")
+        if not (G.get("thumb_img") or (G.get("meta") or {}).get("thumb_img")): errs.append("thumb_img (kapak görseli) eksik")
         if errs:
             ok = False; print(f"✗ {p}"); [print("   -", e) for e in errs]
         else:

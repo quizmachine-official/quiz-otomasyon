@@ -44,7 +44,8 @@
    "why": "Austen's novel was published in 1813.",
    "lvl": "easy",
    "bubble_ask": "First chapter, let's begin!",
-   "bubble_reveal": "A truth universally acknowledged!"
+   "bubble_reveal": "A truth universally acknowledged!",
+   "img": "Jane Austen's House Chawton"
   },
   {
    "q": "Who wrote 'Oliver Twist'?",
@@ -56,7 +57,8 @@
    ],
    "a": 0,
    "why": "Oliver Twist follows an orphan in Victorian London.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Victorian London street"
   },
   {
    "q": "Who wrote 'The Adventures of Tom Sawyer'?",
@@ -68,7 +70,8 @@
    ],
    "a": 0,
    "why": "Tom Sawyer grows up beside the Mississippi River.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Mississippi River Hannibal"
   },
   {
    "q": "Who wrote the novel 'Frankenstein'?",
@@ -80,7 +83,8 @@
    ],
    "a": 0,
    "why": "Mary Shelley published Frankenstein in 1818.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Villa Diodati"
   },
   {
    "q": "Who created the detective Sherlock Holmes?",
@@ -92,7 +96,8 @@
    ],
    "a": 0,
    "why": "Holmes first appeared in 'A Study in Scarlet' in 1887.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "221B Baker Street"
   },
   {
    "q": "Who wrote 'Alice's Adventures in Wonderland'?",
@@ -104,7 +109,8 @@
    ],
    "a": 0,
    "why": "Lewis Carroll was the pen name of Charles Dodgson.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Christ Church Oxford"
   },
   {
    "q": "The 'Iliad' and the 'Odyssey' are credited to which poet?",
@@ -117,7 +123,8 @@
    "a": 0,
    "why": "These Greek epics are traditionally credited to Homer.",
    "lvl": "easy",
-   "bubble_reveal": "Truly epic!"
+   "bubble_reveal": "Truly epic!",
+   "img": "Troy archaeological site"
   },
   {
    "q": "Who wrote 'Treasure Island'?",
@@ -129,7 +136,8 @@
    ],
    "a": 0,
    "why": "Treasure Island gave us Long John Silver.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Treasure chest"
   },
   {
    "q": "Who wrote 'Little Women'?",
@@ -141,7 +149,8 @@
    ],
    "a": 0,
    "why": "Little Women follows the four March sisters.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Orchard House Concord"
   },
   {
    "q": "Who wrote 'Don Quixote'?",
@@ -153,7 +162,8 @@
    ],
    "a": 0,
    "why": "Don Quixote tilts at windmills he thinks are giants.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Consuegra windmills"
   },
   {
    "q": "Who wrote 'War and Peace'?",
@@ -166,7 +176,8 @@
    "a": 0,
    "why": "Tolstoy's epic is set during Napoleon's wars with Russia.",
    "lvl": "medium",
-   "bubble_reveal": "That's a heavy book, well done!"
+   "bubble_reveal": "That's a heavy book, well done!",
+   "img": "Yasnaya Polyana"
   },
   {
    "q": "Who wrote 'Les Misérables'?",
@@ -178,7 +189,8 @@
    ],
    "a": 0,
    "why": "Hugo's novel follows the former convict Jean Valjean.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Notre-Dame de Paris"
   },
   {
    "q": "Who wrote 'Moby-Dick'?",
@@ -190,7 +202,8 @@
    ],
    "a": 0,
    "why": "Moby-Dick follows Captain Ahab's hunt for a white whale.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Sperm whale"
   },
   {
    "q": "Who wrote 'The Divine Comedy'?",
@@ -202,7 +215,8 @@
    ],
    "a": 0,
    "why": "Dante's poem journeys through Hell, Purgatory and Paradise.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Florence Cathedral"
   },
   {
    "q": "Who wrote 'Wuthering Heights'?",
@@ -215,7 +229,8 @@
    "a": 0,
    "why": "It was Emily Brontë's only novel.",
    "lvl": "medium",
-   "fact": "Emily Brontë first published Wuthering Heights under the pen name Ellis Bell."
+   "fact": "Emily Brontë first published Wuthering Heights under the pen name Ellis Bell.",
+   "img": "Top Withens Yorkshire"
   },
   {
    "q": "Who wrote 'Crime and Punishment'?",
@@ -227,7 +242,8 @@
    ],
    "a": 0,
    "why": "The novel follows Raskolnikov in St Petersburg.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Saint Petersburg canal"
   },
   {
    "q": "Who wrote 'The Three Musketeers'?",
@@ -239,7 +255,8 @@
    ],
    "a": 0,
    "why": "Its heroes' motto is 'All for one, one for all'.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Château d'If"
   },
   {
    "q": "Who wrote the novel 'Dracula'?",
@@ -251,7 +268,8 @@
    ],
    "a": 0,
    "why": "Bram Stoker published Dracula in 1897.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Bran Castle"
   },
   {
    "q": "Who wrote 'Robinson Crusoe'?",
@@ -263,7 +281,8 @@
    ],
    "a": 0,
    "why": "Crusoe spends years shipwrecked on an island.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Robinson Crusoe Island"
   },
   {
    "q": "Who wrote 'Gulliver's Travels'?",
@@ -275,7 +294,8 @@
    ],
    "a": 0,
    "why": "Gulliver visits tiny Lilliput and giant Brobdingnag.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "St Patrick's Cathedral Dublin"
   },
   {
    "q": "Who wrote 'Madame Bovary'?",
@@ -287,7 +307,8 @@
    ],
    "a": 0,
    "why": "Flaubert's novel was published in 1857.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Rouen Cathedral"
   },
   {
    "q": "Who wrote 'The Canterbury Tales'?",
@@ -300,7 +321,8 @@
    "a": 0,
    "why": "Pilgrims tell stories on the way to Canterbury.",
    "lvl": "hard",
-   "fact": "Chaucer wrote The Canterbury Tales in Middle English in the late 1300s."
+   "fact": "Chaucer wrote The Canterbury Tales in Middle English in the late 1300s.",
+   "img": "Canterbury Cathedral"
   },
   {
    "q": "Which German writer wrote the drama 'Faust'?",
@@ -312,7 +334,8 @@
    ],
    "a": 0,
    "why": "Goethe worked on Faust for most of his life.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Weimar"
   },
   {
    "q": "Who wrote 'The Metamorphosis', where a man wakes up as an insect?",
@@ -325,7 +348,8 @@
    "a": 0,
    "why": "Kafka's Gregor Samsa wakes up transformed.",
    "lvl": "hard",
-   "bubble_ask": "Don't bug out on this one!"
+   "bubble_ask": "Don't bug out on this one!",
+   "img": "Stag beetle"
   },
   {
    "q": "Who wrote the epic poem 'Paradise Lost'?",
@@ -337,7 +361,8 @@
    ],
    "a": 0,
    "why": "Milton's epic retells the fall of Adam and Eve.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Milton's Cottage"
   },
   {
    "q": "Who wrote the verse novel 'Eugene Onegin'?",
@@ -349,7 +374,8 @@
    ],
    "a": 0,
    "why": "Pushkin is often called the father of Russian literature.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Winter Palace"
   },
   {
    "q": "Who narrates the frame story of 'One Thousand and One Nights'?",
@@ -361,7 +387,8 @@
    ],
    "a": 0,
    "why": "Scheherazade tells a new tale each night to stay alive.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Brass oil lamp"
   },
   {
    "q": "Which poet wrote the Persian epic 'Shahnameh'?",
@@ -374,7 +401,8 @@
    "a": 0,
    "why": "The Shahnameh is the national epic of Iran.",
    "lvl": "expert",
-   "fact": "Ferdowsi spent about 30 years writing the Shahnameh, finishing it around 1010."
+   "fact": "Ferdowsi spent about 30 years writing the Shahnameh, finishing it around 1010.",
+   "img": "Tomb of Ferdowsi"
   },
   {
    "q": "Who wrote 'The Tale of Genji', often called the first novel?",
@@ -387,7 +415,8 @@
    "a": 0,
    "why": "Murasaki Shikibu was a lady at Japan's imperial court.",
    "lvl": "expert",
-   "fact": "The Tale of Genji was written in Japan in the early 11th century, about 1,000 years ago."
+   "fact": "The Tale of Genji was written in Japan in the early 11th century, about 1,000 years ago.",
+   "img": "Byōdō-in"
   },
   {
    "q": "Under which pen name did Mary Ann Evans write 'Middlemarch'?",
@@ -401,7 +430,8 @@
    "why": "She used a male pen name to be taken seriously.",
    "lvl": "expert",
    "bubble_ask": "Last page, final chapter!",
-   "bubble_reveal": "Bookworm status: confirmed!"
+   "bubble_reveal": "Bookworm status: confirmed!",
+   "img": "Warwickshire countryside"
   }
  ],
  "reel_picks": [

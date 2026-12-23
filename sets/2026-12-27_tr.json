@@ -44,7 +44,8 @@
    "why": "Her takım sahada kaleci dahil 11 oyuncuyla oynar.",
    "lvl": "easy",
    "bubble_ask": "Düdük çaldı, ilk soru!",
-   "bubble_reveal": "Gol gibi başlangıç!"
+   "bubble_reveal": "Gol gibi başlangıç!",
+   "img": "Football pitch aerial"
   },
   {
    "q": "Normal süreli bir futbol maçı kaç dakikadır?",
@@ -56,7 +57,8 @@
    ],
    "a": 2,
    "why": "Maç 45'er dakikalık iki devreden oluşur.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Stopwatch"
   },
   {
    "q": "Ceza sahasında topu eliyle tutabilen oyuncu hangisidir?",
@@ -68,7 +70,8 @@
    ],
    "a": 0,
    "why": "Kaleci, kendi ceza sahasında topu eliyle oynayabilir.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Goalkeeper gloves"
   },
   {
    "q": "Aynı maçta ikinci sarı kartı gören oyuncuya ne olur?",
@@ -80,7 +83,8 @@
    ],
    "a": 0,
    "why": "İki sarı kart, kırmızı karta dönüşür.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Red card football"
   },
   {
    "q": "Efsane futbolcu Pelé hangi ülkenin oyuncusuydu?",
@@ -92,7 +96,8 @@
    ],
    "a": 0,
    "why": "Pelé, Brezilya Milli Takımı'nın efsanesidir.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Maracanã Stadium"
   },
   {
    "q": "Hakemin oyunu durdurmak için kullandığı alet hangisidir?",
@@ -104,7 +109,8 @@
    ],
    "a": 0,
    "why": "Hakem oyunu düdükle başlatır ve durdurur.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Referee whistle"
   },
   {
    "q": "FIFA Dünya Kupası kaç yılda bir düzenlenir?",
@@ -116,7 +122,8 @@
    ],
    "a": 2,
    "why": "Dünya Kupası 4 yılda bir yapılır.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "FIFA World Cup Trophy"
   },
   {
    "q": "Diego Maradona hangi ülkenin efsane futbolcusudur?",
@@ -128,7 +135,8 @@
    ],
    "a": 0,
    "why": "Maradona, 1986'da Arjantin'i dünya şampiyonu yaptı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "La Bombonera"
   },
   {
    "q": "Futbolda 'hat-trick' ne anlama gelir?",
@@ -140,7 +148,8 @@
    ],
    "a": 0,
    "why": "Bir oyuncunun aynı maçta 3 gol atmasına hat-trick denir.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Football goal net"
   },
   {
    "q": "Modern futbolun kuralları ilk kez hangi ülkede yazıldı?",
@@ -152,7 +161,8 @@
    ],
    "a": 0,
    "why": "İngiltere Futbol Federasyonu 1863'te kuralları yazdı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Wembley Stadium"
   },
   {
    "q": "İlk FIFA Dünya Kupası hangi ülkede düzenlendi?",
@@ -166,7 +176,8 @@
    "why": "İlk Dünya Kupası 1930'da Uruguay'da oynandı.",
    "lvl": "medium",
    "bubble_ask": "Tarih yolculuğu başlıyor!",
-   "fact": "1930'daki ilk Dünya Kupası'nı ev sahibi Uruguay, finalde Arjantin'i 4-2 yenerek kazandı."
+   "fact": "1930'daki ilk Dünya Kupası'nı ev sahibi Uruguay, finalde Arjantin'i 4-2 yenerek kazandı.",
+   "img": "Estadio Centenario"
   },
   {
    "q": "Türkiye 2002 Dünya Kupası'nı kaçıncı sırada bitirdi?",
@@ -178,7 +189,8 @@
    ],
    "a": 0,
    "why": "Türkiye, üçüncülük maçında Güney Kore'yi 3-2 yendi.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Daegu Stadium"
   },
   {
    "q": "Galatasaray UEFA Kupası'nı hangi yıl kazandı?",
@@ -191,7 +203,8 @@
    "a": 2,
    "why": "Galatasaray finalde Arsenal'i penaltılarla yendi.",
    "lvl": "medium",
-   "fact": "Galatasaray, 2000'de UEFA Kupası ve UEFA Süper Kupası'nı kazanan ilk Türk takımı oldu."
+   "fact": "Galatasaray, 2000'de UEFA Kupası ve UEFA Süper Kupası'nı kazanan ilk Türk takımı oldu.",
+   "img": "Parken Stadium"
   },
   {
    "q": "Maradona'nın 'Tanrı'nın Eli' golü hangi takıma atıldı?",
@@ -204,7 +217,8 @@
    "a": 0,
    "why": "Gol, 1986 Dünya Kupası çeyrek finalinde atıldı.",
    "lvl": "medium",
-   "bubble_reveal": "Hakem görmedi, tarih gördü!"
+   "bubble_reveal": "Hakem görmedi, tarih gördü!",
+   "img": "Estadio Azteca"
   },
   {
    "q": "FIFA hangi yıl kuruldu?",
@@ -216,7 +230,8 @@
    ],
    "a": 1,
    "why": "FIFA, 1904'te Paris'te kuruldu.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Home of FIFA Zurich"
   },
   {
    "q": "2026 Dünya Kupası'na hangi ülkeler ev sahipliği yaptı?",
@@ -228,7 +243,8 @@
    ],
    "a": 0,
    "why": "2026 turnuvası üç ülkede, 48 takımla oynandı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "MetLife Stadium"
   },
   {
    "q": "Resmî kuruluş tarihine göre üç büyüklerden en eskisi hangisidir?",
@@ -240,7 +256,8 @@
    ],
    "a": 0,
    "why": "Beşiktaş 1903, Galatasaray 1905, Fenerbahçe 1907'de kuruldu.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Beşiktaş Stadium"
   },
   {
    "q": "Sarı ve kırmızı kartlar ilk kez hangi Dünya Kupası'nda kullanıldı?",
@@ -252,7 +269,8 @@
    ],
    "a": 2,
    "why": "Kartlar ilk kez 1970 Meksika Dünya Kupası'nda kullanıldı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Yellow card"
   },
   {
    "q": "1970'lerde 'Total Futbol' anlayışıyla ünlenen milli takım hangisidir?",
@@ -264,7 +282,8 @@
    ],
    "a": 0,
    "why": "Johan Cruyff'lu Hollanda bu oyun anlayışıyla tanındı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Johan Cruyff Arena"
   },
   {
    "q": "Penaltı vuruşu futbol kurallarına hangi yıl girdi?",
@@ -276,7 +295,8 @@
    ],
    "a": 1,
    "why": "Penaltı kuralı 1891'de kabul edildi.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Penalty spot"
   },
   {
    "q": "1950'de Maracanã'da Brezilya'yı yenip şampiyon olan takım hangisidir?",
@@ -290,7 +310,8 @@
    "why": "Uruguay'ın bu zaferi 'Maracanazo' diye anılır.",
    "lvl": "hard",
    "bubble_ask": "Brezilya'nın unutamadığı gün!",
-   "fact": "1950 Dünya Kupası'nda final maçı yoktu; şampiyon, dört takımlı final grubunda belirlendi."
+   "fact": "1950 Dünya Kupası'nda final maçı yoktu; şampiyon, dört takımlı final grubunda belirlendi.",
+   "img": "Montevideo"
   },
   {
    "q": "İlk Avrupa Futbol Şampiyonası'nı 1960'ta hangi takım kazandı?",
@@ -302,7 +323,8 @@
    ],
    "a": 0,
    "why": "Sovyetler Birliği finalde Yugoslavya'yı yendi.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Parc des Princes"
   },
   {
    "q": "Pelé oyuncu olarak kaç kez Dünya Kupası kazandı?",
@@ -314,7 +336,8 @@
    ],
    "a": 2,
    "why": "Pelé 1958, 1962 ve 1970'te dünya şampiyonu oldu.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Vila Belmiro"
   },
   {
    "q": "Türkiye Milli Takımı ilk resmi maçını 1923'te kime karşı oynadı?",
@@ -326,7 +349,8 @@
    ],
    "a": 0,
    "why": "İstanbul'daki bu maç 2-2 berabere bitti.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Taksim Square"
   },
   {
    "q": "1966'da çalınan Dünya Kupası'nı kim buldu?",
@@ -339,7 +363,8 @@
    "a": 0,
    "why": "Kupa, Londra'da bir bahçede köpek Pickles tarafından bulundu.",
    "lvl": "hard",
-   "bubble_reveal": "Haftanın oyuncusu: Pickles!"
+   "bubble_reveal": "Haftanın oyuncusu: Pickles!",
+   "img": "Collie dog"
   },
   {
    "q": "Türkiye'de profesyonel Millî Lig hangi yıl başladı?",
@@ -351,7 +376,8 @@
    ],
    "a": 2,
    "why": "Bugünkü Süper Lig'in temeli olan Millî Lig 1959'da başladı.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Ankara 19 Mayıs Stadium"
   },
   {
    "q": "İlk Ballon d'Or ödülünü 1956'da kim kazandı?",
@@ -364,7 +390,8 @@
    "a": 0,
    "why": "İngiliz Stanley Matthews ilk Ballon d'Or sahibidir.",
    "lvl": "expert",
-   "fact": "Stanley Matthews, profesyonel futbolu 50 yaşını geçtikten sonra bıraktı."
+   "fact": "Stanley Matthews, profesyonel futbolu 50 yaşını geçtikten sonra bıraktı.",
+   "img": "Golden ball football"
   },
   {
    "q": "'Panenka penaltısı' adını hangi ülkenin oyuncusundan alır?",
@@ -376,7 +403,8 @@
    ],
    "a": 0,
    "why": "Antonín Panenka bu vuruşu 1976 Avrupa finalinde yaptı.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Prague Old Town"
   },
   {
    "q": "FIFA'nın dünyanın en eski kulübü saydığı Sheffield FC hangi yıl kuruldu?",
@@ -388,7 +416,8 @@
    ],
    "a": 0,
    "why": "Sheffield FC 1857'de İngiltere'de kuruldu.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Sheffield"
   },
   {
    "q": "İlk FIFA Kadınlar Dünya Kupası 1991'de hangi ülkede yapıldı?",
@@ -402,7 +431,8 @@
    "why": "1991'deki ilk turnuvayı ABD kazandı.",
    "lvl": "expert",
    "bubble_ask": "Son soru, son düdük!",
-   "bubble_reveal": "Sen gerçek bir futbol ansiklopedisisin!"
+   "bubble_reveal": "Sen gerçek bir futbol ansiklopedisisin!",
+   "img": "Guangzhou Tianhe Stadium"
   }
  ],
  "reel_picks": [

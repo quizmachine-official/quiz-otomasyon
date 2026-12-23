@@ -44,7 +44,8 @@
    "why": "Santa's flying reindeer pull his sleigh in the classic tales.",
    "lvl": "easy",
    "bubble_ask": "Merry Christmas! Ready for round one?",
-   "bubble_reveal": "Sleigh-ing it already!"
+   "bubble_reveal": "Sleigh-ing it already!",
+   "img": "Reindeer sleigh"
   },
   {
    "q": "What is the name of the red-nosed reindeer?",
@@ -56,7 +57,8 @@
    ],
    "a": 0,
    "why": "Rudolph first appeared in a 1939 story booklet.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Reindeer herd"
   },
   {
    "q": "Which kind of tree is usually decorated at Christmas?",
@@ -68,7 +70,8 @@
    ],
    "a": 0,
    "why": "Evergreen firs and spruces are the classic choice.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Christmas tree"
   },
   {
    "q": "Where does Santa Claus live in the popular legend?",
@@ -80,7 +83,8 @@
    ],
    "a": 0,
    "why": "In the classic tale, Santa's workshop is at the North Pole.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Santa Claus Village Rovaniemi"
   },
   {
    "q": "What do children traditionally hang up for Santa to fill?",
@@ -92,7 +96,8 @@
    ],
    "a": 0,
    "why": "Stockings are often hung by the fireplace.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Christmas stocking"
   },
   {
    "q": "Under which plant do people traditionally kiss at Christmas?",
@@ -104,7 +109,8 @@
    ],
    "a": 0,
    "why": "Kissing under the mistletoe is an old British custom.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Mistletoe"
   },
   {
    "q": "In the UK, Boxing Day falls on which date?",
@@ -116,7 +122,8 @@
    ],
    "a": 1,
    "why": "Boxing Day is the day after Christmas Day.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Wrapped gift boxes"
   },
   {
    "q": "Which plant with bright red leaves is a Christmas favourite?",
@@ -128,7 +135,8 @@
    ],
    "a": 0,
    "why": "The poinsettia is native to Mexico.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Poinsettia"
   },
   {
    "q": "What is traditionally used as a snowman's nose?",
@@ -140,7 +148,8 @@
    ],
    "a": 0,
    "why": "A carrot nose is the classic snowman look.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Snowman"
   },
   {
    "q": "Which Dickens story features the miser Ebenezer Scrooge?",
@@ -152,7 +161,8 @@
    ],
    "a": 0,
    "why": "A Christmas Carol was published in 1843.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "img": "Victorian Christmas card"
   },
   {
    "q": "Prince Albert helped make Christmas trees popular in which country?",
@@ -165,7 +175,8 @@
    "a": 0,
    "why": "Queen Victoria's German-born husband popularised it in the 1840s.",
    "lvl": "medium",
-   "bubble_reveal": "Royal approval works wonders!"
+   "bubble_reveal": "Royal approval works wonders!",
+   "img": "Windsor Castle"
   },
   {
    "q": "In Italy, which kind old witch brings gifts on 6 January?",
@@ -177,7 +188,8 @@
    ],
    "a": 0,
    "why": "La Befana fills children's stockings on Epiphany Eve.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Befana"
   },
   {
    "q": "Which food is a popular Christmas meal in Japan?",
@@ -190,7 +202,8 @@
    "a": 0,
    "why": "Many Japanese families order fried chicken at Christmas.",
    "lvl": "medium",
-   "fact": "The custom grew from a famous fast-food advertising campaign in Japan in 1974."
+   "fact": "The custom grew from a famous fast-food advertising campaign in Japan in 1974.",
+   "img": "Fried chicken"
   },
   {
    "q": "In Australia, Christmas falls in which season?",
@@ -203,7 +216,8 @@
    "a": 0,
    "why": "December is summer in the Southern Hemisphere.",
    "lvl": "medium",
-   "bubble_ask": "Beach or snow? Think carefully!"
+   "bubble_ask": "Beach or snow? Think carefully!",
+   "img": "Bondi Beach"
   },
   {
    "q": "In Mexico, what are 'Las Posadas'?",
@@ -215,7 +229,8 @@
    ],
    "a": 0,
    "why": "They run from 16 to 24 December.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Piñata"
   },
   {
    "q": "Sinterklaas brings gifts on 5 December in which country?",
@@ -227,7 +242,8 @@
    ],
    "a": 0,
    "why": "Dutch children celebrate Sinterklaas on 5 December.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Amsterdam canals winter"
   },
   {
    "q": "Which Swedish festival of light is held on 13 December?",
@@ -239,7 +255,8 @@
    ],
    "a": 0,
    "why": "Girls in white gowns wear crowns of candles.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Advent candles"
   },
   {
    "q": "'Feliz Navidad' means 'Merry Christmas' in which language?",
@@ -251,7 +268,8 @@
    ],
    "a": 0,
    "why": "In Portuguese it's 'Feliz Natal'.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Plaza Mayor Madrid"
   },
   {
    "q": "What is the French Christmas log-shaped cake called?",
@@ -263,7 +281,8 @@
    ],
    "a": 0,
    "why": "The bûche de Noël looks like a yule log.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Bûche de Noël"
   },
   {
    "q": "Which small British Christmas pie is filled with dried fruit and spices?",
@@ -275,7 +294,8 @@
    ],
    "a": 0,
    "why": "Mince pies are filled with dried fruit and spices.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "img": "Mince pie"
   },
   {
    "q": "Which carol was first performed in Austria in 1818?",
@@ -288,7 +308,8 @@
    "a": 0,
    "why": "It was first sung in German as 'Stille Nacht'.",
    "lvl": "hard",
-   "fact": "'Silent Night' was first performed in the village of Oberndorf, near Salzburg."
+   "fact": "'Silent Night' was first performed in the village of Oberndorf, near Salzburg.",
+   "img": "Silent Night Chapel Oberndorf"
   },
   {
    "q": "What are traditional German Christmas markets called?",
@@ -300,7 +321,8 @@
    ],
    "a": 0,
    "why": "Germany's Christmas markets date back to the Middle Ages.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Nuremberg Christmas market"
   },
   {
    "q": "In Catalonia, children 'feed' which log that later gives sweets?",
@@ -313,7 +335,8 @@
    "a": 0,
    "why": "On Christmas, children tap the Tió with sticks for treats.",
    "lvl": "hard",
-   "bubble_ask": "This one is a bit… unusual!"
+   "bubble_ask": "This one is a bit… unusual!",
+   "img": "Tió de Nadal"
   },
   {
    "q": "Which city sends a Christmas tree to London's Trafalgar Square each year?",
@@ -325,7 +348,8 @@
    ],
    "a": 0,
    "why": "It's a thank-you for Britain's help in World War II.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Trafalgar Square Christmas tree"
   },
   {
    "q": "In Icelandic folklore, how many 'Yule Lads' visit before Christmas?",
@@ -337,7 +361,8 @@
    ],
    "a": 2,
    "why": "One Yule Lad arrives on each of the 13 nights.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "img": "Iceland winter landscape"
   },
   {
    "q": "Which saint, a bishop of Myra, inspired the figure of Santa Claus?",
@@ -350,7 +375,8 @@
    "a": 0,
    "why": "Saint Nicholas was known for secret gift-giving.",
    "lvl": "hard",
-   "fact": "Ancient Myra lies in today's Demre, in the province of Antalya, Türkiye."
+   "fact": "Ancient Myra lies in today's Demre, in the province of Antalya, Türkiye.",
+   "img": "Myra ancient city"
   },
   {
    "q": "The horned figure Krampus comes from the folklore of which region?",
@@ -362,7 +388,8 @@
    ],
    "a": 0,
    "why": "Krampus is known in Austria, Bavaria and nearby Alpine lands.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Alps village winter"
   },
   {
    "q": "In the Philippines, what is the star-shaped Christmas lantern called?",
@@ -374,7 +401,8 @@
    ],
    "a": 0,
    "why": "Parols are often made of bamboo and paper.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "img": "Parol lantern"
   },
   {
    "q": "In which year did the famous WWI 'Christmas truce' take place?",
@@ -387,7 +415,8 @@
    "a": 0,
    "why": "Soldiers on the Western Front briefly stopped fighting.",
    "lvl": "expert",
-   "fact": "During the 1914 truce, some British and German soldiers swapped gifts and sang carols."
+   "fact": "During the 1914 truce, some British and German soldiers swapped gifts and sang carols.",
+   "img": "Ypres"
   },
   {
    "q": "Who composed the music for 'The Nutcracker' ballet?",
@@ -401,7 +430,8 @@
    "why": "The Nutcracker premiered in St Petersburg in 1892.",
    "lvl": "expert",
    "bubble_ask": "Last one, the grand finale!",
-   "bubble_reveal": "You're a Christmas genius!"
+   "bubble_reveal": "You're a Christmas genius!",
+   "img": "Nutcracker figure"
   }
  ],
  "reel_picks": [

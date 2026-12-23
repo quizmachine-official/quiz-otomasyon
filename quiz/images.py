@@ -143,6 +143,9 @@ def attach(S, out_dir, log=print):
         fallback_used.append(f'{i + 1}. soru: setin başka bir görseli')
     for q in S["questions"]:
         if q.get("_credit") and q["_credit"] not in credits: credits.append(q["_credit"])
+    distinct = len({q.get("_img") for q in S["questions"] if q.get("_img")})
+    if distinct < max(3, len(S["questions"]) // 3):
+        log(f"::warning::[görsel] UYARI: {len(S['questions'])} soruda sadece {distinct} farklı görsel var — setteki img aramalarını kontrol et")
     if fallback_used: log(f"[görsel] yedek kullanıldı: {'; '.join(fallback_used)}")
     n = sum(1 for q in S["questions"] if q.get("_img"))
     log(f"[görsel] {n}/{len(S['questions'])} soruya görsel eklendi")
