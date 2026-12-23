@@ -46,7 +46,8 @@
    "channel": "en",
    "slot": "",
    "at": "2026-12-21T22:05:18.968529+03:00",
-   "playlisted": true
+   "playlisted": true,
+   "commented": "2026-12-23T14:31:21.123807+03:00"
   },
   "youtube:en:short:2026-12-23T17:00:00+03:00": {
    "id": "Nxt_OCKkjwQ",
@@ -138,6 +139,8 @@
   "instagram:tr:reel:2026-12-22T21:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "instagram:tr:reel:2026-12-22T21:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "instagram:tr:reel:2026-12-23T09:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_medium.mp4'",
+  "instagram:tr:reel:2026-12-23T09:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_medium.mp4'",
+  "instagram:tr:reel:2026-12-23T11:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_hard.mp4'",
   "instagram:tr:reel:2026-12-23T09:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_medium.mp4'",
   "instagram:tr:reel:2026-12-23T11:00:00+03:00: [Errno 2] No such file or directory: '/home/runner/work/quiz-otomasyon/quiz-otomasyon/out/2026-12-22/2026-12-22_tr_reel_hard.mp4'"
  ],
