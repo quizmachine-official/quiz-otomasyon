@@ -90,7 +90,7 @@ jobs:
       - name: Kayıtları depoya yaz
         if: always()
         run: |
-          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"
+          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"; git config merge.jsonunion.driver "python3 quiz/tools/json_union.py %O %A %B"
           git add data/used_questions.jsonl state/ 2>/dev/null || true
           git commit -m "Üretim kaydı ${{ steps.d.outputs.date }}" || exit 0
-          git pull --rebase -q && git push -q
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i*7)); done

@@ -10,7 +10,7 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: repo-writes
+  group: stats
   cancel-in-progress: false
 jobs:
   stats:
@@ -32,6 +32,6 @@ jobs:
         run: python -m quiz.stats
       - name: Kaydet
         run: |
-          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"
+          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"; git config merge.jsonunion.driver "python3 quiz/tools/json_union.py %O %A %B"
           git add dashboard/ && git commit -m "Panel verisi $(TZ=Europe/Istanbul date +'%F %H:%M')" || exit 0
-          git pull --rebase -q && git push -q
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i*7)); done

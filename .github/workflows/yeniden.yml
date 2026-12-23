@@ -39,5 +39,5 @@ jobs:
       - name: Durumu kaydet
         if: always()
         run: |
-          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
-          git add state/ && git commit -qm "Yeniden üretim ${{ inputs.date }}" && git pull -q --rebase && git push -q || true
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git config merge.jsonunion.driver "python3 quiz/tools/json_union.py %O %A %B"
+          git add state/ && git commit -qm "Yeniden üretim ${{ inputs.date }}" && for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i*7)); done || true

@@ -28,6 +28,6 @@ jobs:
           YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
         run: python -m quiz.publish.runner --cancel ${{ inputs.date }}
       - run: |
-          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"
+          git config user.name "quiz-bot"; git config user.email "quiz-bot@users.noreply.github.com"; git config merge.jsonunion.driver "python3 quiz/tools/json_union.py %O %A %B"
           git add state/ && git commit -m "İptal ${{ inputs.date }}" || exit 0
-          git pull --rebase -q && git push -q
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i*7)); done
