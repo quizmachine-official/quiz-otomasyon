@@ -42,8 +42,14 @@ def _creds(channel):
         uid = _ids[ch] = str(match[0]["id"])
     return uid, token
 
+def _limited(r):
+    return r.status_code in (403, 429) and ('"code":4' in r.text or '"code":17' in r.text or '"code":32' in r.text)
+
 def _post(url, token, **data):
-    r = requests.post(url, data={**data, "access_token": token}, timeout=120)
+    for wait in (0, 60, 180):  # uygulama istek sınırına takılırsa bekleyip tekrar dene
+        time.sleep(wait)
+        r = requests.post(url, data={**data, "access_token": token}, timeout=120)
+        if not _limited(r): break
     if r.status_code >= 400:
         raise RuntimeError(f"Instagram API hatası {r.status_code}: {r.text[:400]}")
     return r.json()
@@ -68,12 +74,14 @@ def _upload(channel, container_id, path):
 def _wait(channel, container_id, timeout=600):
     _, token = _creds(channel)
     t0 = time.time()
+    delay = 15
     while time.time() - t0 < timeout:
-        r = requests.get(f"{HOST}/{VER}/{container_id}", params={"fields": "status_code,status", "access_token": token}, timeout=60).json()
-        st = r.get("status_code")
+        time.sleep(delay); delay = min(45, delay + 10)  # seyrek sorgu: uygulama istek sınırını korur
+        resp = requests.get(f"{HOST}/{VER}/{container_id}", params={"fields": "status_code,status", "access_token": token}, timeout=60)
+        if _limited(resp): delay = 90; continue
+        r = resp.json(); st = r.get("status_code")
         if st == "FINISHED": return
         if st in ("ERROR", "EXPIRED"): raise RuntimeError(f"Instagram işleme hatası: {r}")
-        time.sleep(10)
     raise RuntimeError("Instagram video işleme zaman aşımı")
 
 def _publish(channel, creation_id):
@@ -81,9 +89,15 @@ def _publish(channel, creation_id):
     return _post(f"{HOST}/{VER}/{uid}/media_publish", token, creation_id=creation_id)["id"]
 
 def _video(channel, path, media_type, caption=None, carousel_item=False):
-    cid = _container(channel, media_type, caption, carousel_item)
-    _upload(channel, cid, path); _wait(channel, cid)
-    return cid
+    """Yükleme sunucusu ara sıra 'ProcessingFailedError' veriyor; yeni kapsayıcıyla 3 kez denenir."""
+    for attempt in range(3):
+        cid = _container(channel, media_type, caption, carousel_item)
+        try:
+            _upload(channel, cid, path); _wait(channel, cid)
+            return cid
+        except RuntimeError as e:
+            if attempt == 2 or not any(k in str(e) for k in ("ProcessingFailed", "işleme hatası", "zaman aşımı")): raise
+            time.sleep(45 * (attempt + 1))
 
 def publish(entry, log=print):
     ch, kind = entry["channel"], entry["kind"]
