@@ -18,5 +18,5 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: |
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
-          mkdir /tmp/o && cp /tmp/onizleme.jpg /tmp/onizleme.jpg.log /tmp/o/ && cd /tmp/o && git init -q && git checkout -q -b gorsel
+          mkdir /tmp/o && cp /tmp/onizleme.jpg /tmp/onizleme.jpg.log /tmp/o/ && cd /tmp/o && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel
           git add . && git commit -qm onizleme && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel
