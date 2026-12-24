@@ -47,7 +47,8 @@
    "lvl": "easy",
    "img": "Basketball court",
    "bubble_ask": "Hava atışı yapıldı!",
-   "bubble_reveal": "İlk basket senden geldi!"
+   "bubble_reveal": "İlk basket senden geldi!",
+   "img_onay": true
   },
   {
    "q": "'Filenin Sultanları' hangi spor dalındaki milli takımımızdır?",
@@ -60,7 +61,8 @@
    "a": 1,
    "why": "Bu lakap A Milli Kadın Voleybol Takımı için kullanılır.",
    "lvl": "easy",
-   "img": "Volleyball ball"
+   "img": "Volleyball ball",
+   "img_onay": true
   },
   {
    "q": "Voleybol maçında bir ekip kaç kişiyle mücadele eder?",
@@ -73,7 +75,6 @@
    "a": 1,
    "why": "Üç oyuncu önde, üç oyuncu arkada dizilir.",
    "lvl": "easy",
-   "img": "Volleyball court",
    "fact": "Voleybolda libero farklı renk forma giyer; savunma uzmanıdır ve blok yapamaz."
   },
   {
@@ -86,8 +87,7 @@
    ],
    "a": 1,
    "why": "Kırmızı bayrak yarışı durdurur, sarı bayrak tehlikeyi bildirir.",
-   "lvl": "easy",
-   "img": "Chequered flag"
+   "lvl": "easy"
   },
   {
    "q": "Kırkpınar Yağlı Güreşleri hangi ilimizde yapılır?",
@@ -101,7 +101,8 @@
    "why": "Kırkpınar, Edirne'nin Sarayiçi semtinde düzenlenir.",
    "lvl": "easy",
    "img": "Kırkpınar oil wrestling",
-   "fact": "Kırkpınar'ın geçmişi 14. yüzyıla uzanır; 2010'da UNESCO kültürel miras listesine alındı."
+   "fact": "Kırkpınar'ın geçmişi 14. yüzyıla uzanır; 2010'da UNESCO kültürel miras listesine alındı.",
+   "img_onay": true
   },
   {
    "q": "'12 Dev Adam' hangi milli takımımızın lakabıdır?",
@@ -114,7 +115,8 @@
    "a": 3,
    "why": "Lakap, Türkiye'nin ev sahibi olduğu 2001 Avrupa Şampiyonası'nda doğdu.",
    "lvl": "easy",
-   "img": "Basketball hoop"
+   "img": "Basketball hoop",
+   "img_onay": true
   },
   {
    "q": "Teniste 'sıfır puan' için hangi İngilizce kelime kullanılır?",
@@ -127,7 +129,8 @@
    "a": 2,
    "why": "Teniste puanlar love, 15, 30 ve 40 diye sayılır.",
    "lvl": "easy",
-   "img": "Tennis court"
+   "img": "Tennis court",
+   "img_onay": true
   },
   {
    "q": "Badmintonda raketle neye vurulur?",
@@ -139,8 +142,7 @@
    ],
    "a": 2,
    "why": "Tüylü top geleneksel olarak kaz tüyünden yapılır.",
-   "lvl": "easy",
-   "img": "Shuttlecock"
+   "lvl": "easy"
   },
   {
    "q": "Judoda en üst ustalık rengi olarak bilinen kuşak hangisidir?",
@@ -152,8 +154,7 @@
    ],
    "a": 2,
    "why": "Judoya yeni başlayanlar beyaz kuşak takar.",
-   "lvl": "easy",
-   "img": "Judo black belt"
+   "lvl": "easy"
   },
   {
    "q": "Yüzmede kolların aynı anda öne savrulduğu stil hangisidir?",
@@ -165,8 +166,7 @@
    ],
    "a": 2,
    "why": "Kelebek, yüzmenin en yorucu stillerinden sayılır.",
-   "lvl": "easy",
-   "img": "Swimming pool"
+   "lvl": "easy"
   },
   {
    "q": "Wimbledon hangi zeminde oynanır?",
@@ -179,7 +179,8 @@
    "a": 3,
    "why": "Wimbledon, çim kortta oynanan tek Grand Slam turnuvasıdır.",
    "lvl": "medium",
-   "img": "Wimbledon Centre Court"
+   "img": "Wimbledon Centre Court",
+   "img_onay": true
   },
   {
    "q": "Basketbolu 1891'de icat eden kimdir?",
@@ -193,7 +194,8 @@
    "why": "Beden eğitimi öğretmeni Naismith, pota olarak şeftali sepeti kullandı.",
    "lvl": "medium",
    "img": "Peach basket",
-   "fact": "İlk basketbol sepetlerinin dibi kapalıydı; her sayıdan sonra top elle çıkarılıyordu."
+   "fact": "İlk basketbol sepetlerinin dibi kapalıydı; her sayıdan sonra top elle çıkarılıyordu.",
+   "img_onay": true
   },
   {
    "q": "Basketbolda pota çemberi yerden kaç metre yüksektedir?",
@@ -206,7 +208,8 @@
    "a": 1,
    "why": "Bu yükseklik 10 feet'e, yani 3,05 metreye karşılık gelir.",
    "lvl": "medium",
-   "img": "Backboard (basketball)"
+   "img": "Backboard (basketball)",
+   "img_onay": true
   },
   {
    "q": "Voleybolda ilk dört set normalde kaç sayıda biter?",
@@ -218,8 +221,7 @@
    ],
    "a": 2,
    "why": "En az iki fark gerekir; beşinci set 15 sayıda biter.",
-   "lvl": "medium",
-   "img": "Volleyball net"
+   "lvl": "medium"
   },
   {
    "q": "Tokyo 2020'de okçulukta altın madalya kazanan sporcumuz kim?",
@@ -233,7 +235,8 @@
    "why": "Türkiye'nin okçuluktaki ilk olimpiyat altınıydı.",
    "lvl": "medium",
    "img": "Archery target",
-   "bubble_reveal": "Tam on ikiden!"
+   "bubble_reveal": "Tam on ikiden!",
+   "img_onay": true
   },
   {
    "q": "Roland Garros tenis turnuvası hangi zeminde oynanır?",
@@ -246,7 +249,8 @@
    "a": 1,
    "why": "Paris'teki turnuva kırmızı toprak kortlarıyla ünlüdür.",
    "lvl": "medium",
-   "img": "Roland Garros clay court"
+   "img": "Roland Garros clay court",
+   "img_onay": true
   },
   {
    "q": "Hangi Türk takımı EuroLeague'i kazanan ilk Türk kulübü oldu?",
@@ -259,7 +263,8 @@
    "a": 0,
    "why": "Fenerbahçe kupayı 2017'de İstanbul'da kaldırdı.",
    "lvl": "medium",
-   "img": "Ülker Sports Arena"
+   "img": "Ülker Sports Arena",
+   "img_onay": true
   },
   {
    "q": "Türkiye'nin ilk Formula 1 yarışı hangi yıl yapıldı?",
@@ -271,8 +276,7 @@
    ],
    "a": 2,
    "why": "İstanbul Park'taki ilk yarışı Kimi Räikkönen kazandı.",
-   "lvl": "medium",
-   "img": "Istanbul Park circuit"
+   "lvl": "medium"
   },
   {
    "q": "Halterde hangi iki kaldırış yapılır?",
@@ -284,8 +288,7 @@
    ],
    "a": 1,
    "why": "Olimpik halterde sıralama iki kaldırışın toplamıyla belirlenir.",
-   "lvl": "medium",
-   "img": "Weightlifting barbell"
+   "lvl": "medium"
   },
   {
    "q": "Dekatlonda sporcular kaç branşta yarışır?",
@@ -298,7 +301,8 @@
    "a": 2,
    "why": "İki güne yayılan on branştan oluşur; heptatlonda ise yedi branş var.",
    "lvl": "medium",
-   "img": "Decathlon athletics"
+   "img": "Decathlon athletics",
+   "img_onay": true
   },
   {
    "q": "'Fosbury flop' hangi atletizm dalının tekniğidir?",
@@ -311,7 +315,6 @@
    "a": 3,
    "why": "Dick Fosbury 1968'de çıtayı sırtüstü geçerek altın kazandı.",
    "lvl": "hard",
-   "img": "High jump bar",
    "bubble_ask": "Sırtüstü düşünmek gerek!"
   },
   {
@@ -324,8 +327,7 @@
    ],
    "a": 2,
    "why": "Mutlu 1996, 2000 ve 2004'te şampiyon oldu.",
-   "lvl": "hard",
-   "img": "Olympic gold medal"
+   "lvl": "hard"
   },
   {
    "q": "Olimpiyat altını kazanan ilk Türk kadın sporcu kimdir?",
@@ -337,8 +339,7 @@
    ],
    "a": 0,
    "why": "Taylan, 2004 Atina'da halterde altın madalya aldı.",
-   "lvl": "hard",
-   "img": "Sydney Olympic Stadium"
+   "lvl": "hard"
   },
   {
    "q": "Toprak Razgatlıoğlu 2021'de hangi şampiyonada zirveye çıktı?",
@@ -350,8 +351,7 @@
    ],
    "a": 2,
    "why": "WorldSBK'da şampiyon olan ilk Türk sporcudur.",
-   "lvl": "hard",
-   "img": "Superbike racing"
+   "lvl": "hard"
   },
   {
    "q": "Dünya şampiyonu olan ilk Türk kadın güreşçi kimdir?",
@@ -364,7 +364,6 @@
    "a": 2,
    "why": "Adar bu unvanı 2017'de Paris'te kazandı.",
    "lvl": "hard",
-   "img": "Wrestling mat",
    "fact": "Yasemin Adar, 2020 Tokyo'da güreşte olimpiyat madalyası alan ilk Türk kadın da oldu."
   },
   {
@@ -377,8 +376,7 @@
    ],
    "a": 1,
    "why": "15 kırmızı, 15 siyah ve ardından tüm renkli toplarla ulaşılır.",
-   "lvl": "hard",
-   "img": "Snooker table"
+   "lvl": "hard"
   },
   {
    "q": "'Yüzyılın Güreşçisi' seçilen grekoromen güreşçimiz kimdir?",
@@ -392,7 +390,8 @@
    "why": "Yerlikaya 1996 ve 2000 olimpiyatlarında altın kazandı.",
    "lvl": "expert",
    "img": "Greco-Roman wrestling",
-   "bubble_ask": "Şampiyonluk bölümü başladı!"
+   "bubble_ask": "Şampiyonluk bölümü başladı!",
+   "img_onay": true
   },
   {
    "q": "Voleybolu 1895'te icat eden William Morgan oyuna ilk ne ad verdi?",
@@ -404,8 +403,7 @@
    ],
    "a": 2,
    "why": "Oyun, topun karşılıklı 'volley' vuruşları nedeniyle yeni adını aldı.",
-   "lvl": "expert",
-   "img": "Springfield College gymnasium"
+   "lvl": "expert"
   },
   {
    "q": "2001 Avrupa Basketbol Şampiyonası finalinde kime yenildik?",
@@ -417,8 +415,7 @@
    ],
    "a": 2,
    "why": "Türkiye, İstanbul'daki turnuvayı gümüş madalyayla bitirdi.",
-   "lvl": "expert",
-   "img": "Abdi İpekçi Arena"
+   "lvl": "expert"
   },
   {
    "q": "Curling taşlarının granitinin çıkarıldığı ünlü ada hangisidir?",
@@ -431,7 +428,6 @@
    "a": 1,
    "why": "İskoçya açıklarındaki bu ıssız adanın graniti çok dayanıklıdır.",
    "lvl": "expert",
-   "img": "Curling stone",
    "bubble_ask": "Son taş, son hamle!",
    "bubble_reveal": "Taş tam merkeze oturdu!"
   }
