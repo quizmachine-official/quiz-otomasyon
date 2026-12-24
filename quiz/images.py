@@ -71,6 +71,44 @@ def find_commons(query, min_w=800):
     return None
 
 
+def candidates(query, min_w=800, k=6):
+    """Bir arama için sırayla aday görseller: Vikipedi maddelerinin ana görselleri, sonra Commons sonuçları."""
+    out, seen = [], set()
+    try:
+        p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": query, "gsrlimit": 4,
+             "gsrnamespace": 0, "prop": "pageimages", "piprop": "name", "pilicense": "free", "redirects": 1}
+        r = requests.get("https://en.wikipedia.org/w/api.php", params=p, headers=UA, timeout=30); r.raise_for_status()
+        for pg in sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99)):
+            fn = pg.get("pageimage"); info = _commons_info(fn) if fn else None
+            if info and OK_LIC.match(info["license"] or "") and info["width"] >= min_w and not BAD_WORDS.search(info["title"] + " " + info["desc"]):
+                if info["url"] not in seen: seen.add(info["url"]); out.append(info)
+    except Exception: pass
+    try:
+        p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 10,
+             "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1400}
+        r = requests.get(API, params=p, headers=UA, timeout=30); r.raise_for_status()
+        for pg in sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99)):
+            ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata") or {}
+            lic = _clean((md.get("LicenseShortName") or {}).get("value")); title = pg.get("title", "")
+            desc = _clean((md.get("ImageDescription") or {}).get("value"))[:300]
+            if not OK_LIC.match(lic or "") or ii.get("width", 0) < min_w or BAD_WORDS.search(title + " " + desc): continue
+            url = ii.get("thumburl") or ii.get("url")
+            if url and url not in seen:
+                seen.add(url); out.append({"url": url, "license": lic, "width": ii.get("width", 0), "height": ii.get("height", 1),
+                                           "credit": _clean((md.get("Artist") or {}).get("value"))[:80] or "Wikimedia Commons",
+                                           "page": ii.get("descriptionurl", ""), "title": title, "desc": desc})
+    except Exception: pass
+    return out[:k]
+
+
+def download(info, out_dir):
+    os.makedirs(out_dir, exist_ok=True); key = hashlib.md5(info["url"].encode()).hexdigest()[:12]
+    path = os.path.join(out_dir, key + (".png" if info["url"].lower().endswith(".png") else ".jpg"))
+    if not os.path.exists(path):
+        r = requests.get(info["url"], headers=UA, timeout=60); r.raise_for_status(); open(path, "wb").write(r.content)
+    return dict(info, path=path)
+
+
 def fetch(query, out_dir):
     """Görseli indirir: {path, credit, license, page} ya da None (hata olursa sessizce None)."""
     if not query: return None
@@ -117,8 +155,13 @@ def _gemini_vision(b64, prompt):
             "generationConfig": {"temperature": 0, "maxOutputTokens": 512}}
     names = [_GM["m"]] if _GM.get("m") else GEMINI_MODELS; last = None
     for m in names:
-        r = requests.post(f"https://aiplatform.googleapis.com/v1/publishers/google/models/{m}:generateContent",
-                          params={"key": os.environ["GEMINI_TTS_KEY"]}, json=body, timeout=60)
+        import time
+        for wait in (0, 5, 12, 25, 45):
+            if wait: time.sleep(wait)
+            r = requests.post(f"https://aiplatform.googleapis.com/v1/publishers/google/models/{m}:generateContent",
+                              params={"key": os.environ["GEMINI_TTS_KEY"]}, json=body, timeout=60)
+            if r.status_code not in (403, 429, 500, 503): break
+        time.sleep(1.2)
         if r.status_code == 404: last = m; continue
         r.raise_for_status(); _GM["m"] = m
         parts = r.json()["candidates"][0]["content"].get("parts") or [{"text": ""}]
@@ -180,13 +223,19 @@ def attach(S, out_dir, log=print):
         log(f"[görsel] kapak görseli bulunamadı: \"{tq}\"")
     fallback_used = []
     for i, q in enumerate(S["questions"]):
-        info = None
-        for cand_q in ([q["img"]] + [a for a in _alt_queries(q["img"]) if len(a.split()) > 1] if q.get("img") else []):
-            c = fetch(cand_q, out_dir)
-            if c and relevant(c["path"], q, c, log):
-                info = c
-                if cand_q != q["img"]: fallback_used.append(f'{i + 1}. soru: "{q["img"]}" → "{cand_q}"')
-                break
+        info = None; checks = 0
+        queries = ([q["img"]] + [a for a in _alt_queries(q["img"]) if len(a.split()) > 1]) if q.get("img") else []
+        for cand_q in queries:
+            for c in candidates(cand_q, k=4):
+                if checks >= 6: break
+                try: c = download(c, out_dir)
+                except Exception: continue
+                checks += 1
+                if relevant(c["path"], q, c, log):
+                    info = c
+                    if cand_q != q["img"]: fallback_used.append(f'{i + 1}. soru: "{q["img"]}" → "{cand_q}"')
+                    break
+            if info or checks >= 6: break
         if info:
             q["_img"] = info["path"]; q["_credit"] = credit_of(info)
     # uygun görsel bulunamayan soru: yalnız setin konu (kapak) görseli; başka sorunun görseli ASLA kullanılmaz (alakasız olur)
