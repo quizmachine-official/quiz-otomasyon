@@ -36,12 +36,16 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
      setlerde Q-Bot yorumu 4-8 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-19 arası.
    - (30 soruluk setlerde) Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
    - (30 soruluk setlerde) tam 4 soruda `fact` (bilgi kartı).
-   - Görseller (kullanıcı isteği: HER SORUDA görsel olmalı): her soruya istisnasız `img` alanı ekle: Vikipedi'de (İngilizce) aranacak 1-4 kelimelik İngilizce arama
-     ifadesi (ör. "Pizza margherita", "Mount Nemrut", "Seyhan River"). Görsel soruyla ilgili olmalı ama CEVABI
-     ELE VERMEMELİ (ör. "Pizza hangi ülkenin?" → "Pizza margherita" olur, "Italy" olmaz). Kişi konulu sorularda bile
-     `img` yaz ama kişinin kendisini değil ilgili yer/nesneyi seç (stadyum, enstrüman, kitap, şehir, film makarası,
-     kupa gibi); insan görünen görsel seçme. Vikipedi'de kendi maddesi olan, yaygın İngilizce adlar kullan (ör.
-     "Couscous" değil "Moroccan couscous" gibi belirsiz ifadeler yerine maddenin tam adı); çok nadir ifadelerden kaçın. Logo, film/dizi afişi, albüm kapağı isteme.
+   - Görseller (kullanıcı isteği; 24 Ara: ALAKASIZ GÖRSEL KESİNLİKLE YOK): her soruya `img` alanı ekle: Vikipedi'de
+     (İngilizce) kendi maddesi olan, 2-5 kelimelik, TEK ANLAMLI İngilizce arama ifadesi. **Fotoğraf cevap gelene kadar
+     bulanık gizlenir; bu yüzden görsel doğrudan CEVABI ya da sorunun asıl konusunu göstermeli** (ör. Tulpar → "Tulpar
+     Kazakhstan coat of arms"; Tepegöz → "Polyphemus cyclops"; Oğuz Kağan → "Oghuz Khagan monument Ashgabat";
+     Gize piramitleri → "Great Pyramid of Giza"). YASAK: genel manzara/nesne kelimeleri ("Cloud", "Steppe", "Grassland",
+     "Valley", "Tent", "Sky", "Door", "Old library"), başka bir şeyi de anlatan tek kelimeler ("Kurgan" = Rusya'da şehir!
+     → "Kurgan burial mound"), harita/uydu görüntüsü (soru haritayla ilgili değilse). Kişi konulu sorularda kişinin
+     kendisi değil, onunla doğrudan ilgili yer/eser/nesne (anıt, müze, doğduğu kentin simgesi, eserin el yazması) —
+     insan görünen görsel seçme. Logo, film/dizi afişi, albüm kapağı isteme. Üretimde her görsel ayrıca yapay zekâyla
+     "soruyla ilgili mi?" kontrolünden geçer; uymazsa o soruda konu (kapak) görseli kullanılır.
    - Kapak: sete `thumb_img` alanı ekle: kapakta merak uyandıracak, alışılmadık ama konuyla ilgili bir görselin
      İngilizce arama ifadesi (ör. dünya mutfakları için pizza değil "Mole poblano"; futbol için "Estadio Centenario").
      İnsan içeren görsel seçme.

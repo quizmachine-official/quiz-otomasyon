@@ -45,7 +45,7 @@
    "a": 0,
    "why": "İnek Şaban, Kemal Sunal'ın en sevilen karakterlerinden biridir.",
    "lvl": "easy",
-   "img": "Classroom",
+   "img": "School desk classroom",
    "bubble_ask": "Yoklama başladı, burada mısın?",
    "bubble_reveal": "Sınıfın yıldızını bildin!"
   },
@@ -60,7 +60,7 @@
    "a": 1,
    "why": "Tellioğulları ile Seferoğulları'nın rekabetini anlatır.",
    "lvl": "easy",
-   "img": "Valley"
+   "img": "Green valley Turkey"
   },
   {
    "q": "'Süt Kardeşler' filminde konağa korku salan yaratığın adı nedir?",
@@ -86,7 +86,7 @@
    "a": 2,
    "why": "Apti Şakrak, mahallenin çöpçüsüdür.",
    "lvl": "easy",
-   "img": "Broom"
+   "img": "Street broom"
   },
   {
    "q": "Kemal Sunal filmografisinde en çok hangi türle tanınır?",
@@ -99,7 +99,7 @@
    "a": 0,
    "why": "Oyunculuğu, Türk sinemasında güldürünün simgesi oldu.",
    "lvl": "easy",
-   "img": "Movie theater"
+   "img": "Yeşilçam Street Beyoğlu"
   },
   {
    "q": "Hababam Sınıfı'nda 'Hafize Ana'yı kim canlandırdı?",
@@ -152,7 +152,7 @@
    "a": 1,
    "why": "11 Kasım 1944'te İstanbul'da dünyaya geldi.",
    "lvl": "medium",
-   "img": "Cradle"
+   "img": "Istanbul Bosphorus"
   },
   {
    "q": "Kemal Sunal hangi liseden mezun oldu?",
@@ -165,7 +165,7 @@
    "a": 2,
    "why": "Sahneye olan ilgisi lise yıllarında başladı.",
    "lvl": "medium",
-   "img": "School corridor",
+   "img": "Vefa High School",
    "bubble_ask": "Okul sorusu, ama Mahmut Hoca'nınki değil!"
   },
   {
@@ -179,7 +179,7 @@
    "a": 1,
    "why": "Sinemaya geçişi bu topluluktaki yıllarında oldu.",
    "lvl": "medium",
-   "img": "Theatre curtain"
+   "img": "Cabaret stage"
   },
   {
    "q": "Kemal Sunal'ın rol aldığı ilk sinema filmi hangisidir?",
@@ -219,7 +219,7 @@
    "a": 2,
    "why": "14. Antalya Film Festivali'nde Altın Portakal kazandı.",
    "lvl": "hard",
-   "img": "Antalya harbour",
+   "img": "Antalya Kaleiçi harbour",
    "bubble_reveal": "Kral tacını da takmış!"
   },
   {
@@ -246,7 +246,7 @@
    "a": 1,
    "why": "Sunal, 1980 yapımı filmde İbrahim Zübükzade'yi oynadı.",
    "lvl": "hard",
-   "img": "Old book"
+   "img": "Aziz Nesin Foundation"
   },
   {
    "q": "Kemal Sunal'ın tamamladığı son sinema filmi hangisidir?",
@@ -259,7 +259,7 @@
    "a": 3,
    "why": "1999 yapımı filmde bir gümrük memurunu canlandırdı.",
    "lvl": "hard",
-   "img": "Barbed wire border",
+   "img": "Border fence",
    "bubble_ask": "Sınırda geçen bir hikâye!"
   },
   {
@@ -299,7 +299,7 @@
    "a": 0,
    "why": "Marmara Üniversitesi'nden 1995'te mezun oldu.",
    "lvl": "expert",
-   "img": "Graduation cap",
+   "img": "Marmara University",
    "bubble_ask": "Son soru, final sahnesi!",
    "bubble_reveal": "Perde kapanır, alkışlar sana!",
    "fact": "Kemal Sunal yüksek lisans da yaptı; tezinin konusu kendi güldürüsü ve filmleriydi."

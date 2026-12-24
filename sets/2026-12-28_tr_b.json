@@ -59,7 +59,7 @@
    "a": 2,
    "why": "Türkiye en son 2002'de Dünya Kupası'nda oynamıştı.",
    "lvl": "easy",
-   "img": "Football pitch"
+   "img": "Turkey national football team"
   },
   {
    "q": "Filenin Sultanları 2026'da hangi kupayı üst üste ikinci kez aldı?",
@@ -86,7 +86,7 @@
    "a": 2,
    "why": "Şampiyonluk, bitime bir hafta kala Antalyaspor maçıyla geldi.",
    "lvl": "easy",
-   "img": "Football (ball)"
+   "img": "RAMS Park stadium"
   },
   {
    "q": "2026 Kış Olimpiyatları hangi ülkede yapıldı?",
@@ -99,7 +99,7 @@
    "a": 1,
    "why": "Oyunlara Milano ve Cortina ev sahipliği yaptı.",
    "lvl": "easy",
-   "img": "Skiing piste"
+   "img": "Cortina d'Ampezzo"
   },
   {
    "q": "Kasım 2026'da çıkan ve yılın oyunu seçilen yapım hangisi?",
@@ -125,7 +125,7 @@
    "a": 1,
    "why": "Şarkıcı Dara, Viyana'daki finalde birinci oldu.",
    "lvl": "easy",
-   "img": "Concert stage"
+   "img": "Eurovision stage"
   },
   {
    "q": "12 Ağustos 2026'da Avrupa'da hangi gök olayı izlendi?",
@@ -138,7 +138,7 @@
    "a": 1,
    "why": "Tutulma İspanya ve İzlanda gibi ülkelerden tam olarak görüldü.",
    "lvl": "easy",
-   "img": "Sky"
+   "img": "Solar eclipse"
   },
   {
    "q": "Nisan 2026'da Artemis II astronotları nereye gitti?",
@@ -219,7 +219,7 @@
    "a": 0,
    "why": "Onu Masumiyet Müzesi ve Tuzlu Kahve izledi.",
    "lvl": "medium",
-   "img": "Television set"
+   "img": "Television remote"
   },
   {
    "q": "2026'da en iyi film Oscar'ını hangi film aldı?",
@@ -284,7 +284,7 @@
    "a": 3,
    "why": "50 metre kurbağalamada kısa kulvar dünya şampiyonu oldu.",
    "lvl": "medium",
-   "img": "Sports arena"
+   "img": "Swimming pool lanes"
   },
   {
    "q": "Kasım 2026'da BM İklim Zirvesi COP31 hangi şehirde yapıldı?",
@@ -310,7 +310,7 @@
    "a": 0,
    "why": "Trabzonspor sezonu kupayla kapattı.",
    "lvl": "hard",
-   "img": "Silver trophy",
+   "img": "Türkiye Kupası trophy",
    "bubble_ask": "Lig değil, kupa soruluyor!"
   },
   {
@@ -337,7 +337,7 @@
    "a": 1,
    "why": "Superbike şampiyonluklarının ardından MotoGP'ye geçti.",
    "lvl": "hard",
-   "img": "Motorcycle"
+   "img": "MotoGP motorcycle"
   },
   {
    "q": "Klæbo 2026 Kış Olimpiyatları'nda kaç altın madalya kazandı?",

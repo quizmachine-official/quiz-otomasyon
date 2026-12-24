@@ -44,7 +44,7 @@
    "a": 2,
    "why": "Gize piramitleri yaklaşık 4.500 yıl önce, MÖ 26. yüzyılda yapıldı.",
    "lvl": "easy",
-   "img": "Sand dune",
+   "img": "Great Pyramid of Giza",
    "bubble_ask": "Zaman makinesi kalkıyor!",
    "bubble_reveal": "Firavunlar açık ara önde!"
   },
@@ -59,7 +59,7 @@
    "a": 2,
    "why": "Malazgirt 1071'de, Preveze 1538'de, Mohaç 1526'da yapıldı.",
    "lvl": "easy",
-   "img": "Medieval sword"
+   "img": "Malazgirt Castle"
   },
   {
    "q": "Hangisi önce gerçekleşti?",
@@ -72,7 +72,7 @@
    "a": 3,
    "why": "I. Dünya Savaşı 1914-1918 yılları arasında sürdü.",
    "lvl": "easy",
-   "img": "War memorial"
+   "img": "World War I trench"
   },
   {
    "q": "Hangisi önce oldu?",
@@ -85,7 +85,7 @@
    "a": 3,
    "why": "TBMM 23 Nisan 1920'de açıldı; Cumhuriyet 1923'te ilan edildi.",
    "lvl": "easy",
-   "img": "Ankara"
+   "img": "First Parliament building Ankara"
   },
   {
    "q": "Hangisi önce yaşandı?",
@@ -98,7 +98,7 @@
    "a": 2,
    "why": "Dinozorlar yaklaşık 66 milyon yıl önce yok oldu.",
    "lvl": "easy",
-   "img": "Ammonite"
+   "img": "Tyrannosaurus skeleton"
   },
   {
    "q": "Hangi devlet önce kuruldu?",
@@ -111,7 +111,7 @@
    "a": 0,
    "why": "Büyük Selçuklu Devleti 11. yüzyılda kuruldu.",
    "lvl": "easy",
-   "img": "Caravanserai"
+   "img": "Sultanhanı Caravanserai"
   },
   {
    "q": "Hangisi önce gerçekleşti?",
@@ -124,7 +124,7 @@
    "a": 3,
    "why": "Fransız İhtilali 1789'da başladı.",
    "lvl": "easy",
-   "img": "Cannon"
+   "img": "Storming of the Bastille"
   },
   {
    "q": "İstanbul'da hangi yapı önce yapıldı?",
@@ -137,7 +137,7 @@
    "a": 2,
    "why": "Ayasofya 537'de tamamlandı; diğerleri Osmanlı eseridir.",
    "lvl": "easy",
-   "img": "Istanbul skyline"
+   "img": "Hagia Sophia"
   },
   {
    "q": "Uzay yarışında hangisi önce oldu?",
@@ -150,7 +150,7 @@
    "a": 1,
    "why": "İlk yapay uydu Sputnik 1, 4 Ekim 1957'de fırlatıldı.",
    "lvl": "easy",
-   "img": "Baikonur Cosmodrome"
+   "img": "Sputnik 1 replica"
   },
   {
    "q": "Hangisi önce yıkıldı ya da dağıldı?",
@@ -163,7 +163,7 @@
    "a": 0,
    "why": "Batı Roma 476'da, Bizans ise neredeyse bin yıl sonra son buldu.",
    "lvl": "easy",
-   "img": "Ancient map"
+   "img": "Roman Forum"
   },
   {
    "q": "Bu liderlerden hangisi önce yaşadı?",
@@ -176,7 +176,7 @@
    "a": 2,
    "why": "İskender MÖ 4. yüzyılda yaşadı; Sezar ondan yaklaşık 250 yıl sonra.",
    "lvl": "medium",
-   "img": "Chess piece"
+   "img": "Alexander Sarcophagus"
   },
   {
    "q": "Kleopatra'nın yaşadığı dönem hangisine daha yakındır?",
@@ -189,7 +189,7 @@
    "a": 2,
    "why": "Kleopatra, piramitten yaklaşık 2.500, Ay'a inişten 2.000 yıl uzaktı.",
    "lvl": "medium",
-   "img": "Alexandria",
+   "img": "Apollo 11 Lunar Module",
    "bubble_reveal": "Tarih böyle şaşırtır işte!",
    "fact": "Kleopatra Mısır'ı yönetiyordu ama ailesi Büyük İskender'in generali Ptolemaios'tan geliyordu."
   },
@@ -204,7 +204,7 @@
    "a": 0,
    "why": "Göbeklitepe yaklaşık 11.500 yıl öncesine uzanır.",
    "lvl": "medium",
-   "img": "Archaeological excavation"
+   "img": "Göbekli Tepe"
   },
   {
    "q": "Osmanlı tarihinde hangisi önce oldu?",
@@ -217,7 +217,7 @@
    "a": 1,
    "why": "Ankara Savaşı 1402'de Yıldırım Bayezid ile Timur arasında yapıldı.",
    "lvl": "medium",
-   "img": "Sabre"
+   "img": "Battle of Ankara miniature"
   },
   {
    "q": "Kadınlar genel seçimlerde oy hakkını önce hangi ülkede kazandı?",
@@ -230,7 +230,7 @@
    "a": 0,
    "why": "Türkiye'de 1934, Fransa'da 1944, İsviçre'de 1971'de tanındı.",
    "lvl": "medium",
-   "img": "Ballot box",
+   "img": "Grand National Assembly of Turkey",
    "bubble_ask": "Tarihleri iyi düşün!"
   },
   {
@@ -244,7 +244,7 @@
    "a": 0,
    "why": "Süveyş 1869'da, Korint 1893'te, Panama ise 1914'te açıldı.",
    "lvl": "medium",
-   "img": "Cargo ship"
+   "img": "Suez Canal"
   },
   {
    "q": "Hangisi önce gerçekleşti?",
@@ -257,7 +257,7 @@
    "a": 3,
    "why": "Magna Carta, 1215'te İngiltere'de mühürlendi.",
    "lvl": "medium",
-   "img": "Quill"
+   "img": "Magna Carta"
   },
   {
    "q": "Hangi anlaşma daha eskidir?",
@@ -270,7 +270,7 @@
    "a": 2,
    "why": "Hitit-Mısır Kadeş Antlaşması MÖ 13. yüzyıla aittir.",
    "lvl": "medium",
-   "img": "Clay tablet",
+   "img": "Treaty of Kadesh tablet",
    "fact": "Kadeş Antlaşması'nın bir kopyası New York'taki Birleşmiş Milletler binasında sergilenir."
   },
   {
@@ -284,7 +284,7 @@
    "a": 0,
    "why": "Berlin Duvarı'nın yapımına Ağustos 1961'de başlandı.",
    "lvl": "medium",
-   "img": "Newspaper"
+   "img": "Berlin Wall"
   },
   {
    "q": "Hangi savaş daha önce yapıldı?",
@@ -297,7 +297,7 @@
    "a": 3,
    "why": "Talas 751'de, Dandanakan 1040'ta yapıldı.",
    "lvl": "medium",
-   "img": "Tian Shan"
+   "img": "Talas River"
   },
   {
    "q": "Hangisi önce başladı?",
@@ -310,7 +310,7 @@
    "a": 1,
    "why": "Oxford'da 1096'dan beri ders veriliyor; Aztek başkenti 1325'te kuruldu.",
    "lvl": "hard",
-   "img": "Library",
+   "img": "Radcliffe Camera",
    "bubble_ask": "Sezgine güvenme, tarihe güven!"
   },
   {
@@ -337,7 +337,7 @@
    "a": 1,
    "why": "Harvard 1636'da, ABD'nin bağımsızlığından 140 yıl önce kuruldu.",
    "lvl": "hard",
-   "img": "Lecture hall"
+   "img": "Harvard Yard"
   },
   {
    "q": "Hangisi önce kuruldu?",
@@ -350,7 +350,7 @@
    "a": 1,
    "why": "Nintendo 1889'da oyun kartı üreticisi olarak kuruldu.",
    "lvl": "hard",
-   "img": "Playing card",
+   "img": "Hanafuda cards",
    "fact": "Nintendo kurulduğunda Osmanlı tahtında II. Abdülhamid vardı; Wright kardeşler henüz uçmamıştı."
   },
   {
@@ -364,7 +364,7 @@
    "a": 2,
    "why": "Alexander Bain'in faks öncüsü 1843'te patent aldı, telefon 1876'da.",
    "lvl": "hard",
-   "img": "Telegraph"
+   "img": "Fax machine"
   },
   {
    "q": "Hangi yapı daha eskidir?",
@@ -377,7 +377,7 @@
    "a": 2,
    "why": "Stonehenge'in yapımı MÖ 3000 dolaylarında başladı.",
    "lvl": "hard",
-   "img": "Megalith"
+   "img": "Stonehenge"
   },
   {
    "q": "Hangi salgın önce yaşandı?",
@@ -390,7 +390,7 @@
    "a": 2,
    "why": "Justinianus Vebası 541'de Bizans döneminde başladı.",
    "lvl": "expert",
-   "img": "Microscope",
+   "img": "Walls of Constantinople",
    "bubble_ask": "Son dörtlü, kemerleri bağla!"
   },
   {
@@ -404,7 +404,7 @@
    "a": 0,
    "why": "Maraton MÖ 490, İssos 333, Zama 202, Aktium ise MÖ 31.",
    "lvl": "expert",
-   "img": "Greek hoplite helmet",
+   "img": "Tumulus of Marathon",
    "fact": "Aktium'da Octavianus, Antonius ile Kleopatra'yı yendi; ardından ilk Roma imparatoru oldu."
   },
   {
@@ -418,7 +418,7 @@
    "a": 0,
    "why": "Angkor Wat 12. yüzyılın ilk yarısında yapıldı.",
    "lvl": "expert",
-   "img": "Stone carving"
+   "img": "Angkor Wat"
   },
   {
    "q": "Hangi yolculuk daha önce tamamlandı?",
@@ -431,7 +431,7 @@
    "a": 1,
    "why": "Marco Polo 1295'te Venedik'e döndü; İbn Battuta 1304'te doğdu.",
    "lvl": "expert",
-   "img": "Caravanserai",
+   "img": "Venice Grand Canal",
    "bubble_ask": "Son durak, haritayı katla!",
    "bubble_reveal": "Zaman makinesini sana emanet edebilirim!"
   }

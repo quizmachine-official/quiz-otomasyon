@@ -59,7 +59,7 @@
    "a": 2,
    "why": "Kurtlar Vadisi'nin ilk bölümü 2003'te yayınlandı.",
    "lvl": "easy",
-   "img": "Valley"
+   "img": "Grey wolf howling"
   },
   {
    "q": "Emojiler: kılıç, at, çadır, ok. Hangi dizi?",
@@ -85,7 +85,7 @@
    "a": 3,
    "why": "'Taş fırın erkeği' Haluk'un atışmaları çok tutuldu.",
    "lvl": "easy",
-   "img": "Living room"
+   "img": "Human ear"
   },
   {
    "q": "Emojiler: taç, saray, 100 sayısı. Hangi dizi?",
@@ -137,7 +137,7 @@
    "a": 2,
    "why": "2006'da başladı, Türkiye'nin en uzun soluklu dizilerinden biri.",
    "lvl": "easy",
-   "img": "Alley"
+   "img": "Turkish police car"
   },
   {
    "q": "Emojiler: pusula, yukarı ok, aşağı ok. Hangi dizi?",
@@ -164,7 +164,7 @@
    "a": 1,
    "why": "Medcezir, Amerikan dizisi The O.C.'nin uyarlamasıdır.",
    "lvl": "easy",
-   "img": "Tide",
+   "img": "Full moon over sea",
    "fact": "'Medcezir' gelgit demektir: Arapça med (kabarma) ve cezir (çekilme) sözcüklerinden oluşur."
   },
   {
@@ -192,7 +192,7 @@
    "a": 1,
    "why": "Dizi, 2015'te yayına başladı.",
    "lvl": "medium",
-   "img": "Key (lock)"
+   "img": "House keys"
   },
   {
    "q": "Emojiler: siyah kare, banknot, kalp. Hangi dizi?",
@@ -257,7 +257,7 @@
    "a": 2,
    "why": "Gülseren Budayıcıoğlu'nun kitabından uyarlandı.",
    "lvl": "medium",
-   "img": "Soap"
+   "img": "Bar of soap"
   },
   {
    "q": "Emojiler: kırmızı kapı, koltuk, not defteri. Hangi dizi?",
@@ -270,7 +270,7 @@
    "a": 1,
    "why": "Dizi, bir psikiyatri kliniğinde anlatılan hikâyelere dayanır.",
    "lvl": "medium",
-   "img": "Armchair"
+   "img": "Red door"
   },
   {
    "q": "Emojiler: köprü, dergi, kahkaha, Nişantaşı. Hangi dizi?",
@@ -377,7 +377,7 @@
    "a": 3,
    "why": "Aynı evde yaşayan öğrencileri anlatan komedi 2000'de başladı.",
    "lvl": "hard",
-   "img": "Door"
+   "img": "Door number seven"
   },
   {
    "q": "Emojiler: apartman, kapıcı, yönetici, pazar günü. Hangi dizi?",
@@ -390,7 +390,7 @@
    "a": 1,
    "why": "1989'dan 2002'ye uzanan dizinin yazarı Umur Bugay'dı.",
    "lvl": "expert",
-   "img": "Apartment building",
+   "img": "Istanbul apartment building",
    "fact": "Bizimkiler'in yazarı Umur Bugay, Kemal Sunal'lı 'Kapıcılar Kralı' filminin de senaristidir."
   },
   {
@@ -431,7 +431,7 @@
    "a": 0,
    "why": "2016'da yayınlanan dizi, ayrı büyüyen ikizleri anlatıyordu.",
    "lvl": "expert",
-   "img": "Winter sun",
+   "img": "Winter sun snow",
    "bubble_ask": "Sezon finali sorusu!",
    "bubble_reveal": "Dizi kurdu olduğun kesinleşti!"
   }

@@ -60,7 +60,7 @@
    "a": 1,
    "why": "Bu lakap A Milli Kadın Voleybol Takımı için kullanılır.",
    "lvl": "easy",
-   "img": "Sports net"
+   "img": "Volleyball ball"
   },
   {
    "q": "Voleybol maçında bir ekip kaç kişiyle mücadele eder?",
@@ -87,7 +87,7 @@
    "a": 1,
    "why": "Kırmızı bayrak yarışı durdurur, sarı bayrak tehlikeyi bildirir.",
    "lvl": "easy",
-   "img": "Racing helmet"
+   "img": "Chequered flag"
   },
   {
    "q": "Kırkpınar Yağlı Güreşleri hangi ilimizde yapılır?",
@@ -100,7 +100,7 @@
    "a": 2,
    "why": "Kırkpınar, Edirne'nin Sarayiçi semtinde düzenlenir.",
    "lvl": "easy",
-   "img": "Olive oil",
+   "img": "Kırkpınar oil wrestling",
    "fact": "Kırkpınar'ın geçmişi 14. yüzyıla uzanır; 2010'da UNESCO kültürel miras listesine alındı."
   },
   {
@@ -114,7 +114,7 @@
    "a": 3,
    "why": "Lakap, Türkiye'nin ev sahibi olduğu 2001 Avrupa Şampiyonası'nda doğdu.",
    "lvl": "easy",
-   "img": "Arena"
+   "img": "Basketball hoop"
   },
   {
    "q": "Teniste 'sıfır puan' için hangi İngilizce kelime kullanılır?",
@@ -140,7 +140,7 @@
    "a": 2,
    "why": "Tüylü top geleneksel olarak kaz tüyünden yapılır.",
    "lvl": "easy",
-   "img": "Badminton court"
+   "img": "Shuttlecock"
   },
   {
    "q": "Judoda en üst ustalık rengi olarak bilinen kuşak hangisidir?",
@@ -153,7 +153,7 @@
    "a": 2,
    "why": "Judoya yeni başlayanlar beyaz kuşak takar.",
    "lvl": "easy",
-   "img": "Dojo"
+   "img": "Judo black belt"
   },
   {
    "q": "Yüzmede kolların aynı anda öne savrulduğu stil hangisidir?",
@@ -179,7 +179,7 @@
    "a": 3,
    "why": "Wimbledon, çim kortta oynanan tek Grand Slam turnuvasıdır.",
    "lvl": "medium",
-   "img": "Tennis racket"
+   "img": "Wimbledon Centre Court"
   },
   {
    "q": "Basketbolu 1891'de icat eden kimdir?",
@@ -246,7 +246,7 @@
    "a": 1,
    "why": "Paris'teki turnuva kırmızı toprak kortlarıyla ünlüdür.",
    "lvl": "medium",
-   "img": "Tennis ball"
+   "img": "Roland Garros clay court"
   },
   {
    "q": "Hangi Türk takımı EuroLeague'i kazanan ilk Türk kulübü oldu?",
@@ -259,7 +259,7 @@
    "a": 0,
    "why": "Fenerbahçe kupayı 2017'de İstanbul'da kaldırdı.",
    "lvl": "medium",
-   "img": "Sinan Erdem Dome"
+   "img": "Ülker Sports Arena"
   },
   {
    "q": "Türkiye'nin ilk Formula 1 yarışı hangi yıl yapıldı?",
@@ -272,7 +272,7 @@
    "a": 2,
    "why": "İstanbul Park'taki ilk yarışı Kimi Räikkönen kazandı.",
    "lvl": "medium",
-   "img": "Formula One tyres"
+   "img": "Istanbul Park circuit"
   },
   {
    "q": "Halterde hangi iki kaldırış yapılır?",
@@ -285,7 +285,7 @@
    "a": 1,
    "why": "Olimpik halterde sıralama iki kaldırışın toplamıyla belirlenir.",
    "lvl": "medium",
-   "img": "Barbell"
+   "img": "Weightlifting barbell"
   },
   {
    "q": "Dekatlonda sporcular kaç branşta yarışır?",
@@ -298,7 +298,7 @@
    "a": 2,
    "why": "İki güne yayılan on branştan oluşur; heptatlonda ise yedi branş var.",
    "lvl": "medium",
-   "img": "Athletics track"
+   "img": "Decathlon athletics"
   },
   {
    "q": "'Fosbury flop' hangi atletizm dalının tekniğidir?",
@@ -311,7 +311,7 @@
    "a": 3,
    "why": "Dick Fosbury 1968'de çıtayı sırtüstü geçerek altın kazandı.",
    "lvl": "hard",
-   "img": "Athletics track",
+   "img": "High jump bar",
    "bubble_ask": "Sırtüstü düşünmek gerek!"
   },
   {
@@ -325,7 +325,7 @@
    "a": 2,
    "why": "Mutlu 1996, 2000 ve 2004'te şampiyon oldu.",
    "lvl": "hard",
-   "img": "Weight plates"
+   "img": "Olympic gold medal"
   },
   {
    "q": "Olimpiyat altını kazanan ilk Türk kadın sporcu kimdir?",
@@ -338,7 +338,7 @@
    "a": 0,
    "why": "Taylan, 2004 Atina'da halterde altın madalya aldı.",
    "lvl": "hard",
-   "img": "Panathenaic Stadium"
+   "img": "Sydney Olympic Stadium"
   },
   {
    "q": "Toprak Razgatlıoğlu 2021'de hangi şampiyonada zirveye çıktı?",
@@ -351,7 +351,7 @@
    "a": 2,
    "why": "WorldSBK'da şampiyon olan ilk Türk sporcudur.",
    "lvl": "hard",
-   "img": "Race track"
+   "img": "Superbike racing"
   },
   {
    "q": "Dünya şampiyonu olan ilk Türk kadın güreşçi kimdir?",
@@ -391,7 +391,7 @@
    "a": 0,
    "why": "Yerlikaya 1996 ve 2000 olimpiyatlarında altın kazandı.",
    "lvl": "expert",
-   "img": "Wrestling",
+   "img": "Greco-Roman wrestling",
    "bubble_ask": "Şampiyonluk bölümü başladı!"
   },
   {
@@ -405,7 +405,7 @@
    "a": 2,
    "why": "Oyun, topun karşılıklı 'volley' vuruşları nedeniyle yeni adını aldı.",
    "lvl": "expert",
-   "img": "Holyoke, Massachusetts"
+   "img": "Springfield College gymnasium"
   },
   {
    "q": "2001 Avrupa Basketbol Şampiyonası finalinde kime yenildik?",

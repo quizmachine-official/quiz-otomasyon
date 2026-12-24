@@ -103,9 +103,41 @@ def _alt_queries(q):
     return [x for x in dict.fromkeys(out) if x and x != q]
 
 
+MAPLIKE = re.compile(r"\b(map|karte|carte|satellite|locator|location|relief|topograph|orthographic|globe|harita)\b", re.I)
+
+
+def relevant(path, q, info, log=print):
+    """Görsel bu soruya uygun mu? Claude (görsel) ile kontrol: cevabı ya da sorunun konusunu gerçekten
+    gösteriyor mu? Alakasız şehir sokağı, rastgele harita vb. reddedilir. Anahtar yoksa yalnız basit kurallar."""
+    title = (info.get("title") or "") + " " + (info.get("desc") or "")
+    if MAPLIKE.search(title) and not MAPLIKE.search(q.get("img", "") + " " + q.get("q", "")):
+        return False
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        return True
+    try:
+        import base64
+        from PIL import Image
+        im = Image.open(path).convert("RGB"); im.thumbnail((640, 640)); import io; b = io.BytesIO(); im.save(b, "JPEG", quality=80)
+        ans = q["opts"][q["a"]] if isinstance(q.get("a"), int) else q.get("a")
+        from quiz.ai import _client
+        r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-haiku-5-5"), max_tokens=10, messages=[{"role": "user", "content": [
+            {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}},
+            {"type": "text", "text": f"Quiz sorusu: {q['q']}\nDoğru cevap: {ans}\nGörsel dosya adı: {info.get('title', '')}\n"
+                                     "Bu fotoğraf soruyla ya da cevapla doğrudan ilgili mi (cevabın kendisi, sorunun konusu olan yer/nesne/canlı ya da "
+                                     "açıkça ilişkili bir şey)? Alakasız bir şehir sokağı, rastgele manzara, ilgisiz harita, sadece kelime benzerliği "
+                                     "= HAYIR. Yalnızca EVET ya da HAYIR yaz."}]}])
+        ok = "EVET" in r.content[0].text.upper()
+        if not ok: log(f"[görsel] alakasız bulundu, atlandı: \"{q.get('img')}\" → {info.get('title', '')[:60]}")
+        return ok
+    except Exception as e:
+        log(f"[görsel] uygunluk kontrolü yapılamadı ({e!s:.80}), kurallarla devam")
+        return True
+
+
 def attach(S, out_dir, log=print):
-    """Her soruya MUTLAKA bir görsel bağlar (kullanıcı isteği). Sıra: sorunun 'img' araması → Commons yedeği →
-    daha genel ifadeler → setin kapak görseli → aynı setteki başka bir sorunun görseli.
+    """Her soruya görsel bağlar; görsel soruyla ALAKALI olmak zorunda (kullanıcı isteği, 24 Ara). Sıra: sorunun 'img'
+    araması → çok kelimeli daha genel ifadeler (tek kelimeye düşülmez) → her aday Claude ile uygunluk kontrolünden geçer →
+    hiçbiri uymazsa setin konu (kapak) görseli → o da yoksa görselsiz.
     Soruya _img (yol) ve _credit (atıf) yazar."""
     def credit_of(info):
         return f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
@@ -118,29 +150,19 @@ def attach(S, out_dir, log=print):
         log(f"[görsel] kapak görseli bulunamadı: \"{tq}\"")
     fallback_used = []
     for i, q in enumerate(S["questions"]):
-        info = fetch(q.get("img"), out_dir) if q.get("img") else None
-        if not info and q.get("img"):
-            for alt in _alt_queries(q["img"]):
-                info = fetch(alt, out_dir)
-                if info:
-                    fallback_used.append(f'{i + 1}. soru: "{q["img"]}" → "{alt}"'); break
+        info = None
+        for cand_q in ([q["img"]] + [a for a in _alt_queries(q["img"]) if len(a.split()) > 1] if q.get("img") else []):
+            c = fetch(cand_q, out_dir)
+            if c and relevant(c["path"], q, c, log):
+                info = c
+                if cand_q != q["img"]: fallback_used.append(f'{i + 1}. soru: "{q["img"]}" → "{cand_q}"')
+                break
         if info:
             q["_img"] = info["path"]; q["_credit"] = credit_of(info)
-    # hâlâ görselsiz soru kalırsa: kapak görseli ya da setteki diğer görseller (sırayla, komşu tekrarı olmadan)
-    pool = [(S["_thumb_img"], S["_thumb_credit"])] if S.get("_thumb_img") else []
-    pool += [(q["_img"], q["_credit"]) for q in S["questions"] if q.get("_img")]
-    pool = list(dict.fromkeys(pool))
-    k = 0
+    # uygun görsel bulunamayan soru: yalnız setin konu (kapak) görseli; başka sorunun görseli ASLA kullanılmaz (alakasız olur)
     for i, q in enumerate(S["questions"]):
-        if q.get("_img") or not pool:
-            continue
-        prev = S["questions"][i - 1].get("_img") if i else None
-        for _ in range(len(pool)):
-            cand = pool[k % len(pool)]; k += 1
-            if cand[0] != prev or len(pool) == 1:
-                break
-        q["_img"], q["_credit"] = cand
-        fallback_used.append(f'{i + 1}. soru: setin başka bir görseli')
+        if not q.get("_img") and S.get("_thumb_img"):
+            q["_img"], q["_credit"] = S["_thumb_img"], S["_thumb_credit"]; fallback_used.append(f'{i + 1}. soru: konu görseli')
     for q in S["questions"]:
         if q.get("_credit") and q["_credit"] not in credits: credits.append(q["_credit"])
     distinct = len({q.get("_img") for q in S["questions"] if q.get("_img")})
