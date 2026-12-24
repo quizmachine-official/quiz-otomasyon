@@ -104,6 +104,7 @@ def _alt_queries(q):
 
 
 MAPLIKE = re.compile(r"\b(map|karte|carte|satellite|locator|location|relief|topograph|orthographic|globe|harita)\b", re.I)
+POLITICAL = re.compile(r"\b(flag|bayrak|banner|emblem|coat of arms|arma|seal|party|parti|protest|rally|kurdistan|pkk|ypg|propaganda|election)\b", re.I)
 
 
 def relevant(path, q, info, log=print):
@@ -111,6 +112,8 @@ def relevant(path, q, info, log=print):
     gösteriyor mu? Alakasız şehir sokağı, rastgele harita vb. reddedilir. Anahtar yoksa yalnız basit kurallar."""
     title = (info.get("title") or "") + " " + (info.get("desc") or "")
     if MAPLIKE.search(title) and not MAPLIKE.search(q.get("img", "") + " " + q.get("q", "")):
+        return False
+    if POLITICAL.search(title) and not re.search(r"bayra|flag", q.get("q", ""), re.I):  # bayrak/siyasi sembol: soru bayrak sormuyorsa ASLA
         return False
     if not os.environ.get("ANTHROPIC_API_KEY"):
         return True
@@ -123,9 +126,10 @@ def relevant(path, q, info, log=print):
         r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-haiku-5-5"), max_tokens=10, messages=[{"role": "user", "content": [
             {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}},
             {"type": "text", "text": f"Quiz sorusu: {q['q']}\nDoğru cevap: {ans}\nGörsel dosya adı: {info.get('title', '')}\n"
-                                     "Bu fotoğraf soruyla ya da cevapla doğrudan ilgili mi (cevabın kendisi, sorunun konusu olan yer/nesne/canlı ya da "
-                                     "açıkça ilişkili bir şey)? Alakasız bir şehir sokağı, rastgele manzara, ilgisiz harita, sadece kelime benzerliği "
-                                     "= HAYIR. Yalnızca EVET ya da HAYIR yaz."}]}])
+                                     "Bu fotoğraf, cevabın KENDİSİNİ ya da sorunun asıl konusunu (adı geçen yer, nesne, canlı, eser) açıkça "
+                                     "gösteriyor mu? Sadece dolaylı ilişki, aynı bölge/halk, kelime benzerliği, alakasız şehir sokağı, rastgele manzara "
+                                     "= HAYIR. Herhangi bir bayrak, siyasi/etnik sembol, parti, gösteri, harita (soru bunları sormuyorsa) = HAYIR. "
+                                     "Türkiye'de tartışma yaratabilecek her görsel = HAYIR. Emin değilsen HAYIR. Yalnızca EVET ya da HAYIR yaz."}]}])
         ok = "EVET" in r.content[0].text.upper()
         if not ok: log(f"[görsel] alakasız bulundu, atlandı: \"{q.get('img')}\" → {info.get('title', '')[:60]}")
         return ok
