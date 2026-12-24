@@ -156,7 +156,7 @@ def _gemini_vision(b64, prompt):
     names = [_GM["m"]] if _GM.get("m") else GEMINI_MODELS; last = None
     for m in names:
         import time
-        for wait in (0, 5, 12, 25, 45):
+        for wait in (0, 6, 20):
             if wait: time.sleep(wait)
             r = requests.post(f"https://aiplatform.googleapis.com/v1/publishers/google/models/{m}:generateContent",
                               params={"key": os.environ["GEMINI_TTS_KEY"]}, json=body, timeout=60)
@@ -231,9 +231,12 @@ def relevant(path, q, info, log=print):
     if os.environ.get("GEMINI_TTS_KEY"): checkers.append(("gemini", lambda: _gemini_vision(b64, prompt)))
     if os.environ.get("ANTHROPIC_API_KEY"): checkers.append(("claude", _claude))
     for name, fn in checkers:
+        if _GM.get("off_" + name): continue   # kota bitti: bu çalıştırmada bir daha deneme (üretimi uzatmasın)
         try:
-            txt = fn(); verdicts.append((name, txt.strip().upper().startswith("EVET"), " ".join(txt.split())[:80]))
+            txt = fn(); verdicts.append((name, txt.strip().upper().startswith("EVET"), " ".join(txt.split())[:80])); _GM["fail_" + name] = 0
         except Exception as e:
+            _GM["fail_" + name] = _GM.get("fail_" + name, 0) + 1
+            if _GM["fail_" + name] >= 2: _GM["off_" + name] = True
             log(f"::warning::[görsel] {name} kontrolü yapılamadı ({e!s:.80})")
     if not verdicts:
         if q.get("img_onay"):   # denetçi çalışmadı ama görsel elle onaylı: yalnız bu durumda kullan
