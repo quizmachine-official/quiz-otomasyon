@@ -1,0 +1,480 @@
+{
+ "screen_title": "KIŞ TESTİ",
+ "intro_bubble": "Atkını sar, bugün kutuplara gidiyoruz!",
+ "section_bubbles": {
+  "easy": "Isınma turu, sıcak bir başlangıç!",
+  "medium": "Hava soğumaya başladı...",
+  "hard": "Kutup fırtınası yaklaşıyor!",
+  "expert": "Buraya geldiysen tam bir kutup kâşifisin!"
+ },
+ "score_labels": [
+  "Sobanın başına geç",
+  "Kar sever",
+  "Kış gezgini",
+  "Kutup kâşifi!"
+ ],
+ "youtube_title": "Kış Testi: Kutuplar ve Soğuk Ülkeler ❄️",
+ "youtube_intro": "Kar taneleri, kutup ayıları, buzdağları ve büyük kutup keşifleri! Kış ve soğuk ülkeler üzerine 30 soruluk test. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "bilgi yarışması",
+  "kış",
+  "kar",
+  "kutuplar",
+  "antarktika",
+  "soğuk ülkeler",
+  "test",
+  "zeka soruları"
+ ],
+ "thumb_top": "KIŞ TESTİ",
+ "thumb_badge": "KUTUPLAR VE SOĞUK ÜLKELER",
+ "reel_caption": "4 soruluk kış testi! Son sorunun cevabını yorumlara yaz ❄️ #quiz #genelkültür #kış #kutuplar",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! ❄️ #quiz #genelkültür #kış #kar",
+ "questions": [
+  {
+   "q": "Kutup ayıları doğal olarak hangi bölgede yaşar?",
+   "opts": [
+    "Kuzey Kutbu",
+    "Antarktika",
+    "Amazon",
+    "Sahra"
+   ],
+   "a": 0,
+   "why": "Kutup ayıları Arktik bölgede, deniz buzlarının üzerinde avlanır.",
+   "lvl": "easy",
+   "bubble_ask": "Atkını sardın mı? Başlıyoruz!",
+   "bubble_reveal": "Buz gibi bir başlangıç!",
+   "img": "Polar bear on sea ice",
+   "img_onay": true
+  },
+  {
+   "q": "Kar taneleri genellikle kaç kollu olur?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "a": 2,
+   "why": "Su molekülleri donarken altıgen bir yapı oluşturur.",
+   "lvl": "easy",
+   "img": "Snowflake",
+   "img_onay": true
+  },
+  {
+   "q": "İnuitlerin kardan yaptığı geleneksel barınağa ne denir?",
+   "opts": [
+    "İglu",
+    "Yurt",
+    "Tipi",
+    "Kulübe"
+   ],
+   "a": 0,
+   "why": "İglular sıkıştırılmış kar bloklarından yapılır.",
+   "lvl": "easy",
+   "img": "Igloo",
+   "img_onay": true
+  },
+  {
+   "q": "Saf su deniz seviyesinde kaç derecede donar?",
+   "opts": [
+    "−10 °C",
+    "0 °C",
+    "4 °C",
+    "10 °C"
+   ],
+   "a": 1,
+   "why": "Saf su deniz seviyesinde 0 °C'de donar.",
+   "lvl": "easy",
+   "img": "Frozen lake",
+   "img_onay": true
+  },
+  {
+   "q": "Güney Kutbu hangi kıtadadır?",
+   "opts": [
+    "Antarktika",
+    "Avrupa",
+    "Asya",
+    "Okyanusya"
+   ],
+   "a": 0,
+   "why": "Güney Kutbu, buzla kaplı Antarktika kıtasındadır.",
+   "lvl": "easy",
+   "img": "Antarctic Peninsula glacier",
+   "img_onay": true
+  },
+  {
+   "q": "Kışı uykuda geçirmesiyle bilinen hayvan hangisidir?",
+   "opts": [
+    "Boz ayı",
+    "Kurt",
+    "Tilki",
+    "Geyik"
+   ],
+   "a": 0,
+   "why": "Boz ayılar kışı inlerinde uyuyarak geçirir.",
+   "lvl": "easy",
+   "img": "Brown bear",
+   "img_onay": true
+  },
+  {
+   "q": "Kutup bölgelerinde gökyüzünde görülen renkli ışıklara ne denir?",
+   "opts": [
+    "Aurora",
+    "Gökkuşağı",
+    "Serap",
+    "Hale"
+   ],
+   "a": 0,
+   "why": "Auroralar, Güneş'ten gelen parçacıkların atmosferde parlamasıdır.",
+   "lvl": "easy",
+   "img": "Aurora borealis",
+   "img_onay": true
+  },
+  {
+   "q": "Palandöken Kayak Merkezi hangi ilimizdedir?",
+   "opts": [
+    "Erzurum",
+    "Kayseri",
+    "Bursa",
+    "Bolu"
+   ],
+   "a": 0,
+   "why": "Palandöken Dağları, Erzurum şehir merkezinin hemen güneyindedir.",
+   "lvl": "easy",
+   "img": "Palandöken ski resort",
+   "img_onay": true
+  },
+  {
+   "q": "Ren geyikleri doğal olarak nerede yaşar?",
+   "opts": [
+    "Kuzeyin soğuk bölgeleri",
+    "Afrika savanları",
+    "Amazon ormanları",
+    "Avustralya çölleri"
+   ],
+   "a": 0,
+   "why": "Ren geyikleri Arktik tundra ve kuzey ormanlarında yaşar.",
+   "lvl": "easy",
+   "img": "Reindeer",
+   "img_onay": true
+  },
+  {
+   "q": "Hangisi bir kış sporu değildir?",
+   "opts": [
+    "Sörf",
+    "Kayak",
+    "Curling",
+    "Buz hokeyi"
+   ],
+   "a": 0,
+   "why": "Sörf, dalgaların üzerinde yapılan bir su sporudur.",
+   "lvl": "easy",
+   "img": "Surfing wave",
+   "img_onay": true
+  },
+  {
+   "q": "Kuzey Kutbu'nun altında ne vardır?",
+   "opts": [
+    "Donmuş bir okyanus",
+    "Bir kıta",
+    "Dağlık bir ada",
+    "Kumlu bir çöl"
+   ],
+   "a": 0,
+   "why": "Kuzey Kutbu, Arktik Okyanusu'nun üzerindeki buzdadır.",
+   "lvl": "medium",
+   "fact": "Kuzey Kutbu'nun altında kara yoktur; buz, Arktik Okyanusu'nun üzerinde yüzer.",
+   "img": "Arctic Ocean sea ice floe",
+   "img_onay": true
+  },
+  {
+   "q": "Antarktika'yı çevreleyen okyanus hangisidir?",
+   "opts": [
+    "Güney Okyanusu",
+    "Hint Okyanusu",
+    "Arktik Okyanusu",
+    "Atlas Okyanusu"
+   ],
+   "a": 0,
+   "why": "Güney Okyanusu, Antarktika'nın çevresini sarar.",
+   "lvl": "medium",
+   "img": "Southern Ocean iceberg",
+   "img_onay": true
+  },
+  {
+   "q": "Güney Kutbu'na ulaşan ilk kâşif kimdir?",
+   "opts": [
+    "Roald Amundsen",
+    "Robert Scott",
+    "Ernest Shackleton",
+    "Fridtjof Nansen"
+   ],
+   "a": 0,
+   "why": "Amundsen ve ekibi Güney Kutbu'na 1911'de ulaştı.",
+   "lvl": "medium",
+   "img": "Fram ship",
+   "img_onay": true
+  },
+  {
+   "q": "Hangi ülke 'Bin Göller Ülkesi' olarak bilinir?",
+   "opts": [
+    "Finlandiya",
+    "Norveç",
+    "İsveç",
+    "İzlanda"
+   ],
+   "a": 0,
+   "why": "Finlandiya'da on binlerce göl bulunur.",
+   "lvl": "medium",
+   "img": "Finland lakes aerial",
+   "img_onay": true
+  },
+  {
+   "q": "Dağ yamacından hızla kayan büyük kar kütlesine ne denir?",
+   "opts": [
+    "Çığ",
+    "Tipi",
+    "Kırağı",
+    "Dolu"
+   ],
+   "a": 0,
+   "why": "Çığlar özellikle dik ve karlı yamaçlarda oluşur.",
+   "lvl": "medium",
+   "img": "Avalanche",
+   "img_onay": true
+  },
+  {
+   "q": "Kutup tilkisinin kürkü kışın genellikle hangi renge döner?",
+   "opts": [
+    "Beyaz",
+    "Siyah",
+    "Kızıl",
+    "Sarı"
+   ],
+   "a": 0,
+   "why": "Beyaz kürk, kutup tilkisinin karda gizlenmesini sağlar.",
+   "lvl": "medium",
+   "img": "Arctic fox",
+   "img_onay": true
+  },
+  {
+   "q": "Bir buzdağının ne kadarı su altında kalır?",
+   "opts": [
+    "Büyük kısmı",
+    "Yarısı",
+    "Dörtte biri",
+    "Hiçbir kısmı"
+   ],
+   "a": 0,
+   "why": "Buzdağının yaklaşık onda dokuzu su altındadır.",
+   "lvl": "medium",
+   "bubble_ask": "Görünen kısım işin sadece ucu!",
+   "img": "Iceberg",
+   "img_onay": true
+  },
+  {
+   "q": "Titanik hangi yıl buzdağına çarparak battı?",
+   "opts": [
+    "1898",
+    "1912",
+    "1923",
+    "1931"
+   ],
+   "a": 1,
+   "why": "Titanik, Nisan 1912'deki ilk seferinde battı.",
+   "lvl": "medium",
+   "img": "RMS Titanic",
+   "img_onay": true
+  },
+  {
+   "q": "Sibirya hangi ülkenin topraklarındadır?",
+   "opts": [
+    "Rusya",
+    "Kanada",
+    "Norveç",
+    "Moğolistan"
+   ],
+   "a": 0,
+   "why": "Sibirya, Rusya'nın Ural Dağları'nın doğusundaki geniş bölgesidir.",
+   "lvl": "medium",
+   "img": "Siberian taiga",
+   "img_onay": true
+  },
+  {
+   "q": "Kutup dairesinin ötesinde yazın Güneş'in hiç batmamasına ne denir?",
+   "opts": [
+    "Gece yarısı güneşi",
+    "Kutup gecesi",
+    "Tam tutulma",
+    "Ekinoks"
+   ],
+   "a": 0,
+   "why": "Yazın kutup bölgelerinde Güneş günlerce batmaz.",
+   "lvl": "medium",
+   "img": "Midnight sun",
+   "img_onay": true
+  },
+  {
+   "q": "Antarktika Antlaşması hangi yıl imzalandı?",
+   "opts": [
+    "1919",
+    "1945",
+    "1959",
+    "1991"
+   ],
+   "a": 2,
+   "why": "Antlaşma 1959'da Washington'da imzalandı.",
+   "lvl": "hard",
+   "fact": "Antarktika Antlaşması, kıtanın yalnızca barışçıl ve bilimsel amaçlarla kullanılmasını öngörür.",
+   "img": "McMurdo Station",
+   "img_onay": true
+  },
+  {
+   "q": "Kanada'nın kuzeyinde ve Grönland'da yaşayan yerli halk hangisidir?",
+   "opts": [
+    "İnuitler",
+    "Maoriler",
+    "Aborjinler",
+    "Masailer"
+   ],
+   "a": 0,
+   "why": "İnuitler binlerce yıldır Arktik bölgede yaşar.",
+   "lvl": "hard",
+   "img": "Inuksuk",
+   "img_onay": true
+  },
+  {
+   "q": "İskandinavya'nın kuzeyinde ren geyiği güden yerli halk hangisidir?",
+   "opts": [
+    "Samiler",
+    "İnuitler",
+    "Ainular",
+    "Maoriler"
+   ],
+   "a": 0,
+   "why": "Samiler Norveç, İsveç, Finlandiya ve Rusya'nın kuzeyinde yaşar.",
+   "lvl": "hard",
+   "img": "Sami lavvu",
+   "img_onay": true
+  },
+  {
+   "q": "Shackleton'ın Antarktika'da buzlara sıkışan gemisinin adı nedir?",
+   "opts": [
+    "Endurance",
+    "Titanic",
+    "Victoria",
+    "Beagle"
+   ],
+   "a": 0,
+   "why": "Endurance, 1915'te buzların baskısıyla battı.",
+   "lvl": "hard",
+   "fact": "Endurance'ın enkazı 2022'de, Weddell Denizi'nde yaklaşık 3000 metre derinlikte bulundu.",
+   "img": "Endurance ship",
+   "img_onay": true
+  },
+  {
+   "q": "Yıl boyunca donmuş kalan toprak tabakasına ne denir?",
+   "opts": [
+    "Permafrost",
+    "Tundra",
+    "Buzul",
+    "Moren"
+   ],
+   "a": 0,
+   "why": "Permafrost, en az iki yıl boyunca donmuş kalan topraktır.",
+   "lvl": "hard",
+   "img": "Permafrost thaw slump",
+   "img_onay": true
+  },
+  {
+   "q": "Penguenlerin en büyük türü hangisidir?",
+   "opts": [
+    "İmparator penguen",
+    "Kral penguen",
+    "Adelie pengueni",
+    "Mavi penguen"
+   ],
+   "a": 0,
+   "why": "İmparator penguen 1 metreyi aşan boyuyla en büyük penguendir.",
+   "lvl": "hard",
+   "bubble_reveal": "Kral bile imparatorun gölgesinde!",
+   "img": "Emperor penguin",
+   "img_onay": true
+  },
+  {
+   "q": "Kuzey Kutbu yakınındaki Svalbard takımadaları hangi ülkeye aittir?",
+   "opts": [
+    "Norveç",
+    "İsveç",
+    "Danimarka",
+    "Rusya"
+   ],
+   "a": 0,
+   "why": "1920 tarihli Svalbard Antlaşması, adalarda Norveç egemenliğini tanır.",
+   "lvl": "expert",
+   "img": "Longyearbyen Svalbard",
+   "img_onay": true
+  },
+  {
+   "q": "Bu hayvanlardan hangisi Antarktika'da yaşamaz?",
+   "opts": [
+    "Kutup ayısı",
+    "İmparator penguen",
+    "Weddell foku",
+    "Kril"
+   ],
+   "a": 0,
+   "why": "Kutup ayıları yalnızca kuzey yarımkürenin Arktik bölgesinde yaşar.",
+   "lvl": "expert",
+   "bubble_ask": "Dikkat, bu soru biraz kaygan!",
+   "img": "Polar bear on sea ice",
+   "img_onay": true
+  },
+  {
+   "q": "'Arktik' kelimesi Yunanca hangi anlama gelen kelimeden türemiştir?",
+   "opts": [
+    "Ayı",
+    "Buz",
+    "Kuzey",
+    "Soğuk"
+   ],
+   "a": 0,
+   "why": "Yunanca 'arktos' ayı demektir.",
+   "lvl": "expert",
+   "fact": "Bu ad, kuzey gökyüzündeki Büyük Ayı takımyıldızına atıfla verilmiştir."
+  },
+  {
+   "q": "Antarktika'nın en yüksek dağı hangisidir?",
+   "opts": [
+    "Vinson Masifi",
+    "Erebus Dağı",
+    "Kilimanjaro",
+    "Elbruz"
+   ],
+   "a": 0,
+   "why": "Vinson Masifi yaklaşık 4900 metre yüksekliktedir.",
+   "lvl": "expert",
+   "bubble_ask": "Son soru, zirveye tırmanıyoruz!",
+   "bubble_reveal": "Tebrikler, kutup kâşifi!",
+   "img": "Vinson Massif",
+   "img_onay": true
+  }
+ ],
+ "reel_picks": [
+  1,
+  16,
+  23,
+  27
+ ],
+ "carousel_picks": [
+  0,
+  10,
+  17,
+  25,
+  29
+ ],
+ "story_pick": 6,
+ "thumb_img": "Aurora borealis"
+}
