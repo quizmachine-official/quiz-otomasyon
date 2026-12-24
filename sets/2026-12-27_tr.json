@@ -58,8 +58,7 @@
    ],
    "a": 2,
    "why": "Maç 45'er dakikalık iki devreden oluşur.",
-   "lvl": "easy",
-   "img": "Stopwatch"
+   "lvl": "easy"
   },
   {
    "q": "Ceza sahasında topu eliyle tutabilen oyuncu hangisidir?",
@@ -275,8 +274,7 @@
    ],
    "a": 2,
    "why": "Kartlar ilk kez 1970 Meksika Dünya Kupası'nda kullanıldı.",
-   "lvl": "medium",
-   "img": "Yellow card"
+   "lvl": "medium"
   },
   {
    "q": "1970'lerde 'Total Futbol' anlayışıyla ünlenen milli takım hangisidir?",
@@ -289,7 +287,8 @@
    "a": 0,
    "why": "Johan Cruyff'lu Hollanda bu oyun anlayışıyla tanındı.",
    "lvl": "medium",
-   "img": "Johan Cruyff Arena"
+   "img": "Johan Cruyff Arena",
+   "img_onay": true
   },
   {
    "q": "Penaltı vuruşu futbol kurallarına hangi yıl girdi?",
@@ -301,8 +300,7 @@
    ],
    "a": 1,
    "why": "Penaltı kuralı 1891'de kabul edildi.",
-   "lvl": "medium",
-   "img": "Penalty spot"
+   "lvl": "medium"
   },
   {
    "q": "1950'de Maracanã'da Brezilya'yı yenip şampiyon olan takım hangisidir?",
@@ -317,7 +315,8 @@
    "lvl": "hard",
    "bubble_ask": "Brezilya'nın unutamadığı gün!",
    "fact": "1950 Dünya Kupası'nda final maçı yoktu; şampiyon, dört takımlı final grubunda belirlendi.",
-   "img": "Montevideo"
+   "img": "Montevideo",
+   "img_onay": true
   },
   {
    "q": "İlk Avrupa Futbol Şampiyonası'nı 1960'ta hangi takım kazandı?",
@@ -330,7 +329,8 @@
    "a": 0,
    "why": "Sovyetler Birliği finalde Yugoslavya'yı yendi.",
    "lvl": "hard",
-   "img": "Parc des Princes"
+   "img": "Parc des Princes",
+   "img_onay": true
   },
   {
    "q": "Pelé oyuncu olarak kaç kez Dünya Kupası kazandı?",
@@ -343,7 +343,8 @@
    "a": 2,
    "why": "Pelé 1958, 1962 ve 1970'te dünya şampiyonu oldu.",
    "lvl": "hard",
-   "img": "Vila Belmiro"
+   "img": "Vila Belmiro",
+   "img_onay": true
   },
   {
    "q": "Türkiye Milli Takımı ilk resmi maçını 1923'te kime karşı oynadı?",
@@ -355,8 +356,7 @@
    ],
    "a": 0,
    "why": "İstanbul'daki bu maç 2-2 berabere bitti.",
-   "lvl": "hard",
-   "img": "Taksim Square"
+   "lvl": "hard"
   },
   {
    "q": "1966'da çalınan Dünya Kupası'nı kim buldu?",
@@ -370,7 +370,8 @@
    "why": "Kupa, Londra'da bir bahçede köpek Pickles tarafından bulundu.",
    "lvl": "hard",
    "bubble_reveal": "Haftanın oyuncusu: Pickles!",
-   "img": "Collie dog"
+   "img": "Collie dog",
+   "img_onay": true
   },
   {
    "q": "Türkiye'de profesyonel Millî Lig hangi yıl başladı?",
@@ -383,7 +384,8 @@
    "a": 2,
    "why": "Bugünkü Süper Lig'in temeli olan Millî Lig 1959'da başladı.",
    "lvl": "hard",
-   "img": "Ankara 19 Mayıs Stadium"
+   "img": "Ankara 19 Mayıs Stadium",
+   "img_onay": true
   },
   {
    "q": "İlk Ballon d'Or ödülünü 1956'da kim kazandı?",
@@ -396,8 +398,7 @@
    "a": 0,
    "why": "İngiliz Stanley Matthews ilk Ballon d'Or sahibidir.",
    "lvl": "expert",
-   "fact": "Stanley Matthews, profesyonel futbolu 50 yaşını geçtikten sonra bıraktı.",
-   "img": "Golden ball football"
+   "fact": "Stanley Matthews, profesyonel futbolu 50 yaşını geçtikten sonra bıraktı."
   },
   {
    "q": "'Panenka penaltısı' adını hangi ülkenin oyuncusundan alır?",
@@ -410,7 +411,8 @@
    "a": 0,
    "why": "Antonín Panenka bu vuruşu 1976 Avrupa finalinde yaptı.",
    "lvl": "expert",
-   "img": "Prague Old Town"
+   "img": "Prague Old Town",
+   "img_onay": true
   },
   {
    "q": "FIFA'nın dünyanın en eski kulübü saydığı Sheffield FC hangi yıl kuruldu?",
@@ -423,7 +425,8 @@
    "a": 0,
    "why": "Sheffield FC 1857'de İngiltere'de kuruldu.",
    "lvl": "expert",
-   "img": "Sheffield"
+   "img": "Sheffield",
+   "img_onay": true
   },
   {
    "q": "İlk FIFA Kadınlar Dünya Kupası 1991'de hangi ülkede yapıldı?",
@@ -438,7 +441,8 @@
    "lvl": "expert",
    "bubble_ask": "Son soru, son düdük!",
    "bubble_reveal": "Sen gerçek bir futbol ansiklopedisisin!",
-   "img": "Guangzhou Tianhe Stadium"
+   "img": "Guangzhou Tianhe Stadium",
+   "img_onay": true
   }
  ],
  "reel_picks": [

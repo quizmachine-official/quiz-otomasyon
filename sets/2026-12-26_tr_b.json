@@ -221,8 +221,7 @@
    ],
    "a": 1,
    "why": "Ankara Savaşı 1402'de Yıldırım Bayezid ile Timur arasında yapıldı.",
-   "lvl": "medium",
-   "img": "Battle of Ankara miniature"
+   "lvl": "medium"
   },
   {
    "q": "Kadınlar genel seçimlerde oy hakkını önce hangi ülkede kazandı?",
@@ -235,7 +234,6 @@
    "a": 0,
    "why": "Türkiye'de 1934, Fransa'da 1944, İsviçre'de 1971'de tanındı.",
    "lvl": "medium",
-   "img": "Grand National Assembly of Turkey",
    "bubble_ask": "Tarihleri iyi düşün!"
   },
   {
@@ -249,7 +247,8 @@
    "a": 0,
    "why": "Süveyş 1869'da, Korint 1893'te, Panama ise 1914'te açıldı.",
    "lvl": "medium",
-   "img": "Suez Canal"
+   "img": "Suez Canal",
+   "img_onay": true
   },
   {
    "q": "Hangisi önce gerçekleşti?",
@@ -262,7 +261,8 @@
    "a": 3,
    "why": "Magna Carta, 1215'te İngiltere'de mühürlendi.",
    "lvl": "medium",
-   "img": "Magna Carta"
+   "img": "Magna Carta",
+   "img_onay": true
   },
   {
    "q": "Hangi anlaşma daha eskidir?",
@@ -276,7 +276,8 @@
    "why": "Hitit-Mısır Kadeş Antlaşması MÖ 13. yüzyıla aittir.",
    "lvl": "medium",
    "img": "Treaty of Kadesh tablet",
-   "fact": "Kadeş Antlaşması'nın bir kopyası New York'taki Birleşmiş Milletler binasında sergilenir."
+   "fact": "Kadeş Antlaşması'nın bir kopyası New York'taki Birleşmiş Milletler binasında sergilenir.",
+   "img_onay": true
   },
   {
    "q": "20. yüzyılda hangisi önce oldu?",
@@ -289,7 +290,8 @@
    "a": 0,
    "why": "Berlin Duvarı'nın yapımına Ağustos 1961'de başlandı.",
    "lvl": "medium",
-   "img": "Berlin Wall"
+   "img": "Berlin Wall",
+   "img_onay": true
   },
   {
    "q": "Hangi savaş daha önce yapıldı?",
@@ -302,7 +304,8 @@
    "a": 3,
    "why": "Talas 751'de, Dandanakan 1040'ta yapıldı.",
    "lvl": "medium",
-   "img": "Talas River"
+   "img": "Talas River",
+   "img_onay": true
   },
   {
    "q": "Hangisi önce başladı?",
@@ -316,7 +319,8 @@
    "why": "Oxford'da 1096'dan beri ders veriliyor; Aztek başkenti 1325'te kuruldu.",
    "lvl": "hard",
    "img": "Radcliffe Camera",
-   "bubble_ask": "Sezgine güvenme, tarihe güven!"
+   "bubble_ask": "Sezgine güvenme, tarihe güven!",
+   "img_onay": true
   },
   {
    "q": "Osmanlı'da hangisi önce ilan edildi?",
@@ -329,7 +333,8 @@
    "a": 1,
    "why": "Tanzimat 1839, Islahat 1856, Kanun-i Esasi 1876, II. Meşrutiyet 1908.",
    "lvl": "hard",
-   "img": "Gülhane Park"
+   "img": "Gülhane Park",
+   "img_onay": true
   },
   {
    "q": "Hangisi önce kuruldu?",
@@ -342,7 +347,8 @@
    "a": 1,
    "why": "Harvard 1636'da, ABD'nin bağımsızlığından 140 yıl önce kuruldu.",
    "lvl": "hard",
-   "img": "Harvard Yard"
+   "img": "Harvard Yard",
+   "img_onay": true
   },
   {
    "q": "Hangisi önce kuruldu?",
@@ -356,7 +362,8 @@
    "why": "Nintendo 1889'da oyun kartı üreticisi olarak kuruldu.",
    "lvl": "hard",
    "img": "Hanafuda cards",
-   "fact": "Nintendo kurulduğunda Osmanlı tahtında II. Abdülhamid vardı; Wright kardeşler henüz uçmamıştı."
+   "fact": "Nintendo kurulduğunda Osmanlı tahtında II. Abdülhamid vardı; Wright kardeşler henüz uçmamıştı.",
+   "img_onay": true
   },
   {
    "q": "Hangisi önce patent aldı?",
@@ -368,8 +375,7 @@
    ],
    "a": 2,
    "why": "Alexander Bain'in faks öncüsü 1843'te patent aldı, telefon 1876'da.",
-   "lvl": "hard",
-   "img": "Fax machine"
+   "lvl": "hard"
   },
   {
    "q": "Hangi yapı daha eskidir?",
@@ -382,7 +388,8 @@
    "a": 2,
    "why": "Stonehenge'in yapımı MÖ 3000 dolaylarında başladı.",
    "lvl": "hard",
-   "img": "Stonehenge"
+   "img": "Stonehenge",
+   "img_onay": true
   },
   {
    "q": "Hangi salgın önce yaşandı?",
@@ -396,7 +403,8 @@
    "why": "Justinianus Vebası 541'de Bizans döneminde başladı.",
    "lvl": "expert",
    "img": "Walls of Constantinople",
-   "bubble_ask": "Son dörtlü, kemerleri bağla!"
+   "bubble_ask": "Son dörtlü, kemerleri bağla!",
+   "img_onay": true
   },
   {
    "q": "Antik Çağ'da hangi savaş önce yapıldı?",
@@ -410,7 +418,8 @@
    "why": "Maraton MÖ 490, İssos 333, Zama 202, Aktium ise MÖ 31.",
    "lvl": "expert",
    "img": "Tumulus of Marathon",
-   "fact": "Aktium'da Octavianus, Antonius ile Kleopatra'yı yendi; ardından ilk Roma imparatoru oldu."
+   "fact": "Aktium'da Octavianus, Antonius ile Kleopatra'yı yendi; ardından ilk Roma imparatoru oldu.",
+   "img_onay": true
   },
   {
    "q": "Hangi yapının inşası önce başladı?",
@@ -423,7 +432,8 @@
    "a": 0,
    "why": "Angkor Wat 12. yüzyılın ilk yarısında yapıldı.",
    "lvl": "expert",
-   "img": "Angkor Wat"
+   "img": "Angkor Wat",
+   "img_onay": true
   },
   {
    "q": "Hangi yolculuk daha önce tamamlandı?",
@@ -438,7 +448,8 @@
    "lvl": "expert",
    "img": "Venice Grand Canal",
    "bubble_ask": "Son durak, haritayı katla!",
-   "bubble_reveal": "Zaman makinesini sana emanet edebilirim!"
+   "bubble_reveal": "Zaman makinesini sana emanet edebilirim!",
+   "img_onay": true
   }
  ],
  "reel_picks": [
