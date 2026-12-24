@@ -79,6 +79,9 @@ channels:
       story_new_video_time: "02:30"
       carousel_time: "19:00"
 
+# 12:00 oyun formatları (24 Ara kararı): şablonu hazır olanlar buraya eklenir; haftalık yazım yalnız bunları takvime koyar.
+formats_ready: []   # sırayla eklenecek: Harf Çarkı, Harf & Rakam, Bayrak & Silüet, Emojiyle Tahmin Et, A'dan Z'ye, Mantık Günü
+
 # Bu seriler için ekran şablonu henüz yok; o günler "Temalı Test" olarak üretilir.
 series_fallback:
   "Doğru mu Yanlış mı?": "Temalı Test"

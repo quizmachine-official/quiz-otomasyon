@@ -50,10 +50,17 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
 7. Commit ve push: `git add sets && git commit -m "Haftalık soru setleri ..." && git push`.
 
 ## Haftalık düzen ve seriler
-**Sabit seri günleri (kullanıcı isteği, ana video 20:00):** Pazartesi Oyuncular · Salı 81 İl · Çarşamba Ülkeler ·
-Perşembe Sporcular · Cuma dönüşümlü seri (bir hafta Bilim İnsanları, bir hafta Tarihî Şahsiyetler, bir hafta
-Yazarlar ve Şairler, sonra baştan) · Cumartesi Şarkıcılar · **Pazar Futbol Günü** (20:00) ve **Spor Günü** (pazar 12:00). Diğer günlerde 12:00 ikinci video serbest konudur;
-Topluluklar iki haftada bir cumartesi 12:00'de, "Bu Ülkeleri Duydun mu?" ayda bir 12:00'de.
+**Sabit seri günleri (kullanıcı isteği, 24 Ara güncellemesi; ana video 20:00):** Pazartesi **Ünlüler** — bir hafta
+Şarkıcılar, bir hafta Oyuncular (dönüşümlü; 28 Ara Oyuncular, 4 Oca Şarkıcılar, 11 Oca Oyuncular…) · Salı 81 İl ·
+Çarşamba Ülkeler · Perşembe Sporcular · Cuma dönüşümlü seri (bir hafta Bilim İnsanları, bir hafta Tarihî Şahsiyetler,
+bir hafta Yazarlar ve Şairler, sonra baştan) · **Cumartesi Karışık** (30 soru, serbest genel kültür konusu; seri yok) ·
+**Pazar Futbol Günü** (20:00) ve **Spor Günü** (pazar 12:00).
+
+**12:00 ikinci video = oyun formatları (kullanıcı isteği, 24 Ara):** Pazartesi 🎡 Harf Çarkı · Salı 🚩 Bayrak & Silüet ·
+Çarşamba 🔢 Harf & Rakam · Perşembe 😀 Emojiyle Tahmin Et · Cuma 🧩 Mantık Günü (Farklı olanı bul / Doğru mu Yanlış mı) ·
+Cumartesi 🔤 A'dan Z'ye · Pazar Spor Günü. **Bir formatın ekran şablonu hazır olana kadar** o gün 12:00 serbest konu olarak
+devam eder (`channels.yaml` → `formats_ready` listesinde olmayan formatları takvime yazma). Topluluklar ve "Bu Ülkeleri
+Duydun mu?" serileri format şablonları hazır oldukça Cumartesi 20:00 karışık videoya taşınır.
 İsim sıraları `config/unluler.yaml`: tr_oyuncular/en_stars, tr_sporcular/en_athletes, tr_sarkicilar/en_music,
 tr_bilim/en_minds, tr_tarih/en_history, tr_edebiyat/en_writers (takvimde kullanılmış isimleri atla). Tema adları:
 "Oyuncular Serisi: X", "Sporcular Serisi: X", "Şarkıcılar Serisi: X", "Bilim İnsanları Serisi: X",
