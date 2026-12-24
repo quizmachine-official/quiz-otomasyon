@@ -603,15 +603,19 @@ def main():
         return render_frames(S, out)
     render_video(S, out)
 
-def render_frames(S, out):
-    scenes = timeline(S)
-    t = 0.0; ch = []  # YouTube bölümleri (chapters) için başlangıç zamanları
+def set_chapters(S, scenes):
+    """YouTube bölümleri (chapters) için sahne başlangıç zamanları."""
+    t = 0.0; ch = []
     for k, d, kw in scenes:
         if k == "intro": ch.append([0.0, "intro", None, None, None])
         elif k == "section": ch.append([t, "section", kw["lvl"], kw["a"], kw["b"]])
         elif k == "score": ch.append([t, "score", None, None, None])
         t += d
     S["_chapters"] = ch
+
+
+def render_frames(S, out):
+    scenes = timeline(S); set_chapters(S, scenes)
     work = os.path.splitext(out)[0] + "_parts"; os.makedirs(work, exist_ok=True)
     init(S.get("bg_motif"))
     picks = [("intro", 3.0, {}), ("section", 1.2, scenes[1][2]),
@@ -623,7 +627,7 @@ def render_frames(S, out):
 
 def render_video(S, out, workers=None, vo=None):
     import shutil
-    scenes = timeline(S)
+    scenes = timeline(S); set_chapters(S, scenes)
     work = os.path.splitext(out)[0] + "_parts"; os.makedirs(work, exist_ok=True)
     jobs = [(i, k, d, kw, S, work) for i, (k, d, kw) in enumerate(scenes)]
     with Pool(workers or min(len(jobs), os.cpu_count() or 2)) as pool:
