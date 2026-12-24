@@ -1,0 +1,29 @@
+# Acil: bir günün bir yuvasındaki YouTube videolarını (uzun + Shorts) hemen siler. Instagram'a dokunmaz.
+name: Videoyu acil kaldır
+on:
+  workflow_dispatch:
+    inputs:
+      date: { description: "Tarih (YYYY-AA-GG)", required: true }
+      slot: { description: "Yuva: boş = ana video, b = ikinci video", required: false, default: "" }
+permissions:
+  contents: write
+jobs:
+  kaldir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+          YT_REFRESH_TOKEN_TR: ${{ secrets.YT_REFRESH_TOKEN_TR }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+        run: python -m quiz.publish.runner --redo ${{ inputs.date }} --slot "${{ inputs.slot }}"
+      - if: always()
+        run: |
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git config merge.jsonunion.driver "python3 quiz/tools/json_union.py %O %A %B"
+          git add state/ && git commit -qm "Acil kaldırma ${{ inputs.date }}" && for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i*7)); done || true
