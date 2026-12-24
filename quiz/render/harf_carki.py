@@ -242,16 +242,15 @@ def tile_faces(ch, size):
         im = Image.new("RGBA", (S + 24 * s, S + 24 * s), (0, 0, 0, 0)); o = 12 * s
         sh = Image.new("L", im.size, 0); ImageDraw.Draw(sh).rounded_rectangle((o, o + 8 * s, o + S, o + S + 8 * s), 18 * s, fill=150)
         im.paste(Image.new("RGBA", im.size, (0, 0, 0, 255)), (0, 0), sh.filter(ImageFilter.GaussianBlur(6 * s)))
-        top, bot = {"closed": ((44, 76, 200), (16, 30, 100)), "open": ((255, 255, 255), (214, 222, 245)), "done": ((74, 222, 128), (21, 150, 70))}[kind]
+        top = bot = {"closed": (30, 56, 160), "open": (255, 255, 255), "done": (34, 185, 94)}[kind]  # tek renk
         yy = np.linspace(0, 1, S)[:, None, None]; col = (np.array(top) * (1 - yy) + np.array(bot) * yy).repeat(S, 1)
         m = Image.new("L", (S, S), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, S - 1, S - 1), 18 * s, fill=255)
         im.paste(Image.fromarray(col.astype(np.uint8)).convert("RGBA"), (o, o), m); d = ImageDraw.Draw(im)
-        d.rounded_rectangle((o + 5 * s, o + 5 * s, o + S - 5 * s, o + S * 0.45), 14 * s, fill=(255, 255, 255, 34))
         d.rounded_rectangle((o, o, o + S - 1, o + S - 1), 18 * s, outline=(255, 255, 255, 150 if kind == "closed" else 230), width=3 * s)
         if kind == "closed":
             d.ellipse((o + S / 2 - 7 * s, o + S / 2 - 7 * s, o + S / 2 + 7 * s, o + S / 2 + 7 * s), fill=(255, 255, 255, 70))
         else:
-            d.text((o + S / 2, o + S / 2 + 2 * s), ch, font=font(F_ANTON, int(S * 0.62)), fill=NAVY if kind == "open" else WHITE, anchor="mm")
+            d.text((o + S / 2, o + S / 2 + 1 * s), ch, font=font(F_BOLD, int(S * 0.58)), fill=NAVY if kind == "open" else WHITE, anchor="mm")
         out[kind] = to_np(im.resize((im.width // s, im.height // s), Image.LANCZOS))
     return out
 
@@ -309,20 +308,20 @@ def build(tur, lang="tr", seed=None):
     v_letter = voice(T["letter"].format(h=h), lang); v_q = voice(tur["soru"], lang)
     v_ans = voice(f'{T["ans"]}: {tur["cevap"]}. {tur.get("bilgi", "")}'.strip(), lang); v_end = voice(T["end"], lang)
 
-    t_spin0, t_spin1 = 1.3, 6.3
+    t_spin0, t_spin1 = 1.3, 9.3   # uzun dönüş: sonlara doğru iyice yavaşlar
     t_land = t_spin1; t_q = t_land + max(1.6, len(v_letter) / SR + 0.5)
     t_tiles = t_q + max(2.4, len(v_q) / SR + 0.3)
     idxs = [i for i, c in enumerate(ans) if c != " "]
     order = [i for i in idxs if i != 0]; rng.shuffle(order); reveal = order[:max(0, len(order) - 2)]
-    t_r0 = t_tiles + 0.9; stepr = 1.05; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 1.8
+    t_r0 = t_tiles + 1.6; stepr = 1.7; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 1.8
     t_end = t_ans + max(3.4, len(v_ans) / SR + 0.8); total = t_end + max(2.6, len(v_end) / SR + 0.9)
 
     a_end = target * step + rng.uniform(-0.28, 0.28) * step
-    a_start = a_end - 360 * rng.choice([5, 6]) - rng.uniform(40, 300)
+    a_start = a_end - 360 * rng.choice([6, 7]) - rng.uniform(40, 300)
     def ang(t):
         if t < t_spin0: return a_start + 8 * math.sin(ease(t / t_spin0) * math.pi)
         if t >= t_spin1: return a_end
-        x = (t - t_spin0) / (t_spin1 - t_spin0); return a_start + (a_end - a_start) * (1 - (1 - x) ** 3.6)
+        x = (t - t_spin0) / (t_spin1 - t_spin0); return a_start + (a_end - a_start) * (1 - (1 - x) ** 5.2)
     pegs = []; prev = None
     for i in range(int((t_spin1 - t_spin0) * 240) + 1):
         t = t_spin0 + i / 240; s = math.floor((ang(t) + step / 2) / step)
