@@ -107,6 +107,25 @@ MAPLIKE = re.compile(r"\b(map|karte|carte|satellite|locator|location|relief|topo
 POLITICAL = re.compile(r"\b(flag|bayrak|banner|emblem|coat of arms|arma|seal|party|parti|protest|rally|kurdistan|pkk|ypg|propaganda|election)\b", re.I)
 
 
+_GM = {}
+GEMINI_MODELS = ["gemini-3-flash", "gemini-3-flash-preview", "gemini-3.0-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash-001"]
+
+
+def _gemini_vision(b64, prompt):
+    """Çalışan ilk Gemini modelini bulur (model adları zamanla değişiyor) ve görsel+metin sorar."""
+    body = {"contents": [{"role": "user", "parts": [{"inlineData": {"mimeType": "image/jpeg", "data": b64}}, {"text": prompt}]}],
+            "generationConfig": {"temperature": 0, "maxOutputTokens": 512}}
+    names = [_GM["m"]] if _GM.get("m") else GEMINI_MODELS; last = None
+    for m in names:
+        r = requests.post(f"https://aiplatform.googleapis.com/v1/publishers/google/models/{m}:generateContent",
+                          params={"key": os.environ["GEMINI_TTS_KEY"]}, json=body, timeout=60)
+        if r.status_code == 404: last = m; continue
+        r.raise_for_status(); _GM["m"] = m
+        parts = r.json()["candidates"][0]["content"].get("parts") or [{"text": ""}]
+        return " ".join(p.get("text", "") for p in parts)
+    raise RuntimeError(f"Gemini modeli bulunamadı (son: {last})")
+
+
 def relevant(path, q, info, log=print):
     """Görsel bu soruya uygun mu? Claude (görsel) ile kontrol: cevabı ya da sorunun konusunu gerçekten
     gösteriyor mu? Alakasız şehir sokağı, rastgele harita vb. reddedilir. Anahtar yoksa yalnız basit kurallar."""
@@ -130,11 +149,7 @@ def relevant(path, q, info, log=print):
               "Türkiye'de tartışma yaratabilecek her görsel = HAYIR. Emin değilsen HAYIR. Yalnızca EVET ya da HAYIR yaz.")
     try:
         if os.environ.get("GEMINI_TTS_KEY"):
-            r = requests.post("https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash:generateContent",
-                              params={"key": os.environ["GEMINI_TTS_KEY"]}, timeout=60,
-                              json={"contents": [{"role": "user", "parts": [{"inlineData": {"mimeType": "image/jpeg", "data": b64}}, {"text": prompt}]}],
-                                    "generationConfig": {"temperature": 0, "maxOutputTokens": 20}})
-            r.raise_for_status(); txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            txt = _gemini_vision(b64, prompt)
         elif os.environ.get("ANTHROPIC_API_KEY"):
             from quiz.ai import _client
             r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-sonnet-5-5"), max_tokens=10, messages=[{"role": "user", "content": [
