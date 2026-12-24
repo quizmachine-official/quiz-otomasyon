@@ -57,28 +57,6 @@
    "at": "2026-12-23T23:11:59.258728+03:00",
    "playlisted": true
   },
-  "youtube:tr:video:2026-12-24T12:00:00+03:00": {
-   "id": "uEKpOIlu854",
-   "channel": "tr",
-   "slot": "b",
-   "at": "2026-12-24T12:56:33.252535+03:00",
-   "playlisted": true,
-   "commented": "2026-12-24T12:48:02.732694+03:00"
-  },
-  "youtube:tr:short:2026-12-24T14:00:00+03:00": {
-   "id": "hoehViRKv8o",
-   "channel": "tr",
-   "slot": "b",
-   "at": "2026-12-24T12:56:37.344449+03:00",
-   "playlisted": true
-  },
-  "youtube:tr:short:2026-12-24T16:00:00+03:00": {
-   "id": "GZg-14cUT0Y",
-   "channel": "tr",
-   "slot": "b",
-   "at": "2026-12-24T12:56:41.050321+03:00",
-   "playlisted": true
-  },
   "instagram:tr:story:2026-12-24T10:00:00+03:00": {
    "id": "17882601510634127",
    "channel": "tr",
@@ -104,8 +82,8 @@
  "errors": [],
  "cancelled": false,
  "replaced": {
-  "youtube:tr:video:2026-12-24T12:00:00+03:00": "Hu60zz9lc1E",
-  "youtube:tr:short:2026-12-24T14:00:00+03:00": "SYFyrUkQCg8",
-  "youtube:tr:short:2026-12-24T16:00:00+03:00": "rAScQwPipi8"
+  "youtube:tr:video:2026-12-24T12:00:00+03:00": "uEKpOIlu854",
+  "youtube:tr:short:2026-12-24T14:00:00+03:00": "hoehViRKv8o",
+  "youtube:tr:short:2026-12-24T16:00:00+03:00": "GZg-14cUT0Y"
  }
 }
