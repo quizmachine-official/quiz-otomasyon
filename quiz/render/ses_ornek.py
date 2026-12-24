@@ -13,5 +13,5 @@ G = json.load(open(sys.argv[1], encoding="utf-8"))
 S = B.assemble(generate.normalize(G), "tr", "genel", G.get("theme", "Kış"))
 images.attach(S, "/tmp/ses_img")
 reel.init() if hasattr(reel, "init") else None
-reel.render_level_short(S, "orta", sys.argv[2], voice=narrate_short)
+reel.render_level_short(S, "medium", sys.argv[2], voice=narrate_short)
 print("tamam")
