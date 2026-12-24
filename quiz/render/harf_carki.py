@@ -18,6 +18,10 @@ F_BOLD, F_REG, F_ANTON = A("Outfit-Bold.ttf"), A("Outfit-Regular.ttf"), A("fonts
 NAVY = (16, 33, 92)
 ORANGE, GOLD = (255, 107, 26), (255, 196, 61)
 WHITE, SOFT = (255, 255, 255), (200, 210, 240)
+LEVELS = {"kolay": ("KOLAY", "EASY", (34, 197, 94), 1), "orta": ("ORTA", "MEDIUM", (245, 180, 20), 2),
+          "zor": ("ZOR", "HARD", (239, 68, 68), 3), "uzman": ("UZMAN", "EXPERT", (168, 85, 247), 4)}
+REVEAL = {"kolay": (lambda n: n - 2, 1.0), "orta": (lambda n: round(n * 0.5), 1.3),
+          "zor": (lambda n: round(n * 0.34), 1.5), "uzman": (lambda n: 1, 1.8)}   # (açılacak harf sayısı (ilk harf hariç), aralık)
 PALETTE = [(255, 107, 26), (37, 84, 235), (16, 185, 160), (226, 52, 120), (245, 180, 20), (124, 58, 237)]
 ALFABE = {"tr": list("ABCDEFGHIİJKLMNOÖPRSŞTUÜVYZ"), "en": list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")}
 TXT = {"tr": {"brand": "QUIZ MAKİNESİ", "title": "HARF ÇARKI", "hook": "Çark hangi harfte duracak?", "letter": "{h} harfi!",
@@ -60,8 +64,8 @@ def to_np(im):
 
 def comp(frame, L, x, y, k=1.0):
     if k <= 0.003: return frame
-    h, w = L.shape[:2]; x, y = int(x), int(y)
-    x0, y0, x1, y1 = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
+    h, w = L.shape[:2]; x, y = int(x), int(y); FH, FW = frame.shape[:2]
+    x0, y0, x1, y1 = max(0, x), max(0, y), min(FW, x + w), min(FH, y + h)
     if x1 <= x0 or y1 <= y0: return frame
     sub = L[y0 - y:y1 - y, x0 - x:x1 - x]
     al = sub[:, :, 3:4].astype(np.float32) * (min(k, 1.0) / 255.0)
@@ -71,8 +75,8 @@ def comp(frame, L, x, y, k=1.0):
 
 
 def add_glow(frame, L, x, y):
-    h, w = L.shape[:2]; x, y = int(x), int(y)
-    x0, y0, x1, y1 = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
+    h, w = L.shape[:2]; x, y = int(x), int(y); FH, FW = frame.shape[:2]
+    x0, y0, x1, y1 = max(0, x), max(0, y), min(FW, x + w), min(FH, y + h)
     if x1 <= x0 or y1 <= y0: return frame
     frame[y0:y1, x0:x1] = cv2.add(frame[y0:y1, x0:x1], np.ascontiguousarray(L[y0 - y:y1 - y, x0 - x:x1 - x]))
     return frame
@@ -255,6 +259,23 @@ def tile_faces(ch, size):
     return out
 
 
+def level_badge(lv, lang="tr", scale=1.0):
+    """Seviye rozeti: renkli nokta + ad + 4 çubukluk zorluk göstergesi."""
+    tr_, en_, col, k = LEVELS[lv]; name = tr_ if lang == "tr" else en_
+    lab = "ZORLUK" if lang == "tr" else "LEVEL"; f1, f2 = font(F_BOLD, int(26 * scale * SS)), font(F_BOLD, int(40 * scale * SS))
+    tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1))); w2 = tmp.textlength(name, font=f2)
+    bw, bh, gp = int(22 * scale * SS), int(30 * scale * SS), int(8 * scale * SS)
+    w = int(40 * scale * SS + w2 + 30 * scale * SS + 4 * bw + 3 * gp + 34 * scale * SS); h = int(84 * scale * SS)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=(10, 18, 56, 235), outline=col + (255,), width=int(4 * scale * SS))
+    x = int(30 * scale * SS); d.text((x, h / 2 - 14 * scale * SS), lab, font=f1, fill=(190, 200, 230), anchor="lm")
+    d.text((x, h / 2 + 14 * scale * SS), name, font=f2, fill=col, anchor="lm"); x += int(w2 + 26 * scale * SS)
+    for i in range(4):
+        hh = bh * (0.55 + 0.15 * i); y1 = h / 2 + bh / 2; d.rounded_rectangle((x, y1 - hh, x + bw, y1), int(5 * scale * SS), fill=col + (255,) if i < k else (255, 255, 255, 50))
+        x += bw + gp
+    return to_np(im.resize((w // SS, h // SS), Image.LANCZOS))
+
+
 def text_block(lines, maxw=900):
     tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1))); rows = []
     for t, f, col in lines:
@@ -300,10 +321,10 @@ def voice(text, lang):
 
 
 # ---------- çark fiziği ----------
-def spin_physics(step, rng, hz=600):
+def spin_physics(step, rng, hz=600, tmin=6.0, tmax=9.5, visc_=0.55):
     """Sürtünmeli çark + çivi/ibre yayı. Çivi ibreye değdiği pencerede direnç uygular; yavaş giderken
     çivi geçişleri belirgin biçimde frenler (tık… tık… tıkk), yetmezse çark geri yaylanıp dilimde durur."""
-    w = 0.38 * step; k = 400.0 / (w * w); fr, visc = 1.5, 0.55
+    w = 0.38 * step; k = 400.0 / (w * w); fr, visc = 1.5, visc_
     def run(w0):
         th, om, dt = 0.0, w0, 1.0 / hz; TH, DF, PG = [], [], []; t = 0.0; still = 0
         while t < 20:
@@ -317,9 +338,9 @@ def spin_physics(step, rng, hz=600):
             if still > hz * 0.15: break
         return TH, DF, PG, t
     best, score = None, -1e9
-    for w0 in np.linspace(350, 1600, 160):   # en heyecanlı doğal bitiş: son çivi geçişleri belirgin uzasın
+    for w0 in np.linspace(250, 2200, 200):   # en heyecanlı doğal bitiş: son çivi geçişleri belirgin uzasın
         TH, DF, PG, T = run(w0 * rng.uniform(0.995, 1.005))
-        if len(PG) < 4 or not (6.0 <= T <= 9.5): continue
+        if len(PG) < 4 or not (tmin <= T <= tmax): continue
         sc_ = (PG[-1] - PG[-2]) + 0.5 * (PG[-2] - PG[-3]) - 0.4 * max(0.0, T - PG[-1] - 1.2)
         if sc_ > score: best, score = (TH, DF, PG, T), sc_
     TH, DF, PG, T = best
@@ -341,8 +362,9 @@ def build(tur, lang="tr", seed=None):
     t_land = t_spin1; t_q = t_land + max(1.6, len(v_letter) / SR + 0.5)
     t_tiles = t_q + max(2.4, len(v_q) / SR + 0.3)
     idxs = [i for i, c in enumerate(ans) if c != " "]
-    order = [i for i in idxs if i != 0]; rng.shuffle(order); reveal = order[:max(0, len(order) - 2)]
-    t_r0 = t_tiles + 1.1; stepr = 1.3; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 3.2
+    order = [i for i in idxs if i != 0]; rng.shuffle(order)
+    nf, stepr = REVEAL[tur.get("seviye", "orta")]; reveal = order[:max(0, min(len(order) - 1, nf(len(idxs))))]
+    t_r0 = t_tiles + 1.1; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 3.2
     t_end = t_ans + max(3.4, len(v_ans) / SR + 0.8); total = t_end + max(2.6, len(v_end) / SR + 0.9)
 
     C = round((target * step - sim["th"][-1]) / step) * step   # son durak hedef harfte (dilim içi konum fizikten)
@@ -357,7 +379,7 @@ def build(tur, lang="tr", seed=None):
 
     bg = make_bg(); rays = make_rays(); disc = make_disc(letters); fstat = make_frame_static(); shadow = make_shadow()
     b_off, b_on = bulb_sprites(); ptr = make_pointer(); card = letter_card(h)
-    brand = to_np(pill(T["brand"], font(F_BOLD, 32), (255, 255, 255), NAVY))
+    lv = tur.get("seviye", "orta"); badge = level_badge(lv, lang, 0.9)
     title = to_np(gradient_text(T["title"], font(F_ANTON, 118), (255, 238, 170), (255, 140, 20), stroke=4, glow=(255, 110, 10)))
     hook = to_np(text_block([(T["hook"], font(F_BOLD, 60), WHITE)]))
     qtxt = text_block([(tur["soru"], font(F_BOLD, 56), WHITE)], maxw=840)
@@ -420,7 +442,7 @@ def build(tur, lang="tr", seed=None):
 
     def frame(t):
         f = bg.copy()
-        kw = ease((t - t_q) / 0.7); sc = 1.0 - 0.52 * kw; cx, cy = W / 2, 900 - 330 * kw
+        kw = ease((t - t_q) / 0.7); sc = 1.0 - 0.52 * kw; cx, cy = W / 2, 935 - 360 * kw
         if t_land <= t < t_land + 0.28: sc *= 1 + 0.05 * math.sin((t - t_land) / 0.28 * math.pi)
         rr = cv2.warpAffine(rays, cv2.getRotationMatrix2D((210, 210), t * 9, 1.0), (420, 420))
         RS = int(1750 * sc); inten = 1.0 + 0.8 * max(0.0, 1 - abs(t - t_land - 0.3) / 1.0)
@@ -431,7 +453,8 @@ def build(tur, lang="tr", seed=None):
         wob = 30 * bend(t) + 10 * rel; P = ptr
         if abs(wob) > 0.5: P = cv2.warpAffine(ptr, cv2.getRotationMatrix2D((85, 12), -wob, 1.0), (ptr.shape[1], ptr.shape[0]), flags=cv2.INTER_LINEAR)
         P = scaled(P, max(0.55, sc)); comp(f, P, cx - P.shape[1] / 2, cy - (D / 2 + RIM) * sc - P.shape[0] * 0.58)
-        comp(f, brand, W / 2 - brand.shape[1] / 2, 44); TL = scaled(title, 1.0 - 0.32 * kw); comp(f, TL, W / 2 - TL.shape[1] / 2, 80)
+        TL = scaled(title, 1.0 - 0.32 * kw); comp(f, TL, W / 2 - TL.shape[1] / 2, 40)
+        comp(f, badge, W / 2 - badge.shape[1] / 2, 205 - 50 * kw, ease(t / 0.5))
         if t < t_land: comp(f, hook, 0, 1490, ease((t - 0.2) / 0.5))
         if t >= t_land:
             s1 = 0.2 + 0.8 * ease_back((t - t_land) / 0.45); mv = ease((t - t_q) / 0.6); s = s1 * (1 - 0.66 * mv)
