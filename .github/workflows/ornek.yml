@@ -21,5 +21,7 @@ jobs:
       - name: Sonucu ornek dalına koy
         run: |
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
-          git checkout -q --orphan ornek && git rm -rq --cached . && git clean -fdq
-          cp /tmp/${{ inputs.format }}.mp4 . && git add *.mp4 && git commit -qm "Format örneği" && git push -qf origin ornek
+          git stash -q -u || true; git checkout -q --orphan ornek && git rm -rqf --cached . && git clean -fdq
+          F=/tmp/${{ inputs.format }}.mp4
+          if [ $(stat -c%s $F) -gt 90000000 ]; then ffmpeg -y -loglevel error -i $F -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 25 -c:a copy /tmp/kucuk.mp4 && F=/tmp/kucuk.mp4; fi
+          cp $F ${{ inputs.format }}.mp4 && git add *.mp4 && git commit -qm "Format örneği" && git push -qf origin ornek
