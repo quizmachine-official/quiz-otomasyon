@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:30:00.575461+03:00",
+ "updated": "2026-12-24T23:04:48.679763+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,19 +9,58 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 14937,
-    "videos": 74,
+    "views": 15078,
+    "videos": 76,
     "verified": true,
     "list": [
+     {
+      "id": "Y-o4ZlsWbW8",
+      "title": "Türk Edebiyatı Testi: Bu Eser Kimin? 📚",
+      "published": "2026-12-24T18:45:54Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "duration": 871,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=Y-o4ZlsWbW8"
+     },
+     {
+      "id": "VhVTCx14ID0",
+      "title": "TÜRK EDEBİYATI | Orta Seviye Turu #shorts",
+      "published": "2026-12-24T18:45:48Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=VhVTCx14ID0"
+     },
+     {
+      "id": "0LHw7ZcMisk",
+      "title": "TÜRK EDEBİYATI | Zor Seviye Turu #shorts",
+      "published": "2026-12-24T18:45:26Z",
+      "publish_at": "2026-12-25T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=0LHw7ZcMisk"
+     },
      {
       "id": "Z_FMCUhFa8I",
       "title": "TÜRK MİTOLOJİSİ | Zor Seviye Turu #shorts",
       "published": "2026-12-24T13:00:09Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 39,
       "short": true,
       "url": "https://www.youtube.com/watch?v=Z_FMCUhFa8I"
@@ -32,7 +71,7 @@
       "published": "2026-12-24T11:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 36,
@@ -45,7 +84,7 @@
       "published": "2026-12-24T10:51:47Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 853,
@@ -58,7 +97,7 @@
       "published": "2026-12-24T07:00:40Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "comments": 2,
       "duration": 37,
@@ -84,51 +123,12 @@
       "published": "2026-12-23T21:20:49Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 87,
+      "views": 86,
       "likes": 0,
       "comments": 1,
       "duration": 36,
       "short": true,
       "url": "https://www.youtube.com/watch?v=r4y81HdEJNc"
-     },
-     {
-      "id": "Whw1-yfeXZs",
-      "title": "TÜRK EDEBİYATI | Zor Seviye Turu #shorts",
-      "published": "2026-12-23T20:11:34Z",
-      "publish_at": "2026-12-25T07:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 38,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=Whw1-yfeXZs"
-     },
-     {
-      "id": "qTtAC_6c_q8",
-      "title": "TÜRK EDEBİYATI | Orta Seviye Turu #shorts",
-      "published": "2026-12-23T20:11:31Z",
-      "publish_at": "2026-12-24T18:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 40,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=qTtAC_6c_q8"
-     },
-     {
-      "id": "P5jAgASX3GY",
-      "title": "Türk Edebiyatı Testi: Bu Eser Kimin? 📚",
-      "published": "2026-12-23T20:11:23Z",
-      "publish_at": "2026-12-24T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 865,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=P5jAgASX3GY"
      },
      {
       "id": "AJwuzV2I9E8",
@@ -149,7 +149,7 @@
       "published": "2026-12-23T11:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 442,
+      "views": 441,
       "likes": 2,
       "comments": 1,
       "duration": 35,
@@ -175,7 +175,7 @@
       "published": "2026-12-23T07:00:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 236,
+      "views": 237,
       "likes": 0,
       "comments": 1,
       "duration": 38,
@@ -201,7 +201,7 @@
       "published": "2026-12-22T17:00:22Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 56,
+      "views": 57,
       "likes": 0,
       "comments": 1,
       "duration": 833,
@@ -214,7 +214,7 @@
       "published": "2026-12-22T12:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 431,
+      "views": 432,
       "likes": 1,
       "comments": 1,
       "duration": 89,
@@ -266,7 +266,7 @@
       "published": "2026-12-21T15:00:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "comments": 1,
       "duration": 864,
@@ -305,7 +305,7 @@
       "published": "2026-12-21T06:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 152,
+      "views": 153,
       "likes": 1,
       "comments": 1,
       "duration": 87,
@@ -383,7 +383,7 @@
       "published": "2026-12-19T16:30:12Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1000,
+      "views": 1001,
       "likes": 5,
       "comments": 3,
       "duration": 82,
@@ -617,7 +617,7 @@
       "published": "2026-12-16T09:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 137,
+      "views": 138,
       "likes": 2,
       "comments": 2,
       "duration": 81,
@@ -1018,16 +1018,43 @@
    },
    "instagram": {
     "username": "quizmakinesi",
-    "followers": 2,
+    "followers": 4,
     "following": 0,
-    "posts": 22,
+    "posts": 25,
     "list": [
+     {
+      "id": "18661546972048095",
+      "type": "REELS",
+      "caption": "TÜRK MİTOLOJİSİ · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\n",
+      "time": "2026-12-24T19:40:40+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhV-ZYLIe-A/"
+     },
+     {
+      "id": "18256995277313283",
+      "type": "REELS",
+      "caption": "Bu eser kimin? 4 soruda edebiyat bilgini test et, son cevabı yorumlara yaz 📚 #quiz #genelk",
+      "time": "2026-12-24T18:02:50+0000",
+      "likes": 8,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhVzM-rualU/"
+     },
+     {
+      "id": "18100199798673676",
+      "type": "REELS",
+      "caption": "TÜRK MİTOLOJİSİ · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n",
+      "time": "2026-12-24T13:52:23+0000",
+      "likes": 1,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhVWiyUtjdq/"
+     },
      {
       "id": "17964051975260192",
       "type": "REELS",
       "caption": "Tepegöz'ü, Şahmeran'ı ne kadar tanıyorsun? Son cevabı yorumlara yaz 🐺 #quiz #genelkültür #",
       "time": "2026-12-24T09:47:57+0000",
-      "likes": 3,
+      "likes": 7,
       "comments": 2,
       "url": "https://www.instagram.com/reel/DhU6j6pisiP/"
      },
@@ -1224,9 +1251,9 @@
    },
    "ypp": {
     "as_of": "2026-12-22",
-    "long_watch_hours_365": 1.6,
-    "long_views_365": 54,
-    "shorts_views_90": 3141,
+    "long_watch_hours_365": 3.5,
+    "long_views_365": 110,
+    "shorts_views_90": 3474,
     "shorts_metric": "engagedViews",
     "videos": {
      "OzRhra-lzZo": {
@@ -1249,6 +1276,10 @@
       "avd": 38,
       "avp": 46.4
      },
+     "umLLKMP8zwM": {
+      "avd": 40,
+      "avp": 46.9
+     },
      "75cR-lHyDE4": {
       "avd": 42,
       "avp": 50
@@ -1256,10 +1287,6 @@
      "xNSUYZzIInY": {
       "avd": 30,
       "avp": 36.3
-     },
-     "umLLKMP8zwM": {
-      "avd": 40,
-      "avp": 46.4
      },
      "qQij8lsqsLI": {
       "avd": 25,
@@ -1273,33 +1300,49 @@
       "avd": 19,
       "avp": 53.8
      },
+     "l2f16BcbxoI": {
+      "avd": 32,
+      "avp": 36.4
+     },
+     "zfTOvFTYFJo": {
+      "avd": 35,
+      "avp": 43.0
+     },
      "DogOuo1pCPs": {
       "avd": 36,
       "avp": 44.0
      },
-     "zfTOvFTYFJo": {
-      "avd": 34,
-      "avp": 42.6
-     },
      "mr5XZotd-Hc": {
       "avd": 37,
-      "avp": 43.1
-     },
-     "l2f16BcbxoI": {
-      "avd": 32,
-      "avp": 36.8
+      "avp": 43.2
      },
      "B_QS7-MsQFE": {
       "avd": 27,
       "avp": 32.3
      },
+     "vgjl3jEk9fo": {
+      "avd": 31,
+      "avp": 35.6
+     },
+     "W9BQu8WlWU0": {
+      "avd": 26,
+      "avp": 29.3
+     },
      "L9irLUAZRJA": {
       "avd": 21,
       "avp": 24.5
      },
-     "W9BQu8WlWU0": {
-      "avd": 27,
-      "avp": 29.6
+     "uuXX3m26eXI": {
+      "avd": 34,
+      "avp": 35.4
+     },
+     "JolWrL_Ei6Q": {
+      "avd": 30,
+      "avp": 33.0
+     },
+     "YRcCdgL2UOk": {
+      "avd": 23,
+      "avp": 27.2
      },
      "xw_P4knIsJ8": {
       "avd": 34,
@@ -1309,21 +1352,17 @@
       "avd": 21,
       "avp": 22.3
      },
-     "YRcCdgL2UOk": {
-      "avd": 18,
-      "avp": 22.0
+     "s1-sJ1xEQiI": {
+      "avd": 30,
+      "avp": 35.4
      },
      "318EE4nvMyg": {
       "avd": 29,
       "avp": 33
      },
-     "s1-sJ1xEQiI": {
-      "avd": 31,
-      "avp": 36.0
-     },
      "umF7xVJO6V0": {
-      "avd": 29,
-      "avp": 36.5
+      "avd": 28,
+      "avp": 35.4
      },
      "inawpUz-rBU": {
       "avd": 25,
@@ -1337,9 +1376,13 @@
       "avd": 14,
       "avp": 39.1
      },
+     "d754SenkeeM": {
+      "avd": 22,
+      "avp": 63.5
+     },
      "o-6xqo2T98s": {
       "avd": 24,
-      "avp": 66.2
+      "avp": 66.7
      },
      "32wixQGqKdk": {
       "avd": 11,
@@ -1385,53 +1428,1644 @@
       "avd": 22,
       "avp": 61.5
      },
+     "mweTj0vCtp0": {
+      "avd": 133,
+      "avp": 16.1
+     },
+     "0Y6vS5ltt5Y": {
+      "avd": 141,
+      "avp": 16.4
+     },
      "KQtlRl3oi_s": {
       "avd": 8,
       "avp": 26.2
+     },
+     "kJuYrqXRPIM": {
+      "avd": 221,
+      "avp": 27.8
      },
      "Q44hTQUcN24": {
       "avd": 12,
       "avp": 3.3
      },
-     "kJuYrqXRPIM": {
-      "avd": 280,
-      "avp": 35.2
+     "lAZbBYSyqYU": {
+      "avd": 24,
+      "avp": 2.9
      },
      "tLorMEtasQw": {
-      "avd": 53,
-      "avp": 13.7
-     },
-     "0Y6vS5ltt5Y": {
-      "avd": 222,
-      "avp": 25.8
-     },
-     "EVIjRZaqePE": {
-      "avd": 38,
-      "avp": 103.6
-     },
-     "OZw1YUM_QuQ": {
-      "avd": 0,
-      "avp": 0
-     },
-     "lAZbBYSyqYU": {
-      "avd": 10,
-      "avp": 1.2
-     },
-     "9hrBow4svIk": {
-      "avd": 32,
-      "avp": 4.0
-     },
-     "JFDUnOfH5Rk": {
-      "avd": 75,
-      "avp": 19.3
-     },
-     "aB9I0myMq-g": {
-      "avd": 135,
-      "avp": 34.9
+      "avd": 42,
+      "avp": 10.8
      }
     }
    },
-   "retention": {}
+   "retention": {
+    "mweTj0vCtp0": [
+     [
+      0.01,
+      0.357
+     ],
+     [
+      0.02,
+      0.357
+     ],
+     [
+      0.03,
+      0.5
+     ],
+     [
+      0.04,
+      0.286
+     ],
+     [
+      0.05,
+      0.214
+     ],
+     [
+      0.06,
+      0.357
+     ],
+     [
+      0.07,
+      0.214
+     ],
+     [
+      0.08,
+      0.357
+     ],
+     [
+      0.09,
+      0.357
+     ],
+     [
+      0.1,
+      0.143
+     ],
+     [
+      0.11,
+      0.143
+     ],
+     [
+      0.12,
+      0.143
+     ],
+     [
+      0.13,
+      0.214
+     ],
+     [
+      0.14,
+      0.357
+     ],
+     [
+      0.15,
+      0.214
+     ],
+     [
+      0.16,
+      0.429
+     ],
+     [
+      0.17,
+      0.286
+     ],
+     [
+      0.18,
+      0.143
+     ],
+     [
+      0.19,
+      0.143
+     ],
+     [
+      0.2,
+      0.143
+     ],
+     [
+      0.21,
+      0.143
+     ],
+     [
+      0.22,
+      0.143
+     ],
+     [
+      0.23,
+      0.143
+     ],
+     [
+      0.24,
+      0.143
+     ],
+     [
+      0.25,
+      0.143
+     ],
+     [
+      0.26,
+      0.143
+     ],
+     [
+      0.27,
+      0.143
+     ],
+     [
+      0.28,
+      0.143
+     ],
+     [
+      0.29,
+      0.143
+     ],
+     [
+      0.3,
+      0.143
+     ],
+     [
+      0.31,
+      0.143
+     ],
+     [
+      0.32,
+      0.143
+     ],
+     [
+      0.33,
+      0.143
+     ],
+     [
+      0.34,
+      0.143
+     ],
+     [
+      0.35,
+      0.143
+     ],
+     [
+      0.36,
+      0.143
+     ],
+     [
+      0.37,
+      0.143
+     ],
+     [
+      0.38,
+      0.143
+     ],
+     [
+      0.39,
+      0.143
+     ],
+     [
+      0.4,
+      0.143
+     ],
+     [
+      0.41,
+      0.143
+     ],
+     [
+      0.42,
+      0.143
+     ],
+     [
+      0.43,
+      0.143
+     ],
+     [
+      0.44,
+      0.143
+     ],
+     [
+      0.45,
+      0.143
+     ],
+     [
+      0.46,
+      0.143
+     ],
+     [
+      0.47,
+      0.143
+     ],
+     [
+      0.48,
+      0.143
+     ],
+     [
+      0.49,
+      0.143
+     ],
+     [
+      0.5,
+      0.143
+     ],
+     [
+      0.51,
+      0.143
+     ],
+     [
+      0.52,
+      0.214
+     ],
+     [
+      0.53,
+      0.214
+     ],
+     [
+      0.54,
+      0.143
+     ],
+     [
+      0.55,
+      0.143
+     ],
+     [
+      0.56,
+      0.214
+     ],
+     [
+      0.57,
+      0.214
+     ],
+     [
+      0.58,
+      0.214
+     ],
+     [
+      0.59,
+      0.143
+     ],
+     [
+      0.6,
+      0.143
+     ],
+     [
+      0.61,
+      0.143
+     ],
+     [
+      0.62,
+      0.143
+     ],
+     [
+      0.63,
+      0.143
+     ],
+     [
+      0.64,
+      0.143
+     ],
+     [
+      0.65,
+      0.143
+     ],
+     [
+      0.66,
+      0.143
+     ],
+     [
+      0.67,
+      0.214
+     ],
+     [
+      0.68,
+      0.214
+     ],
+     [
+      0.69,
+      0.286
+     ],
+     [
+      0.7,
+      0.143
+     ],
+     [
+      0.71,
+      0.143
+     ],
+     [
+      0.72,
+      0.143
+     ],
+     [
+      0.73,
+      0.214
+     ],
+     [
+      0.74,
+      0.214
+     ],
+     [
+      0.75,
+      0.429
+     ],
+     [
+      0.76,
+      0.143
+     ],
+     [
+      0.77,
+      0.214
+     ],
+     [
+      0.78,
+      0.214
+     ],
+     [
+      0.79,
+      0.143
+     ],
+     [
+      0.8,
+      0.143
+     ],
+     [
+      0.81,
+      0.214
+     ],
+     [
+      0.82,
+      0.143
+     ],
+     [
+      0.83,
+      0.214
+     ],
+     [
+      0.84,
+      0.143
+     ],
+     [
+      0.85,
+      0.143
+     ],
+     [
+      0.86,
+      0.143
+     ],
+     [
+      0.87,
+      0.143
+     ],
+     [
+      0.88,
+      0.143
+     ],
+     [
+      0.89,
+      0.143
+     ],
+     [
+      0.9,
+      0.143
+     ],
+     [
+      0.91,
+      0.143
+     ],
+     [
+      0.92,
+      0.143
+     ],
+     [
+      0.93,
+      0.143
+     ],
+     [
+      0.94,
+      0.143
+     ],
+     [
+      0.95,
+      0.143
+     ],
+     [
+      0.96,
+      0.143
+     ],
+     [
+      0.97,
+      0.143
+     ],
+     [
+      0.98,
+      0.143
+     ],
+     [
+      0.99,
+      0.143
+     ],
+     [
+      1,
+      0.143
+     ]
+    ],
+    "0Y6vS5ltt5Y": [
+     [
+      0.01,
+      0.636
+     ],
+     [
+      0.02,
+      0.364
+     ],
+     [
+      0.03,
+      0.273
+     ],
+     [
+      0.04,
+      0.273
+     ],
+     [
+      0.05,
+      0.091
+     ],
+     [
+      0.06,
+      0.182
+     ],
+     [
+      0.07,
+      0.273
+     ],
+     [
+      0.08,
+      0.182
+     ],
+     [
+      0.09,
+      0.182
+     ],
+     [
+      0.1,
+      0.273
+     ],
+     [
+      0.11,
+      0.182
+     ],
+     [
+      0.12,
+      0.182
+     ],
+     [
+      0.13,
+      0.091
+     ],
+     [
+      0.14,
+      0.182
+     ],
+     [
+      0.15,
+      0.182
+     ],
+     [
+      0.16,
+      0.182
+     ],
+     [
+      0.17,
+      0.182
+     ],
+     [
+      0.18,
+      0.182
+     ],
+     [
+      0.19,
+      0.182
+     ],
+     [
+      0.2,
+      0.182
+     ],
+     [
+      0.21,
+      0.182
+     ],
+     [
+      0.22,
+      0.182
+     ],
+     [
+      0.23,
+      0.182
+     ],
+     [
+      0.24,
+      0.455
+     ],
+     [
+      0.25,
+      0.545
+     ],
+     [
+      0.26,
+      0.273
+     ],
+     [
+      0.27,
+      0.182
+     ],
+     [
+      0.28,
+      0.182
+     ],
+     [
+      0.29,
+      0.182
+     ],
+     [
+      0.3,
+      0.182
+     ],
+     [
+      0.31,
+      0.182
+     ],
+     [
+      0.32,
+      0.182
+     ],
+     [
+      0.33,
+      0.182
+     ],
+     [
+      0.34,
+      0.182
+     ],
+     [
+      0.35,
+      0.182
+     ],
+     [
+      0.36,
+      0.182
+     ],
+     [
+      0.37,
+      0.182
+     ],
+     [
+      0.38,
+      0.182
+     ],
+     [
+      0.39,
+      0.182
+     ],
+     [
+      0.4,
+      0.182
+     ],
+     [
+      0.41,
+      0.182
+     ],
+     [
+      0.42,
+      0.182
+     ],
+     [
+      0.43,
+      0.182
+     ],
+     [
+      0.44,
+      0.182
+     ],
+     [
+      0.45,
+      0.182
+     ],
+     [
+      0.46,
+      0.182
+     ],
+     [
+      0.47,
+      0.182
+     ],
+     [
+      0.48,
+      0.182
+     ],
+     [
+      0.49,
+      0.182
+     ],
+     [
+      0.5,
+      0.182
+     ],
+     [
+      0.51,
+      0.182
+     ],
+     [
+      0.52,
+      0.182
+     ],
+     [
+      0.53,
+      0.182
+     ],
+     [
+      0.54,
+      0.182
+     ],
+     [
+      0.55,
+      0.182
+     ],
+     [
+      0.56,
+      0.182
+     ],
+     [
+      0.57,
+      0.182
+     ],
+     [
+      0.58,
+      0.182
+     ],
+     [
+      0.59,
+      0.182
+     ],
+     [
+      0.6,
+      0.182
+     ],
+     [
+      0.61,
+      0.182
+     ],
+     [
+      0.62,
+      0.182
+     ],
+     [
+      0.63,
+      0.182
+     ],
+     [
+      0.64,
+      0.182
+     ],
+     [
+      0.65,
+      0.182
+     ],
+     [
+      0.66,
+      0.182
+     ],
+     [
+      0.67,
+      0.182
+     ],
+     [
+      0.68,
+      0.182
+     ],
+     [
+      0.69,
+      0.182
+     ],
+     [
+      0.7,
+      0.182
+     ],
+     [
+      0.71,
+      0.182
+     ],
+     [
+      0.72,
+      0.182
+     ],
+     [
+      0.73,
+      0.182
+     ],
+     [
+      0.74,
+      0.182
+     ],
+     [
+      0.75,
+      0.182
+     ],
+     [
+      0.76,
+      0.182
+     ],
+     [
+      0.77,
+      0.182
+     ],
+     [
+      0.78,
+      0.182
+     ],
+     [
+      0.79,
+      0.182
+     ],
+     [
+      0.8,
+      0.182
+     ],
+     [
+      0.81,
+      0.182
+     ],
+     [
+      0.82,
+      0.182
+     ],
+     [
+      0.83,
+      0.182
+     ],
+     [
+      0.84,
+      0.182
+     ],
+     [
+      0.85,
+      0.182
+     ],
+     [
+      0.86,
+      0.273
+     ],
+     [
+      0.87,
+      0.182
+     ],
+     [
+      0.88,
+      0.182
+     ],
+     [
+      0.89,
+      0.273
+     ],
+     [
+      0.9,
+      0.182
+     ],
+     [
+      0.91,
+      0.182
+     ],
+     [
+      0.92,
+      0.182
+     ],
+     [
+      0.93,
+      0.182
+     ],
+     [
+      0.94,
+      0.182
+     ],
+     [
+      0.95,
+      0.182
+     ],
+     [
+      0.96,
+      0.182
+     ],
+     [
+      0.97,
+      0.182
+     ],
+     [
+      0.98,
+      0.182
+     ],
+     [
+      0.99,
+      0.273
+     ],
+     [
+      1,
+      0.273
+     ]
+    ],
+    "_all": [
+     [
+      0.01,
+      0.636
+     ],
+     [
+      0.02,
+      0.364
+     ],
+     [
+      0.03,
+      0.273
+     ],
+     [
+      0.04,
+      0.273
+     ],
+     [
+      0.05,
+      0.091
+     ],
+     [
+      0.06,
+      0.182
+     ],
+     [
+      0.07,
+      0.273
+     ],
+     [
+      0.08,
+      0.182
+     ],
+     [
+      0.09,
+      0.182
+     ],
+     [
+      0.1,
+      0.273
+     ],
+     [
+      0.11,
+      0.182
+     ],
+     [
+      0.12,
+      0.182
+     ],
+     [
+      0.13,
+      0.091
+     ],
+     [
+      0.14,
+      0.182
+     ],
+     [
+      0.15,
+      0.182
+     ],
+     [
+      0.16,
+      0.182
+     ],
+     [
+      0.17,
+      0.182
+     ],
+     [
+      0.18,
+      0.182
+     ],
+     [
+      0.19,
+      0.182
+     ],
+     [
+      0.2,
+      0.182
+     ],
+     [
+      0.21,
+      0.182
+     ],
+     [
+      0.22,
+      0.182
+     ],
+     [
+      0.23,
+      0.182
+     ],
+     [
+      0.24,
+      0.455
+     ],
+     [
+      0.25,
+      0.545
+     ],
+     [
+      0.26,
+      0.273
+     ],
+     [
+      0.27,
+      0.182
+     ],
+     [
+      0.28,
+      0.182
+     ],
+     [
+      0.29,
+      0.182
+     ],
+     [
+      0.3,
+      0.182
+     ],
+     [
+      0.31,
+      0.182
+     ],
+     [
+      0.32,
+      0.182
+     ],
+     [
+      0.33,
+      0.182
+     ],
+     [
+      0.34,
+      0.182
+     ],
+     [
+      0.35,
+      0.182
+     ],
+     [
+      0.36,
+      0.182
+     ],
+     [
+      0.37,
+      0.182
+     ],
+     [
+      0.38,
+      0.182
+     ],
+     [
+      0.39,
+      0.182
+     ],
+     [
+      0.4,
+      0.182
+     ],
+     [
+      0.41,
+      0.182
+     ],
+     [
+      0.42,
+      0.182
+     ],
+     [
+      0.43,
+      0.182
+     ],
+     [
+      0.44,
+      0.182
+     ],
+     [
+      0.45,
+      0.182
+     ],
+     [
+      0.46,
+      0.182
+     ],
+     [
+      0.47,
+      0.182
+     ],
+     [
+      0.48,
+      0.182
+     ],
+     [
+      0.49,
+      0.182
+     ],
+     [
+      0.5,
+      0.182
+     ],
+     [
+      0.51,
+      0.182
+     ],
+     [
+      0.52,
+      0.182
+     ],
+     [
+      0.53,
+      0.182
+     ],
+     [
+      0.54,
+      0.182
+     ],
+     [
+      0.55,
+      0.182
+     ],
+     [
+      0.56,
+      0.182
+     ],
+     [
+      0.57,
+      0.182
+     ],
+     [
+      0.58,
+      0.182
+     ],
+     [
+      0.59,
+      0.182
+     ],
+     [
+      0.6,
+      0.182
+     ],
+     [
+      0.61,
+      0.182
+     ],
+     [
+      0.62,
+      0.182
+     ],
+     [
+      0.63,
+      0.182
+     ],
+     [
+      0.64,
+      0.182
+     ],
+     [
+      0.65,
+      0.182
+     ],
+     [
+      0.66,
+      0.182
+     ],
+     [
+      0.67,
+      0.182
+     ],
+     [
+      0.68,
+      0.182
+     ],
+     [
+      0.69,
+      0.182
+     ],
+     [
+      0.7,
+      0.182
+     ],
+     [
+      0.71,
+      0.182
+     ],
+     [
+      0.72,
+      0.182
+     ],
+     [
+      0.73,
+      0.182
+     ],
+     [
+      0.74,
+      0.182
+     ],
+     [
+      0.75,
+      0.182
+     ],
+     [
+      0.76,
+      0.182
+     ],
+     [
+      0.77,
+      0.182
+     ],
+     [
+      0.78,
+      0.182
+     ],
+     [
+      0.79,
+      0.182
+     ],
+     [
+      0.8,
+      0.182
+     ],
+     [
+      0.81,
+      0.182
+     ],
+     [
+      0.82,
+      0.182
+     ],
+     [
+      0.83,
+      0.182
+     ],
+     [
+      0.84,
+      0.182
+     ],
+     [
+      0.85,
+      0.182
+     ],
+     [
+      0.86,
+      0.273
+     ],
+     [
+      0.87,
+      0.182
+     ],
+     [
+      0.88,
+      0.182
+     ],
+     [
+      0.89,
+      0.273
+     ],
+     [
+      0.9,
+      0.182
+     ],
+     [
+      0.91,
+      0.182
+     ],
+     [
+      0.92,
+      0.182
+     ],
+     [
+      0.93,
+      0.182
+     ],
+     [
+      0.94,
+      0.182
+     ],
+     [
+      0.95,
+      0.182
+     ],
+     [
+      0.96,
+      0.182
+     ],
+     [
+      0.97,
+      0.182
+     ],
+     [
+      0.98,
+      0.182
+     ],
+     [
+      0.99,
+      0.273
+     ],
+     [
+      1,
+      0.273
+     ],
+     [
+      0.01,
+      0.357
+     ],
+     [
+      0.02,
+      0.357
+     ],
+     [
+      0.03,
+      0.5
+     ],
+     [
+      0.04,
+      0.286
+     ],
+     [
+      0.05,
+      0.214
+     ],
+     [
+      0.06,
+      0.357
+     ],
+     [
+      0.07,
+      0.214
+     ],
+     [
+      0.08,
+      0.357
+     ],
+     [
+      0.09,
+      0.357
+     ],
+     [
+      0.1,
+      0.143
+     ],
+     [
+      0.11,
+      0.143
+     ],
+     [
+      0.12,
+      0.143
+     ],
+     [
+      0.13,
+      0.214
+     ],
+     [
+      0.14,
+      0.357
+     ],
+     [
+      0.15,
+      0.214
+     ],
+     [
+      0.16,
+      0.429
+     ],
+     [
+      0.17,
+      0.286
+     ],
+     [
+      0.18,
+      0.143
+     ],
+     [
+      0.19,
+      0.143
+     ],
+     [
+      0.2,
+      0.143
+     ],
+     [
+      0.21,
+      0.143
+     ],
+     [
+      0.22,
+      0.143
+     ],
+     [
+      0.23,
+      0.143
+     ],
+     [
+      0.24,
+      0.143
+     ],
+     [
+      0.25,
+      0.143
+     ],
+     [
+      0.26,
+      0.143
+     ],
+     [
+      0.27,
+      0.143
+     ],
+     [
+      0.28,
+      0.143
+     ],
+     [
+      0.29,
+      0.143
+     ],
+     [
+      0.3,
+      0.143
+     ],
+     [
+      0.31,
+      0.143
+     ],
+     [
+      0.32,
+      0.143
+     ],
+     [
+      0.33,
+      0.143
+     ],
+     [
+      0.34,
+      0.143
+     ],
+     [
+      0.35,
+      0.143
+     ],
+     [
+      0.36,
+      0.143
+     ],
+     [
+      0.37,
+      0.143
+     ],
+     [
+      0.38,
+      0.143
+     ],
+     [
+      0.39,
+      0.143
+     ],
+     [
+      0.4,
+      0.143
+     ],
+     [
+      0.41,
+      0.143
+     ],
+     [
+      0.42,
+      0.143
+     ],
+     [
+      0.43,
+      0.143
+     ],
+     [
+      0.44,
+      0.143
+     ],
+     [
+      0.45,
+      0.143
+     ],
+     [
+      0.46,
+      0.143
+     ],
+     [
+      0.47,
+      0.143
+     ],
+     [
+      0.48,
+      0.143
+     ],
+     [
+      0.49,
+      0.143
+     ],
+     [
+      0.5,
+      0.143
+     ],
+     [
+      0.51,
+      0.143
+     ],
+     [
+      0.52,
+      0.214
+     ],
+     [
+      0.53,
+      0.214
+     ],
+     [
+      0.54,
+      0.143
+     ],
+     [
+      0.55,
+      0.143
+     ],
+     [
+      0.56,
+      0.214
+     ],
+     [
+      0.57,
+      0.214
+     ],
+     [
+      0.58,
+      0.214
+     ],
+     [
+      0.59,
+      0.143
+     ],
+     [
+      0.6,
+      0.143
+     ],
+     [
+      0.61,
+      0.143
+     ],
+     [
+      0.62,
+      0.143
+     ],
+     [
+      0.63,
+      0.143
+     ],
+     [
+      0.64,
+      0.143
+     ],
+     [
+      0.65,
+      0.143
+     ],
+     [
+      0.66,
+      0.143
+     ],
+     [
+      0.67,
+      0.214
+     ],
+     [
+      0.68,
+      0.214
+     ],
+     [
+      0.69,
+      0.286
+     ],
+     [
+      0.7,
+      0.143
+     ],
+     [
+      0.71,
+      0.143
+     ],
+     [
+      0.72,
+      0.143
+     ],
+     [
+      0.73,
+      0.214
+     ],
+     [
+      0.74,
+      0.214
+     ],
+     [
+      0.75,
+      0.429
+     ],
+     [
+      0.76,
+      0.143
+     ],
+     [
+      0.77,
+      0.214
+     ],
+     [
+      0.78,
+      0.214
+     ],
+     [
+      0.79,
+      0.143
+     ],
+     [
+      0.8,
+      0.143
+     ],
+     [
+      0.81,
+      0.214
+     ],
+     [
+      0.82,
+      0.143
+     ],
+     [
+      0.83,
+      0.214
+     ],
+     [
+      0.84,
+      0.143
+     ],
+     [
+      0.85,
+      0.143
+     ],
+     [
+      0.86,
+      0.143
+     ],
+     [
+      0.87,
+      0.143
+     ],
+     [
+      0.88,
+      0.143
+     ],
+     [
+      0.89,
+      0.143
+     ],
+     [
+      0.9,
+      0.143
+     ],
+     [
+      0.91,
+      0.143
+     ],
+     [
+      0.92,
+      0.143
+     ],
+     [
+      0.93,
+      0.143
+     ],
+     [
+      0.94,
+      0.143
+     ],
+     [
+      0.95,
+      0.143
+     ],
+     [
+      0.96,
+      0.143
+     ],
+     [
+      0.97,
+      0.143
+     ],
+     [
+      0.98,
+      0.143
+     ],
+     [
+      0.99,
+      0.143
+     ],
+     [
+      1,
+      0.143
+     ]
+    ]
+   }
   },
   "en": {
    "name": "Quiz Machine",
@@ -1441,18 +3075,109 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 971,
-    "videos": 70,
+    "views": 985,
+    "videos": 72,
     "verified": true,
     "list": [
+     {
+      "id": "KhqmnwNnS5c",
+      "title": "CLASSIC LITERATURE | Expert Level Round #shorts",
+      "published": "2026-12-24T18:45:49Z",
+      "publish_at": "2026-12-25T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 41,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=KhqmnwNnS5c"
+     },
+     {
+      "id": "zXGs8YCXZF0",
+      "title": "CLASSIC LITERATURE | Hard Level Round #shorts",
+      "published": "2026-12-24T18:45:45Z",
+      "publish_at": "2026-12-25T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=zXGs8YCXZF0"
+     },
+     {
+      "id": "TNZVTm1FmCw",
+      "title": "CLASSIC LITERATURE | Medium Level Round #shorts",
+      "published": "2026-12-24T18:45:42Z",
+      "publish_at": "2026-12-25T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=TNZVTm1FmCw"
+     },
+     {
+      "id": "KFqQoyko9UM",
+      "title": "CLASSIC LITERATURE | Easy Level Round #shorts",
+      "published": "2026-12-24T18:45:39Z",
+      "publish_at": "2026-12-25T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=KFqQoyko9UM"
+     },
+     {
+      "id": "IbO8SzD9Hwc",
+      "title": "Classic Literature Quiz: Who Wrote It? 📚",
+      "published": "2026-12-24T18:45:30Z",
+      "publish_at": "2026-12-24T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 941,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=IbO8SzD9Hwc"
+     },
+     {
+      "id": "XIsa7twm-3E",
+      "title": "WHICH CAME FIRST? | Expert Level Round #shorts",
+      "published": "2026-12-24T17:00:19Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 10,
+      "likes": 0,
+      "comments": 1,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=XIsa7twm-3E"
+     },
+     {
+      "id": "VIHnR1uy-3s",
+      "title": "WHICH CAME FIRST? | Hard Level Round #shorts",
+      "published": "2026-12-24T14:00:22Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 8,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=VIHnR1uy-3s"
+     },
      {
       "id": "FSJ-QI80Hg0",
       "title": "WHICH CAME FIRST? | Medium Level Round #shorts",
       "published": "2026-12-24T11:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 16,
-      "likes": 0,
+      "views": 24,
+      "likes": 1,
       "comments": 1,
       "duration": 37,
       "short": true,
@@ -1464,7 +3189,7 @@
       "published": "2026-12-24T09:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -1477,7 +3202,7 @@
       "published": "2026-12-23T22:00:00Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 924,
@@ -1485,103 +3210,12 @@
       "url": "https://www.youtube.com/watch?v=_UONnCCsm7Q"
      },
      {
-      "id": "XIsa7twm-3E",
-      "title": "WHICH CAME FIRST? | Expert Level Round #shorts",
-      "published": "2026-12-23T21:20:49Z",
-      "publish_at": "2026-12-24T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 38,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=XIsa7twm-3E"
-     },
-     {
-      "id": "VIHnR1uy-3s",
-      "title": "WHICH CAME FIRST? | Hard Level Round #shorts",
-      "published": "2026-12-23T21:20:46Z",
-      "publish_at": "2026-12-24T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=VIHnR1uy-3s"
-     },
-     {
-      "id": "FRFmZcrGbtw",
-      "title": "CLASSIC LITERATURE | Expert Level Round #shorts",
-      "published": "2026-12-23T20:11:57Z",
-      "publish_at": "2026-12-25T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 42,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=FRFmZcrGbtw"
-     },
-     {
-      "id": "xieCMn4ZBJE",
-      "title": "CLASSIC LITERATURE | Hard Level Round #shorts",
-      "published": "2026-12-23T20:11:53Z",
-      "publish_at": "2026-12-25T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 38,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=xieCMn4ZBJE"
-     },
-     {
-      "id": "fKwPVfbkE1U",
-      "title": "CLASSIC LITERATURE | Medium Level Round #shorts",
-      "published": "2026-12-23T20:11:49Z",
-      "publish_at": "2026-12-25T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=fKwPVfbkE1U"
-     },
-     {
-      "id": "4lAnveF9h6Y",
-      "title": "CLASSIC LITERATURE | Easy Level Round #shorts",
-      "published": "2026-12-23T20:11:45Z",
-      "publish_at": "2026-12-25T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=4lAnveF9h6Y"
-     },
-     {
-      "id": "hsqRYhqBcOk",
-      "title": "Classic Literature Quiz: Who Wrote It? 📚",
-      "published": "2026-12-23T20:11:37Z",
-      "publish_at": "2026-12-24T22:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 945,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=hsqRYhqBcOk"
-     },
-     {
       "id": "AmjPaqkuBKY",
       "title": "WORLD FOOD QUIZ | Expert Level Round #shorts",
       "published": "2026-12-23T17:00:37Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 41,
+      "views": 42,
       "likes": 1,
       "comments": 2,
       "duration": 39,
@@ -2603,8 +4237,8 @@
    "ypp": {
     "as_of": "2026-12-22",
     "long_watch_hours_365": 0.0,
-    "long_views_365": 8,
-    "shorts_views_90": 268,
+    "long_views_365": 12,
+    "shorts_views_90": 290,
     "shorts_metric": "engagedViews",
     "videos": {
      "pAo_N0FvlQU": {
@@ -2651,6 +4285,10 @@
       "avd": 18,
       "avp": 49.0
      },
+     "7M74Ke6Ub-8": {
+      "avd": 65,
+      "avp": 66.9
+     },
      "QWwgj9HsuwE": {
       "avd": 0,
       "avp": 0
@@ -2658,6 +4296,10 @@
      "MVtC4SDr-6Y": {
       "avd": 32,
       "avp": 34.7
+     },
+     "w6X5dhsdnPo": {
+      "avd": 45,
+      "avp": 47.4
      },
      "yRv4IQTrzjI": {
       "avd": 55,
@@ -2727,6 +4369,10 @@
       "avd": 42,
       "avp": 114.3
      },
+     "Ie0H3_LRuPo": {
+      "avd": 17,
+      "avp": 17.2
+     },
      "6nFUCmspWWw": {
       "avd": 54,
       "avp": 53.4
@@ -2767,6 +4413,10 @@
       "avd": 15,
       "avp": 41.3
      },
+     "s2oWvQcRSLM": {
+      "avd": 0,
+      "avp": 0
+     },
      "3Aakt2LItGk": {
       "avd": 0,
       "avp": 0
@@ -2788,22 +4438,6 @@
       "avp": 97.2
      },
      "h7-esOxJmts": {
-      "avd": 0,
-      "avp": 0
-     },
-     "UzKfN3YCS1E": {
-      "avd": 0,
-      "avp": 0
-     },
-     "dngbm1eU1zg": {
-      "avd": 0,
-      "avp": 0
-     },
-     "wJIJm8U1Z90": {
-      "avd": 2,
-      "avp": 6.2
-     },
-     "B9R3E4p8q1w": {
       "avd": 0,
       "avp": 0
      }
@@ -3054,19 +4688,19 @@
   {
    "date": "2026-12-24",
    "tr_yt_subs": 17,
-   "tr_yt_views": 14937,
-   "tr_yt_short_views": 14897,
-   "tr_yt_long_views": 185,
-   "tr_watch_hours": 1.6,
-   "tr_shorts_90": 3141,
-   "tr_ig_followers": 2,
-   "tr_ig_likes": 14,
+   "tr_yt_views": 15078,
+   "tr_yt_short_views": 14903,
+   "tr_yt_long_views": 189,
+   "tr_watch_hours": 3.5,
+   "tr_shorts_90": 3474,
+   "tr_ig_followers": 4,
+   "tr_ig_likes": 27,
    "en_yt_subs": 3,
-   "en_yt_views": 971,
-   "en_yt_short_views": 994,
-   "en_yt_long_views": 13,
+   "en_yt_views": 985,
+   "en_yt_short_views": 1022,
+   "en_yt_long_views": 14,
    "en_watch_hours": 0.0,
-   "en_shorts_90": 268,
+   "en_shorts_90": 290,
    "en_ig_followers": 0,
    "en_ig_likes": 0
   }
@@ -3194,8 +4828,8 @@
      "sub": "soru 1/3",
      "theme": "Classic Literature",
      "at": "2026-12-24T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18476964310143036",
      "error": null
     },
     {
@@ -3205,8 +4839,8 @@
      "sub": "soru 2/3",
      "theme": "Classic Literature",
      "at": "2026-12-24T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18005348196101704",
      "error": null
     },
     {
@@ -3216,8 +4850,8 @@
      "sub": "soru 3/3",
      "theme": "Classic Literature",
      "at": "2026-12-24T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18049391405831237",
      "error": null
     },
     {
@@ -3227,7 +4861,7 @@
      "sub": "Zor",
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "VIHnR1uy-3s",
      "error": null
     },
@@ -3238,7 +4872,7 @@
      "sub": "Uzman",
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "XIsa7twm-3E",
      "error": null
     },
@@ -3249,8 +4883,8 @@
      "sub": null,
      "theme": "Türk Edebiyatı",
      "at": "2026-12-24T20:00:00+03:00",
-     "status": "zamanlandı",
-     "id": "P5jAgASX3GY",
+     "status": "yayında",
+     "id": "Y-o4ZlsWbW8",
      "error": null
     },
     {
@@ -3260,8 +4894,8 @@
      "sub": "yeni video",
      "theme": "Türk Edebiyatı",
      "at": "2026-12-24T20:15:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18121114367033621",
      "error": null
     },
     {
@@ -3271,8 +4905,8 @@
      "sub": null,
      "theme": "Türk Edebiyatı",
      "at": "2026-12-24T21:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18256995277313283",
      "error": null
     },
     {
@@ -3282,8 +4916,8 @@
      "sub": "Orta",
      "theme": "Türk Edebiyatı",
      "at": "2026-12-24T21:30:00+03:00",
-     "status": "zamanlandı",
-     "id": "qTtAC_6c_q8",
+     "status": "yayında",
+     "id": "VhVTCx14ID0",
      "error": null
     },
     {
@@ -3293,8 +4927,8 @@
      "sub": "cevaplar",
      "theme": "Classic Literature",
      "at": "2026-12-24T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18062546474807227",
      "error": null
     }
    ]
@@ -3312,7 +4946,7 @@
      "theme": "Classic Literature",
      "at": "2026-12-25T01:00:00+03:00",
      "status": "zamanlandı",
-     "id": "hsqRYhqBcOk",
+     "id": "IbO8SzD9Hwc",
      "error": null
     },
     {
@@ -3345,7 +4979,7 @@
      "theme": "Türk Edebiyatı",
      "at": "2026-12-25T10:00:00+03:00",
      "status": "zamanlandı",
-     "id": "Whw1-yfeXZs",
+     "id": "0LHw7ZcMisk",
      "error": null
     },
     {
@@ -3389,7 +5023,7 @@
      "theme": "Classic Literature",
      "at": "2026-12-25T12:00:00+03:00",
      "status": "zamanlandı",
-     "id": "4lAnveF9h6Y",
+     "id": "KFqQoyko9UM",
      "error": null
     },
     {
@@ -3411,7 +5045,7 @@
      "theme": "Classic Literature",
      "at": "2026-12-25T14:00:00+03:00",
      "status": "zamanlandı",
-     "id": "fKwPVfbkE1U",
+     "id": "TNZVTm1FmCw",
      "error": null
     },
     {
@@ -3466,7 +5100,7 @@
      "theme": "Classic Literature",
      "at": "2026-12-25T17:00:00+03:00",
      "status": "zamanlandı",
-     "id": "xieCMn4ZBJE",
+     "id": "zXGs8YCXZF0",
      "error": null
     },
     {
@@ -3488,7 +5122,7 @@
      "theme": "Classic Literature",
      "at": "2026-12-25T20:00:00+03:00",
      "status": "zamanlandı",
-     "id": "FRFmZcrGbtw",
+     "id": "KhqmnwNnS5c",
      "error": null
     },
     {
@@ -4337,48 +5971,48 @@
  "system": {
   "sets_ready_until": "2026-12-28",
   "sets_ahead_days": 4,
-  "questions_used": 1020,
+  "questions_used": 1080,
   "runs": [
    {
     "name": "Günlük üretim",
-    "status": "success",
-    "at": "2026-12-23T18:32:12Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51407725597"
+    "status": "in_progress",
+    "at": "2026-12-24T19:25:49Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51652566079"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-24T11:32:57Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51576190461"
+    "at": "2026-12-24T19:37:16Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51654247514"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-24T13:28:38Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51594839119"
+    "at": "2026-12-24T20:02:53Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51657933744"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 1698,
+   "used": 1801,
    "limit": 2000,
-   "used_usd": 9.47,
+   "used_usd": 10.01,
    "limit_usd": 12.0,
-   "per_day_usd": 0.895,
-   "projected_usd": 16.12,
-   "per_month_usd": 27.74,
-   "per_day": 166,
-   "projected": 2935,
-   "per_month_at_pace": 5155,
+   "per_day_usd": 0.891,
+   "projected_usd": 16.4,
+   "per_month_usd": 27.63,
+   "per_day": 167,
+   "projected": 3000,
+   "per_month_at_pace": 5190,
    "by_workflow": {
-    "Günlük üretim": 646,
-    "Instagram paylaşımları": 322,
+    "Günlük üretim": 686,
+    "Instagram paylaşımları": 338,
     "Simülasyon deneme": 206,
-    "İstatistik": 136,
-    "Videoyu yeniden üret": 124,
-    "Format örneği": 76,
+    "Videoyu yeniden üret": 151,
+    "İstatistik": 138,
+    "Format örneği": 80,
     "Seslendirmeli video testi": 55,
-    "Görsel önizleme": 31,
+    "Görsel önizleme": 45,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
     "Listemetre video": 17,
@@ -4397,16 +6031,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 5.98,
+   "gemini_usd": 6.37,
    "cap_usd": 20.0,
-   "gemini_min": 394.4,
-   "chirp_chars": 243,
+   "gemini_min": 419.9,
+   "chirp_chars": 337,
    "chirp_free": 1000000,
-   "fallbacks": 5,
+   "fallbacks": 6,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 294.02
+   "trial_credit_left_est": 293.63
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
