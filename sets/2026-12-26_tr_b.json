@@ -46,7 +46,8 @@
    "lvl": "easy",
    "img": "Great Pyramid of Giza",
    "bubble_ask": "Zaman makinesi kalkıyor!",
-   "bubble_reveal": "Firavunlar açık ara önde!"
+   "bubble_reveal": "Firavunlar açık ara önde!",
+   "img_onay": true
   },
   {
    "q": "Hangisi önce yaşandı?",
@@ -58,8 +59,7 @@
    ],
    "a": 2,
    "why": "Malazgirt 1071'de, Preveze 1538'de, Mohaç 1526'da yapıldı.",
-   "lvl": "easy",
-   "img": "Malazgirt Castle"
+   "lvl": "easy"
   },
   {
    "q": "Hangisi önce gerçekleşti?",
@@ -71,8 +71,7 @@
    ],
    "a": 3,
    "why": "I. Dünya Savaşı 1914-1918 yılları arasında sürdü.",
-   "lvl": "easy",
-   "img": "World War I trench"
+   "lvl": "easy"
   },
   {
    "q": "Hangisi önce oldu?",
@@ -84,8 +83,7 @@
    ],
    "a": 3,
    "why": "TBMM 23 Nisan 1920'de açıldı; Cumhuriyet 1923'te ilan edildi.",
-   "lvl": "easy",
-   "img": "First Parliament building Ankara"
+   "lvl": "easy"
   },
   {
    "q": "Hangisi önce yaşandı?",
@@ -97,8 +95,7 @@
    ],
    "a": 2,
    "why": "Dinozorlar yaklaşık 66 milyon yıl önce yok oldu.",
-   "lvl": "easy",
-   "img": "Tyrannosaurus skeleton"
+   "lvl": "easy"
   },
   {
    "q": "Hangi devlet önce kuruldu?",
@@ -111,7 +108,8 @@
    "a": 0,
    "why": "Büyük Selçuklu Devleti 11. yüzyılda kuruldu.",
    "lvl": "easy",
-   "img": "Sultanhanı Caravanserai"
+   "img": "Sultanhanı Caravanserai",
+   "img_onay": true
   },
   {
    "q": "Hangisi önce gerçekleşti?",
@@ -124,7 +122,8 @@
    "a": 3,
    "why": "Fransız İhtilali 1789'da başladı.",
    "lvl": "easy",
-   "img": "Storming of the Bastille"
+   "img": "Storming of the Bastille",
+   "img_onay": true
   },
   {
    "q": "İstanbul'da hangi yapı önce yapıldı?",
@@ -137,7 +136,8 @@
    "a": 2,
    "why": "Ayasofya 537'de tamamlandı; diğerleri Osmanlı eseridir.",
    "lvl": "easy",
-   "img": "Hagia Sophia"
+   "img": "Hagia Sophia",
+   "img_onay": true
   },
   {
    "q": "Uzay yarışında hangisi önce oldu?",
@@ -150,7 +150,8 @@
    "a": 1,
    "why": "İlk yapay uydu Sputnik 1, 4 Ekim 1957'de fırlatıldı.",
    "lvl": "easy",
-   "img": "Sputnik 1 replica"
+   "img": "Sputnik 1 replica",
+   "img_onay": true
   },
   {
    "q": "Hangisi önce yıkıldı ya da dağıldı?",
@@ -163,7 +164,8 @@
    "a": 0,
    "why": "Batı Roma 476'da, Bizans ise neredeyse bin yıl sonra son buldu.",
    "lvl": "easy",
-   "img": "Roman Forum"
+   "img": "Roman Forum",
+   "img_onay": true
   },
   {
    "q": "Bu liderlerden hangisi önce yaşadı?",
@@ -176,7 +178,8 @@
    "a": 2,
    "why": "İskender MÖ 4. yüzyılda yaşadı; Sezar ondan yaklaşık 250 yıl sonra.",
    "lvl": "medium",
-   "img": "Alexander Sarcophagus"
+   "img": "Alexander Sarcophagus",
+   "img_onay": true
   },
   {
    "q": "Kleopatra'nın yaşadığı dönem hangisine daha yakındır?",
@@ -191,7 +194,8 @@
    "lvl": "medium",
    "img": "Apollo 11 Lunar Module",
    "bubble_reveal": "Tarih böyle şaşırtır işte!",
-   "fact": "Kleopatra Mısır'ı yönetiyordu ama ailesi Büyük İskender'in generali Ptolemaios'tan geliyordu."
+   "fact": "Kleopatra Mısır'ı yönetiyordu ama ailesi Büyük İskender'in generali Ptolemaios'tan geliyordu.",
+   "img_onay": true
   },
   {
    "q": "Hangisi daha eskidir?",
@@ -204,7 +208,8 @@
    "a": 0,
    "why": "Göbeklitepe yaklaşık 11.500 yıl öncesine uzanır.",
    "lvl": "medium",
-   "img": "Göbekli Tepe"
+   "img": "Göbekli Tepe",
+   "img_onay": true
   },
   {
    "q": "Osmanlı tarihinde hangisi önce oldu?",

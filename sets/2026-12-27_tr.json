@@ -45,7 +45,8 @@
    "lvl": "easy",
    "bubble_ask": "Düdük çaldı, ilk soru!",
    "bubble_reveal": "Gol gibi başlangıç!",
-   "img": "Football pitch aerial"
+   "img": "Football pitch aerial",
+   "img_onay": true
   },
   {
    "q": "Normal süreli bir futbol maçı kaç dakikadır?",
@@ -70,8 +71,7 @@
    ],
    "a": 0,
    "why": "Kaleci, kendi ceza sahasında topu eliyle oynayabilir.",
-   "lvl": "easy",
-   "img": "Goalkeeper gloves"
+   "lvl": "easy"
   },
   {
    "q": "Aynı maçta ikinci sarı kartı gören oyuncuya ne olur?",
@@ -83,8 +83,7 @@
    ],
    "a": 0,
    "why": "İki sarı kart, kırmızı karta dönüşür.",
-   "lvl": "easy",
-   "img": "Red card football"
+   "lvl": "easy"
   },
   {
    "q": "Efsane futbolcu Pelé hangi ülkenin oyuncusuydu?",
@@ -97,7 +96,8 @@
    "a": 0,
    "why": "Pelé, Brezilya Milli Takımı'nın efsanesidir.",
    "lvl": "easy",
-   "img": "Maracanã Stadium"
+   "img": "Maracanã Stadium",
+   "img_onay": true
   },
   {
    "q": "Hakemin oyunu durdurmak için kullandığı alet hangisidir?",
@@ -110,7 +110,8 @@
    "a": 0,
    "why": "Hakem oyunu düdükle başlatır ve durdurur.",
    "lvl": "easy",
-   "img": "Referee whistle"
+   "img": "Referee whistle",
+   "img_onay": true
   },
   {
    "q": "FIFA Dünya Kupası kaç yılda bir düzenlenir?",
@@ -122,8 +123,7 @@
    ],
    "a": 2,
    "why": "Dünya Kupası 4 yılda bir yapılır.",
-   "lvl": "easy",
-   "img": "FIFA World Cup Trophy"
+   "lvl": "easy"
   },
   {
    "q": "Diego Maradona hangi ülkenin efsane futbolcusudur?",
@@ -136,7 +136,8 @@
    "a": 0,
    "why": "Maradona, 1986'da Arjantin'i dünya şampiyonu yaptı.",
    "lvl": "easy",
-   "img": "La Bombonera"
+   "img": "La Bombonera",
+   "img_onay": true
   },
   {
    "q": "Futbolda 'hat-trick' ne anlama gelir?",
@@ -148,8 +149,7 @@
    ],
    "a": 0,
    "why": "Bir oyuncunun aynı maçta 3 gol atmasına hat-trick denir.",
-   "lvl": "easy",
-   "img": "Football goal net"
+   "lvl": "easy"
   },
   {
    "q": "Modern futbolun kuralları ilk kez hangi ülkede yazıldı?",
@@ -162,7 +162,8 @@
    "a": 0,
    "why": "İngiltere Futbol Federasyonu 1863'te kuralları yazdı.",
    "lvl": "easy",
-   "img": "Wembley Stadium"
+   "img": "Wembley Stadium",
+   "img_onay": true
   },
   {
    "q": "İlk FIFA Dünya Kupası hangi ülkede düzenlendi?",
@@ -177,7 +178,8 @@
    "lvl": "medium",
    "bubble_ask": "Tarih yolculuğu başlıyor!",
    "fact": "1930'daki ilk Dünya Kupası'nı ev sahibi Uruguay, finalde Arjantin'i 4-2 yenerek kazandı.",
-   "img": "Estadio Centenario"
+   "img": "Estadio Centenario",
+   "img_onay": true
   },
   {
    "q": "Türkiye 2002 Dünya Kupası'nı kaçıncı sırada bitirdi?",
@@ -190,7 +192,8 @@
    "a": 0,
    "why": "Türkiye, üçüncülük maçında Güney Kore'yi 3-2 yendi.",
    "lvl": "medium",
-   "img": "Daegu Stadium"
+   "img": "Daegu Stadium",
+   "img_onay": true
   },
   {
    "q": "Galatasaray UEFA Kupası'nı hangi yıl kazandı?",
@@ -204,7 +207,8 @@
    "why": "Galatasaray finalde Arsenal'i penaltılarla yendi.",
    "lvl": "medium",
    "fact": "Galatasaray, 2000'de UEFA Kupası ve UEFA Süper Kupası'nı kazanan ilk Türk takımı oldu.",
-   "img": "Parken Stadium"
+   "img": "Parken Stadium",
+   "img_onay": true
   },
   {
    "q": "Maradona'nın 'Tanrı'nın Eli' golü hangi takıma atıldı?",
@@ -217,8 +221,7 @@
    "a": 0,
    "why": "Gol, 1986 Dünya Kupası çeyrek finalinde atıldı.",
    "lvl": "medium",
-   "bubble_reveal": "Hakem görmedi, tarih gördü!",
-   "img": "Estadio Azteca"
+   "bubble_reveal": "Hakem görmedi, tarih gördü!"
   },
   {
    "q": "FIFA hangi yıl kuruldu?",
@@ -231,7 +234,8 @@
    "a": 1,
    "why": "FIFA, 1904'te Paris'te kuruldu.",
    "lvl": "medium",
-   "img": "Home of FIFA Zurich"
+   "img": "Home of FIFA Zurich",
+   "img_onay": true
   },
   {
    "q": "2026 Dünya Kupası'na hangi ülkeler ev sahipliği yaptı?",
@@ -244,7 +248,8 @@
    "a": 0,
    "why": "2026 turnuvası üç ülkede, 48 takımla oynandı.",
    "lvl": "medium",
-   "img": "MetLife Stadium"
+   "img": "MetLife Stadium",
+   "img_onay": true
   },
   {
    "q": "Resmî kuruluş tarihine göre üç büyüklerden en eskisi hangisidir?",
@@ -257,7 +262,8 @@
    "a": 0,
    "why": "Beşiktaş 1903, Galatasaray 1905, Fenerbahçe 1907'de kuruldu.",
    "lvl": "medium",
-   "img": "Beşiktaş Stadium"
+   "img": "Beşiktaş Stadium",
+   "img_onay": true
   },
   {
    "q": "Sarı ve kırmızı kartlar ilk kez hangi Dünya Kupası'nda kullanıldı?",
