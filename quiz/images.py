@@ -208,6 +208,26 @@ def relevant(path, q, info, log=print):
     return ok
 
 
+def emoji_card(emojis, out_dir):
+    """Emoji tahmin sorularında fotoğraf yerine emojilerin kendisi (soruyla birebir ilgili)."""
+    from PIL import Image, ImageDraw, ImageFont
+    os.makedirs(out_dir, exist_ok=True); path = os.path.join(out_dir, "emoji_" + hashlib.md5(emojis.encode()).hexdigest()[:10] + ".png")
+    if os.path.exists(path): return path
+    f = ImageFont.truetype(os.path.join(os.path.dirname(__file__), "..", "assets", "fonts", "NotoColorEmoji.ttf"), 109)
+    try:
+        import regex as _re; chars = _re.findall(r"\X", emojis)
+    except Exception:
+        chars = list(emojis)
+    chars = [c for c in chars if c.strip()]
+    tiles = []
+    for c in chars:
+        im = Image.new("RGBA", (160, 160), (0, 0, 0, 0)); ImageDraw.Draw(im).text((80, 80), c, font=f, embedded_color=True, anchor="mm"); tiles.append(im)
+    W_ = max(1, len(tiles)) * 170 + 60; card = Image.new("RGB", (max(W_, 900), 520), (24, 36, 92)); d = ImageDraw.Draw(card)
+    x = (card.width - len(tiles) * 170) // 2
+    for im in tiles: card.paste(im, (x + 5, 180), im); x += 170
+    card.save(path); return path
+
+
 def attach(S, out_dir, log=print):
     """Her soruya görsel bağlar; görsel soruyla ALAKALI olmak zorunda (kullanıcı isteği, 24 Ara). Sıra: sorunun 'img'
     araması → çok kelimeli daha genel ifadeler (tek kelimeye düşülmez) → her aday Claude ile uygunluk kontrolünden geçer →
@@ -224,6 +244,11 @@ def attach(S, out_dir, log=print):
         log(f"[görsel] kapak görseli bulunamadı: \"{tq}\"")
     fallback_used = []
     for i, q in enumerate(S["questions"]):
+        if q.get("emoji"):
+            try:
+                q["_img"] = emoji_card(q["emoji"], out_dir); q["_credit"] = "Emoji: Noto Color Emoji (Google, OFL)"; continue
+            except Exception as e:
+                log(f"[görsel] emoji kartı üretilemedi: {e!s:.80}")
         info = None; checks = 0
         queries = ([q["img"]] + [a for a in _alt_queries(q["img"]) if len(a.split()) > 1]) if q.get("img") else []
         for cand_q in queries:

@@ -294,6 +294,7 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     has_img = bool(q.get("_img"))
     asking = tm < TA
     hide = 1.0 if asking else max(0.0, 1 - ease((tm - TA) / 0.5))  # cevap gelene kadar fotoğraf gizli
+    if q.get("emoji"): hide = 0.0  # emoji sorusunda görsel ipucunun kendisi: hep açık
     img = (blur_bg(q["_img"], (W, H)) if has_img else BG).copy()
     if has_img and hide > 0: img = Image.blend(img, BG.copy().convert(img.mode), 0.7 * hide)
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)

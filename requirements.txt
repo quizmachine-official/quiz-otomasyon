@@ -8,3 +8,4 @@ pillow>=10.0
 pynacl>=1.5
 cryptography
 opencv-python-headless
+regex
