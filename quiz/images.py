@@ -231,7 +231,7 @@ def attach(S, out_dir, log=print):
                 try: c = download(c, out_dir)
                 except Exception: continue
                 checks += 1
-                if relevant(c["path"], q, c, log):
+                if q.get("img_onay") or relevant(c["path"], q, c, log):  # img_onay: görsel elle kontrol edilip onaylandı
                     info = c
                     if cand_q != q["img"]: fallback_used.append(f'{i + 1}. soru: "{q["img"]}" → "{cand_q}"')
                     break

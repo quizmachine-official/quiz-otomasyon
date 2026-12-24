@@ -44,7 +44,6 @@
    "a": 1,
    "why": "Şahmeran yılanların şahı sayılır; en çok Mardin ve Tarsus'ta anlatılır.",
    "lvl": "easy",
-   "img": "Shahmaran painting Mardin",
    "bubble_ask": "Yılan hikâyesine hazır mısın?",
    "bubble_reveal": "Yılanların şahını tanıdın!"
   },
@@ -59,7 +58,8 @@
    "a": 3,
    "why": "Tepegöz, Yunan mitolojisindeki Kiklop Polyphemos'a benzetilir.",
    "lvl": "easy",
-   "img": "Polyphemus cyclops"
+   "img": "Polyphemus cyclops",
+   "img_onay": true
   },
   {
    "q": "Eski Türk inancında gök tanrısına ne ad verilir?",
@@ -71,8 +71,7 @@
    ],
    "a": 3,
    "why": "Tengri sözcüğü bugünkü 'tanrı' kelimesinin kökenidir.",
-   "lvl": "easy",
-   "img": "Tengri symbol"
+   "lvl": "easy"
   },
   {
    "q": "Türk destanlarında yol gösteren kutsal hayvan hangisidir?",
@@ -85,7 +84,8 @@
    "a": 1,
    "why": "Oğuz Kağan Destanı'nda da gök tüylü bir kurt orduya yol gösterir.",
    "lvl": "easy",
-   "img": "Grey wolf Canis lupus"
+   "img": "Grey wolf Canis lupus",
+   "img_onay": true
   },
   {
    "q": "Köroğlu'nun ünlü atının adı nedir?",
@@ -98,7 +98,8 @@
    "a": 0,
    "why": "Kırat, Köroğlu destanında olağanüstü hızlı bir attır.",
    "lvl": "easy",
-   "img": "Akhal-Teke horse"
+   "img": "Akhal-Teke horse",
+   "img_onay": true
   },
   {
    "q": "Dede Korkut hikâyelerinde ozanın çaldığı çalgı hangisidir?",
@@ -111,7 +112,8 @@
    "a": 3,
    "why": "Kopuz, bağlamanın atası sayılan telli bir çalgıdır.",
    "lvl": "easy",
-   "img": "Kopuz instrument"
+   "img": "Kopuz instrument",
+   "img_onay": true
   },
   {
    "q": "Manas Destanı hangi Türk halkına aittir?",
@@ -124,7 +126,6 @@
    "a": 1,
    "why": "Yarım milyon dizeyi aşan anlatımlarıyla dünyanın en uzun destanlarındandır.",
    "lvl": "easy",
-   "img": "Manas statue Bishkek",
    "fact": "Manas'ı ezberden anlatan ozanlara 'manasçı' denir; Sayakbay Karalayev en ünlülerindendir."
   },
   {
@@ -137,8 +138,7 @@
    ],
    "a": 2,
    "why": "Davulun, şamanı ruhlar âlemine taşıyan bir binek olduğuna inanılırdı.",
-   "lvl": "easy",
-   "img": "Shaman drum Siberia"
+   "lvl": "easy"
   },
   {
    "q": "Oğuz Türklerinin efsanevi atası sayılan hükümdar kimdir?",
@@ -151,7 +151,8 @@
    "a": 1,
    "why": "Destana göre Oğuz boyları onun oğullarının soyundan gelir.",
    "lvl": "easy",
-   "img": "Oghuz Khagan monument"
+   "img": "Oghuz Khagan monument",
+   "img_onay": true
   },
   {
    "q": "Anka ile özdeşleştirilen efsanevi kuşun diğer adı nedir?",
@@ -163,8 +164,7 @@
    ],
    "a": 0,
    "why": "Simurg'un Kaf Dağı'nda yaşadığı anlatılır.",
-   "lvl": "easy",
-   "img": "Simurgh"
+   "lvl": "easy"
   },
   {
    "q": "Oğuz Kağan'ın destanda kaç oğlu vardır?",
@@ -177,7 +177,6 @@
    "a": 1,
    "why": "Gün, Ay, Yıldız, Gök, Dağ ve Deniz Han olmak üzere altı oğlu vardır.",
    "lvl": "medium",
-   "img": "Yurt Kyrgyzstan",
    "bubble_ask": "Aile ağacını hatırla!"
   },
   {
@@ -190,8 +189,7 @@
    ],
    "a": 3,
    "why": "Altay inanışında Ülgen iyiliğin, Erlik ise yer altının hâkimidir.",
-   "lvl": "medium",
-   "img": "Ulgen Altai"
+   "lvl": "medium"
   },
   {
    "q": "Türk halklarının efsanelerindeki kanatlı atın adı nedir?",
@@ -204,7 +202,6 @@
    "a": 1,
    "why": "Tulpar, Kazakistan devlet armasında da yer alır.",
    "lvl": "medium",
-   "img": "Tulpar emblem Kazakhstan",
    "bubble_reveal": "Kanatlı atın Türkçesi buymuş!"
   },
   {
@@ -217,8 +214,7 @@
    ],
    "a": 1,
    "why": "Ondan korunmak için lohusanın başına kırmızı kurdele bağlanırdı.",
-   "lvl": "medium",
-   "img": "Al (folklore)"
+   "lvl": "medium"
   },
   {
    "q": "Tepegöz'ü yenen Dede Korkut kahramanı kimdir?",
@@ -230,8 +226,7 @@
    ],
    "a": 1,
    "why": "Bir aslan tarafından büyütülen Basat, Tepegöz'ü gözünden vurur.",
-   "lvl": "medium",
-   "img": "Dede Korkut monument"
+   "lvl": "medium"
   },
   {
    "q": "Dede Korkut'ta Dirse Han'ın oğlu adını neyi yenerek kazanır?",
@@ -244,7 +239,8 @@
    "a": 3,
    "why": "Boğayı yenince 'Boğaç' adını aldı; Oğuz'da ad yiğitlikle kazanılırdı.",
    "lvl": "medium",
-   "img": "Bull fresco"
+   "img": "Bull fresco",
+   "img_onay": true
   },
   {
    "q": "Alp Er Tunga hangi Türk topluluğuyla ilişkilendirilen kahramandır?",
@@ -257,7 +253,8 @@
    "a": 3,
    "why": "İran destanı Şehname'de Efrasiyab adıyla geçer.",
    "lvl": "medium",
-   "img": "Golden Man Issyk kurgan"
+   "img": "Golden Man Issyk kurgan",
+   "img_onay": true
   },
   {
    "q": "Eski Türkçede 'evren' kelimesi hangi varlığın adıdır?",
@@ -271,7 +268,8 @@
    "why": "Büyük yılan ya da ejderha anlamındaki 'evren' halk hikâyelerinde geçer.",
    "lvl": "medium",
    "img": "Dragon Chinese sculpture",
-   "fact": "On iki hayvanlı Türk takviminde yıllardan biri ejderhaya ayrılmıştı."
+   "fact": "On iki hayvanlı Türk takviminde yıllardan biri ejderhaya ayrılmıştı.",
+   "img_onay": true
   },
   {
    "q": "Türklerin kutsal başkenti sayılan ve Orhun Yazıtları'nda övülen yer?",
@@ -284,7 +282,6 @@
    "a": 0,
    "why": "Yazıtlarda Ötüken'de oturulursa devletin süreceği söylenir.",
    "lvl": "medium",
-   "img": "Orkhon Valley",
    "fact": "Orhun Yazıtları'ndaki yazıyı 1893'te Danimarkalı dilbilimci Vilhelm Thomsen çözdü."
   },
   {
@@ -297,8 +294,7 @@
    ],
    "a": 1,
    "why": "'Kam' sözcüğü Divanü Lugati't-Türk'te de geçer.",
-   "lvl": "medium",
-   "img": "Shaman costume Altai"
+   "lvl": "medium"
   },
   {
    "q": "Altay yaratılış destanında başta her yer neyle kaplıdır?",
@@ -310,8 +306,7 @@
    ],
    "a": 3,
    "why": "Destanda yer, suyun dibinden çıkarılan toprakla yaratılır.",
-   "lvl": "hard",
-   "img": "Altai Mountains lake"
+   "lvl": "hard"
   },
   {
    "q": "Türeyiş ve Göç destanları hangi Türk topluluğuna aittir?",
@@ -325,7 +320,8 @@
    "why": "Göç Destanı, kutsal kayanın verilmesiyle gelen felaketi anlatır.",
    "lvl": "hard",
    "img": "Bezeklik Thousand Buddha Caves",
-   "bubble_ask": "Kutsal kayayı kime kaptırmışlardı?"
+   "bubble_ask": "Kutsal kayayı kime kaptırmışlardı?",
+   "img_onay": true
   },
   {
    "q": "Dede Korkut Kitabı'nın bilinen iki eski yazması nerededir?",
@@ -339,7 +335,8 @@
    "why": "Dresden yazmasında 12, Vatikan yazmasında 6 hikâye bulunur.",
    "lvl": "hard",
    "img": "Dresden Saxon State Library",
-   "fact": "Dede Korkut geleneği 2018'de Azerbaycan, Kazakistan ve Türkiye adına UNESCO listesine girdi."
+   "fact": "Dede Korkut geleneği 2018'de Azerbaycan, Kazakistan ve Türkiye adına UNESCO listesine girdi.",
+   "img_onay": true
   },
   {
    "q": "Bamsı Beyrek'in beşik kertmesi nişanlısının adı nedir?",
@@ -351,8 +348,7 @@
    ],
    "a": 3,
    "why": "Banu Çiçek, Beyrek'le at yarıştıran, ok atan bir yiğittir.",
-   "lvl": "hard",
-   "img": "Kazakh wedding saukele"
+   "lvl": "hard"
   },
   {
    "q": "Dede Korkut'ta Burla Hatun kimin eşidir?",
@@ -364,8 +360,7 @@
    ],
    "a": 3,
    "why": "Salur Kazan, Oğuz beylerinin önde gelenlerindendir.",
-   "lvl": "hard",
-   "img": "Dede Korkut Book manuscript"
+   "lvl": "hard"
   },
   {
    "q": "Oğuz Kağan'ın 'Bozoklar' denen oğulları hangileridir?",
@@ -377,8 +372,7 @@
    ],
    "a": 1,
    "why": "Gök, Dağ ve Deniz Han'ın soyu ise 'Üçoklar' diye anılır.",
-   "lvl": "hard",
-   "img": "Ottoman sky banner"
+   "lvl": "hard"
   },
   {
    "q": "Altay mitolojisinde savaş tanrısı olarak anılan hangisidir?",
@@ -391,7 +385,6 @@
    "a": 2,
    "why": "Kızagan Tengri savaşın, Mergen ise bilgeliğin tanrısı sayılır.",
    "lvl": "expert",
-   "img": "Ancient Turkic helmet",
    "bubble_ask": "Uzmanlık bölümüne hoş geldin!"
   },
   {
@@ -404,8 +397,7 @@
    ],
    "a": 2,
    "why": "Ak Ana suların içinden çıkıp ona 'yarat' diye seslenir.",
-   "lvl": "expert",
-   "img": "Lena Pillars"
+   "lvl": "expert"
   },
   {
    "q": "Yakut (Saha) mitolojisinde güzellik ve bereketle anılan tanrıça kimdir?",
@@ -417,8 +409,7 @@
    ],
    "a": 2,
    "why": "Ayzıt, doğumla ve çocuklarla da ilişkilendirilir.",
-   "lvl": "expert",
-   "img": "Yakutsk Ysyakh festival"
+   "lvl": "expert"
   },
   {
    "q": "'Alpamış' destanı en çok hangi halkla özdeşleşmiştir?",
@@ -431,7 +422,6 @@
    "a": 2,
    "why": "Alpamış'ın Kazak ve Karakalpak anlatmaları da vardır.",
    "lvl": "expert",
-   "img": "Alpamysh monument",
    "bubble_ask": "Son destan, son nefes!",
    "bubble_reveal": "Obanın bilge ozanı sensin!"
   }
