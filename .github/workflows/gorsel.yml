@@ -1,0 +1,22 @@
+name: Görsel önizleme
+on:
+  workflow_dispatch:
+    inputs:
+      set: { description: "Set dosyası", required: true }
+permissions:
+  contents: write
+jobs:
+  onizle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python -m quiz.tools.gorsel_onizleme "${{ inputs.set }}" /tmp/onizleme.jpg
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: |
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          mkdir /tmp/o && cp /tmp/onizleme.jpg /tmp/onizleme.jpg.log /tmp/o/ && cd /tmp/o && git init -q && git checkout -q -b gorsel
+          git add . && git commit -qm onizleme && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel

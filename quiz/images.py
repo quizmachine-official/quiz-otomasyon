@@ -123,7 +123,7 @@ def relevant(path, q, info, log=print):
         im = Image.open(path).convert("RGB"); im.thumbnail((640, 640)); import io; b = io.BytesIO(); im.save(b, "JPEG", quality=80)
         ans = q["opts"][q["a"]] if isinstance(q.get("a"), int) else q.get("a")
         from quiz.ai import _client
-        r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-haiku-5-5"), max_tokens=10, messages=[{"role": "user", "content": [
+        r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-sonnet-5-5"), max_tokens=10, messages=[{"role": "user", "content": [
             {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}},
             {"type": "text", "text": f"Quiz sorusu: {q['q']}\nDoğru cevap: {ans}\nGörsel dosya adı: {info.get('title', '')}\n"
                                      "Bu fotoğraf, cevabın KENDİSİNİ ya da sorunun asıl konusunu (adı geçen yer, nesne, canlı, eser) açıkça "
