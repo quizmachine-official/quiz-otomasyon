@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       set: { description: "Set dosyası", required: true }
+      kontrol: { description: "Yapay zekâ kontrolü (1/0)", required: false, default: "1" }
 permissions:
   contents: write
 jobs:
@@ -17,7 +18,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
+          GORSEL_KONTROL: ${{ inputs.kontrol }}
       - run: |
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
-          mkdir /tmp/o && cp /tmp/onizleme.jpg /tmp/onizleme.jpg.log /tmp/o/ && cd /tmp/o && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel
-          git add . && git commit -qm onizleme && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gorsel
+          mkdir /tmp/o && cp /tmp/onizleme.jpg /tmp/onizleme.jpg.log /tmp/o/ && cd /tmp/o && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel-${{ github.run_id }}
+          git add . && git commit -qm onizleme && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:gorsel-${{ github.run_id }}

@@ -170,6 +170,7 @@ def _gemini_vision(b64, prompt):
 
 
 def relevant(path, q, info, log=print):
+    if os.environ.get("GORSEL_KONTROL") == "0": return True   # yalnız önizleme: ilk adayı göster, insan karar verecek
     """Görsel bu soruya uygun mu? Claude (görsel) ile kontrol: cevabı ya da sorunun konusunu gerçekten
     gösteriyor mu? Alakasız şehir sokağı, rastgele harita vb. reddedilir. Anahtar yoksa yalnız basit kurallar."""
     title = (info.get("title") or "") + " " + (info.get("desc") or "")
