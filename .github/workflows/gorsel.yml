@@ -16,6 +16,7 @@ jobs:
       - run: python -m quiz.tools.gorsel_onizleme "${{ inputs.set }}" /tmp/onizleme.jpg
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
       - run: |
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
           mkdir /tmp/o && cp /tmp/onizleme.jpg /tmp/onizleme.jpg.log /tmp/o/ && cd /tmp/o && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel

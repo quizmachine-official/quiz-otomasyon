@@ -115,27 +115,38 @@ def relevant(path, q, info, log=print):
         return False
     if POLITICAL.search(title) and not re.search(r"bayra|flag", q.get("q", ""), re.I):  # bayrak/siyasi sembol: soru bayrak sormuyorsa ASLA
         return False
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        return True
+    import base64, io
+    from PIL import Image
     try:
-        import base64
-        from PIL import Image
-        im = Image.open(path).convert("RGB"); im.thumbnail((640, 640)); import io; b = io.BytesIO(); im.save(b, "JPEG", quality=80)
-        ans = q["opts"][q["a"]] if isinstance(q.get("a"), int) else q.get("a")
-        from quiz.ai import _client
-        r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-sonnet-5-5"), max_tokens=10, messages=[{"role": "user", "content": [
-            {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}},
-            {"type": "text", "text": f"Quiz sorusu: {q['q']}\nDoğru cevap: {ans}\nGörsel dosya adı: {info.get('title', '')}\n"
-                                     "Bu fotoğraf, cevabın KENDİSİNİ ya da sorunun asıl konusunu (adı geçen yer, nesne, canlı, eser) açıkça "
-                                     "gösteriyor mu? Sadece dolaylı ilişki, aynı bölge/halk, kelime benzerliği, alakasız şehir sokağı, rastgele manzara "
-                                     "= HAYIR. Herhangi bir bayrak, siyasi/etnik sembol, parti, gösteri, harita (soru bunları sormuyorsa) = HAYIR. "
-                                     "Türkiye'de tartışma yaratabilecek her görsel = HAYIR. Emin değilsen HAYIR. Yalnızca EVET ya da HAYIR yaz."}]}])
-        ok = "EVET" in r.content[0].text.upper()
-        if not ok: log(f"[görsel] alakasız bulundu, atlandı: \"{q.get('img')}\" → {info.get('title', '')[:60]}")
-        return ok
+        im = Image.open(path).convert("RGB"); im.thumbnail((640, 640)); b = io.BytesIO(); im.save(b, "JPEG", quality=80)
+        b64 = base64.b64encode(b.getvalue()).decode()
+    except Exception:
+        return False
+    ans = q["opts"][q["a"]] if isinstance(q.get("a"), int) else q.get("a")
+    prompt = (f"Quiz sorusu: {q['q']}\nDoğru cevap: {ans}\nGörsel dosya adı: {info.get('title', '')}\n"
+              "Bu fotoğraf, cevabın KENDİSİNİ ya da sorunun asıl konusunu (adı geçen yer, nesne, canlı, eser) açıkça gösteriyor mu? "
+              "Sadece dolaylı ilişki, aynı bölge/halk, kelime benzerliği, alakasız şehir/sokak/manzara, insan portresi, ilgisiz bina = HAYIR. "
+              "Herhangi bir bayrak, siyasi/etnik sembol, parti, gösteri, harita (soru bunları sormuyorsa) = HAYIR. "
+              "Türkiye'de tartışma yaratabilecek her görsel = HAYIR. Emin değilsen HAYIR. Yalnızca EVET ya da HAYIR yaz.")
+    try:
+        if os.environ.get("GEMINI_TTS_KEY"):
+            r = requests.post("https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash:generateContent",
+                              params={"key": os.environ["GEMINI_TTS_KEY"]}, timeout=60,
+                              json={"contents": [{"role": "user", "parts": [{"inlineData": {"mimeType": "image/jpeg", "data": b64}}, {"text": prompt}]}],
+                                    "generationConfig": {"temperature": 0, "maxOutputTokens": 20}})
+            r.raise_for_status(); txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        elif os.environ.get("ANTHROPIC_API_KEY"):
+            from quiz.ai import _client
+            r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-sonnet-5-5"), max_tokens=10, messages=[{"role": "user", "content": [
+                {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": b64}}, {"type": "text", "text": prompt}]}])
+            txt = r.content[0].text
+        else:
+            log("::warning::[görsel] uygunluk kontrolü için anahtar yok — güvenli tarafta kalınıp görsel kullanılmıyor"); return False
     except Exception as e:
-        log(f"[görsel] uygunluk kontrolü yapılamadı ({e!s:.80}), kurallarla devam")
-        return True
+        log(f"::warning::[görsel] uygunluk kontrolü yapılamadı ({e!s:.100}) — görsel kullanılmıyor"); return False
+    ok = "EVET" in txt.upper()
+    log(f"[görsel] {'✓' if ok else '✗ alakasız'}: {q.get('img')} → {info.get('title', '')[:60]}")
+    return ok
 
 
 def attach(S, out_dir, log=print):
@@ -165,7 +176,7 @@ def attach(S, out_dir, log=print):
             q["_img"] = info["path"]; q["_credit"] = credit_of(info)
     # uygun görsel bulunamayan soru: yalnız setin konu (kapak) görseli; başka sorunun görseli ASLA kullanılmaz (alakasız olur)
     for i, q in enumerate(S["questions"]):
-        if not q.get("_img") and S.get("_thumb_img"):
+        if not q.get("_img") and S.get("_thumb_img") and S.get("konu_gorseli_yedek"):
             q["_img"], q["_credit"] = S["_thumb_img"], S["_thumb_credit"]; fallback_used.append(f'{i + 1}. soru: konu görseli')
     for q in S["questions"]:
         if q.get("_credit") and q["_credit"] not in credits: credits.append(q["_credit"])
