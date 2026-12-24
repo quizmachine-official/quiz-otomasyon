@@ -45,7 +45,8 @@
    "lvl": "easy",
    "bubble_ask": "First chapter, let's begin!",
    "bubble_reveal": "A truth universally acknowledged!",
-   "img": "Jane Austen's House Chawton"
+   "img": "Jane Austen's House Chawton",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Oliver Twist'?",
@@ -58,7 +59,8 @@
    "a": 0,
    "why": "Oliver Twist follows an orphan in Victorian London.",
    "lvl": "easy",
-   "img": "Victorian London street"
+   "img": "Victorian London street",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'The Adventures of Tom Sawyer'?",
@@ -71,7 +73,8 @@
    "a": 0,
    "why": "Tom Sawyer grows up beside the Mississippi River.",
    "lvl": "easy",
-   "img": "Mississippi River Hannibal"
+   "img": "Mississippi River Hannibal",
+   "img_onay": true
   },
   {
    "q": "Who wrote the novel 'Frankenstein'?",
@@ -83,8 +86,7 @@
    ],
    "a": 0,
    "why": "Mary Shelley published Frankenstein in 1818.",
-   "lvl": "easy",
-   "img": "Villa Diodati"
+   "lvl": "easy"
   },
   {
    "q": "Who created the detective Sherlock Holmes?",
@@ -97,7 +99,8 @@
    "a": 0,
    "why": "Holmes first appeared in 'A Study in Scarlet' in 1887.",
    "lvl": "easy",
-   "img": "221B Baker Street"
+   "img": "221B Baker Street",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Alice's Adventures in Wonderland'?",
@@ -110,7 +113,8 @@
    "a": 0,
    "why": "Lewis Carroll was the pen name of Charles Dodgson.",
    "lvl": "easy",
-   "img": "Christ Church Oxford"
+   "img": "Christ Church Oxford",
+   "img_onay": true
   },
   {
    "q": "The 'Iliad' and the 'Odyssey' are credited to which poet?",
@@ -124,7 +128,8 @@
    "why": "These Greek epics are traditionally credited to Homer.",
    "lvl": "easy",
    "bubble_reveal": "Truly epic!",
-   "img": "Troy archaeological site"
+   "img": "Troy archaeological site",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Treasure Island'?",
@@ -137,7 +142,8 @@
    "a": 0,
    "why": "Treasure Island gave us Long John Silver.",
    "lvl": "easy",
-   "img": "Treasure chest"
+   "img": "Treasure chest",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Little Women'?",
@@ -150,7 +156,8 @@
    "a": 0,
    "why": "Little Women follows the four March sisters.",
    "lvl": "easy",
-   "img": "Orchard House Concord"
+   "img": "Orchard House Concord",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Don Quixote'?",
@@ -162,8 +169,7 @@
    ],
    "a": 0,
    "why": "Don Quixote tilts at windmills he thinks are giants.",
-   "lvl": "easy",
-   "img": "Consuegra windmills"
+   "lvl": "easy"
   },
   {
    "q": "Who wrote 'War and Peace'?",
@@ -176,8 +182,7 @@
    "a": 0,
    "why": "Tolstoy's epic is set during Napoleon's wars with Russia.",
    "lvl": "medium",
-   "bubble_reveal": "That's a heavy book, well done!",
-   "img": "Yasnaya Polyana"
+   "bubble_reveal": "That's a heavy book, well done!"
   },
   {
    "q": "Who wrote 'Les Misérables'?",
@@ -190,7 +195,8 @@
    "a": 0,
    "why": "Hugo's novel follows the former convict Jean Valjean.",
    "lvl": "medium",
-   "img": "Notre-Dame de Paris"
+   "img": "Notre-Dame de Paris",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Moby-Dick'?",
@@ -203,7 +209,8 @@
    "a": 0,
    "why": "Moby-Dick follows Captain Ahab's hunt for a white whale.",
    "lvl": "medium",
-   "img": "Sperm whale"
+   "img": "Sperm whale",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'The Divine Comedy'?",
@@ -216,7 +223,8 @@
    "a": 0,
    "why": "Dante's poem journeys through Hell, Purgatory and Paradise.",
    "lvl": "medium",
-   "img": "Florence Cathedral"
+   "img": "Florence Cathedral",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Wuthering Heights'?",
@@ -229,8 +237,7 @@
    "a": 0,
    "why": "It was Emily Brontë's only novel.",
    "lvl": "medium",
-   "fact": "Emily Brontë first published Wuthering Heights under the pen name Ellis Bell.",
-   "img": "Top Withens Yorkshire"
+   "fact": "Emily Brontë first published Wuthering Heights under the pen name Ellis Bell."
   },
   {
    "q": "Who wrote 'Crime and Punishment'?",
@@ -243,7 +250,8 @@
    "a": 0,
    "why": "The novel follows Raskolnikov in St Petersburg.",
    "lvl": "medium",
-   "img": "Saint Petersburg canal"
+   "img": "Saint Petersburg canal",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'The Three Musketeers'?",
@@ -255,8 +263,7 @@
    ],
    "a": 0,
    "why": "Its heroes' motto is 'All for one, one for all'.",
-   "lvl": "medium",
-   "img": "Château d'If"
+   "lvl": "medium"
   },
   {
    "q": "Who wrote the novel 'Dracula'?",
@@ -269,7 +276,8 @@
    "a": 0,
    "why": "Bram Stoker published Dracula in 1897.",
    "lvl": "medium",
-   "img": "Bran Castle"
+   "img": "Bran Castle",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Robinson Crusoe'?",
@@ -282,7 +290,8 @@
    "a": 0,
    "why": "Crusoe spends years shipwrecked on an island.",
    "lvl": "medium",
-   "img": "Robinson Crusoe Island"
+   "img": "Robinson Crusoe Island",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Gulliver's Travels'?",
@@ -295,7 +304,8 @@
    "a": 0,
    "why": "Gulliver visits tiny Lilliput and giant Brobdingnag.",
    "lvl": "medium",
-   "img": "St Patrick's Cathedral Dublin"
+   "img": "St Patrick's Cathedral Dublin",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'Madame Bovary'?",
@@ -308,7 +318,8 @@
    "a": 0,
    "why": "Flaubert's novel was published in 1857.",
    "lvl": "hard",
-   "img": "Rouen Cathedral"
+   "img": "Rouen Cathedral",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'The Canterbury Tales'?",
@@ -322,7 +333,8 @@
    "why": "Pilgrims tell stories on the way to Canterbury.",
    "lvl": "hard",
    "fact": "Chaucer wrote The Canterbury Tales in Middle English in the late 1300s.",
-   "img": "Canterbury Cathedral"
+   "img": "Canterbury Cathedral",
+   "img_onay": true
   },
   {
    "q": "Which German writer wrote the drama 'Faust'?",
@@ -335,7 +347,8 @@
    "a": 0,
    "why": "Goethe worked on Faust for most of his life.",
    "lvl": "hard",
-   "img": "Weimar"
+   "img": "Weimar",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'The Metamorphosis', where a man wakes up as an insect?",
@@ -348,8 +361,7 @@
    "a": 0,
    "why": "Kafka's Gregor Samsa wakes up transformed.",
    "lvl": "hard",
-   "bubble_ask": "Don't bug out on this one!",
-   "img": "Stag beetle"
+   "bubble_ask": "Don't bug out on this one!"
   },
   {
    "q": "Who wrote the epic poem 'Paradise Lost'?",
@@ -361,8 +373,7 @@
    ],
    "a": 0,
    "why": "Milton's epic retells the fall of Adam and Eve.",
-   "lvl": "hard",
-   "img": "Milton's Cottage"
+   "lvl": "hard"
   },
   {
    "q": "Who wrote the verse novel 'Eugene Onegin'?",
@@ -374,8 +385,7 @@
    ],
    "a": 0,
    "why": "Pushkin is often called the father of Russian literature.",
-   "lvl": "hard",
-   "img": "Winter Palace"
+   "lvl": "hard"
   },
   {
    "q": "Who narrates the frame story of 'One Thousand and One Nights'?",
@@ -388,7 +398,8 @@
    "a": 0,
    "why": "Scheherazade tells a new tale each night to stay alive.",
    "lvl": "expert",
-   "img": "Brass oil lamp"
+   "img": "Brass oil lamp",
+   "img_onay": true
   },
   {
    "q": "Which poet wrote the Persian epic 'Shahnameh'?",
@@ -402,7 +413,8 @@
    "why": "The Shahnameh is the national epic of Iran.",
    "lvl": "expert",
    "fact": "Ferdowsi spent about 30 years writing the Shahnameh, finishing it around 1010.",
-   "img": "Tomb of Ferdowsi"
+   "img": "Tomb of Ferdowsi",
+   "img_onay": true
   },
   {
    "q": "Who wrote 'The Tale of Genji', often called the first novel?",
@@ -416,7 +428,8 @@
    "why": "Murasaki Shikibu was a lady at Japan's imperial court.",
    "lvl": "expert",
    "fact": "The Tale of Genji was written in Japan in the early 11th century, about 1,000 years ago.",
-   "img": "Byōdō-in"
+   "img": "Byōdō-in",
+   "img_onay": true
   },
   {
    "q": "Under which pen name did Mary Ann Evans write 'Middlemarch'?",
@@ -430,8 +443,7 @@
    "why": "She used a male pen name to be taken seriously.",
    "lvl": "expert",
    "bubble_ask": "Last page, final chapter!",
-   "bubble_reveal": "Bookworm status: confirmed!",
-   "img": "Warwickshire countryside"
+   "bubble_reveal": "Bookworm status: confirmed!"
   }
  ],
  "reel_picks": [

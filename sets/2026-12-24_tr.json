@@ -44,8 +44,7 @@
    "why": "Mehmet Âkif Ersoy, İstiklal Marşı'nı Kurtuluş Savaşı yıllarında yazdı.",
    "lvl": "easy",
    "bubble_ask": "İlk soru, en kıymetli eserimizden!",
-   "fact": "İstiklal Marşı, 12 Mart 1921'de TBMM tarafından millî marş olarak kabul edildi.",
-   "img": "Taceddin Dervish Lodge"
+   "fact": "İstiklal Marşı, 12 Mart 1921'de TBMM tarafından millî marş olarak kabul edildi."
   },
   {
    "q": "'Çalıkuşu' romanının yazarı kimdir?",
@@ -57,8 +56,7 @@
    ],
    "a": 0,
    "why": "Çalıkuşu, öğretmen Feride'nin Anadolu'daki hayatını anlatır.",
-   "lvl": "easy",
-   "img": "Old library books"
+   "lvl": "easy"
   },
   {
    "q": "'İnce Memed' romanının yazarı kimdir?",
@@ -70,8 +68,7 @@
    ],
    "a": 0,
    "why": "İnce Memed, Çukurova'da geçen ünlü bir romandır.",
-   "lvl": "easy",
-   "img": "Çukurova plain"
+   "lvl": "easy"
   },
   {
    "q": "'Kürk Mantolu Madonna' romanının yazarı kimdir?",
@@ -84,7 +81,8 @@
    "a": 0,
    "why": "Roman, Raif Efendi'nin Berlin'deki aşkını anlatır.",
    "lvl": "easy",
-   "img": "Unter den Linden Berlin"
+   "img": "Unter den Linden Berlin",
+   "img_onay": true
   },
   {
    "q": "'Aşk-ı Memnu' romanının yazarı kimdir?",
@@ -97,7 +95,8 @@
    "a": 0,
    "why": "Aşk-ı Memnu, Servet-i Fünun döneminin önemli romanıdır.",
    "lvl": "easy",
-   "img": "Bosphorus yalı"
+   "img": "Bosphorus yalı",
+   "img_onay": true
   },
   {
    "q": "'Memleketimden İnsan Manzaraları' kimin eseridir?",
@@ -109,8 +108,7 @@
    ],
    "a": 0,
    "why": "Nazım Hikmet bu uzun şiirinde insan portreleri çizer.",
-   "lvl": "easy",
-   "img": "Bursa Grand Mosque"
+   "lvl": "easy"
   },
   {
    "q": "Nasreddin Hoca'nın türbesi hangi ilçemizdedir?",
@@ -124,7 +122,8 @@
    "why": "Nasreddin Hoca'nın türbesi Konya'nın Akşehir ilçesindedir.",
    "lvl": "easy",
    "bubble_ask": "Göl maya tutar mı, sen söyle!",
-   "img": "Nasreddin Hoca tomb Akşehir"
+   "img": "Nasreddin Hoca tomb Akşehir",
+   "img_onay": true
   },
   {
    "q": "'Huzur' romanının yazarı kimdir?",
@@ -136,8 +135,7 @@
    ],
    "a": 0,
    "why": "Huzur, İstanbul'u ve Mümtaz'ın iç dünyasını anlatır.",
-   "lvl": "easy",
-   "img": "Kandilli Istanbul"
+   "lvl": "easy"
   },
   {
    "q": "Ömer Seyfettin en çok hangi türde eser vermiştir?",
@@ -149,8 +147,7 @@
    ],
    "a": 0,
    "why": "Kaşağı ve Forsa, Ömer Seyfettin'in ünlü hikâyeleridir.",
-   "lvl": "easy",
-   "img": "Gönen Balıkesir"
+   "lvl": "easy"
   },
   {
    "q": "'Sinekli Bakkal' romanının yazarı kimdir?",
@@ -162,8 +159,7 @@
    ],
    "a": 0,
    "why": "Sinekli Bakkal, Halide Edib'in en bilinen romanlarındandır.",
-   "lvl": "easy",
-   "img": "Wooden houses Istanbul"
+   "lvl": "easy"
   },
   {
    "q": "'Tutunamayanlar' romanının yazarı kimdir?",
@@ -176,8 +172,7 @@
    "a": 0,
    "why": "Oğuz Atay'ın bu romanı modern Türk edebiyatının dönüm noktasıdır.",
    "lvl": "medium",
-   "bubble_reveal": "Tutunamadıysan sorun değil, devam!",
-   "img": "Ankara Kızılay Square"
+   "bubble_reveal": "Tutunamadıysan sorun değil, devam!"
   },
   {
    "q": "İlk yerli Türk romanı sayılan eser hangisidir?",
@@ -190,8 +185,7 @@
    "a": 0,
    "why": "Şemsettin Sami bu romanı 1872'de yayımladı.",
    "lvl": "medium",
-   "fact": "Şemsettin Sami, ünlü Kâmûs-ı Türkî sözlüğünü de hazırlamıştır.",
-   "img": "Ottoman manuscript"
+   "fact": "Şemsettin Sami, ünlü Kâmûs-ı Türkî sözlüğünü de hazırlamıştır."
   },
   {
    "q": "'Araba Sevdası' romanının yazarı kimdir?",
@@ -204,7 +198,8 @@
    "a": 0,
    "why": "Roman, alafranga hayata özenen Bihruz Bey'i anlatır.",
    "lvl": "medium",
-   "img": "Horse-drawn carriage"
+   "img": "Horse-drawn carriage",
+   "img_onay": true
   },
   {
    "q": "'Kutadgu Bilig' kimin eseridir?",
@@ -217,7 +212,8 @@
    "a": 0,
    "why": "Kutadgu Bilig 11. yüzyılda Karahanlılar döneminde yazıldı.",
    "lvl": "medium",
-   "img": "Kutadgu Bilig"
+   "img": "Kutadgu Bilig",
+   "img_onay": true
   },
   {
    "q": "'Divanü Lugati't-Türk' adlı sözlüğü kim hazırladı?",
@@ -230,8 +226,7 @@
    "a": 0,
    "why": "Bu eser Türkçeyi Araplara öğretmek için yazıldı.",
    "lvl": "medium",
-   "fact": "Divanü Lugati't-Türk'ün tek el yazması nüshası İstanbul'daki Millet Kütüphanesi'ndedir.",
-   "img": "Diwan Lughat al-Turk map"
+   "fact": "Divanü Lugati't-Türk'ün tek el yazması nüshası İstanbul'daki Millet Kütüphanesi'ndedir."
   },
   {
    "q": "'Yaban' romanının yazarı kimdir?",
@@ -243,8 +238,7 @@
    ],
    "a": 0,
    "why": "Yaban, Kurtuluş Savaşı yıllarında bir Anadolu köyünü anlatır.",
-   "lvl": "medium",
-   "img": "Anatolian steppe"
+   "lvl": "medium"
   },
   {
    "q": "'Leylâ vü Mecnûn' mesnevisiyle ünlü 16. yüzyıl şairi kimdir?",
@@ -257,7 +251,8 @@
    "a": 0,
    "why": "Fuzûlî, Leylâ ile Mecnûn'un hikâyesini Türkçe yazdı.",
    "lvl": "medium",
-   "img": "Layla and Majnun miniature"
+   "img": "Layla and Majnun miniature",
+   "img_onay": true
   },
   {
    "q": "'Hüsn ü Aşk' adlı mesnevinin şairi kimdir?",
@@ -270,7 +265,8 @@
    "a": 0,
    "why": "Şeyh Gâlib bu eseri 18. yüzyılın sonunda yazdı.",
    "lvl": "medium",
-   "img": "Galata Mevlevi House"
+   "img": "Galata Mevlevi House",
+   "img_onay": true
   },
   {
    "q": "'Lâle Devri şairi' olarak anılan divan şairi kimdir?",
@@ -282,8 +278,7 @@
    ],
    "a": 0,
    "why": "Nedîm, Lâle Devri İstanbul'unun eğlenceli hayatını anlattı.",
-   "lvl": "medium",
-   "img": "Emirgan Park tulips"
+   "lvl": "medium"
   },
   {
    "q": "'Semaver' ve 'Sarnıç' hangi yazarın öykü kitaplarıdır?",
@@ -296,7 +291,8 @@
    "a": 0,
    "why": "Sait Faik, modern Türk öykücülüğünün öncülerindendir.",
    "lvl": "medium",
-   "img": "Burgazada"
+   "img": "Burgazada",
+   "img_onay": true
   },
   {
    "q": "İlk psikolojik roman sayılan 'Eylül'ün yazarı kimdir?",
@@ -308,8 +304,7 @@
    ],
    "a": 0,
    "why": "Mehmet Rauf'un Eylül romanı 1901'de yayımlandı.",
-   "lvl": "hard",
-   "img": "Autumn leaves"
+   "lvl": "hard"
   },
   {
    "q": "Garip akımının öncü şairlerinden biri kimdir?",
@@ -322,8 +317,7 @@
    "a": 0,
    "why": "Garip; Orhan Veli, Oktay Rifat ve Melih Cevdet'in akımıdır.",
    "lvl": "hard",
-   "bubble_ask": "Burada her şey biraz garip olabilir!",
-   "img": "Galata Tower"
+   "bubble_ask": "Burada her şey biraz garip olabilir!"
   },
   {
    "q": "'Kaldırımlar' şiiriyle tanınan şair kimdir?",
@@ -335,8 +329,7 @@
    ],
    "a": 0,
    "why": "Necip Fazıl, Kaldırımlar şiiriyle genç yaşta ün kazandı.",
-   "lvl": "hard",
-   "img": "Cobblestone street night"
+   "lvl": "hard"
   },
   {
    "q": "'Otuz Beş Yaş' şiirinin şairi kimdir?",
@@ -349,7 +342,8 @@
    "a": 0,
    "why": "Cahit Sıtkı bu şiirde hayatın yarısına varmayı anlatır.",
    "lvl": "hard",
-   "img": "Diyarbakır city walls"
+   "img": "Diyarbakır city walls",
+   "img_onay": true
   },
   {
    "q": "'Göl Saatleri' adlı şiir kitabının şairi kimdir?",
@@ -361,8 +355,7 @@
    ],
    "a": 0,
    "why": "Ahmet Haşim, Türk sembolist şiirinin önemli adıdır.",
-   "lvl": "hard",
-   "img": "Lake at dusk"
+   "lvl": "hard"
   },
   {
    "q": "Divan şiirinde 'Sultânü'ş-şuarâ' unvanıyla anılan şair kimdir?",
@@ -376,7 +369,8 @@
    "why": "Bâkî'ye 'şairler sultanı' anlamındaki bu unvan verilmiştir.",
    "lvl": "hard",
    "bubble_reveal": "Şairlerin sultanı, sen de soruların sultanı!",
-   "img": "Süleymaniye Mosque"
+   "img": "Süleymaniye Mosque",
+   "img_onay": true
   },
   {
    "q": "İlk Türk tiyatro eseri sayılan 'Şair Evlenmesi'nin yazarı kimdir?",
@@ -389,8 +383,7 @@
    "a": 0,
    "why": "Şinasi bu tek perdelik komediyi 1860'ta yayımladı.",
    "lvl": "expert",
-   "fact": "Şinasi, Agâh Efendi ile birlikte ilk özel Türk gazetesi Tercüman-ı Ahvâl'i 1860'ta çıkardı.",
-   "img": "Theatre stage curtain"
+   "fact": "Şinasi, Agâh Efendi ile birlikte ilk özel Türk gazetesi Tercüman-ı Ahvâl'i 1860'ta çıkardı."
   },
   {
    "q": "Türkçeyi Farsçayla karşılaştırdığı 'Muhâkemetü'l-Lugateyn'in yazarı?",
@@ -403,7 +396,8 @@
    "a": 0,
    "why": "Nevâî bu eserinde Türkçenin zenginliğini savunur.",
    "lvl": "expert",
-   "img": "Alisher Navoi Theatre"
+   "img": "Alisher Navoi Theatre",
+   "img_onay": true
   },
   {
    "q": "'Dîvân-ı Hikmet' kimin eseridir?",
@@ -416,7 +410,8 @@
    "a": 0,
    "why": "Ahmed Yesevi'nin hikmetleri bu eserde toplanmıştır.",
    "lvl": "expert",
-   "img": "Mausoleum of Khoja Ahmed Yasawi"
+   "img": "Mausoleum of Khoja Ahmed Yasawi",
+   "img_onay": true
   },
   {
    "q": "'Aylak Adam' ve 'Anayurt Oteli' romanlarının yazarı kimdir?",
@@ -431,7 +426,8 @@
    "lvl": "expert",
    "bubble_ask": "Son soru, son sayfa!",
    "bubble_reveal": "Tam bir kitap kurdusun!",
-   "img": "Manisa city"
+   "img": "Manisa city",
+   "img_onay": true
   }
  ],
  "reel_picks": [
