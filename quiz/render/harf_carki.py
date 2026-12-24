@@ -21,9 +21,9 @@ WHITE, SOFT = (255, 255, 255), (200, 210, 240)
 PALETTE = [(255, 107, 26), (37, 84, 235), (16, 185, 160), (226, 52, 120), (245, 180, 20), (124, 58, 237)]
 ALFABE = {"tr": list("ABCDEFGHIİJKLMNOÖPRSŞTUÜVYZ"), "en": list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")}
 TXT = {"tr": {"brand": "QUIZ MAKİNESİ", "title": "HARF ÇARKI", "hook": "Çark hangi harfte duracak?", "letter": "{h} harfi!",
-              "chip": "{h} ile başlıyor", "think": "BİLDİN Mİ?", "ans": "Cevap", "end": "Kaçıncı harfte bildin?", "end2": "Yorumlara yaz"},
+              "chip": "{h} ile başlıyor", "think": "BİLDİN Mİ?", "last": "SON 3 SANİYE", "ans": "Cevap", "end": "Kaçıncı harfte bildin?", "end2": "Yorumlara yaz"},
        "en": {"brand": "QUIZ MACHINE", "title": "LETTER WHEEL", "hook": "Where will the wheel stop?", "letter": "Letter {h}!",
-              "chip": "Starts with {h}", "think": "GOT IT?", "ans": "The answer is", "end": "How many letters did you need?",
+              "chip": "Starts with {h}", "think": "GOT IT?", "last": "LAST 3 SECONDS", "ans": "The answer is", "end": "How many letters did you need?",
               "end2": "Tell us in the comments"}}
 
 D = 900                 # çark diski çapı
@@ -308,20 +308,29 @@ def build(tur, lang="tr", seed=None):
     v_letter = voice(T["letter"].format(h=h), lang); v_q = voice(tur["soru"], lang)
     v_ans = voice(f'{T["ans"]}: {tur["cevap"]}. {tur.get("bilgi", "")}'.strip(), lang); v_end = voice(T["end"], lang)
 
-    t_spin0, t_spin1 = 1.3, 9.3   # uzun dönüş: sonlara doğru iyice yavaşlar
+    t_spin0, t_spin1 = 1.3, 10.3   # uzun dönüş; son 3 dilim tek tek
     t_land = t_spin1; t_q = t_land + max(1.6, len(v_letter) / SR + 0.5)
     t_tiles = t_q + max(2.4, len(v_q) / SR + 0.3)
     idxs = [i for i, c in enumerate(ans) if c != " "]
     order = [i for i in idxs if i != 0]; rng.shuffle(order); reveal = order[:max(0, len(order) - 2)]
-    t_r0 = t_tiles + 1.6; stepr = 1.7; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 1.8
+    t_r0 = t_tiles + 1.6; stepr = 1.7; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 3.2
     t_end = t_ans + max(3.4, len(v_ans) / SR + 0.8); total = t_end + max(2.6, len(v_end) / SR + 0.9)
 
-    a_end = target * step + rng.uniform(-0.28, 0.28) * step
+    a_end = target * step + rng.uniform(-0.22, 0.22) * step
     a_start = a_end - 360 * rng.choice([6, 7]) - rng.uniform(40, 300)
+    CREEP = [0.75, 1.05, 1.5]                     # son üç dilim: her biri bir öncekinden yavaş (tık… tık… tıkk)
+    t_a = t_spin1 - sum(CREEP); a_mid = a_end - len(CREEP) * step
     def ang(t):
         if t < t_spin0: return a_start + 8 * math.sin(ease(t / t_spin0) * math.pi)
         if t >= t_spin1: return a_end
-        x = (t - t_spin0) / (t_spin1 - t_spin0); return a_start + (a_end - a_start) * (1 - (1 - x) ** 5.2)
+        if t < t_a:
+            x = (t - t_spin0) / (t_a - t_spin0); return a_start + (a_mid - a_start) * (1 - (1 - x) ** 3.2)
+        t0 = t_a; a0 = a_mid
+        for d in CREEP:
+            if t < t0 + d:
+                x = (t - t0) / d; return a0 + step * (0.5 - 0.5 * math.cos(math.pi * x)) ** 1.15
+            t0 += d; a0 += step
+        return a_end
     pegs = []; prev = None
     for i in range(int((t_spin1 - t_spin0) * 240) + 1):
         t = t_spin0 + i / 240; s = math.floor((ang(t) + step / 2) / step)
@@ -337,7 +346,8 @@ def build(tur, lang="tr", seed=None):
     qpan = glass_panel(960, qtxt.height + 80); qpan.alpha_composite(qtxt.crop((60, 0, 1020, qtxt.height)), (30, 30 + 60))
     QP = to_np(qpan)
     chip = to_np(pill(T["chip"].format(h=h), font(F_BOLD, 36), ORANGE, WHITE))
-    think = to_np(gradient_text(T["think"], font(F_ANTON, 110), (255, 238, 170), (255, 130, 20), stroke=3, glow=(255, 100, 10)))
+    digits = {k_: to_np(gradient_text(str(k_), font(F_BOLD, 120), (255, 245, 210), (255, 170, 40), stroke=0, glow=(255, 120, 20))) for k_ in (1, 2, 3)}
+    lastL = to_np(pill(T["last"], font(F_BOLD, 34), (255, 255, 255), NAVY))
     factL = to_np(text_block([(tur.get("bilgi", ""), font(F_REG, 44), SOFT)], maxw=880)) if tur.get("bilgi") else None
     endL = to_np(text_block([(T["end"], font(F_BOLD, 72), WHITE)]))
     endP = to_np(pill(T["end2"], font(F_BOLD, 44), ORANGE, WHITE))
@@ -431,9 +441,21 @@ def build(tur, lang="tr", seed=None):
                 cv2.rectangle(f, (110, yb), (x1, yb + 12), (26, 107, 255) if frac > 0.3 else (60, 60, 240), -1, cv2.LINE_AA)
                 cv2.circle(f, (x1, yb + 6), 12, (190, 235, 255), -1, cv2.LINE_AA)
         ybot = int(by + board_h + 90)
-        if t_think <= t < t_ans:
-            p = 1 + 0.04 * math.sin((t - t_think) * 10); x = (t - t_think) / 0.35
-            L = scaled(think, max(0.05, p * (ease_back(x) if x < 1 else 1))); comp(f, L, W / 2 - L.shape[1] / 2, ybot)
+        if t_think <= t < t_ans:  # son saniyeler: halka + 3-2-1, kapalı kutular nabız gibi parlar
+            u = (t - t_think) / (t_ans - t_think); left = max(1, 3 - int(u * 3))
+            kc = ease((t - t_think) / 0.3); R_ = 78; c0 = (W // 2, ybot + 90)
+            cv2.circle(f, c0, R_ + 10, (60, 30, 14), -1, cv2.LINE_AA)
+            cv2.circle(f, c0, R_, (80, 50, 30), 10, cv2.LINE_AA)
+            cv2.ellipse(f, c0, (R_, R_), -90, 0, 360 * (1 - u), (26, 107, 255), 10, cv2.LINE_AA)
+            dk = (u * 3) % 1; Ld = scaled(digits[left], max(0.1, (ease_back(dk / 0.25) if dk < 0.25 else 1.0) * kc))
+            comp(f, Ld, c0[0] - Ld.shape[1] / 2, c0[1] - Ld.shape[0] / 2 + 4)
+            comp(f, lastL, W / 2 - lastL.shape[1] / 2, ybot - 20, kc)
+            glow = 0.5 + 0.5 * math.sin((t - t_think) * 9)
+            for i in idxs:
+                if i in rev_t: continue
+                x0, y0 = pos[i]
+                cv2.rectangle(f, (int(x0 - 5), int(by + y0 - 5)), (int(x0 + size + 5), int(by + y0 + size + 5)),
+                              (int(26 + 60 * glow), int(107 + 80 * glow), 255), 4, cv2.LINE_AA)
         if t_ans <= t < t_end and factL is not None: comp(f, factL, 0, ybot + 10, ease((t - t_ans - 0.5) / 0.4))
         if t >= t_ans: confetti(f, t, t_ans + 0.3, W / 2, by + board_h / 2)
         if t >= t_end:
@@ -446,7 +468,12 @@ def build(tur, lang="tr", seed=None):
         i = int(at * SR)
         if i < N: mix[i:i + len(x)] += x[:N - i] * g
     put(whoosh(1.0), t_spin0 - 0.2, 0.8)
-    for p in pegs: put(click(), p)
+    for j, p in enumerate(pegs): put(click(), p, 1.0 if j < len(pegs) - 1 else 1.9)
+    put(tone(140, 0.25, 0.35, 10), pegs[-1] if pegs else t_land)  # son çivide tok vuruş
+    for k_ in range(3): put(tone(880 if k_ < 2 else 1320, 0.12, 0.22, 25), t_think + k_ * (t_ans - t_think) / 3)
+    nr = int((t_ans - t_think) * SR); tt_ = np.arange(nr) / SR
+    roll = np.random.default_rng(5).standard_normal(nr).astype(np.float32) * (0.5 + 0.5 * np.sin(2 * np.pi * 22 * tt_)) ** 4 * np.linspace(0.02, 0.16, nr)
+    put(roll.astype(np.float32), t_think)
     put(chord([523.25, 659.25, 783.99]), t_land); put(tone(1046, 0.6, 0.12, 4), t_land + 0.08)
     put(v_letter, t_land + 0.35); put(whoosh(0.5), t_q, 0.5); put(v_q, t_q + 0.4)
     for tr in rev_t.values(): put(flip(), tr)
