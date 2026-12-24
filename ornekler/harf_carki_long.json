@@ -1,0 +1,20 @@
+{
+ "baslik": "Harf Çarkı: 15 Soru, Kolaydan Uzmana",
+ "turlar": [
+  {"seviye": "kolay", "harf": "A", "soru": "Türkiye'nin başkenti neresidir?", "cevap": "Ankara", "bilgi": "13 Ekim 1923'te başkent ilan edildi."},
+  {"seviye": "kolay", "harf": "M", "soru": "Güneş Sistemi'nde 'Kızıl Gezegen' olarak bilinen gezegen hangisidir?", "cevap": "Mars", "bilgi": "Rengini yüzeyindeki demir oksitten alır."},
+  {"seviye": "kolay", "harf": "Z", "soru": "Siyah beyaz çizgileriyle tanınan Afrika hayvanı hangisidir?", "cevap": "Zebra", "bilgi": "Her zebranın çizgi deseni benzersizdir."},
+  {"seviye": "kolay", "harf": "P", "soru": "Eyfel Kulesi hangi şehirdedir?", "cevap": "Paris", "bilgi": "Kule 1889 Dünya Fuarı için inşa edildi."},
+  {"seviye": "orta", "harf": "E", "soru": "Dünyanın en yüksek dağı hangisidir?", "cevap": "Everest", "bilgi": "Zirvesi yaklaşık 8.849 metredir."},
+  {"seviye": "orta", "harf": "N", "soru": "Akdeniz'e dökülen ve Mısır'ın can damarı sayılan nehir hangisidir?", "cevap": "Nil", "bilgi": "Dünyanın en uzun nehirlerinden biridir."},
+  {"seviye": "orta", "harf": "T", "soru": "Osmanlı padişahlarının yaklaşık 400 yıl yaşadığı İstanbul'daki saray hangisidir?", "cevap": "Topkapı", "bilgi": "1924'ten beri müze olarak hizmet veriyor."},
+  {"seviye": "orta", "harf": "S", "soru": "'Kürk Mantolu Madonna' romanının yazarı kimdir?", "cevap": "Sabahattin Ali", "bilgi": "Roman ilk kez 1943'te kitap olarak yayımlandı."},
+  {"seviye": "zor", "harf": "K", "soru": "Tamamen Türkiye topraklarında doğup denize dökülen en uzun nehir hangisidir?", "cevap": "Kızılırmak", "bilgi": "Yaklaşık 1.355 km uzunluğuyla Karadeniz'e dökülür."},
+  {"seviye": "zor", "harf": "G", "soru": "Kıta sayılmayan en büyük ada hangisidir?", "cevap": "Grönland", "bilgi": "Yüzeyinin büyük bölümü buzla kaplıdır."},
+  {"seviye": "zor", "harf": "H", "soru": "2023'te Çin'i geçerek dünyanın en kalabalık ülkesi olan ülke hangisidir?", "cevap": "Hindistan", "bilgi": "Nüfusu 1,4 milyarı aşıyor."},
+  {"seviye": "zor", "harf": "B", "soru": "Periyodik tabloda simgesi Bi olan element hangisidir?", "cevap": "Bizmut", "bilgi": "Atom numarası 83'tür."},
+  {"seviye": "uzman", "harf": "Ç", "soru": "Hititlerin başkenti Hattuşa bugün hangi ilin sınırları içindedir?", "cevap": "Çorum", "bilgi": "Hattuşa 1986'da UNESCO Dünya Mirası listesine girdi."},
+  {"seviye": "uzman", "harf": "U", "soru": "Ekseni neredeyse yatay olduğu için 'yan yatmış' gibi dönen gezegen hangisidir?", "cevap": "Uranüs", "bilgi": "Eksen eğikliği yaklaşık 98 derecedir."},
+  {"seviye": "uzman", "harf": "V", "soru": "Leonardo da Vinci'ye soyadını veren İtalyan kasabası hangisidir?", "cevap": "Vinci", "bilgi": "Toskana bölgesinde, Floransa yakınlarındadır."}
+ ]
+}

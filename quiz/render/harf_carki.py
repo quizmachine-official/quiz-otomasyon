@@ -23,7 +23,7 @@ LEVELS = {"kolay": ("KOLAY", "EASY", (34, 197, 94), 1), "orta": ("ORTA", "MEDIUM
 REVEAL = {"kolay": (lambda n: n - 2, 1.0), "orta": (lambda n: round(n * 0.5), 1.3),
           "zor": (lambda n: round(n * 0.34), 1.5), "uzman": (lambda n: 1, 1.8)}   # (açılacak harf sayısı (ilk harf hariç), aralık)
 PALETTE = [(255, 107, 26), (37, 84, 235), (16, 185, 160), (226, 52, 120), (245, 180, 20), (124, 58, 237)]
-ALFABE = {"tr": list("ABCDEFGHIİJKLMNOÖPRSŞTUÜVYZ"), "en": list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")}
+ALFABE = {"tr": list("ABCÇDEFGHIİJKLMNOÖPRSŞTUÜVYZ"), "en": list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")}
 TXT = {"tr": {"brand": "QUIZ MAKİNESİ", "title": "HARF ÇARKI", "hook": "Çark hangi harfte duracak?", "letter": "{h} harfi!",
               "chip": "{h} ile başlıyor", "think": "BİLDİN Mİ?", "last": "SON 3 SANİYE", "ans": "Cevap", "end": "Kaçıncı harfte bildin?", "end2": "Yorumlara yaz"},
        "en": {"brand": "QUIZ MACHINE", "title": "LETTER WHEEL", "hook": "Where will the wheel stop?", "letter": "Letter {h}!",
