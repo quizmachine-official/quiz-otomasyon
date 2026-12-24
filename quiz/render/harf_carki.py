@@ -303,7 +303,7 @@ def voice(text, lang):
 def spin_physics(step, rng, hz=600):
     """Sürtünmeli çark + çivi/ibre yayı. Çivi ibreye değdiği pencerede direnç uygular; yavaş giderken
     çivi geçişleri belirgin biçimde frenler (tık… tık… tıkk), yetmezse çark geri yaylanıp dilimde durur."""
-    w = 0.38 * step; k = 1700.0 / (w * w); fr, visc = 6.0, 0.5
+    w = 0.38 * step; k = 400.0 / (w * w); fr, visc = 1.5, 0.55
     def run(w0):
         th, om, dt = 0.0, w0, 1.0 / hz; TH, DF, PG = [], [], []; t = 0.0; still = 0
         while t < 20:
