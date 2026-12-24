@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:09:21.291843+03:00",
+ "updated": "2026-12-24T09:03:54.304848+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,48 +9,126 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 13860,
+    "views": 14937,
     "videos": 70,
     "verified": true,
     "list": [
      {
-      "id": "DAlbOe9rIIc",
-      "title": "HANGİSİ ÖNCE? | Orta Seviye Turu #shorts",
-      "published": "2026-12-23T18:30:24Z",
-      "publish_at": null,
-      "privacy": "public",
-      "views": 14,
-      "likes": 1,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=DAlbOe9rIIc"
-     },
-     {
-      "id": "YxS-21RMcYs",
+      "id": "MbMPvPC6ec0",
       "title": "Hangisi Önce İcat Edildi? Şaşırtan Zaman Çizelgesi ⏳",
-      "published": "2026-12-23T17:48:39Z",
+      "published": "2026-12-23T21:20:56Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 0,
       "likes": 0,
       "comments": 1,
-      "duration": 847,
+      "duration": 849,
       "short": false,
-      "url": "https://www.youtube.com/watch?v=YxS-21RMcYs"
+      "url": "https://www.youtube.com/watch?v=MbMPvPC6ec0"
      },
      {
-      "id": "l_OXwgHnTy4",
+      "id": "r4y81HdEJNc",
+      "title": "HANGİSİ ÖNCE? | Orta Seviye Turu #shorts",
+      "published": "2026-12-23T21:20:49Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 87,
+      "likes": 0,
+      "comments": 1,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=r4y81HdEJNc"
+     },
+     {
+      "id": "ib7eoLAnhm8",
       "title": "HANGİSİ ÖNCE? | Zor Seviye Turu #shorts",
-      "published": "2026-12-23T17:48:08Z",
+      "published": "2026-12-23T21:20:26Z",
       "publish_at": "2026-12-24T07:00:00Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": 35,
+      "duration": 37,
       "short": true,
-      "url": "https://www.youtube.com/watch?v=l_OXwgHnTy4"
+      "url": "https://www.youtube.com/watch?v=ib7eoLAnhm8"
+     },
+     {
+      "id": "rAScQwPipi8",
+      "title": "TÜRK MİTOLOJİSİ | Zor Seviye Turu #shorts",
+      "published": "2026-12-23T20:12:13Z",
+      "publish_at": "2026-12-24T13:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 40,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=rAScQwPipi8"
+     },
+     {
+      "id": "SYFyrUkQCg8",
+      "title": "TÜRK MİTOLOJİSİ | Orta Seviye Turu #shorts",
+      "published": "2026-12-23T20:12:09Z",
+      "publish_at": "2026-12-24T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=SYFyrUkQCg8"
+     },
+     {
+      "id": "Hu60zz9lc1E",
+      "title": "Türk Mitolojisi Testi: Tanrılar, Destanlar, Yaratıklar 🐺",
+      "published": "2026-12-23T20:12:00Z",
+      "publish_at": "2026-12-24T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 859,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=Hu60zz9lc1E"
+     },
+     {
+      "id": "Whw1-yfeXZs",
+      "title": "TÜRK EDEBİYATI | Zor Seviye Turu #shorts",
+      "published": "2026-12-23T20:11:34Z",
+      "publish_at": "2026-12-25T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Whw1-yfeXZs"
+     },
+     {
+      "id": "qTtAC_6c_q8",
+      "title": "TÜRK EDEBİYATI | Orta Seviye Turu #shorts",
+      "published": "2026-12-23T20:11:31Z",
+      "publish_at": "2026-12-24T18:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 40,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=qTtAC_6c_q8"
+     },
+     {
+      "id": "P5jAgASX3GY",
+      "title": "Türk Edebiyatı Testi: Bu Eser Kimin? 📚",
+      "published": "2026-12-23T20:11:23Z",
+      "publish_at": "2026-12-24T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 865,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=P5jAgASX3GY"
      },
      {
       "id": "AJwuzV2I9E8",
@@ -58,7 +136,7 @@
       "published": "2026-12-23T13:00:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 29,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "duration": 39,
@@ -71,7 +149,7 @@
       "published": "2026-12-23T11:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 375,
+      "views": 420,
       "likes": 2,
       "comments": 1,
       "duration": 35,
@@ -84,7 +162,7 @@
       "published": "2026-12-23T09:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 26,
+      "views": 34,
       "likes": 0,
       "comments": 1,
       "duration": 844,
@@ -97,7 +175,7 @@
       "published": "2026-12-23T07:00:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 165,
+      "views": 235,
       "likes": 0,
       "comments": 1,
       "duration": 38,
@@ -110,7 +188,7 @@
       "published": "2026-12-22T18:30:17Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 294,
+      "views": 341,
       "likes": 0,
       "comments": 1,
       "duration": 36,
@@ -123,7 +201,7 @@
       "published": "2026-12-22T17:00:22Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 45,
+      "views": 54,
       "likes": 0,
       "comments": 1,
       "duration": 833,
@@ -136,7 +214,7 @@
       "published": "2026-12-22T12:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 317,
+      "views": 429,
       "likes": 1,
       "comments": 1,
       "duration": 89,
@@ -149,7 +227,7 @@
       "published": "2026-12-22T09:00:19Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 242,
+      "views": 251,
       "likes": 0,
       "comments": 1,
       "duration": 96,
@@ -162,7 +240,7 @@
       "published": "2026-12-22T06:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 236,
+      "views": 245,
       "likes": 3,
       "comments": 1,
       "duration": 92,
@@ -201,7 +279,7 @@
       "published": "2026-12-21T12:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 416,
+      "views": 417,
       "likes": 6,
       "comments": 1,
       "duration": 88,
@@ -253,7 +331,7 @@
       "published": "2026-12-20T15:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 6,
+      "views": 8,
       "likes": 1,
       "comments": 1,
       "duration": 822,
@@ -266,7 +344,7 @@
       "published": "2026-12-20T12:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 395,
+      "views": 393,
       "likes": 3,
       "comments": 3,
       "duration": 86,
@@ -292,7 +370,7 @@
       "published": "2026-12-20T06:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 677,
+      "views": 676,
       "likes": 5,
       "comments": 1,
       "duration": 84,
@@ -643,7 +721,7 @@
       "published": "2026-12-14T15:00:09Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "duration": 389,
@@ -1136,7 +1214,7 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "long_watch_hours_365": 1.6,
     "long_views_365": 54,
     "shorts_views_90": 3141,
@@ -1355,26 +1433,39 @@
     "handle": "@quizmachinee",
     "subs": 3,
     "views": 870,
-    "videos": 67,
+    "videos": 68,
     "verified": true,
     "list": [
      {
-      "id": "DXRt77StFD4",
+      "id": "_UONnCCsm7Q",
+      "title": "Which Came First? Inventions Timeline Quiz ⏳",
+      "published": "2026-12-23T22:00:00Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 924,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=_UONnCCsm7Q"
+     },
+     {
+      "id": "XIsa7twm-3E",
       "title": "WHICH CAME FIRST? | Expert Level Round #shorts",
-      "published": "2026-12-23T17:48:33Z",
+      "published": "2026-12-23T21:20:49Z",
       "publish_at": "2026-12-24T17:00:00Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": 37,
+      "duration": 38,
       "short": true,
-      "url": "https://www.youtube.com/watch?v=DXRt77StFD4"
+      "url": "https://www.youtube.com/watch?v=XIsa7twm-3E"
      },
      {
-      "id": "f7WSLAjfp8U",
+      "id": "VIHnR1uy-3s",
       "title": "WHICH CAME FIRST? | Hard Level Round #shorts",
-      "published": "2026-12-23T17:48:29Z",
+      "published": "2026-12-23T21:20:46Z",
       "publish_at": "2026-12-24T14:00:00Z",
       "privacy": "private",
       "views": 0,
@@ -1382,46 +1473,98 @@
       "comments": 0,
       "duration": 37,
       "short": true,
-      "url": "https://www.youtube.com/watch?v=f7WSLAjfp8U"
+      "url": "https://www.youtube.com/watch?v=VIHnR1uy-3s"
      },
      {
-      "id": "GEPSKXROYnc",
+      "id": "FSJ-QI80Hg0",
       "title": "WHICH CAME FIRST? | Medium Level Round #shorts",
-      "published": "2026-12-23T17:48:25Z",
+      "published": "2026-12-23T21:20:43Z",
       "publish_at": "2026-12-24T11:00:00Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": 38,
+      "duration": 37,
       "short": true,
-      "url": "https://www.youtube.com/watch?v=GEPSKXROYnc"
+      "url": "https://www.youtube.com/watch?v=FSJ-QI80Hg0"
      },
      {
-      "id": "ou0u3ElK7Gg",
+      "id": "HZeisWamu2E",
       "title": "WHICH CAME FIRST? | Easy Level Round #shorts",
-      "published": "2026-12-23T17:48:20Z",
+      "published": "2026-12-23T21:20:38Z",
       "publish_at": "2026-12-24T09:00:00Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": 38,
+      "duration": 37,
       "short": true,
-      "url": "https://www.youtube.com/watch?v=ou0u3ElK7Gg"
+      "url": "https://www.youtube.com/watch?v=HZeisWamu2E"
      },
      {
-      "id": "bQzdgDRsjKI",
-      "title": "Which Came First? Inventions Timeline Quiz ⏳",
-      "published": "2026-12-23T17:48:12Z",
-      "publish_at": "2026-12-23T22:00:00Z",
+      "id": "FRFmZcrGbtw",
+      "title": "CLASSIC LITERATURE | Expert Level Round #shorts",
+      "published": "2026-12-23T20:11:57Z",
+      "publish_at": "2026-12-25T17:00:00Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": 918,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=FRFmZcrGbtw"
+     },
+     {
+      "id": "xieCMn4ZBJE",
+      "title": "CLASSIC LITERATURE | Hard Level Round #shorts",
+      "published": "2026-12-23T20:11:53Z",
+      "publish_at": "2026-12-25T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=xieCMn4ZBJE"
+     },
+     {
+      "id": "fKwPVfbkE1U",
+      "title": "CLASSIC LITERATURE | Medium Level Round #shorts",
+      "published": "2026-12-23T20:11:49Z",
+      "publish_at": "2026-12-25T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=fKwPVfbkE1U"
+     },
+     {
+      "id": "4lAnveF9h6Y",
+      "title": "CLASSIC LITERATURE | Easy Level Round #shorts",
+      "published": "2026-12-23T20:11:45Z",
+      "publish_at": "2026-12-25T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=4lAnveF9h6Y"
+     },
+     {
+      "id": "hsqRYhqBcOk",
+      "title": "Classic Literature Quiz: Who Wrote It? 📚",
+      "published": "2026-12-23T20:11:37Z",
+      "publish_at": "2026-12-24T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 945,
       "short": false,
-      "url": "https://www.youtube.com/watch?v=bQzdgDRsjKI"
+      "url": "https://www.youtube.com/watch?v=hsqRYhqBcOk"
      },
      {
       "id": "AmjPaqkuBKY",
@@ -1429,9 +1572,9 @@
       "published": "2026-12-23T17:00:37Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 40,
+      "likes": 1,
+      "comments": 2,
       "duration": 39,
       "short": true,
       "url": "https://www.youtube.com/watch?v=AmjPaqkuBKY"
@@ -1442,7 +1585,7 @@
       "published": "2026-12-23T14:00:09Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 28,
+      "views": 42,
       "likes": 1,
       "comments": 1,
       "duration": 39,
@@ -1455,7 +1598,7 @@
       "published": "2026-12-23T11:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "duration": 38,
@@ -1468,7 +1611,7 @@
       "published": "2026-12-23T09:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -1494,7 +1637,7 @@
       "published": "2026-12-22T18:00:21Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 10,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 99,
@@ -1741,7 +1884,7 @@
       "published": "2026-12-18T21:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 941,
@@ -1793,7 +1936,7 @@
       "published": "2026-12-18T11:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "duration": 97,
@@ -1832,7 +1975,7 @@
       "published": "2026-12-17T16:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 32,
+      "views": 33,
       "likes": 2,
       "comments": 1,
       "duration": 100,
@@ -2300,8 +2443,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 15,
+    "posts": 16,
     "list": [
+     {
+      "id": "18154836217565442",
+      "type": "REELS",
+      "caption": "Which came first? Test your timeline in 4 questions and drop the last answer below ⏳ #quiz",
+      "time": "2026-12-23T23:26:27+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhTzcGwKyOK/"
+     },
      {
       "id": "18112336418359873",
       "type": "REELS",
@@ -2440,7 +2592,7 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "long_watch_hours_365": 0.0,
     "long_views_365": 8,
     "shorts_views_90": 268,
@@ -2538,6 +2690,10 @@
       "avd": 32,
       "avp": 33.8
      },
+     "TS_yD88h4OE": {
+      "avd": 4,
+      "avp": 11.5
+     },
      "Y8i7OR1-Ndo": {
       "avd": 33,
       "avp": 35.0
@@ -2553,10 +2709,6 @@
      "xFDJVn2OUG4": {
       "avd": 39,
       "avp": 42.5
-     },
-     "TS_yD88h4OE": {
-      "avd": 4,
-      "avp": 11.5
      },
      "Yk7yUzURo0U": {
       "avd": 32,
@@ -2889,236 +3041,28 @@
    "en_shorts_90": 268,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-24",
+   "tr_yt_subs": 17,
+   "tr_yt_views": 14937,
+   "tr_yt_short_views": 14838,
+   "tr_yt_long_views": 178,
+   "tr_watch_hours": 1.6,
+   "tr_shorts_90": 3141,
+   "tr_ig_followers": 2,
+   "tr_ig_likes": 9,
+   "en_yt_subs": 3,
+   "en_yt_views": 870,
+   "en_yt_short_views": 959,
+   "en_yt_long_views": 13,
+   "en_watch_hours": 0.0,
+   "en_shorts_90": 268,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-23",
-   "theme_tr": "İcatlar ve Keşifler",
-   "theme_en": "Inventions & Discoveries",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Food: World Cuisines",
-     "at": "2026-12-23T01:00:00+03:00",
-     "status": "yayında",
-     "id": "lbwyZ9EyBAo",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Food: World Cuisines",
-     "at": "2026-12-23T02:00:00+03:00",
-     "status": "yayında",
-     "id": "18112336418359873",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Food: World Cuisines",
-     "at": "2026-12-23T02:30:00+03:00",
-     "status": "yayında",
-     "id": "18135744880987703",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Yemek: Dünya Mutfakları",
-     "at": "2026-12-23T10:00:00+03:00",
-     "status": "yayında",
-     "id": "N67haICd5aI",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "İcatlar ve Keşifler",
-     "at": "2026-12-23T10:00:00+03:00",
-     "status": "yayında",
-     "id": "18120530444036768",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "İcatlar ve Keşifler",
-     "at": "2026-12-23T10:00:01+03:00",
-     "status": "yayında",
-     "id": "18671797246060220",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "İcatlar ve Keşifler",
-     "at": "2026-12-23T10:00:02+03:00",
-     "status": "yayında",
-     "id": "17979956936942980",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Food: World Cuisines",
-     "at": "2026-12-23T12:00:00+03:00",
-     "status": "yayında",
-     "id": "tsu96x49xD4",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Food: World Cuisines",
-     "at": "2026-12-23T14:00:00+03:00",
-     "status": "yayında",
-     "id": "T_UTYVnirm4",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "İcatlar ve Keşifler",
-     "at": "2026-12-23T14:00:00+03:00",
-     "status": "yayında",
-     "id": "18120923752830647",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Inventions & Discoveries",
-     "at": "2026-12-23T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18384959152245286",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Inventions & Discoveries",
-     "at": "2026-12-23T16:00:01+03:00",
-     "status": "yayında",
-     "id": "18084977018389545",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Inventions & Discoveries",
-     "at": "2026-12-23T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18125639348516757",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Food: World Cuisines",
-     "at": "2026-12-23T17:00:00+03:00",
-     "status": "yayında",
-     "id": "Nxt_OCKkjwQ",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Food: World Cuisines",
-     "at": "2026-12-23T20:00:00+03:00",
-     "status": "yayında",
-     "id": "AmjPaqkuBKY",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "İcatlar ve Keşifler",
-     "at": "2026-12-23T20:00:00+03:00",
-     "status": "yayında",
-     "id": "YxS-21RMcYs",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "İcatlar ve Keşifler",
-     "at": "2026-12-23T20:15:00+03:00",
-     "status": "yayında",
-     "id": "18033292604874338",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "İcatlar ve Keşifler",
-     "at": "2026-12-23T21:00:00+03:00",
-     "status": "yayında",
-     "id": "18102393638559542",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "İcatlar ve Keşifler",
-     "at": "2026-12-23T21:30:00+03:00",
-     "status": "yayında",
-     "id": "DAlbOe9rIIc",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Inventions & Discoveries",
-     "at": "2026-12-23T22:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "theme_tr": "Türk Edebiyatı",
@@ -3131,8 +3075,8 @@
      "sub": null,
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T01:00:00+03:00",
-     "status": "zamanlandı",
-     "id": "bQzdgDRsjKI",
+     "status": "yayında",
+     "id": "_UONnCCsm7Q",
      "error": null
     },
     {
@@ -3142,8 +3086,8 @@
      "sub": null,
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18154836217565442",
      "error": null
     },
     {
@@ -3153,8 +3097,8 @@
      "sub": "yeni video",
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17948387787392402",
      "error": null
     },
     {
@@ -3165,7 +3109,7 @@
      "theme": "İcatlar ve Keşifler",
      "at": "2026-12-24T10:00:00+03:00",
      "status": "zamanlandı",
-     "id": "l_OXwgHnTy4",
+     "id": "ib7eoLAnhm8",
      "error": null
     },
     {
@@ -3209,7 +3153,7 @@
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T12:00:00+03:00",
      "status": "zamanlandı",
-     "id": "ou0u3ElK7Gg",
+     "id": "HZeisWamu2E",
      "error": null
     },
     {
@@ -3220,7 +3164,7 @@
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T14:00:00+03:00",
      "status": "zamanlandı",
-     "id": "GEPSKXROYnc",
+     "id": "FSJ-QI80Hg0",
      "error": null
     },
     {
@@ -3275,7 +3219,7 @@
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T17:00:00+03:00",
      "status": "zamanlandı",
-     "id": "f7WSLAjfp8U",
+     "id": "VIHnR1uy-3s",
      "error": null
     },
     {
@@ -3286,7 +3230,7 @@
      "theme": "Inventions & Discoveries",
      "at": "2026-12-24T20:00:00+03:00",
      "status": "zamanlandı",
-     "id": "DXRt77StFD4",
+     "id": "XIsa7twm-3E",
      "error": null
     },
     {
@@ -3296,8 +3240,8 @@
      "sub": null,
      "theme": "Türk Edebiyatı",
      "at": "2026-12-24T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "P5jAgASX3GY",
      "error": null
     },
     {
@@ -3329,8 +3273,8 @@
      "sub": "Orta",
      "theme": "Türk Edebiyatı",
      "at": "2026-12-24T21:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "qTtAC_6c_q8",
      "error": null
     },
     {
@@ -3340,6 +3284,255 @@
      "sub": "cevaplar",
      "theme": "Classic Literature",
      "at": "2026-12-24T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "theme_tr": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+   "theme_en": "Christmas Around the World",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Classic Literature",
+     "at": "2026-12-25T01:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "hsqRYhqBcOk",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Classic Literature",
+     "at": "2026-12-25T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Classic Literature",
+     "at": "2026-12-25T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Türk Edebiyatı",
+     "at": "2026-12-25T10:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "Whw1-yfeXZs",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Classic Literature",
+     "at": "2026-12-25T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "4lAnveF9h6Y",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "carousel",
+     "sub": null,
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T12:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Classic Literature",
+     "at": "2026-12-25T14:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "fKwPVfbkE1U",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Christmas Around the World",
+     "at": "2026-12-25T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Christmas Around the World",
+     "at": "2026-12-25T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Christmas Around the World",
+     "at": "2026-12-25T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Classic Literature",
+     "at": "2026-12-25T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "xieCMn4ZBJE",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "carousel",
+     "sub": null,
+     "theme": "Christmas Around the World",
+     "at": "2026-12-25T19:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Classic Literature",
+     "at": "2026-12-25T20:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "FRFmZcrGbtw",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T20:15:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T21:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
+     "at": "2026-12-25T21:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Christmas Around the World",
+     "at": "2026-12-25T22:00:00+03:00",
      "status": "bekliyor",
      "id": null,
      "error": null
@@ -3956,14 +4149,6 @@
  ],
  "calendar_b": [
   {
-   "date": "2026-12-23",
-   "tr": "Hangisi daha büyük? Türkiye ve dünya karşılaştırmaları",
-   "en": "Which Is Bigger? Countries Compared",
-   "playlist_tr": "Genel Kültür Testleri",
-   "playlist_en": "Geography Quizzes",
-   "questions": "30"
-  },
-  {
    "date": "2026-12-24",
    "tr": "Türk Mitolojisi: Tanrılar, destanlar, yaratıklar",
    "en": "Norse Mythology: Gods and Giants",
@@ -4142,47 +4327,47 @@
  ],
  "system": {
   "sets_ready_until": "2026-12-28",
-  "sets_ahead_days": 5,
-  "questions_used": 930,
+  "sets_ahead_days": 4,
+  "questions_used": 1020,
   "runs": [
    {
     "name": "Günlük üretim",
-    "status": "in_progress",
+    "status": "success",
     "at": "2026-12-23T18:32:12Z",
     "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51407725597"
    },
    {
     "name": "Paylaşım",
-    "status": "cancelled",
-    "at": "2026-12-23T19:40:18Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51421418441"
+    "status": "success",
+    "at": "2026-12-24T04:40:06Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51510997560"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-23T20:08:21Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51426974378"
+    "at": "2026-12-24T06:02:53Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51522966146"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 1375,
+   "used": 1531,
    "limit": 2000,
-   "used_usd": 7.64,
+   "used_usd": 8.54,
    "limit_usd": 12.0,
-   "per_day_usd": 0.644,
-   "projected_usd": 12.9,
-   "per_month_usd": 19.97,
-   "per_day": 122,
-   "projected": 2369,
-   "per_month_at_pace": 3778,
+   "per_day_usd": 0.768,
+   "projected_usd": 14.49,
+   "per_month_usd": 23.81,
+   "per_day": 143,
+   "projected": 2642,
+   "per_month_at_pace": 4446,
    "by_workflow": {
-    "Günlük üretim": 545,
-    "Instagram paylaşımları": 306,
+    "Günlük üretim": 646,
+    "Instagram paylaşımları": 312,
     "Simülasyon deneme": 206,
-    "İstatistik": 126,
+    "İstatistik": 130,
+    "Videoyu yeniden üret": 83,
     "Seslendirmeli video testi": 55,
-    "Videoyu yeniden üret": 38,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
     "Listemetre video": 17,
@@ -4200,16 +4385,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 4.68,
+   "gemini_usd": 5.63,
    "cap_usd": 20.0,
-   "gemini_min": 308.7,
+   "gemini_min": 371.1,
    "chirp_chars": 243,
    "chirp_free": 1000000,
    "fallbacks": 5,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 295.32
+   "trial_credit_left_est": 294.37
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
