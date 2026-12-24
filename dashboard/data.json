@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:04:48.679763+03:00",
+ "updated": "2026-12-24T23:08:12.375161+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -13,6 +13,19 @@
     "videos": 76,
     "verified": true,
     "list": [
+     {
+      "id": "9raxzahyJnk",
+      "title": "Kış Testi: Kutuplar ve Soğuk Ülkeler ❄️",
+      "published": "2026-12-24T20:04:47Z",
+      "publish_at": "2026-12-25T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 846,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=9raxzahyJnk"
+     },
      {
       "id": "Y-o4ZlsWbW8",
       "title": "Türk Edebiyatı Testi: Bu Eser Kimin? 📚",
@@ -266,7 +279,7 @@
       "published": "2026-12-21T15:00:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 22,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "duration": 864,
@@ -3080,6 +3093,71 @@
     "verified": true,
     "list": [
      {
+      "id": "oIS72Vlc7QQ",
+      "title": "CHRISTMAS QUIZ | Expert Level Round #shorts",
+      "published": "2026-12-24T20:05:15Z",
+      "publish_at": "2026-12-26T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 41,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=oIS72Vlc7QQ"
+     },
+     {
+      "id": "soHp70VM7mg",
+      "title": "CHRISTMAS QUIZ | Hard Level Round #shorts",
+      "published": "2026-12-24T20:05:13Z",
+      "publish_at": "2026-12-26T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 41,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=soHp70VM7mg"
+     },
+     {
+      "id": "1FqamAjvomI",
+      "title": "CHRISTMAS QUIZ | Medium Level Round #shorts",
+      "published": "2026-12-24T20:05:09Z",
+      "publish_at": "2026-12-26T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=1FqamAjvomI"
+     },
+     {
+      "id": "yzoJXbevDHM",
+      "title": "CHRISTMAS QUIZ | Easy Level Round #shorts",
+      "published": "2026-12-24T20:05:06Z",
+      "publish_at": "2026-12-26T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 40,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=yzoJXbevDHM"
+     },
+     {
+      "id": "s2qHFumFtrk",
+      "title": "Christmas Around the World Quiz 🎄",
+      "published": "2026-12-24T20:04:56Z",
+      "publish_at": "2026-12-25T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 952,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=s2qHFumFtrk"
+     },
+     {
       "id": "KhqmnwNnS5c",
       "title": "CLASSIC LITERATURE | Expert Level Round #shorts",
       "published": "2026-12-24T18:45:49Z",
@@ -3150,9 +3228,9 @@
       "published": "2026-12-24T17:00:19Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 10,
+      "views": 6,
       "likes": 0,
-      "comments": 1,
+      "comments": 0,
       "duration": 38,
       "short": true,
       "url": "https://www.youtube.com/watch?v=XIsa7twm-3E"
@@ -3189,7 +3267,7 @@
       "published": "2026-12-24T09:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -4690,14 +4768,14 @@
    "tr_yt_subs": 17,
    "tr_yt_views": 15078,
    "tr_yt_short_views": 14903,
-   "tr_yt_long_views": 189,
+   "tr_yt_long_views": 188,
    "tr_watch_hours": 3.5,
    "tr_shorts_90": 3474,
    "tr_ig_followers": 4,
    "tr_ig_likes": 27,
    "en_yt_subs": 3,
    "en_yt_views": 985,
-   "en_yt_short_views": 1022,
+   "en_yt_short_views": 1019,
    "en_yt_long_views": 14,
    "en_watch_hours": 0.0,
    "en_shorts_90": 290,
@@ -5132,8 +5210,8 @@
      "sub": null,
      "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
      "at": "2026-12-25T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "9raxzahyJnk",
      "error": null
     },
     {
@@ -5165,9 +5243,9 @@
      "sub": "Orta",
      "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
      "at": "2026-12-25T21:30:00+03:00",
-     "status": "bekliyor",
+     "status": "hata",
      "id": null,
-     "error": null
+     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the nu"
     },
     {
      "lang": "en",
@@ -5971,11 +6049,11 @@
  "system": {
   "sets_ready_until": "2026-12-28",
   "sets_ahead_days": 4,
-  "questions_used": 1080,
+  "questions_used": 1170,
   "runs": [
    {
     "name": "Günlük üretim",
-    "status": "in_progress",
+    "status": "success",
     "at": "2026-12-24T19:25:49Z",
     "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51652566079"
    },
@@ -5988,28 +6066,28 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-24T20:02:53Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51657933744"
+    "at": "2026-12-24T20:07:24Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51658602505"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 1801,
+   "used": 1844,
    "limit": 2000,
-   "used_usd": 10.01,
+   "used_usd": 10.26,
    "limit_usd": 12.0,
-   "per_day_usd": 0.891,
-   "projected_usd": 16.4,
-   "per_month_usd": 27.63,
-   "per_day": 167,
-   "projected": 3000,
-   "per_month_at_pace": 5190,
+   "per_day_usd": 0.927,
+   "projected_usd": 16.9,
+   "per_month_usd": 28.72,
+   "per_day": 174,
+   "projected": 3087,
+   "per_month_at_pace": 5381,
    "by_workflow": {
-    "Günlük üretim": 686,
+    "Günlük üretim": 726,
     "Instagram paylaşımları": 338,
     "Simülasyon deneme": 206,
     "Videoyu yeniden üret": 151,
-    "İstatistik": 138,
+    "İstatistik": 141,
     "Format örneği": 80,
     "Seslendirmeli video testi": 55,
     "Görsel önizleme": 45,
@@ -6031,16 +6109,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 6.37,
+   "gemini_usd": 6.95,
    "cap_usd": 20.0,
-   "gemini_min": 419.9,
+   "gemini_min": 457.8,
    "chirp_chars": 337,
    "chirp_free": 1000000,
    "fallbacks": 6,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 293.63
+   "trial_credit_left_est": 293.05
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
