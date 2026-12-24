@@ -177,9 +177,7 @@
    "a": 0,
    "why": "Queen Victoria's German-born husband popularised it in the 1840s.",
    "lvl": "medium",
-   "bubble_reveal": "Royal approval works wonders!",
-   "img": "Windsor Castle",
-   "img_onay": true
+   "bubble_reveal": "Royal approval works wonders!"
   },
   {
    "q": "In Italy, which kind old witch brings gifts on 6 January?",
@@ -263,9 +261,7 @@
    ],
    "a": 0,
    "why": "Girls in white gowns wear crowns of candles.",
-   "lvl": "medium",
-   "img": "Advent candles",
-   "img_onay": true
+   "lvl": "medium"
   },
   {
    "q": "'Feliz Navidad' means 'Merry Christmas' in which language?",
@@ -277,9 +273,7 @@
    ],
    "a": 0,
    "why": "In Portuguese it's 'Feliz Natal'.",
-   "lvl": "medium",
-   "img": "Plaza Mayor Madrid",
-   "img_onay": true
+   "lvl": "medium"
   },
   {
    "q": "What is the French Christmas log-shaped cake called?",
@@ -427,9 +421,7 @@
    "a": 0,
    "why": "Soldiers on the Western Front briefly stopped fighting.",
    "lvl": "expert",
-   "fact": "During the 1914 truce, some British and German soldiers swapped gifts and sang carols.",
-   "img": "Ypres",
-   "img_onay": true
+   "fact": "During the 1914 truce, some British and German soldiers swapped gifts and sang carols."
   },
   {
    "q": "Who composed the music for 'The Nutcracker' ballet?",

@@ -213,9 +213,7 @@
    ],
    "a": 0,
    "why": "Amundsen ve ekibi Güney Kutbu'na 1911'de ulaştı.",
-   "lvl": "medium",
-   "img": "Fram ship",
-   "img_onay": true
+   "lvl": "medium"
   },
   {
    "q": "Hangi ülke 'Bin Göller Ülkesi' olarak bilinir?",
@@ -327,9 +325,7 @@
    "a": 2,
    "why": "Antlaşma 1959'da Washington'da imzalandı.",
    "lvl": "hard",
-   "fact": "Antarktika Antlaşması, kıtanın yalnızca barışçıl ve bilimsel amaçlarla kullanılmasını öngörür.",
-   "img": "McMurdo Station",
-   "img_onay": true
+   "fact": "Antarktika Antlaşması, kıtanın yalnızca barışçıl ve bilimsel amaçlarla kullanılmasını öngörür."
   },
   {
    "q": "Kanada'nın kuzeyinde ve Grönland'da yaşayan yerli halk hangisidir?",

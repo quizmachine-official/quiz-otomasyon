@@ -43,8 +43,10 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
      Gize piramitleri → "Great Pyramid of Giza"). YASAK: genel manzara/nesne kelimeleri ("Cloud", "Steppe", "Grassland",
      "Valley", "Tent", "Sky", "Door", "Old library"), başka bir şeyi de anlatan tek kelimeler ("Kurgan" = Rusya'da şehir!
      → "Kurgan burial mound"), harita/uydu görüntüsü (soru haritayla ilgili değilse). Kişi konulu sorularda kişinin
-     kendisi değil, onunla doğrudan ilgili yer/eser/nesne (anıt, müze, doğduğu kentin simgesi, eserin el yazması) —
-     insan görünen görsel seçme. Logo, film/dizi afişi, albüm kapağı isteme. Üretimde her görsel ayrıca yapay zekâyla
+     kendisi değil, SORUDA ADI GEÇEN eserin/nesnenin kendisi (eserin el yazması, kitap kapağı olmayan tarihî nüsha,
+     türbesi/anıtı) — insan görünen görsel seçme. YASAK (24 Ara, Kürk Mantolu Madonna → Berlin hatası): romanın geçtiği
+     şehir, yazarın doğduğu/yaşadığı yer, olayın yaşandığı stadyum/kent, kurumun bulunduğu bina gibi DOLAYLI bağlantılar.
+     Test: "Görsele bakan biri soruyla bağlantıyı açıklama olmadan kurar mı?" Hayırsa img YAZMA, soru görselsiz kalsın. Logo, film/dizi afişi, albüm kapağı isteme. Üretimde her görsel ayrıca yapay zekâyla
      "soruyla ilgili mi?" kontrolünden geçer; uymazsa o soruda konu (kapak) görseli kullanılır.
    - Kapak: sete `thumb_img` alanı ekle: kapakta merak uyandıracak, alışılmadık ama konuyla ilgili bir görselin
      İngilizce arama ifadesi (ör. dünya mutfakları için pizza değil "Mole poblano"; futbol için "Estadio Centenario").

@@ -107,9 +107,7 @@
    ],
    "a": 0,
    "why": "Büyük Selçuklu Devleti 11. yüzyılda kuruldu.",
-   "lvl": "easy",
-   "img": "Sultanhanı Caravanserai",
-   "img_onay": true
+   "lvl": "easy"
   },
   {
    "q": "Hangisi önce gerçekleşti?",
@@ -177,9 +175,7 @@
    ],
    "a": 2,
    "why": "İskender MÖ 4. yüzyılda yaşadı; Sezar ondan yaklaşık 250 yıl sonra.",
-   "lvl": "medium",
-   "img": "Alexander Sarcophagus",
-   "img_onay": true
+   "lvl": "medium"
   },
   {
    "q": "Kleopatra'nın yaşadığı dönem hangisine daha yakındır?",
@@ -402,9 +398,7 @@
    "a": 2,
    "why": "Justinianus Vebası 541'de Bizans döneminde başladı.",
    "lvl": "expert",
-   "img": "Walls of Constantinople",
-   "bubble_ask": "Son dörtlü, kemerleri bağla!",
-   "img_onay": true
+   "bubble_ask": "Son dörtlü, kemerleri bağla!"
   },
   {
    "q": "Antik Çağ'da hangi savaş önce yapıldı?",
@@ -446,10 +440,8 @@
    "a": 1,
    "why": "Marco Polo 1295'te Venedik'e döndü; İbn Battuta 1304'te doğdu.",
    "lvl": "expert",
-   "img": "Venice Grand Canal",
    "bubble_ask": "Son durak, haritayı katla!",
-   "bubble_reveal": "Zaman makinesini sana emanet edebilirim!",
-   "img_onay": true
+   "bubble_reveal": "Zaman makinesini sana emanet edebilirim!"
   }
  ],
  "reel_picks": [

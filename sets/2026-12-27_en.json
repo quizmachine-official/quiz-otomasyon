@@ -307,9 +307,7 @@
    ],
    "a": 0,
    "why": "The shock win is known as the 'Maracanazo'.",
-   "lvl": "hard",
-   "img": "Montevideo",
-   "img_onay": true
+   "lvl": "hard"
   },
   {
    "q": "How many World Cups did Pelé win as a player?",
@@ -321,9 +319,7 @@
    ],
    "a": 2,
    "why": "Pelé won in 1958, 1962 and 1970.",
-   "lvl": "hard",
-   "img": "Vila Belmiro",
-   "img_onay": true
+   "lvl": "hard"
   },
   {
    "q": "Who won the first Ballon d'Or, in 1956?",
@@ -407,9 +403,7 @@
    "a": 1,
    "why": "The FA was formed in a London pub in 1863.",
    "lvl": "expert",
-   "fact": "The FA was founded at the Freemasons' Tavern in London in October 1863.",
-   "img": "Freemasons' Hall London",
-   "img_onay": true
+   "fact": "The FA was founded at the Freemasons' Tavern in London in October 1863."
   },
   {
    "q": "The first World Cup trophy (1930–1970) was later named after whom?",
@@ -435,9 +429,7 @@
    "why": "FIFA recognises Sheffield FC as the oldest football club.",
    "lvl": "expert",
    "bubble_ask": "Final whistle coming up!",
-   "bubble_reveal": "You're a football encyclopedia!",
-   "img": "Sheffield",
-   "img_onay": true
+   "bubble_reveal": "You're a football encyclopedia!"
   }
  ],
  "reel_picks": [

@@ -80,9 +80,7 @@
    ],
    "a": 0,
    "why": "Roman, Raif Efendi'nin Berlin'deki aşkını anlatır.",
-   "lvl": "easy",
-   "img": "Unter den Linden Berlin",
-   "img_onay": true
+   "lvl": "easy"
   },
   {
    "q": "'Aşk-ı Memnu' romanının yazarı kimdir?",
@@ -94,9 +92,7 @@
    ],
    "a": 0,
    "why": "Aşk-ı Memnu, Servet-i Fünun döneminin önemli romanıdır.",
-   "lvl": "easy",
-   "img": "Bosphorus yalı",
-   "img_onay": true
+   "lvl": "easy"
   },
   {
    "q": "'Memleketimden İnsan Manzaraları' kimin eseridir?",
@@ -264,9 +260,7 @@
    ],
    "a": 0,
    "why": "Şeyh Gâlib bu eseri 18. yüzyılın sonunda yazdı.",
-   "lvl": "medium",
-   "img": "Galata Mevlevi House",
-   "img_onay": true
+   "lvl": "medium"
   },
   {
    "q": "'Lâle Devri şairi' olarak anılan divan şairi kimdir?",
@@ -290,9 +284,7 @@
    ],
    "a": 0,
    "why": "Sait Faik, modern Türk öykücülüğünün öncülerindendir.",
-   "lvl": "medium",
-   "img": "Burgazada",
-   "img_onay": true
+   "lvl": "medium"
   },
   {
    "q": "İlk psikolojik roman sayılan 'Eylül'ün yazarı kimdir?",
@@ -341,9 +333,7 @@
    ],
    "a": 0,
    "why": "Cahit Sıtkı bu şiirde hayatın yarısına varmayı anlatır.",
-   "lvl": "hard",
-   "img": "Diyarbakır city walls",
-   "img_onay": true
+   "lvl": "hard"
   },
   {
    "q": "'Göl Saatleri' adlı şiir kitabının şairi kimdir?",
@@ -368,9 +358,7 @@
    "a": 0,
    "why": "Bâkî'ye 'şairler sultanı' anlamındaki bu unvan verilmiştir.",
    "lvl": "hard",
-   "bubble_reveal": "Şairlerin sultanı, sen de soruların sultanı!",
-   "img": "Süleymaniye Mosque",
-   "img_onay": true
+   "bubble_reveal": "Şairlerin sultanı, sen de soruların sultanı!"
   },
   {
    "q": "İlk Türk tiyatro eseri sayılan 'Şair Evlenmesi'nin yazarı kimdir?",
@@ -395,9 +383,7 @@
    ],
    "a": 0,
    "why": "Nevâî bu eserinde Türkçenin zenginliğini savunur.",
-   "lvl": "expert",
-   "img": "Alisher Navoi Theatre",
-   "img_onay": true
+   "lvl": "expert"
   },
   {
    "q": "'Dîvân-ı Hikmet' kimin eseridir?",
@@ -425,9 +411,7 @@
    "why": "Yusuf Atılgan az ama çok etkili eser veren bir yazardır.",
    "lvl": "expert",
    "bubble_ask": "Son soru, son sayfa!",
-   "bubble_reveal": "Tam bir kitap kurdusun!",
-   "img": "Manisa city",
-   "img_onay": true
+   "bubble_reveal": "Tam bir kitap kurdusun!"
   }
  ],
  "reel_picks": [

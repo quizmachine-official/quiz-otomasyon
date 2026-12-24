@@ -190,9 +190,7 @@
    ],
    "a": 0,
    "why": "Türkiye, üçüncülük maçında Güney Kore'yi 3-2 yendi.",
-   "lvl": "medium",
-   "img": "Daegu Stadium",
-   "img_onay": true
+   "lvl": "medium"
   },
   {
    "q": "Galatasaray UEFA Kupası'nı hangi yıl kazandı?",
@@ -314,9 +312,7 @@
    "why": "Uruguay'ın bu zaferi 'Maracanazo' diye anılır.",
    "lvl": "hard",
    "bubble_ask": "Brezilya'nın unutamadığı gün!",
-   "fact": "1950 Dünya Kupası'nda final maçı yoktu; şampiyon, dört takımlı final grubunda belirlendi.",
-   "img": "Montevideo",
-   "img_onay": true
+   "fact": "1950 Dünya Kupası'nda final maçı yoktu; şampiyon, dört takımlı final grubunda belirlendi."
   },
   {
    "q": "İlk Avrupa Futbol Şampiyonası'nı 1960'ta hangi takım kazandı?",
@@ -328,9 +324,7 @@
    ],
    "a": 0,
    "why": "Sovyetler Birliği finalde Yugoslavya'yı yendi.",
-   "lvl": "hard",
-   "img": "Parc des Princes",
-   "img_onay": true
+   "lvl": "hard"
   },
   {
    "q": "Pelé oyuncu olarak kaç kez Dünya Kupası kazandı?",
@@ -342,9 +336,7 @@
    ],
    "a": 2,
    "why": "Pelé 1958, 1962 ve 1970'te dünya şampiyonu oldu.",
-   "lvl": "hard",
-   "img": "Vila Belmiro",
-   "img_onay": true
+   "lvl": "hard"
   },
   {
    "q": "Türkiye Milli Takımı ilk resmi maçını 1923'te kime karşı oynadı?",
@@ -383,9 +375,7 @@
    ],
    "a": 2,
    "why": "Bugünkü Süper Lig'in temeli olan Millî Lig 1959'da başladı.",
-   "lvl": "hard",
-   "img": "Ankara 19 Mayıs Stadium",
-   "img_onay": true
+   "lvl": "hard"
   },
   {
    "q": "İlk Ballon d'Or ödülünü 1956'da kim kazandı?",
@@ -424,9 +414,7 @@
    ],
    "a": 0,
    "why": "Sheffield FC 1857'de İngiltere'de kuruldu.",
-   "lvl": "expert",
-   "img": "Sheffield",
-   "img_onay": true
+   "lvl": "expert"
   },
   {
    "q": "İlk FIFA Kadınlar Dünya Kupası 1991'de hangi ülkede yapıldı?",
