@@ -169,8 +169,34 @@ def _gemini_vision(b64, prompt):
     raise RuntimeError(f"Gemini modeli bulunamadı (son: {last})")
 
 
+def quality(path, info, log=print):
+    """Görsel kalitesi: yeterli çözünürlük, makul en-boy oranı, bulanık/karanlık/şema olmayan fotoğraf."""
+    from PIL import Image, ImageFilter, ImageStat
+    t = (info.get("title") or "").lower()
+    if t.endswith(".svg") or re.search(r"\b(diagram|chart|graph|plan|schema|logo|icon|svg)\b", t):
+        log(f"[görsel] ✗ şema/logo: {t[:60]}"); return False
+    try:
+        im = Image.open(path).convert("RGB")
+    except Exception:
+        return False
+    w, h = im.size
+    if w < 900 or h < 500 or not (0.75 <= w / h <= 2.4):
+        log(f"[görsel] ✗ boyut/oran uygun değil ({w}x{h}): {t[:50]}"); return False
+    g = im.convert("L"); g.thumbnail((800, 800))
+    st = ImageStat.Stat(g)
+    if st.mean[0] < 35 or st.stddev[0] < 25:
+        log(f"[görsel] ✗ çok karanlık/düz: {t[:50]}"); return False
+    edge = ImageStat.Stat(g.filter(ImageFilter.FIND_EDGES)).var[0]
+    if edge < 120:
+        log(f"[görsel] ✗ bulanık (keskinlik {edge:.0f}): {t[:50]}"); return False
+    if len(set(im.resize((96, 96)).getdata())) < 600:
+        log(f"[görsel] ✗ çizim/şema gibi az renkli: {t[:50]}"); return False
+    return True
+
+
 def relevant(path, q, info, log=print):
     if os.environ.get("GORSEL_KONTROL") == "0": return True   # yalnız önizleme: ilk adayı göster, insan karar verecek
+    if q.get("img_onay") is False: return False
     """Görsel bu soruya uygun mu? Claude (görsel) ile kontrol: cevabı ya da sorunun konusunu gerçekten
     gösteriyor mu? Alakasız şehir sokağı, rastgele harita vb. reddedilir. Anahtar yoksa yalnız basit kurallar."""
     title = (info.get("title") or "") + " " + (info.get("desc") or "")
@@ -187,24 +213,34 @@ def relevant(path, q, info, log=print):
         return False
     ans = q["opts"][q["a"]] if isinstance(q.get("a"), int) else q.get("a")
     prompt = (f"Quiz sorusu: {q['q']}\nDoğru cevap: {ans}\nGörsel dosya adı: {info.get('title', '')}\n"
-              "Bu fotoğraf, cevabın KENDİSİNİ ya da sorunun asıl konusunu (adı geçen yer, nesne, canlı, eser) açıkça gösteriyor mu? "
-              "Sadece dolaylı ilişki, aynı bölge/halk, kelime benzerliği, alakasız şehir/sokak/manzara, insan portresi, ilgisiz bina = HAYIR. "
-              "Herhangi bir bayrak, siyasi/etnik sembol, parti, gösteri, harita (soru bunları sormuyorsa) = HAYIR. "
-              "Türkiye'de tartışma yaratabilecek her görsel = HAYIR. Emin değilsen HAYIR. Yalnızca EVET ya da HAYIR yaz.")
-    try:
-        if os.environ.get("GEMINI_TTS_KEY"):
-            txt = _gemini_vision(b64, prompt)
-        elif os.environ.get("ANTHROPIC_API_KEY"):
-            from quiz.ai import _client
-            r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-sonnet-5-5"), max_tokens=10, messages=[{"role": "user", "content": [
-                {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": b64}}, {"type": "text", "text": prompt}]}])
-            txt = r.content[0].text
-        else:
-            log("::warning::[görsel] uygunluk kontrolü için anahtar yok — güvenli tarafta kalınıp görsel kullanılmıyor"); return False
-    except Exception as e:
-        log(f"::warning::[görsel] uygunluk kontrolü yapılamadı ({e!s:.100}) — görsel kullanılmıyor"); return False
-    ok = "EVET" in txt.upper()
-    log(f"[görsel] {'✓' if ok else '✗ alakasız'}: {q.get('img')} → {info.get('title', '')[:60]}")
+              "Görev: Bu fotoğrafı soruyla birlikte gören sıradan bir izleyici, hiçbir açıklama olmadan bağlantıyı hemen kurar mı?\n"
+              "EVET yalnızca şu durumda: fotoğrafta cevabın KENDİSİ ya da soruda ADI GEÇEN yer/nesne/canlı/eser/yapı açıkça ve ana konu olarak görünüyor.\n"
+              "HAYIR örnekleri (DOLAYLI bağlantı): romanın geçtiği şehir (Kürk Mantolu Madonna → Berlin), yazarın/şairin doğduğu ya da "
+              "yaşadığı yer, olayın yaşandığı stadyum/kent/meydan, kurumun binası, aynı ülkenin başka bir simgesi, başka bir dönemin/devletin "
+              "yapısı, benzer ama farklı nesne (bilardo masası ≠ snooker masası), kelime benzerliği, genel manzara/sokak.\n"
+              "Ayrıca HAYIR: tanınabilir insan yüzü, bayrak, siyasi/etnik sembol, logo veya marka yazısı öne çıkıyorsa, harita/şema/grafik "
+              "(soru bunları sormuyorsa), bulanık/düşük kaliteli görüntü. Emin değilsen HAYIR.\n"
+              "İlk satıra yalnızca EVET ya da HAYIR yaz, ikinci satıra görselde ne gördüğünü 5-10 kelimeyle yaz.")
+    verdicts = []
+    def _claude():
+        from quiz.ai import _client
+        r = _client().messages.create(model=os.environ.get("IMG_CHECK_MODEL", "claude-sonnet-5-5"), max_tokens=60, messages=[{"role": "user", "content": [
+            {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": b64}}, {"type": "text", "text": prompt}]}])
+        return r.content[0].text
+    checkers = []
+    if os.environ.get("GEMINI_TTS_KEY"): checkers.append(("gemini", lambda: _gemini_vision(b64, prompt)))
+    if os.environ.get("ANTHROPIC_API_KEY"): checkers.append(("claude", _claude))
+    for name, fn in checkers:
+        try:
+            txt = fn(); verdicts.append((name, txt.strip().upper().startswith("EVET"), " ".join(txt.split())[:80]))
+        except Exception as e:
+            log(f"::warning::[görsel] {name} kontrolü yapılamadı ({e!s:.80})")
+    if not verdicts:
+        if q.get("img_onay"):   # denetçi çalışmadı ama görsel elle onaylı: yalnız bu durumda kullan
+            log(f"[görsel] (denetçi yok, elle onaylı) {q.get('img')}"); return True
+        log("::warning::[görsel] uygunluk kontrolü yapılamadı — güvenli tarafta kalınıp görsel kullanılmıyor"); return False
+    ok = all(v for _, v, _ in verdicts)
+    log(f"[görsel] {'✓' if ok else '✗ alakasız'}: {q.get('img')} → {info.get('title', '')[:50]} | " + " ; ".join(f"{n}: {t}" for n, _, t in verdicts))
     return ok
 
 
@@ -257,7 +293,7 @@ def attach(S, out_dir, log=print):
                 try: c = download(c, out_dir)
                 except Exception: continue
                 checks += 1
-                if q.get("img_onay") or relevant(c["path"], q, c, log):  # img_onay: görsel elle kontrol edilip onaylandı
+                if quality(c["path"], c, log) and relevant(c["path"], q, c, log):  # elle onay (img_onay) + yapay zekâ: çift kilit
                     info = c
                     if cand_q != q["img"]: fallback_used.append(f'{i + 1}. soru: "{q["img"]}" → "{cand_q}"')
                     break
