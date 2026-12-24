@@ -58,7 +58,11 @@ bir hafta Yazarlar ve Şairler, sonra baştan) · **Cumartesi Karışık** (30 s
 
 **12:00 ikinci video = oyun formatları (kullanıcı isteği, 24 Ara):** Pazartesi 🎡 Harf Çarkı · Salı 🚩 Bayrak & Silüet ·
 Çarşamba 🔢 Harf & Rakam · Perşembe 😀 Emojiyle Tahmin Et · Cuma 🧩 Mantık Günü (Farklı olanı bul / Doğru mu Yanlış mı) ·
-Cumartesi 🔤 A'dan Z'ye · Pazar Spor Günü. **Bir formatın ekran şablonu hazır olana kadar** o gün 12:00 serbest konu olarak
+Cumartesi 🔤 A'dan Z'ye · Pazar Spor Günü.
+**İki haftalık dönüşüm (1. hafta formatları yayına oturduktan sonra):** her gün karakterini korur — Pazartesi Harf Çarkı ↔
+Kelimeyi Tahmin Et (karışık harfler) · Salı Bayrak & Silüet ↔ Yakın Çekim · Çarşamba Harf & Rakam ↔ Göz & Renk Testi ·
+Perşembe Emojiyle Tahmin Et ↔ İpucu Merdiveni · Cuma Mantık Günü ↔ Hangisi Daha…? · Cumartesi A'dan Z'ye (sabit).
+Performansı düşük 1. hafta formatı, 2. hafta formatlarının en iyisiyle değiştirilebilir. **Bir formatın ekran şablonu hazır olana kadar** o gün 12:00 serbest konu olarak
 devam eder (`channels.yaml` → `formats_ready` listesinde olmayan formatları takvime yazma). Topluluklar ve "Bu Ülkeleri
 Duydun mu?" serileri format şablonları hazır oldukça Cumartesi 20:00 karışık videoya taşınır.
 İsim sıraları `config/unluler.yaml`: tr_oyuncular/en_stars, tr_sporcular/en_athletes, tr_sarkicilar/en_music,
