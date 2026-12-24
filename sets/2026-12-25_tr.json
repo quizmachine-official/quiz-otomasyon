@@ -45,7 +45,8 @@
    "lvl": "easy",
    "bubble_ask": "Atkını sardın mı? Başlıyoruz!",
    "bubble_reveal": "Buz gibi bir başlangıç!",
-   "img": "Polar bear Svalbard"
+   "img": "Polar bear on sea ice",
+   "img_onay": true
   },
   {
    "q": "Kar taneleri genellikle kaç kollu olur?",
@@ -100,7 +101,8 @@
    "a": 0,
    "why": "Güney Kutbu, buzla kaplı Antarktika kıtasındadır.",
    "lvl": "easy",
-   "img": "Antarctic Peninsula glacier"
+   "img": "Antarctic Peninsula glacier",
+   "img_onay": true
   },
   {
    "q": "Kışı uykuda geçirmesiyle bilinen hayvan hangisidir?",
@@ -184,7 +186,8 @@
    "why": "Kuzey Kutbu, Arktik Okyanusu'nun üzerindeki buzdadır.",
    "lvl": "medium",
    "fact": "Kuzey Kutbu'nun altında kara yoktur; buz, Arktik Okyanusu'nun üzerinde yüzer.",
-   "img": "Arctic Ocean sea ice floe"
+   "img": "Arctic Ocean sea ice floe",
+   "img_onay": true
   },
   {
    "q": "Antarktika'yı çevreleyen okyanus hangisidir?",
@@ -382,7 +385,8 @@
    "a": 0,
    "why": "Permafrost, en az iki yıl boyunca donmuş kalan topraktır.",
    "lvl": "hard",
-   "img": "Permafrost thaw slump"
+   "img": "Permafrost thaw slump",
+   "img_onay": true
   },
   {
    "q": "Penguenlerin en büyük türü hangisidir?",
@@ -425,7 +429,8 @@
    "why": "Kutup ayıları yalnızca kuzey yarımkürenin Arktik bölgesinde yaşar.",
    "lvl": "expert",
    "bubble_ask": "Dikkat, bu soru biraz kaygan!",
-   "img": "Polar bear on sea ice"
+   "img": "Polar bear on sea ice",
+   "img_onay": true
   },
   {
    "q": "'Arktik' kelimesi Yunanca hangi anlama gelen kelimeden türemiştir?",
@@ -438,8 +443,7 @@
    "a": 0,
    "why": "Yunanca 'arktos' ayı demektir.",
    "lvl": "expert",
-   "fact": "Bu ad, kuzey gökyüzündeki Büyük Ayı takımyıldızına atıfla verilmiştir.",
-   "img": "Ursa Major Urania's Mirror"
+   "fact": "Bu ad, kuzey gökyüzündeki Büyük Ayı takımyıldızına atıfla verilmiştir."
   },
   {
    "q": "Antarktika'nın en yüksek dağı hangisidir?",
