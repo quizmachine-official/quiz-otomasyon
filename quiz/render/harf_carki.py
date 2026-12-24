@@ -1,28 +1,35 @@
-"""Harf Çarkı — dikey Shorts/Reels (1080x1920, 30 fps).
-Çark döner → bir harfte durur → cevabı o harfle başlayan soru → cevabın harfleri tek tek açılır → cevap + bilgi.
+"""Harf Çarkı — dikey Shorts/Reels (1080x1920, 30 fps), TV yarışması kalitesinde.
+Çark döner → bir harfte durur → cevabı o harfle başlayan soru → cevap kutuları tek tek döner → cevap + bilgi.
 
 Tur verisi: {"harf": "K", "soru": "...", "cevap": "KIZILIRMAK", "bilgi": "..."}
-Kullanım: python -m quiz.render.harf_carki tur.json out.mp4 [--lang tr]
+Kullanım: python quiz/render/harf_carki.py tur.json out.mp4 [--lang tr] [--kare 3,7,12]
+Statik katmanlar bir kez, 2x çözünürlükte çizilip küçültülür; kare başına yalnızca döndürme/ölçekleme/bindirme (OpenCV, uint8).
 """
 import json, math, os, random, subprocess, sys, wave
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 A = lambda p: os.path.join(HERE, "..", "..", "assets", p)
 W, H, FPS, SR = 1080, 1920, 30, 44100
-F_BOLD, F_REG = A("Outfit-Bold.ttf"), A("Outfit-Regular.ttf")
-NAVY_1, NAVY_2 = (16, 33, 92), (6, 14, 44)
-ORANGE, ORANGE_D = (255, 107, 26), (201, 71, 10)
-WHITE, SOFT, GREEN = (255, 255, 255), (196, 206, 236), (34, 197, 94)
+F_BOLD, F_REG, F_ANTON = A("Outfit-Bold.ttf"), A("Outfit-Regular.ttf"), A("fonts/Anton-Regular.ttf")
+NAVY = (16, 33, 92)
+ORANGE, GOLD = (255, 107, 26), (255, 196, 61)
+WHITE, SOFT = (255, 255, 255), (200, 210, 240)
+PALETTE = [(255, 107, 26), (37, 84, 235), (16, 185, 160), (226, 52, 120), (245, 180, 20), (124, 58, 237)]
 ALFABE = {"tr": list("ABCDEFGHIİJKLMNOÖPRSŞTUÜVYZ"), "en": list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")}
-SLICE_COLS = [(255, 107, 26), (37, 99, 235), (34, 197, 94), (234, 179, 8), (168, 85, 247), (239, 68, 68)]
-TXT = {"tr": {"title": "HARF ÇARKI", "hook": "Çark hangi harfte duracak?", "letter": "{h} harfi!", "q": "Cevap {h} ile başlıyor",
-              "think": "Bildin mi?", "ans": "Cevap", "end": "Kaçıncı harfte bildin?", "end2": "Yorumlara yaz 👇"},
-       "en": {"title": "LETTER WHEEL", "hook": "Where will the wheel stop?", "letter": "Letter {h}!", "q": "The answer starts with {h}",
-              "think": "Got it?", "ans": "Answer", "end": "How many letters did you need?", "end2": "Tell us in the comments 👇"}}
+TXT = {"tr": {"brand": "QUIZ MAKİNESİ", "title": "HARF ÇARKI", "hook": "Çark hangi harfte duracak?", "letter": "{h} harfi!",
+              "chip": "{h} ile başlıyor", "think": "BİLDİN Mİ?", "ans": "Cevap", "end": "Kaçıncı harfte bildin?", "end2": "Yorumlara yaz"},
+       "en": {"brand": "QUIZ MACHINE", "title": "LETTER WHEEL", "hook": "Where will the wheel stop?", "letter": "Letter {h}!",
+              "chip": "Starts with {h}", "think": "GOT IT?", "ans": "The answer is", "end": "How many letters did you need?",
+              "end2": "Tell us in the comments"}}
+
+D = 900                 # çark diski çapı
+RIM = 56                # altın çerçeve kalınlığı
+G = D + 2 * RIM + 40    # çark grubunun kare boyutu
+SS = 2                  # statik çizimlerde süper örnekleme
 
 _fc = {}
 def font(p, s):
@@ -32,8 +39,8 @@ def font(p, s):
 
 
 def ease(x): x = min(max(x, 0.0), 1.0); return 1 - (1 - x) ** 3
-
-
+def ease_back(x, s=1.7):
+    x = min(max(x, 0.0), 1.0) - 1; return 1 + (s + 1) * x ** 3 + s * x ** 2
 def up(s, lang): return s.replace("i", "İ").replace("ı", "I").upper() if lang == "tr" else s.upper()
 
 
@@ -47,90 +54,239 @@ def wrap(d, text, f, maxw):
     return out
 
 
-# ---------- statik katmanlar ----------
-def make_bg():
-    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    k = np.clip(np.hypot(xx - 540, yy - 700) / 1500, 0, 1)[..., None]
-    arr = np.array(NAVY_1, np.float32) * (1 - k) + np.array(NAVY_2, np.float32) * k
-    return np.ascontiguousarray(arr[:, :, ::-1].astype(np.uint8))  # BGR
+def to_np(im):
+    a = np.asarray(im.convert("RGBA")); return np.ascontiguousarray(a[:, :, [2, 1, 0, 3]])
 
 
-def make_wheel(letters, R=440):
-    S = 2 * R + 40; im = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = S / 2; n = len(letters)
-    d.ellipse((c - R - 16, c - R - 16, c + R + 16, c + R + 16), fill=(255, 255, 255, 255))
-    d.ellipse((c - R - 8, c - R - 8, c + R + 8, c + R + 8), fill=ORANGE_D + (255,))
-    for i, L in enumerate(letters):
-        a0 = -90 - 180 / n + i * 360 / n  # i. dilimin ortası 0 açıda (yukarı) iken
-        d.pieslice((c - R, c - R, c + R, c + R), a0, a0 + 360 / n, fill=SLICE_COLS[i % len(SLICE_COLS)] + (255,), outline=(255, 255, 255, 200), width=3)
-        ang = math.radians(a0 + 180 / n); r = R * 0.80
-        f = font(F_BOLD, 56); t = Image.new("RGBA", (90, 90), (0, 0, 0, 0)); td = ImageDraw.Draw(t)
-        td.text((45, 45), L, font=f, fill=WHITE, anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0, 120))
-        t = t.rotate(-(a0 + 180 / n + 90), resample=Image.BICUBIC)
-        im.alpha_composite(t, (int(c + r * math.cos(ang) - 45), int(c + r * math.sin(ang) - 45)))
-    return im
-
-
-def cap(r=90):
-    im = Image.new("RGBA", (2 * r + 12, 2 * r + 12), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = r + 6
-    d.ellipse((c - r, c - r, c + r, c + r), fill=NAVY_2 + (255,), outline=(255, 255, 255, 255), width=6)
-    d.text((c, c + 4), "?", font=font(F_BOLD, int(r * 1.2)), fill=ORANGE, anchor="mm")
-    return im
-
-
-def pointer():
-    im = Image.new("RGBA", (120, 130), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.polygon([(10, 10), (110, 10), (60, 120)], fill=WHITE); d.polygon([(24, 20), (96, 20), (60, 100)], fill=ORANGE)
-    return im
-
-
-def comp(frame, layer, x, y, k=1.0):
-    if k <= 0: return frame
-    a = np.asarray(layer); h, w = a.shape[:2]
+def comp(frame, L, x, y, k=1.0):
+    if k <= 0.003: return frame
+    h, w = L.shape[:2]; x, y = int(x), int(y)
     x0, y0, x1, y1 = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
     if x1 <= x0 or y1 <= y0: return frame
-    sub = a[y0 - y:y1 - y, x0 - x:x1 - x]; al = sub[:, :, 3:4].astype(np.float32) / 255 * k
-    roi = frame[y0:y1, x0:x1].astype(np.float32)
-    frame[y0:y1, x0:x1] = (roi * (1 - al) + sub[:, :, 2::-1].astype(np.float32) * al).astype(np.uint8)
+    sub = L[y0 - y:y1 - y, x0 - x:x1 - x]
+    al = sub[:, :, 3:4].astype(np.float32) * (min(k, 1.0) / 255.0)
+    roi = frame[y0:y1, x0:x1]
+    roi[:] = (roi * (1 - al) + sub[:, :, :3] * al).astype(np.uint8)
     return frame
 
 
-def text_layer(lines, h=None):
-    """lines: [(metin, font, renk)] ortalı."""
+def add_glow(frame, L, x, y):
+    h, w = L.shape[:2]; x, y = int(x), int(y)
+    x0, y0, x1, y1 = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
+    if x1 <= x0 or y1 <= y0: return frame
+    frame[y0:y1, x0:x1] = cv2.add(frame[y0:y1, x0:x1], np.ascontiguousarray(L[y0 - y:y1 - y, x0 - x:x1 - x]))
+    return frame
+
+
+def scaled(L, s):
+    if abs(s - 1) < 1e-3: return L
+    h, w = L.shape[:2]; nw, nh = max(1, int(w * s)), max(1, int(h * s))
+    return cv2.resize(L, (nw, nh), interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_LINEAR)
+
+
+def gradient_text(text, f, c_top, c_bot, stroke=0, glow=None):
+    tmp = ImageDraw.Draw(Image.new("L", (1, 1))); l, t, r, b = tmp.textbbox((0, 0), text, font=f, stroke_width=stroke)
+    pad = 40; w, h = r - l + 2 * pad, b - t + 2 * pad
+    mask = Image.new("L", (w, h), 0); ImageDraw.Draw(mask).text((pad - l, pad - t), text, font=f, fill=255)
+    g = np.linspace(0, 1, h)[:, None, None]; col = (np.array(c_top) * (1 - g) + np.array(c_bot) * g).repeat(w, 1)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    if glow:
+        gm = mask.filter(ImageFilter.GaussianBlur(16)).point(lambda v: int(v * 0.75)); im.paste(Image.new("RGBA", (w, h), glow + (255,)), (0, 0), gm)
+    if stroke:
+        sm = Image.new("L", (w, h), 0); ImageDraw.Draw(sm).text((pad - l, pad - t), text, font=f, fill=255, stroke_width=stroke)
+        im.paste(Image.new("RGBA", (w, h), (60, 20, 0, 255)), (0, 0), sm)
+    im.paste(Image.fromarray(col.astype(np.uint8), "RGB").convert("RGBA"), (0, 0), mask)
+    return im
+
+
+# ---------- arka plan ----------
+def make_bg(seed=3):
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); g = yy / H
+    top, bot = np.array((58, 16, 12), np.float32), np.array((24, 6, 5), np.float32)  # BGR
+    img = top * (1 - g[..., None]) + bot * g[..., None]
+    rr = np.hypot(xx - 540, (yy - 830) / 1.05)
+    img += np.clip(1 - rr / 950, 0, 1)[..., None] ** 2 * np.array((130, 55, 30), np.float32)
+    img += np.clip(1 - rr / 560, 0, 1)[..., None] ** 2 * np.array((25, 70, 135), np.float32)
+    img += np.clip(1 - np.hypot(xx - 540, (yy - 1600) * 3.2) / 760, 0, 1)[..., None] ** 2 * np.array((95, 45, 25), np.float32)
+    rng = np.random.default_rng(seed); bok = np.zeros((H // 2, W // 2, 3), np.float32)
+    for _ in range(50):
+        x, y, r = rng.uniform(0, W / 2), rng.uniform(0, H / 2), rng.uniform(6, 34)
+        col = [(90, 170, 255), (255, 150, 90), (160, 220, 255)][rng.integers(3)]; a = rng.uniform(0.08, 0.3)
+        cv2.circle(bok, (int(x), int(y)), int(r), tuple(float(c) * a for c in col), -1, cv2.LINE_AA)
+    img += cv2.resize(cv2.GaussianBlur(bok, (0, 0), 5), (W, H))
+    v = np.clip(1 - np.hypot((xx - 540) / 900, (yy - 960) / 1300), 0, 1); img *= (0.5 + 0.5 * v)[..., None]
+    return np.clip(img, 0, 255).astype(np.uint8)
+
+
+def make_rays(n=18, size=420):
+    yy, xx = np.mgrid[0:size, 0:size].astype(np.float32) - size / 2
+    th = np.arctan2(xx, -yy); r = np.hypot(xx, yy) / (size / 2)
+    w = (np.cos(th * n) * 0.5 + 0.5) ** 6 * np.clip(1 - r, 0, 1) ** 1.3
+    return cv2.GaussianBlur(np.stack([w * 60, w * 52, w * 46], -1).astype(np.float32), (0, 0), 3)
+
+
+# ---------- çark ----------
+def make_disc(letters):
+    S = D * SS; c = S / 2; R = S / 2 - 2; n = len(letters); step = 360 / n
+    yy, xx = np.mgrid[0:S, 0:S].astype(np.float32) - c
+    th = (np.degrees(np.arctan2(xx, -yy)) + 360 + step / 2) % 360; idx = (th // step).astype(int)
+    r = np.hypot(xx, yy) / R
+    base = np.array(PALETTE, np.float32)[idx % len(PALETTE)]
+    local = (th % step) / step
+    shade = 1.2 - 0.45 * r ** 1.4 - 0.12 * np.abs(local - 0.5) * 2
+    shade *= 1 - 0.35 * np.clip((r - 0.94) / 0.06, 0, 1)
+    rgb = np.clip(base * shade[..., None], 0, 255); alpha = np.clip((1 - r) * R, 0, 1) * 255
+    im = Image.fromarray(np.dstack([rgb, alpha]).astype(np.uint8), "RGBA"); d = ImageDraw.Draw(im)
+    for i in range(n):
+        a = math.radians(i * step - step / 2 - 90)
+        d.line((c + R * 0.16 * math.cos(a), c + R * 0.16 * math.sin(a), c + R * 0.985 * math.cos(a), c + R * 0.985 * math.sin(a)),
+               fill=(255, 226, 150, 255), width=3 * SS)
+        px, py = c + R * 0.95 * math.cos(a), c + R * 0.95 * math.sin(a); pr = 7 * SS
+        d.ellipse((px - pr, py - pr, px + pr, py + pr), fill=(255, 240, 200, 255), outline=(140, 90, 10, 255), width=2 * SS)
+    f = font(F_ANTON, 64 * SS)
+    for i, L in enumerate(letters):
+        ang = i * step; a = math.radians(ang - 90); rr = R * 0.80
+        t = Image.new("RGBA", (160 * SS, 160 * SS), (0, 0, 0, 0)); td = ImageDraw.Draw(t)
+        td.text((83 * SS, 84 * SS), L, font=f, fill=(0, 0, 0, 110), anchor="mm"); td.text((80 * SS, 80 * SS), L, font=f, fill=WHITE, anchor="mm")
+        t = t.rotate(-ang, resample=Image.BICUBIC)
+        im.alpha_composite(t, (int(c + rr * math.cos(a) - t.width / 2), int(c + rr * math.sin(a) - t.height / 2)))
+    return to_np(im.resize((D, D), Image.LANCZOS))
+
+
+def make_frame_static():
+    S = G * SS; c = S / 2; Ro = (D / 2 + RIM) * SS; Ri = D / 2 * SS
+    yy, xx = np.mgrid[0:S, 0:S].astype(np.float32) - c; r = np.hypot(xx, yy); th = np.arctan2(yy, xx)
+    u = np.clip((r - Ri) / (Ro - Ri), 0, 1)
+    metal = 0.62 + 0.38 * np.cos(th + 2.3) + 0.25 * np.sin(u * np.pi) - 0.18 * np.abs(u - 0.5) * 2
+    rgba = np.zeros((S, S, 4), np.float32); rgba[..., :3] = np.clip(np.array(GOLD, np.float32) * np.clip(metal, 0.35, 1.35)[..., None], 0, 255)
+    rgba[..., 3] = ((r >= Ri - SS) & (r <= Ro)) * 255 * np.clip((Ro - r) / SS, 0, 1)
+    im = Image.fromarray(rgba.astype(np.uint8), "RGBA"); d = ImageDraw.Draw(im)
+    for rr_, col, wdt in ((Ro - SS, (120, 70, 0, 255), 3), (Ri, (110, 60, 0, 255), 4)):
+        d.ellipse((c - rr_, c - rr_, c + rr_, c + rr_), outline=col, width=wdt * SS)
+    dm = Image.new("L", (S, S), 0); ImageDraw.Draw(dm).ellipse((c - Ri, c - Ri, c + Ri, c + Ri), fill=255); dma = np.asarray(dm, np.float32) / 255
+    gl = Image.new("L", (S, S), 0); ImageDraw.Draw(gl).ellipse((c - Ri * 0.95, c - Ri * 1.05, c + Ri * 0.45, c - Ri * 0.05), fill=58)
+    gl = Image.fromarray((np.asarray(gl.filter(ImageFilter.GaussianBlur(40 * SS)), np.float32) * dma).astype(np.uint8))
+    im.alpha_composite(Image.merge("RGBA", (Image.new("L", (S, S), 255),) * 3 + (gl,)))
+    sh = Image.new("L", (S, S), 0); ImageDraw.Draw(sh).ellipse((c - Ri, c - Ri, c + Ri, c + Ri), outline=150, width=22 * SS)
+    sh = Image.fromarray((np.asarray(sh.filter(ImageFilter.GaussianBlur(10 * SS)), np.float32) * dma).astype(np.uint8))
+    im.alpha_composite(Image.merge("RGBA", (Image.new("L", (S, S), 0),) * 3 + (sh,)))
+    hr = int(D * 0.135 * SS); d = ImageDraw.Draw(im)
+    d.ellipse((c - hr - 12 * SS, c - hr - 12 * SS, c + hr + 12 * SS, c + hr + 12 * SS), fill=(255, 210, 90, 255), outline=(130, 80, 0, 255), width=3 * SS)
+    m = Image.open(A("mascot.png")).convert("RGBA").resize((2 * hr, 2 * hr), Image.LANCZOS); im.alpha_composite(m, (int(c - hr), int(c - hr)))
+    return to_np(im.resize((G, G), Image.LANCZOS))
+
+
+def make_shadow():
+    S = G + 200; im = Image.new("L", (S, S), 0); c = S / 2; R = D / 2 + RIM
+    ImageDraw.Draw(im).ellipse((c - R, c - R + 40, c + R, c + R + 40), fill=200)
+    a = np.asarray(im.filter(ImageFilter.GaussianBlur(38))); return np.dstack([np.zeros_like(a)] * 3 + [a])
+
+
+def bulb_sprites():
+    def b(on):
+        s = 90 * SS; im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); c = s / 2
+        if on:
+            g = Image.new("L", (s, s), 0); ImageDraw.Draw(g).ellipse((c - 30 * SS, c - 30 * SS, c + 30 * SS, c + 30 * SS), fill=190)
+            im.paste(Image.new("RGBA", (s, s), (255, 230, 150, 255)), (0, 0), g.filter(ImageFilter.GaussianBlur(12 * SS)))
+        d = ImageDraw.Draw(im); r = 11 * SS
+        d.ellipse((c - r, c - r, c + r, c + r), fill=(255, 252, 230, 255) if on else (150, 110, 50, 255), outline=(110, 70, 0, 255), width=SS)
+        d.ellipse((c - r * 0.45, c - r * 0.6, c - r * 0.05, c - r * 0.2), fill=(255, 255, 255, 220 if on else 90))
+        return to_np(im.resize((90, 90), Image.LANCZOS))
+    return b(False), b(True)
+
+
+def make_pointer():
+    s = 170 * SS; im = Image.new("RGBA", (s, int(s * 1.25)), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = s / 2
+    pts = [(c, 150 * SS), (c - 58 * SS, 30 * SS), (c, 6 * SS), (c + 58 * SS, 30 * SS)]
+    sh = Image.new("L", im.size, 0); ImageDraw.Draw(sh).polygon([(x + 6 * SS, y + 10 * SS) for x, y in pts], fill=150)
+    im.paste(Image.new("RGBA", im.size, (0, 0, 0, 255)), (0, 0), sh.filter(ImageFilter.GaussianBlur(8 * SS)))
+    d.polygon(pts, fill=(130, 80, 0, 255))
+    d.polygon([(c, 136 * SS), (c - 46 * SS, 32 * SS), (c, 14 * SS), (c + 46 * SS, 32 * SS)], fill=GOLD + (255,))
+    d.polygon([(c, 136 * SS), (c - 46 * SS, 32 * SS), (c, 14 * SS)], fill=(255, 226, 140, 255))
+    d.ellipse((c - 18 * SS, 30 * SS, c + 18 * SS, 66 * SS), fill=(226, 52, 80, 255), outline=(255, 255, 255, 255), width=3 * SS)
+    return to_np(im.resize((170, int(170 * 1.25)), Image.LANCZOS))
+
+
+# ---------- kartlar ----------
+def letter_card(h, size=300):
+    s = size * SS; im = Image.new("RGBA", (s + 80 * SS, s + 80 * SS), (0, 0, 0, 0)); o = 40 * SS
+    g = Image.new("L", im.size, 0); ImageDraw.Draw(g).rounded_rectangle((o, o, o + s, o + s), 46 * SS, fill=200)
+    im.paste(Image.new("RGBA", im.size, (255, 170, 40, 255)), (0, 0), g.filter(ImageFilter.GaussianBlur(22 * SS)))
+    yy = np.linspace(0, 1, s)[:, None, None]; col = (np.array((255, 222, 120)) * (1 - yy) + np.array((230, 140, 10)) * yy).repeat(s, 1)
+    m = Image.new("L", (s, s), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, s - 1, s - 1), 46 * SS, fill=255)
+    im.paste(Image.fromarray(col.astype(np.uint8)).convert("RGBA"), (o, o), m); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((o + 10 * SS, o + 10 * SS, o + s - 10 * SS, o + s - 10 * SS), 38 * SS, outline=(255, 248, 220, 255), width=4 * SS)
+    f = font(F_ANTON, int(s * 0.66))
+    d.text((o + s / 2 + 4 * SS, o + s / 2 + 8 * SS), h, font=f, fill=(120, 50, 0, 150), anchor="mm")
+    d.text((o + s / 2, o + s / 2), h, font=f, fill=WHITE, anchor="mm", stroke_width=3 * SS, stroke_fill=(150, 70, 0))
+    return to_np(im.resize((im.width // SS, im.height // SS), Image.LANCZOS))
+
+
+def glass_panel(w, h, accent=ORANGE):
+    s = SS; im = Image.new("RGBA", ((w + 60) * s, (h + 60) * s), (0, 0, 0, 0)); o = 30 * s
+    sh = Image.new("L", im.size, 0); ImageDraw.Draw(sh).rounded_rectangle((o, o + 14 * s, o + w * s, o + h * s + 14 * s), 38 * s, fill=170)
+    im.paste(Image.new("RGBA", im.size, (0, 0, 0, 255)), (0, 0), sh.filter(ImageFilter.GaussianBlur(18 * s)))
+    yy = np.linspace(0, 1, h * s)[:, None, None]
+    col = (np.array((36, 56, 150, 238)) * (1 - yy) + np.array((14, 22, 70, 238)) * yy).repeat(w * s, 1)
+    m = Image.new("L", (w * s, h * s), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w * s - 1, h * s - 1), 38 * s, fill=255)
+    a = col.astype(np.uint8).copy(); a[..., 3] = np.minimum(a[..., 3], np.asarray(m))
+    im.alpha_composite(Image.fromarray(a, "RGBA"), (o, o)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((o, o, o + w * s - 1, o + h * s - 1), 38 * s, outline=(255, 255, 255, 70), width=3 * s)
+    d.rounded_rectangle((o + 70 * s, o + h * s - 5 * s, o + w * s - 70 * s, o + h * s + 3 * s), 4 * s, fill=accent + (255,))
+    return im.resize((im.width // s, im.height // s), Image.LANCZOS)
+
+
+def tile_faces(ch, size):
+    s = SS; S = size * s; out = {}
+    for kind in ("closed", "open", "done"):
+        im = Image.new("RGBA", (S + 24 * s, S + 24 * s), (0, 0, 0, 0)); o = 12 * s
+        sh = Image.new("L", im.size, 0); ImageDraw.Draw(sh).rounded_rectangle((o, o + 8 * s, o + S, o + S + 8 * s), 18 * s, fill=150)
+        im.paste(Image.new("RGBA", im.size, (0, 0, 0, 255)), (0, 0), sh.filter(ImageFilter.GaussianBlur(6 * s)))
+        top, bot = {"closed": ((44, 76, 200), (16, 30, 100)), "open": ((255, 255, 255), (214, 222, 245)), "done": ((74, 222, 128), (21, 150, 70))}[kind]
+        yy = np.linspace(0, 1, S)[:, None, None]; col = (np.array(top) * (1 - yy) + np.array(bot) * yy).repeat(S, 1)
+        m = Image.new("L", (S, S), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, S - 1, S - 1), 18 * s, fill=255)
+        im.paste(Image.fromarray(col.astype(np.uint8)).convert("RGBA"), (o, o), m); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((o + 5 * s, o + 5 * s, o + S - 5 * s, o + S * 0.45), 14 * s, fill=(255, 255, 255, 34))
+        d.rounded_rectangle((o, o, o + S - 1, o + S - 1), 18 * s, outline=(255, 255, 255, 150 if kind == "closed" else 230), width=3 * s)
+        if kind == "closed":
+            d.ellipse((o + S / 2 - 7 * s, o + S / 2 - 7 * s, o + S / 2 + 7 * s, o + S / 2 + 7 * s), fill=(255, 255, 255, 70))
+        else:
+            d.text((o + S / 2, o + S / 2 + 2 * s), ch, font=font(F_ANTON, int(S * 0.62)), fill=NAVY if kind == "open" else WHITE, anchor="mm")
+        out[kind] = to_np(im.resize((im.width // s, im.height // s), Image.LANCZOS))
+    return out
+
+
+def text_block(lines, maxw=900):
     tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1))); rows = []
     for t, f, col in lines:
-        for ln in wrap(tmp, t, f, 960): rows.append((ln, f, col))
-    hh = h or sum(int(f.size * 1.18) for _, f, _ in rows) + 20
+        for ln in wrap(tmp, t, f, maxw): rows.append((ln, f, col))
+    hh = sum(int(f.size * 1.2) for _, f, _ in rows) + 20
     im = Image.new("RGBA", (W, hh), (0, 0, 0, 0)); d = ImageDraw.Draw(im); y = 10
     for ln, f, col in rows:
-        d.text((W / 2, y + f.size / 2), ln, font=f, fill=col, anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0, 160)); y += int(f.size * 1.18)
+        d.text((W / 2 + 2, y + f.size * 0.6 + 4), ln, font=f, fill=(0, 0, 0, 120), anchor="mm")
+        d.text((W / 2, y + f.size * 0.6), ln, font=f, fill=col, anchor="mm"); y += int(f.size * 1.2)
     return im
 
 
-def tiles(answer, shown, done=False, k_last=1.0):
-    """Cevap kutuları; shown: açık harf indeksleri."""
-    ch = [c for c in answer]; n = len(ch); words = answer.split(" ")
-    size = min(104, int(960 / max(len(w) for w in words) - 10)); gap = 10
-    rows = words if sum(len(w) for w in words) * (size + gap) > 960 or len(words) > 1 else [answer]
-    im = Image.new("RGBA", (W, len(rows) * (size + 24) + 20), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = font(F_BOLD, int(size * 0.66))
-    idx = 0
-    for r, wd in enumerate(rows):
-        x = (W - (len(wd) * (size + gap) - gap)) / 2; y = 10 + r * (size + 24)
-        for c in wd:
-            open_ = idx in shown or done
-            fill = GREEN if done else (WHITE if open_ else (255, 255, 255, 40))
-            d.rounded_rectangle((x, y, x + size, y + size), 16, fill=fill, outline=(255, 255, 255, 230), width=4)
-            if open_: d.text((x + size / 2, y + size / 2 + 2), c, font=f, fill=WHITE if done else NAVY_2, anchor="mm")
-            x += size + gap; idx += 1
-        idx += 1  # boşluk
-    return im
+def pill(text, f, bg, fg, padx=34, pady=14):
+    tw = ImageDraw.Draw(Image.new("RGBA", (1, 1))).textlength(text, font=f)
+    w, h = int(tw + 2 * padx), int(f.size + 2 * pady); im = Image.new("RGBA", (w * SS, h * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w * SS - 1, h * SS - 1), h * SS // 2, fill=bg + (255,))
+    d.text((w * SS / 2, h * SS / 2 + SS), text, font=font(f.path, f.size * SS), fill=fg, anchor="mm")
+    return im.resize((w, h), Image.LANCZOS)
 
 
 # ---------- ses ----------
 def tone(f, dur, vol=0.3, decay=8.0):
     t = np.arange(int(dur * SR)) / SR; return (np.sin(2 * np.pi * f * t) * np.exp(-t * decay) * vol).astype(np.float32)
-
-
-def tick(): return tone(1800, 0.04, 0.35, 120) + tone(900, 0.04, 0.2, 80)
+def click():
+    n = int(0.035 * SR); t = np.arange(n) / SR
+    return (np.random.default_rng(1).standard_normal(n) * np.exp(-t * 260) * 0.22 + np.sin(2 * np.pi * 2400 * t) * np.exp(-t * 180) * 0.16).astype(np.float32)
+def whoosh(dur=0.9):
+    n = int(dur * SR); t = np.arange(n) / SR; x = np.random.default_rng(2).standard_normal(n).astype(np.float32)
+    return (np.convolve(x, np.ones(18) / 18, "same") * np.sin(np.pi * t / dur) ** 2 * 0.5).astype(np.float32)
+def chord(fs, dur=1.2, vol=0.16): return sum(tone(f, dur, vol, 2.5) + tone(f * 2, dur, vol * 0.3, 4) for f in fs)
+def flip(): return tone(1500, 0.06, 0.16, 60) + tone(700, 0.06, 0.12, 40)
 
 
 def voice(text, lang):
@@ -145,106 +301,191 @@ def voice(text, lang):
 
 
 # ---------- video ----------
-def render(tur, out, lang="tr", seed=None):
+def build(tur, lang="tr", seed=None):
+    """Kare üretici ve ses döndürür: (frame_fn, total, mix)."""
     T = TXT[lang]; letters = ALFABE[lang]; h = up(tur["harf"], lang); ans = up(tur["cevap"], lang)
-    rng = random.Random(seed if seed is not None else hash(ans) & 0xffff)
-    n = len(letters); target = letters.index(h)
-    # zamanlama
+    rng = random.Random(seed if seed is not None else sum(map(ord, ans)))
+    n = len(letters); step = 360 / n; target = letters.index(h)
     v_letter = voice(T["letter"].format(h=h), lang); v_q = voice(tur["soru"], lang)
     v_ans = voice(f'{T["ans"]}: {tur["cevap"]}. {tur.get("bilgi", "")}'.strip(), lang); v_end = voice(T["end"], lang)
-    t_spin0, t_spin1 = 1.2, 5.6
-    t_land = t_spin1; t_q = t_land + max(1.4, len(v_letter) / SR + 0.3)
-    t_tiles = t_q + max(2.6, len(v_q) / SR + 0.4)
-    letter_idx = [i for i, c in enumerate(ans) if c != " "]
-    order = [i for i in letter_idx if i != 0]; rng.shuffle(order)
-    reveal = order[:max(0, len(order) - 2)]  # son 2 harf kapalı kalır
-    step = 1.1; t_think = t_tiles + 0.8 + len(reveal) * step; t_ans = t_think + 1.6
-    t_end = t_ans + max(3.0, len(v_ans) / SR + 0.6); total = t_end + max(2.4, len(v_end) / SR + 0.8)
-    # çark açısı: başlangıç rastgele, hedef dilim yukarıda
-    a_end = target * 360 / n + rng.uniform(-0.3, 0.3) * 360 / n
-    a_start = a_end - 360 * rng.choice([5, 6]) - rng.uniform(0, 360)
+
+    t_spin0, t_spin1 = 1.3, 6.3
+    t_land = t_spin1; t_q = t_land + max(1.6, len(v_letter) / SR + 0.5)
+    t_tiles = t_q + max(2.4, len(v_q) / SR + 0.3)
+    idxs = [i for i, c in enumerate(ans) if c != " "]
+    order = [i for i in idxs if i != 0]; rng.shuffle(order); reveal = order[:max(0, len(order) - 2)]
+    t_r0 = t_tiles + 0.9; stepr = 1.05; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 1.8
+    t_end = t_ans + max(3.4, len(v_ans) / SR + 0.8); total = t_end + max(2.6, len(v_end) / SR + 0.9)
+
+    a_end = target * step + rng.uniform(-0.28, 0.28) * step
+    a_start = a_end - 360 * rng.choice([5, 6]) - rng.uniform(40, 300)
     def ang(t):
-        if t < t_spin0: return a_start
+        if t < t_spin0: return a_start + 8 * math.sin(ease(t / t_spin0) * math.pi)
         if t >= t_spin1: return a_end
-        x = (t - t_spin0) / (t_spin1 - t_spin0); return a_start + (a_end - a_start) * (1 - (1 - x) ** 3.2)
+        x = (t - t_spin0) / (t_spin1 - t_spin0); return a_start + (a_end - a_start) * (1 - (1 - x) ** 3.6)
+    pegs = []; prev = None
+    for i in range(int((t_spin1 - t_spin0) * 240) + 1):
+        t = t_spin0 + i / 240; s = math.floor((ang(t) + step / 2) / step)
+        if prev is not None and s != prev: pegs.append(t)
+        prev = s
 
-    bg = make_bg(); wheel = make_wheel(letters); wh = np.asarray(wheel); ws = wheel.width; ptr = pointer(); CAP = cap()
-    WY = 420  # çark merkezinin y'si (dönüş sırasında)
-    title = text_layer([(T["title"], font(F_BOLD, 96), ORANGE)])
-    hook = text_layer([(T["hook"], font(F_BOLD, 58), WHITE)])
-    big = lambda: text_layer([(h, font(F_BOLD, 300), ORANGE)])
-    BIG = big()
-    qlay = text_layer([(T["q"].format(h=h), font(F_REG, 44), SOFT), (tur["soru"], font(F_BOLD, 64), WHITE)])
-    think = text_layer([(T["think"], font(F_BOLD, 80), ORANGE)])
-    fact = text_layer([(tur.get("bilgi", ""), font(F_REG, 44), SOFT)]) if tur.get("bilgi") else None
-    end = text_layer([(T["end"], font(F_BOLD, 70), WHITE), (T["end2"].replace(" 👇", ""), font(F_REG, 50), ORANGE)])
-    tile_cache = {}
+    bg = make_bg(); rays = make_rays(); disc = make_disc(letters); fstat = make_frame_static(); shadow = make_shadow()
+    b_off, b_on = bulb_sprites(); ptr = make_pointer(); card = letter_card(h)
+    brand = to_np(pill(T["brand"], font(F_BOLD, 32), (255, 255, 255), NAVY))
+    title = to_np(gradient_text(T["title"], font(F_ANTON, 118), (255, 238, 170), (255, 140, 20), stroke=4, glow=(255, 110, 10)))
+    hook = to_np(text_block([(T["hook"], font(F_BOLD, 60), WHITE)]))
+    qtxt = text_block([(tur["soru"], font(F_BOLD, 56), WHITE)], maxw=840)
+    qpan = glass_panel(960, qtxt.height + 80); qpan.alpha_composite(qtxt.crop((60, 0, 1020, qtxt.height)), (30, 30 + 60))
+    QP = to_np(qpan)
+    chip = to_np(pill(T["chip"].format(h=h), font(F_BOLD, 36), ORANGE, WHITE))
+    think = to_np(gradient_text(T["think"], font(F_ANTON, 110), (255, 238, 170), (255, 130, 20), stroke=3, glow=(255, 100, 10)))
+    factL = to_np(text_block([(tur.get("bilgi", ""), font(F_REG, 44), SOFT)], maxw=880)) if tur.get("bilgi") else None
+    endL = to_np(text_block([(T["end"], font(F_BOLD, 72), WHITE)]))
+    endP = to_np(pill(T["end2"], font(F_BOLD, 44), ORANGE, WHITE))
+    mascot = to_np(Image.open(A("mascot.png")).convert("RGBA").resize((150, 150), Image.LANCZOS))
 
-    def rot_wheel(a, scale):
-        M = cv2.getRotationMatrix2D((ws / 2, ws / 2), a, scale)
-        return cv2.warpAffine(wh, M, (ws, ws), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0))
+    words = ans.split(" "); maxw = max(len(w) for w in words)
+    size = int(min(104, (940 - 12 * (maxw - 1)) / maxw)); gap = 12
+    pos = {}; row_y = 0; k = 0
+    for w_ in words:
+        x0 = (W - (len(w_) * (size + gap) - gap)) / 2
+        for j in range(len(w_)): pos[k] = (x0 + j * (size + gap), row_y); k += 1
+        k += 1; row_y += size + 26
+    board_h = row_y - 26; faces = {i: tile_faces(ans[i], size) for i in idxs}
+    rev_t = {0: t_tiles + 0.25}; rev_t.update({i: t_r0 + j * stepr for j, i in enumerate(reveal)})
+
+    crng = np.random.default_rng(7); NC = 150
+    cv0 = np.stack([crng.uniform(-900, 900, NC), crng.uniform(-1600, -500, NC)], 1)
+    ccol = [PALETTE[i % 6] for i in range(NC)]; cspin = crng.uniform(-14, 14, NC); csz = crng.uniform(10, 20, NC)
+    def confetti(f, t, t0, ox, oy):
+        dt = t - t0
+        if dt < 0 or dt > 2.6: return
+        fade = max(0.0, 1 - dt / 2.6)
+        for i in range(NC):
+            x, y = ox + cv0[i, 0] * dt, oy + cv0[i, 1] * dt + 1500 * dt * dt
+            if not (0 <= x < W and 0 <= y < H): continue
+            a = cspin[i] * dt; s = csz[i]; ca, sa = math.cos(a) * s, math.sin(a) * s * 0.5
+            pts = np.array([[x - ca, y - sa], [x + sa * 0.6, y - ca * 0.3], [x + ca, y + sa], [x - sa * 0.6, y + ca * 0.3]], np.int32)
+            cv2.fillConvexPoly(f, pts, tuple(int(c * fade + 20 * (1 - fade)) for c in ccol[i][::-1]), cv2.LINE_AA)
+
+    o = (G - D) // 2; NB = 30; rb = D / 2 + RIM / 2
+    bpos = [(int(G / 2 + rb * math.cos(math.radians(i * 360 / NB - 90)) - 45), int(G / 2 + rb * math.sin(math.radians(i * 360 / NB - 90)) - 45)) for i in range(NB)]
+    fal = fstat[..., 3:4].astype(np.float32) / 255
+
+    def wheel_group(t):
+        a = ang(t); da = abs(ang(t + 1 / FPS) - a); kb = int(min(7, max(1, da / 3))); c = (D / 2, D / 2)
+        if kb == 1: dr = cv2.warpAffine(disc, cv2.getRotationMatrix2D(c, a, 1.0), (D, D), flags=cv2.INTER_LINEAR)
+        else:
+            acc = np.zeros((D, D, 4), np.float32)
+            for j in range(kb): acc += cv2.warpAffine(disc, cv2.getRotationMatrix2D(c, a - da * j / kb, 1.0), (D, D), flags=cv2.INTER_LINEAR)
+            dr = (acc / kb).astype(np.uint8)
+        grp = np.zeros((G, G, 4), np.uint8); grp[o:o + D, o:o + D] = dr
+        grp[..., :3] = (grp[..., :3] * (1 - fal) + fstat[..., :3] * fal).astype(np.uint8); grp[..., 3] = np.maximum(grp[..., 3], fstat[..., 3])
+        for i, (xi, yi) in enumerate(bpos):
+            if t < t_land: on = (i + int(t * 10)) % 3 == 0
+            elif t < t_land + 2: on = int((t - t_land) * 6) % 2 == 0
+            else: on = (i + int(t * 4)) % 2 == 0
+            spr = b_on if on else b_off; sub = grp[yi:yi + 90, xi:xi + 90]; al = spr[..., 3:4].astype(np.float32) / 255
+            sub[..., :3] = (sub[..., :3] * (1 - al) + spr[..., :3] * al).astype(np.uint8); sub[..., 3] = np.maximum(sub[..., 3], spr[..., 3])
+        return grp
+
+    QY = 810
 
     def frame(t):
         f = bg.copy()
-        # çark: dönüşte büyük ve ortada, harf geldikten sonra küçülüp yukarı çıkar
-        k = ease((t - t_q) / 0.6); sc = 1.0 - 0.55 * k; cy = 760 - 280 * k
-        rw = Image.fromarray(rot_wheel(ang(t), sc))
-        comp(f, rw, W // 2 - ws // 2, int(cy - ws / 2))
-        cp = CAP.resize((int(CAP.width * sc), int(CAP.height * sc))); comp(f, cp, W // 2 - cp.width // 2, int(cy - cp.height / 2))
-        comp(f, ptr, W // 2 - 60, int(cy - ws / 2 * sc) - 70)
-        comp(f, title, 0, 60)
-        if t < t_land: comp(f, hook, 0, 1450, ease(t / 0.5))
-        if t_land <= t < t_q + 0.6:  # büyük harf
-            kk = ease((t - t_land) / 0.35); comp(f, BIG, 0, 1300, kk)
-        if t >= t_q:
-            kq = ease((t - t_q) / 0.4); comp(f, qlay, 0, 760 + int((1 - kq) * 40), kq)
+        kw = ease((t - t_q) / 0.7); sc = 1.0 - 0.52 * kw; cx, cy = W / 2, 900 - 330 * kw
+        if t_land <= t < t_land + 0.28: sc *= 1 + 0.05 * math.sin((t - t_land) / 0.28 * math.pi)
+        rr = cv2.warpAffine(rays, cv2.getRotationMatrix2D((210, 210), t * 9, 1.0), (420, 420))
+        RS = int(1750 * sc); inten = 1.0 + 0.8 * max(0.0, 1 - abs(t - t_land - 0.3) / 1.0)
+        add_glow(f, np.clip(cv2.resize(rr, (RS, RS)) * inten, 0, 255).astype(np.uint8), cx - RS / 2, cy - RS / 2)
+        sh = scaled(shadow, sc); comp(f, sh, cx - sh.shape[1] / 2, cy - sh.shape[0] / 2 + 20 * sc, 0.8)
+        grp = scaled(wheel_group(t), sc); comp(f, grp, cx - grp.shape[1] / 2, cy - grp.shape[0] / 2)
+        kick = sum(math.exp(-(t - p) * 22) for p in pegs if 0 <= t - p < 0.3); wob = min(24, kick * 16); P = ptr
+        if wob > 0.5: P = cv2.warpAffine(ptr, cv2.getRotationMatrix2D((85, 12), -wob, 1.0), (ptr.shape[1], ptr.shape[0]), flags=cv2.INTER_LINEAR)
+        P = scaled(P, max(0.55, sc)); comp(f, P, cx - P.shape[1] / 2, cy - (D / 2 + RIM) * sc - P.shape[0] * 0.58)
+        comp(f, brand, W / 2 - brand.shape[1] / 2, 44); TL = scaled(title, 1.0 - 0.32 * kw); comp(f, TL, W / 2 - TL.shape[1] / 2, 80)
+        if t < t_land: comp(f, hook, 0, 1490, ease((t - 0.2) / 0.5))
+        if t >= t_land:
+            s1 = 0.2 + 0.8 * ease_back((t - t_land) / 0.45); mv = ease((t - t_q) / 0.6); s = s1 * (1 - 0.66 * mv)
+            C = scaled(card, s); xc = W / 2 + (850 - W / 2) * mv; yc = 1490 + (QY + 20 - 1490) * mv
+            if t >= t_q: kq = ease((t - t_q - 0.2) / 0.45); comp(f, QP, 30, QY + int((1 - kq) * 50), kq); comp(f, chip, 90, QY + 22 + int((1 - kq) * 50), kq)
+            comp(f, C, xc - C.shape[1] / 2, yc - C.shape[0] / 2)
+            confetti(f, t, t_land, cx, cy - D / 2)
+        by = QY + QP.shape[0] + 30
         if t >= t_tiles:
-            nshow = 0 if t < t_tiles + 0.8 else min(len(reveal), int((t - t_tiles - 0.8) / step) + 1)
-            done = t >= t_ans
-            key = (nshow, done)
-            if key not in tile_cache: tile_cache[key] = tiles(ans, {0, *reveal[:nshow]}, done)
-            comp(f, tile_cache[key], 0, 1180, ease((t - t_tiles) / 0.4))
-            if t_tiles + 0.8 <= t < t_ans:  # süre çubuğu
-                frac = 1 - (t - t_tiles - 0.8) / (t_ans - t_tiles - 0.8)
-                cv2.rectangle(f, (90, 1140), (90 + int(900 * frac), 1152), ORANGE[::-1], -1)
-        if t_think <= t < t_ans: comp(f, think, 0, 1450, ease((t - t_think) / 0.3))
-        if t_ans <= t < t_end and fact: comp(f, fact, 0, 1480, ease((t - t_ans - 0.4) / 0.4))
-        if t >= t_end: comp(f, end, 0, 1480, ease((t - t_end) / 0.4))
+            kb = ease((t - t_tiles) / 0.4)
+            for i in idxs:
+                x0, y0 = pos[i]; fc = faces[i]; tr = rev_t.get(i); state = "closed"; sy = 1.0
+                if t >= t_ans:
+                    dd = t - t_ans - 0.06 * idxs.index(i)
+                    if dd < 0: state = "open"
+                    else: state = "open" if dd < 0.15 else "done"; sy = abs(math.cos(min(1, dd / 0.3) * math.pi)) if dd < 0.3 else 1.0
+                elif tr is not None and t >= tr:
+                    dd = t - tr; state = "open" if dd >= 0.13 else "closed"; sy = abs(math.cos(min(1, dd / 0.26) * math.pi)) if dd < 0.26 else 1.0
+                L = fc[state]; yoff = 0
+                if sy < 0.999:
+                    nh = max(1, int(L.shape[0] * sy)); yoff = (L.shape[0] - nh) / 2; L = cv2.resize(L, (L.shape[1], nh), interpolation=cv2.INTER_LINEAR)
+                comp(f, L, x0 - 12, by + y0 - 12 + yoff + (1 - kb) * 40, kb)
+            if t_r0 <= t < t_ans:
+                frac = 1 - (t - t_r0) / (t_ans - t_r0); x1 = int(110 + 860 * frac); yb = int(by + board_h + 34)
+                cv2.rectangle(f, (110, yb), (970, yb + 12), (70, 45, 30), -1, cv2.LINE_AA)
+                cv2.rectangle(f, (110, yb), (x1, yb + 12), (26, 107, 255) if frac > 0.3 else (60, 60, 240), -1, cv2.LINE_AA)
+                cv2.circle(f, (x1, yb + 6), 12, (190, 235, 255), -1, cv2.LINE_AA)
+        ybot = int(by + board_h + 90)
+        if t_think <= t < t_ans:
+            p = 1 + 0.04 * math.sin((t - t_think) * 10); x = (t - t_think) / 0.35
+            L = scaled(think, max(0.05, p * (ease_back(x) if x < 1 else 1))); comp(f, L, W / 2 - L.shape[1] / 2, ybot)
+        if t_ans <= t < t_end and factL is not None: comp(f, factL, 0, ybot + 10, ease((t - t_ans - 0.5) / 0.4))
+        if t >= t_ans: confetti(f, t, t_ans + 0.3, W / 2, by + board_h / 2)
+        if t >= t_end:
+            ke = ease((t - t_end) / 0.4); comp(f, endL, 0, ybot, ke)
+            comp(f, mascot, 200, ybot + 110, ke); comp(f, endP, 380, ybot + 150, ke)
         return f
 
-    # ses
     N = int(total * SR); mix = np.zeros(N, np.float32)
-    def put(x, at):
-        i = int(at * SR); mix[i:i + len(x)] += x[:max(0, N - i)]
-    last = None
-    for i in range(int((t_spin1 - t_spin0) * FPS) + 1):
-        t = t_spin0 + i / FPS; s = int(((ang(t) - a_end) / (360 / n)))
-        if last is not None and s != last: put(tick(), t)
-        last = s
-    put(tone(660, 0.5, 0.3, 5) + tone(990, 0.5, 0.2, 5), t_land)
-    put(v_letter, t_land + 0.15); put(v_q, t_q + 0.2)
-    for j in range(len(reveal)): put(tone(1200, 0.08, 0.2, 30), t_tiles + 0.8 + j * step)
-    put(tone(523, 0.25, 0.25, 6), t_ans); put(tone(784, 0.4, 0.25, 5), t_ans + 0.12); put(v_ans, t_ans + 0.4); put(v_end, t_end + 0.2)
+    def put(x, at, g=1.0):
+        i = int(at * SR)
+        if i < N: mix[i:i + len(x)] += x[:N - i] * g
+    put(whoosh(1.0), t_spin0 - 0.2, 0.8)
+    for p in pegs: put(click(), p)
+    put(chord([523.25, 659.25, 783.99]), t_land); put(tone(1046, 0.6, 0.12, 4), t_land + 0.08)
+    put(v_letter, t_land + 0.35); put(whoosh(0.5), t_q, 0.5); put(v_q, t_q + 0.4)
+    for tr in rev_t.values(): put(flip(), tr)
+    put(chord([523.25, 659.25, 783.99, 1046.5], 1.6, 0.14), t_ans); put(v_ans, t_ans + 0.5); put(v_end, t_end + 0.25)
     try:
         sys.path.insert(0, HERE); import music2
         mus = music2.render("yarisma", total + 1, seed=rng.randint(0, 999))[:N].astype(np.float32)
         if mus.ndim > 1: mus = mus.mean(1)
-        mix += mus / max(1e-6, np.abs(mus).max()) * 0.1
+        mus = mus / max(1e-6, np.abs(mus).max()) * 0.12; duck = np.ones(N, np.float32)
+        for v, at in ((v_letter, t_land + 0.35), (v_q, t_q + 0.4), (v_ans, t_ans + 0.5), (v_end, t_end + 0.25)):
+            i = int(at * SR); duck[i:i + len(v)] = 0.45
+        mix[:len(mus)] += mus * np.convolve(duck, np.ones(4410) / 4410, "same")[:len(mus)]
     except Exception as e:
         print("[müzik]", e)
+    fade = int(0.8 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
     mix = np.clip(mix / max(1.0, np.abs(mix).max() / 0.95), -1, 1)
+    return frame, total, mix
 
+
+def render(tur, out, lang="tr", seed=None):
+    frame, total, mix = build(tur, lang, seed)
     tmp = out + ".tmp.mp4"; wav = out + ".wav"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     for i in range(int(total * FPS)): p.stdin.write(frame(i / FPS).tobytes())
     p.stdin.close(); p.wait()
     with wave.open(wav, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", out], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
     os.remove(tmp); os.remove(wav)
     return total
 
 
 if __name__ == "__main__":
     tur = json.load(open(sys.argv[1], encoding="utf-8")); lang = sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else "tr"
-    print(render(tur, sys.argv[2], lang))
+    if "--kare" in sys.argv:  # geliştirme: yalnız seçili anların kareleri
+        frame, total, _ = build(tur, lang)
+        for s in sys.argv[sys.argv.index("--kare") + 1].split(","):
+            cv2.imwrite(f"{sys.argv[2]}_{s}.jpg", frame(float(s)), [cv2.IMWRITE_JPEG_QUALITY, 92])
+        print(total)
+    else:
+        print(render(tur, sys.argv[2], lang))
