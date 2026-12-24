@@ -299,6 +299,33 @@ def voice(text, lang):
     return np.zeros(int(len(text) / 14 * SR), np.float32)
 
 
+# ---------- çark fiziği ----------
+def spin_physics(step, rng, hz=600):
+    """Sürtünmeli çark + çivi/ibre yayı. Çivi ibreye değdiği pencerede direnç uygular; yavaş giderken
+    çivi geçişleri belirgin biçimde frenler (tık… tık… tıkk), yetmezse çark geri yaylanıp dilimde durur."""
+    w = 0.38 * step; k = 1700.0 / (w * w); fr, visc = 6.0, 0.5
+    def run(w0):
+        th, om, dt = 0.0, w0, 1.0 / hz; TH, DF, PG = [], [], []; t = 0.0; still = 0
+        while t < 20:
+            p = (th + step / 2) % step; d = (p - (step - w)) / w if p > step - w else 0.0
+            acc = -fr * (1 if om > 0 else -1 if om < 0 else 0) - visc * om - k * w * d
+            om_n = om + acc * dt; th_n = th + om_n * dt
+            if math.floor((th_n + step / 2) / step) > math.floor((th + step / 2) / step): PG.append(t)
+            th, om = th_n, om_n; t += dt; TH.append(th); DF.append(d)
+            if abs(om) < 0.6 and k * w * d <= fr * 1.05: still += 1
+            else: still = 0
+            if still > hz * 0.15: break
+        return TH, DF, PG, t
+    best, score = None, -1e9
+    for w0 in np.linspace(350, 1600, 160):   # en heyecanlı doğal bitiş: son çivi geçişleri belirgin uzasın
+        TH, DF, PG, T = run(w0 * rng.uniform(0.995, 1.005))
+        if len(PG) < 4 or not (6.0 <= T <= 9.5): continue
+        sc_ = (PG[-1] - PG[-2]) + 0.5 * (PG[-2] - PG[-3]) - 0.4 * max(0.0, T - PG[-1] - 1.2)
+        if sc_ > score: best, score = (TH, DF, PG, T), sc_
+    TH, DF, PG, T = best
+    return {"th": TH, "defl": DF, "pegs": PG, "T": T, "hz": hz}
+
+
 # ---------- video ----------
 def build(tur, lang="tr", seed=None):
     """Kare üretici ve ses döndürür: (frame_fn, total, mix)."""
@@ -308,34 +335,25 @@ def build(tur, lang="tr", seed=None):
     v_letter = voice(T["letter"].format(h=h), lang); v_q = voice(tur["soru"], lang)
     v_ans = voice(f'{T["ans"]}: {tur["cevap"]}. {tur.get("bilgi", "")}'.strip(), lang); v_end = voice(T["end"], lang)
 
-    t_spin0, t_spin1 = 1.3, 10.3   # uzun dönüş; son 3 dilim tek tek
+    t_spin0 = 1.3
+    sim = spin_physics(step, rng)                  # gerçekçi dönüş: sürtünme + çivilerin ibreyi itmesi
+    t_spin1 = t_spin0 + sim["T"]
     t_land = t_spin1; t_q = t_land + max(1.6, len(v_letter) / SR + 0.5)
     t_tiles = t_q + max(2.4, len(v_q) / SR + 0.3)
     idxs = [i for i, c in enumerate(ans) if c != " "]
     order = [i for i in idxs if i != 0]; rng.shuffle(order); reveal = order[:max(0, len(order) - 2)]
-    t_r0 = t_tiles + 1.6; stepr = 1.7; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 3.2
+    t_r0 = t_tiles + 1.1; stepr = 1.3; t_think = t_r0 + len(reveal) * stepr; t_ans = t_think + 3.2
     t_end = t_ans + max(3.4, len(v_ans) / SR + 0.8); total = t_end + max(2.6, len(v_end) / SR + 0.9)
 
-    a_end = target * step + rng.uniform(-0.22, 0.22) * step
-    a_start = a_end - 360 * rng.choice([6, 7]) - rng.uniform(40, 300)
-    CREEP = [0.75, 1.05, 1.5]                     # son üç dilim: her biri bir öncekinden yavaş (tık… tık… tıkk)
-    t_a = t_spin1 - sum(CREEP); a_mid = a_end - len(CREEP) * step
+    C = round((target * step - sim["th"][-1]) / step) * step   # son durak hedef harfte (dilim içi konum fizikten)
+    a_end = sim["th"][-1] + C
     def ang(t):
-        if t < t_spin0: return a_start + 8 * math.sin(ease(t / t_spin0) * math.pi)
-        if t >= t_spin1: return a_end
-        if t < t_a:
-            x = (t - t_spin0) / (t_a - t_spin0); return a_start + (a_mid - a_start) * (1 - (1 - x) ** 3.2)
-        t0 = t_a; a0 = a_mid
-        for d in CREEP:
-            if t < t0 + d:
-                x = (t - t0) / d; return a0 + step * (0.5 - 0.5 * math.cos(math.pi * x)) ** 1.15
-            t0 += d; a0 += step
-        return a_end
-    pegs = []; prev = None
-    for i in range(int((t_spin1 - t_spin0) * 240) + 1):
-        t = t_spin0 + i / 240; s = math.floor((ang(t) + step / 2) / step)
-        if prev is not None and s != prev: pegs.append(t)
-        prev = s
+        if t < t_spin0: return C - 10 * math.sin(ease(t / t_spin0) * math.pi)   # kısa geri kurulma
+        k_ = min(len(sim["th"]) - 1, int((t - t_spin0) * sim["hz"])); return sim["th"][k_] + C
+    def bend(t):
+        if t < t_spin0 or t >= t_spin1: return 0.0
+        return sim["defl"][min(len(sim["defl"]) - 1, int((t - t_spin0) * sim["hz"]))]
+    pegs = [t_spin0 + x for x in sim["pegs"]]
 
     bg = make_bg(); rays = make_rays(); disc = make_disc(letters); fstat = make_frame_static(); shadow = make_shadow()
     b_off, b_on = bulb_sprites(); ptr = make_pointer(); card = letter_card(h)
@@ -409,8 +427,9 @@ def build(tur, lang="tr", seed=None):
         add_glow(f, np.clip(cv2.resize(rr, (RS, RS)) * inten, 0, 255).astype(np.uint8), cx - RS / 2, cy - RS / 2)
         sh = scaled(shadow, sc); comp(f, sh, cx - sh.shape[1] / 2, cy - sh.shape[0] / 2 + 20 * sc, 0.8)
         grp = scaled(wheel_group(t), sc); comp(f, grp, cx - grp.shape[1] / 2, cy - grp.shape[0] / 2)
-        kick = sum(math.exp(-(t - p) * 22) for p in pegs if 0 <= t - p < 0.3); wob = min(24, kick * 16); P = ptr
-        if wob > 0.5: P = cv2.warpAffine(ptr, cv2.getRotationMatrix2D((85, 12), -wob, 1.0), (ptr.shape[1], ptr.shape[0]), flags=cv2.INTER_LINEAR)
+        rel = sum(math.exp(-(t - p) * 18) * math.cos((t - p) * 40) for p in pegs if 0 <= t - p < 0.35)  # bırakınca geri yaylanma
+        wob = 30 * bend(t) + 10 * rel; P = ptr
+        if abs(wob) > 0.5: P = cv2.warpAffine(ptr, cv2.getRotationMatrix2D((85, 12), -wob, 1.0), (ptr.shape[1], ptr.shape[0]), flags=cv2.INTER_LINEAR)
         P = scaled(P, max(0.55, sc)); comp(f, P, cx - P.shape[1] / 2, cy - (D / 2 + RIM) * sc - P.shape[0] * 0.58)
         comp(f, brand, W / 2 - brand.shape[1] / 2, 44); TL = scaled(title, 1.0 - 0.32 * kw); comp(f, TL, W / 2 - TL.shape[1] / 2, 80)
         if t < t_land: comp(f, hook, 0, 1490, ease((t - 0.2) / 0.5))
@@ -468,8 +487,9 @@ def build(tur, lang="tr", seed=None):
         i = int(at * SR)
         if i < N: mix[i:i + len(x)] += x[:N - i] * g
     put(whoosh(1.0), t_spin0 - 0.2, 0.8)
-    for j, p in enumerate(pegs): put(click(), p, 1.0 if j < len(pegs) - 1 else 1.9)
-    put(tone(140, 0.25, 0.35, 10), pegs[-1] if pegs else t_land)  # son çivide tok vuruş
+    for j, p in enumerate(pegs):  # yavaşladıkça tık sesi belirginleşir
+        gap_ = (p - pegs[j - 1]) if j else 0.05; put(click(), p, min(1.8, 0.8 + gap_ * 2.5))
+    put(tone(140, 0.25, 0.3, 10), t_land)  # durunca tok vuruş
     for k_ in range(3): put(tone(880 if k_ < 2 else 1320, 0.12, 0.22, 25), t_think + k_ * (t_ans - t_think) / 3)
     nr = int((t_ans - t_think) * SR); tt_ = np.arange(nr) / SR
     roll = np.random.default_rng(5).standard_normal(nr).astype(np.float32) * (0.5 + 0.5 * np.sin(2 * np.pi * 22 * tt_)) ** 4 * np.linspace(0.02, 0.16, nr)
