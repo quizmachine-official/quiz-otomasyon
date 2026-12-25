@@ -63,6 +63,11 @@
    "channel": "tr",
    "at": "2026-12-25T12:44:50.783757+03:00",
    "commented": "2026-12-25T12:52:54.886046+03:00"
+  },
+  "instagram:tr:story:2026-12-25T14:00:00+03:00": {
+   "id": "18500517577128771",
+   "channel": "tr",
+   "at": "2026-12-25T14:28:15.198735+03:00"
   }
  },
  "errors": [
@@ -71,7 +76,8 @@
   "youtube:tr:video:2026-12-25T12:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
   "youtube:tr:short:2026-12-25T14:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
   "youtube:tr:short:2026-12-25T16:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
-  "instagram:tr:carousel:2026-12-25T12:00:00+03:00: Instagram API hatası 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Dahili bir sunucu hatası oluştu. Lütfen daha sonra tekrar deneyin.\",\"error_user_title\":\"Genel Dahili Hata\",\"fbtrace_id\":\"Asb1YMGHdXRY9gcLzoi7xFR\"}}"
+  "instagram:tr:carousel:2026-12-25T12:00:00+03:00: Instagram API hatası 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Dahili bir sunucu hatası oluştu. Lütfen daha sonra tekrar deneyin.\",\"error_user_title\":\"Genel Dahili Hata\",\"fbtrace_id\":\"Asb1YMGHdXRY9gcLzoi7xFR\"}}",
+  "instagram:tr:carousel:2026-12-25T12:00:00+03:00: Instagram API hatası 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Dahili bir sunucu hatası oluştu. Lütfen daha sonra tekrar deneyin.\",\"error_user_title\":\"Genel Dahili Hata\",\"fbtrace_id\":\"AWJ_jRsVoKlmEcfQAD_slNb\"}}"
  ],
  "cancelled": false
 }
