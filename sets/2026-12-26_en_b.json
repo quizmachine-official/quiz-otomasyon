@@ -44,7 +44,7 @@
    "a": 1,
    "why": "The Giza pyramids are about 4,500 years old.",
    "lvl": "easy",
-   "img": "Sand dune",
+   "img": "Great Pyramid of Giza",
    "bubble_ask": "Fasten your seat belts!",
    "bubble_reveal": "The pharaohs win easily!"
   },
@@ -58,8 +58,7 @@
    ],
    "a": 0,
    "why": "World War I lasted from 1914 to 1918.",
-   "lvl": "easy",
-   "img": "War memorial"
+   "lvl": "easy"
   },
   {
    "q": "Which happened first?",
@@ -72,7 +71,7 @@
    "a": 2,
    "why": "The Declaration of Independence was adopted in 1776.",
    "lvl": "easy",
-   "img": "Quill"
+   "img": "Independence Hall"
   },
   {
    "q": "Which happened first?",
@@ -85,7 +84,7 @@
    "a": 2,
    "why": "The big dinosaurs died out about 66 million years ago.",
    "lvl": "easy",
-   "img": "Ammonite"
+   "img": "Sue (dinosaur)"
   },
   {
    "q": "Which empire rose first?",
@@ -98,7 +97,7 @@
    "a": 2,
    "why": "Augustus became the first Roman emperor in 27 BC.",
    "lvl": "easy",
-   "img": "Ancient map"
+   "img": "Colosseum"
   },
   {
    "q": "Which space milestone came first?",
@@ -111,7 +110,7 @@
    "a": 2,
    "why": "Sputnik 1 went into orbit on 4 October 1957.",
    "lvl": "easy",
-   "img": "Baikonur Cosmodrome"
+   "img": "Sputnik 1 replica"
   },
   {
    "q": "Which revolution came first?",
@@ -124,7 +123,7 @@
    "a": 1,
    "why": "The French Revolution began in 1789.",
    "lvl": "easy",
-   "img": "Cannon"
+   "img": "Storming of the Bastille"
   },
   {
    "q": "Which ruler lived first?",
@@ -136,8 +135,7 @@
    ],
    "a": 1,
    "why": "Alexander died in 323 BC, over two centuries before Caesar's birth.",
-   "lvl": "easy",
-   "img": "Chess piece"
+   "lvl": "easy"
   },
   {
    "q": "Which happened first?",
@@ -150,7 +148,7 @@
    "a": 2,
    "why": "The Great Fire burned in 1666.",
    "lvl": "easy",
-   "img": "Old newspaper"
+   "img": "Monument to the Great Fire of London"
   },
   {
    "q": "Which US president served first?",
@@ -163,7 +161,7 @@
    "a": 2,
    "why": "Jefferson was the third US president.",
    "lvl": "easy",
-   "img": "White House",
+   "img": "Monticello",
    "bubble_reveal": "Fun fact: the two Roosevelts were cousins!"
   },
   {
@@ -177,7 +175,7 @@
    "a": 0,
    "why": "She lived about 2,500 years after the pyramid, 2,000 before Apollo.",
    "lvl": "medium",
-   "img": "Alexandria",
+   "img": "Apollo 11 Lunar Module",
    "fact": "Cleopatra ruled Egypt, but her family descended from Ptolemy, a Macedonian Greek general."
   },
   {
@@ -191,7 +189,7 @@
    "a": 2,
    "why": "Suez opened in 1869, Panama in 1914.",
    "lvl": "medium",
-   "img": "Cargo ship"
+   "img": "Suez Canal"
   },
   {
    "q": "Which happened first?",
@@ -204,7 +202,7 @@
    "a": 2,
    "why": "King John sealed Magna Carta in 1215.",
    "lvl": "medium",
-   "img": "Quill"
+   "img": "Magna Carta"
   },
   {
    "q": "Which structure is the oldest?",
@@ -217,7 +215,7 @@
    "a": 3,
    "why": "Göbekli Tepe in Turkey is about 11,500 years old.",
    "lvl": "medium",
-   "img": "Archaeological excavation",
+   "img": "Göbekli Tepe",
    "bubble_ask": "Think older. No, even older!",
    "fact": "Göbekli Tepe was built before pottery or writing, some 6,000 years before Stonehenge."
   },
@@ -231,8 +229,7 @@
    ],
    "a": 3,
    "why": "New Zealand did it in 1893, Switzerland only in 1971.",
-   "lvl": "medium",
-   "img": "Ballot box"
+   "lvl": "medium"
   },
   {
    "q": "Which battle was fought first?",
@@ -245,7 +242,7 @@
    "a": 0,
    "why": "William the Conqueror won at Hastings in 1066.",
    "lvl": "medium",
-   "img": "Medieval sword"
+   "img": "Bayeux Tapestry"
   },
   {
    "q": "Which happened first?",
@@ -258,7 +255,7 @@
    "a": 2,
    "why": "Construction of the Berlin Wall began in August 1961.",
    "lvl": "medium",
-   "img": "Newspaper"
+   "img": "Berlin Wall"
   },
   {
    "q": "Which ended first?",
@@ -271,7 +268,7 @@
    "a": 2,
    "why": "The Western Empire fell in 476, Byzantium in 1453.",
    "lvl": "medium",
-   "img": "Ancient map"
+   "img": "Roman Forum"
   },
   {
    "q": "Which company was founded first?",
@@ -284,7 +281,7 @@
    "a": 0,
    "why": "Nintendo began in 1889 making playing cards.",
    "lvl": "medium",
-   "img": "Playing card",
+   "img": "Hanafuda cards",
    "bubble_reveal": "Older than the Titanic!"
   },
   {
@@ -298,7 +295,7 @@
    "a": 3,
    "why": "Johann Sebastian Bach was born in 1685.",
    "lvl": "medium",
-   "img": "Pipe organ"
+   "img": "St. Thomas Church, Leipzig"
   },
   {
    "q": "Which began first?",
@@ -311,7 +308,7 @@
    "a": 0,
    "why": "Teaching existed at Oxford by 1096; Tenochtitlan dates to 1325.",
    "lvl": "hard",
-   "img": "Library",
+   "img": "Radcliffe Camera",
    "bubble_ask": "Don't trust your gut here!"
   },
   {
@@ -325,7 +322,7 @@
    "a": 2,
    "why": "Harvard dates from 1636, before Newton published his law of gravity.",
    "lvl": "hard",
-   "img": "Lecture hall"
+   "img": "Harvard Yard"
   },
   {
    "q": "Which was patented first?",
@@ -338,7 +335,6 @@
    "a": 3,
    "why": "Alexander Bain's fax forerunner was patented in 1843.",
    "lvl": "hard",
-   "img": "Telegraph",
    "fact": "An early fax-like service linked Paris and Lyon in 1865, years before the telephone."
   },
   {
@@ -352,7 +348,7 @@
    "a": 0,
    "why": "Damascus is among the oldest continuously inhabited cities.",
    "lvl": "hard",
-   "img": "City wall"
+   "img": "Umayyad Mosque"
   },
   {
    "q": "Which of these works came first?",
@@ -365,7 +361,7 @@
    "a": 1,
    "why": "Homer's epic dates from around the 8th century BC.",
    "lvl": "hard",
-   "img": "Old book"
+   "img": "Venetus A"
   },
   {
    "q": "Which was built first?",
@@ -378,7 +374,7 @@
    "a": 3,
    "why": "Stonehenge was begun around 3000 BC.",
    "lvl": "hard",
-   "img": "Megalith"
+   "img": "Stonehenge"
   },
   {
    "q": "Which plague came first?",
@@ -391,7 +387,6 @@
    "a": 1,
    "why": "It struck the Byzantine Empire in 541.",
    "lvl": "expert",
-   "img": "Microscope",
    "bubble_ask": "Expert level, hold on tight!"
   },
   {
@@ -405,7 +400,7 @@
    "a": 0,
    "why": "Marathon 490 BC, Issus 333, Zama 202, Actium 31 BC.",
    "lvl": "expert",
-   "img": "Spear"
+   "img": "Tumulus of Marathon"
   },
   {
    "q": "Which building was begun first?",
@@ -418,7 +413,7 @@
    "a": 2,
    "why": "Angkor Wat dates from the first half of the 12th century.",
    "lvl": "expert",
-   "img": "Stone carving"
+   "img": "Angkor Wat"
   },
   {
    "q": "Which traveller got home first?",
@@ -431,7 +426,6 @@
    "a": 2,
    "why": "Marco Polo was back in Venice in 1295, before Ibn Battuta was born.",
    "lvl": "expert",
-   "img": "Caravanserai",
    "bubble_ask": "Last stop, fold your map!",
    "bubble_reveal": "You can keep the time machine!",
    "fact": "Marco Polo dictated his travels to a fellow prisoner, Rustichello, while jailed in Genoa."

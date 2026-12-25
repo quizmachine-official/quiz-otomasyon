@@ -60,7 +60,7 @@
    "a": 2,
    "why": "An eagle is two under par, a bogey is one over.",
    "lvl": "easy",
-   "img": "Golf course"
+   "img": "Golf ball"
   },
   {
    "q": "In tennis, what word is used for a score of zero?",
@@ -85,8 +85,7 @@
    ],
    "a": 0,
    "why": "A red flag stops the session, yellow warns of danger.",
-   "lvl": "easy",
-   "img": "Racing helmet"
+   "lvl": "easy"
   },
   {
    "q": "What do players hit over the net in badminton?",
@@ -99,7 +98,7 @@
    "a": 3,
    "why": "Traditional shuttlecocks are made with goose feathers.",
    "lvl": "easy",
-   "img": "Badminton court"
+   "img": "Shuttlecock"
   },
   {
    "q": "In baseball, how many strikes make an out?",
@@ -125,7 +124,7 @@
    "a": 0,
    "why": "A puck is made of hard rubber and frozen before games.",
    "lvl": "easy",
-   "img": "Arena"
+   "img": "Ice hockey puck"
   },
   {
    "q": "What is the score for knocking down all ten bowling pins at once?",
@@ -151,7 +150,7 @@
    "a": 3,
    "why": "The NBA has held a Slam Dunk Contest since 1984.",
    "lvl": "easy",
-   "img": "Sports equipment"
+   "img": "Basketball hoop"
   },
   {
    "q": "Which US city hosts the Kentucky Derby?",
@@ -164,7 +163,7 @@
    "a": 2,
    "why": "The horse race is run at Churchill Downs.",
    "lvl": "easy",
-   "img": "Horse racing",
+   "img": "Churchill Downs",
    "bubble_reveal": "And they're off!"
   },
   {
@@ -178,7 +177,7 @@
    "a": 0,
    "why": "It is the only Grand Slam still played on grass.",
    "lvl": "medium",
-   "img": "Strawberries and cream",
+   "img": "Wimbledon Centre Court",
    "fact": "Wimbledon players must wear almost entirely white, right down to the soles of their shoes."
   },
   {
@@ -206,7 +205,7 @@
    "a": 1,
    "why": "That is 3.05 metres, the same height Naismith started with.",
    "lvl": "medium",
-   "img": "Basketball hoop"
+   "img": "Backboard (basketball)"
   },
   {
    "q": "What colour jersey does the Tour de France leader wear?",
@@ -219,7 +218,7 @@
    "a": 1,
    "why": "The yellow jersey is called the 'maillot jaune'.",
    "lvl": "medium",
-   "img": "French Alps road"
+   "img": "Alpe d'Huez"
   },
   {
    "q": "In cricket, what is it called when a batter scores zero?",
@@ -232,7 +231,7 @@
    "a": 3,
    "why": "Getting out first ball is known as a golden duck.",
    "lvl": "medium",
-   "img": "Cricket field"
+   "img": "Cricket ball"
   },
   {
    "q": "How many players does a rugby union team have on the pitch?",
@@ -258,7 +257,7 @@
    "a": 3,
    "why": "They are famous for performing the haka before matches.",
    "lvl": "medium",
-   "img": "Rugby stadium"
+   "img": "Eden Park"
   },
   {
    "q": "Sumo wrestling comes from which country?",
@@ -297,8 +296,7 @@
    ],
    "a": 1,
    "why": "The distance was first run at the 1908 London Olympics.",
-   "lvl": "medium",
-   "img": "Road running"
+   "lvl": "medium"
   },
   {
    "q": "The Ashes is a cricket series between England and which country?",
@@ -311,7 +309,7 @@
    "a": 3,
    "why": "The name comes from a mock newspaper obituary in 1882.",
    "lvl": "hard",
-   "img": "Lord's",
+   "img": "Ashes urn",
    "fact": "The Ashes 'trophy' is a tiny terracotta urn, only about 11 cm (4 inches) tall."
   },
   {
@@ -338,7 +336,6 @@
    "a": 3,
    "why": "Dick Fosbury won Olympic gold with it in 1968.",
    "lvl": "hard",
-   "img": "Athletics track",
    "bubble_reveal": "Flipped it backwards!"
   },
   {
@@ -365,7 +362,7 @@
    "a": 0,
    "why": "It is held at Roland Garros in Paris.",
    "lvl": "hard",
-   "img": "Tennis racket"
+   "img": "Roland Garros clay court"
   },
   {
    "q": "How many events are in a decathlon?",
@@ -378,7 +375,7 @@
    "a": 2,
    "why": "The ten events are spread across two days.",
    "lvl": "hard",
-   "img": "Athletics track"
+   "img": "Decathlon athletics"
   },
   {
    "q": "Volleyball was first given what name in 1895?",
@@ -391,7 +388,7 @@
    "a": 3,
    "why": "William Morgan invented it in Holyoke, Massachusetts.",
    "lvl": "expert",
-   "img": "Volleyball net",
+   "img": "Volleyball ball",
    "bubble_ask": "Expert round, no time-outs!"
   },
   {
@@ -405,7 +402,7 @@
    "a": 3,
    "why": "The uninhabited island lies off the west coast of Scotland.",
    "lvl": "expert",
-   "img": "Curling"
+   "img": "Ailsa Craig"
   },
   {
    "q": "Which driver won five F1 titles in the 1950s?",
@@ -432,7 +429,7 @@
    "a": 0,
    "why": "It began in 1900 as a match between the USA and Britain.",
    "lvl": "expert",
-   "img": "Silver trophy",
+   "img": "Davis Cup trophy",
    "bubble_ask": "Match point!",
    "bubble_reveal": "Game, set and match!"
   }
