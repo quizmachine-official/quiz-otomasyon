@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:21:46.207848+03:00",
+ "updated": "2026-12-25T23:03:38.163138+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,10 +9,101 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 15100,
-    "videos": 77,
+    "views": 15104,
+    "videos": 78,
     "verified": true,
     "list": [
+     {
+      "id": "PDgUG9CObAs",
+      "title": "HANGİSİ ÖNCE? | Zor Seviye Turu #shorts",
+      "published": "2026-12-25T19:30:48Z",
+      "publish_at": "2026-12-26T13:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 35,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=PDgUG9CObAs"
+     },
+     {
+      "id": "zyO5All4gDk",
+      "title": "HANGİSİ ÖNCE? | Orta Seviye Turu #shorts",
+      "published": "2026-12-25T19:30:43Z",
+      "publish_at": "2026-12-26T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 40,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=zyO5All4gDk"
+     },
+     {
+      "id": "CrpNx56YTDA",
+      "title": "Hangisi Önce Oldu? Dünya Tarihi Zaman Çizelgesi Testi 🕰️",
+      "published": "2026-12-25T19:30:28Z",
+      "publish_at": "2026-12-26T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 906,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=CrpNx56YTDA"
+     },
+     {
+      "id": "hloXoxkqWVE",
+      "title": "ZİHİNDEN HESAPLA | Zor Seviye Turu #shorts",
+      "published": "2026-12-25T19:30:01Z",
+      "publish_at": "2026-12-27T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 35,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=hloXoxkqWVE"
+     },
+     {
+      "id": "avYAhIHqTww",
+      "title": "ZİHİNDEN HESAPLA | Orta Seviye Turu #shorts",
+      "published": "2026-12-25T19:29:57Z",
+      "publish_at": "2026-12-26T18:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=avYAhIHqTww"
+     },
+     {
+      "id": "H8j4FWpmmLA",
+      "title": "Zihinden Hesapla: Hesap Makinesiz Kaçını Çözersin? 🧮",
+      "published": "2026-12-25T19:29:49Z",
+      "publish_at": "2026-12-26T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 862,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=H8j4FWpmmLA"
+     },
+     {
+      "id": "9raxzahyJnk",
+      "title": "Kış Testi: Kutuplar ve Soğuk Ülkeler ❄️",
+      "published": "2026-12-25T17:00:08Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 846,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=9raxzahyJnk"
+     },
      {
       "id": "0LHw7ZcMisk",
       "title": "TÜRK EDEBİYATI | Zor Seviye Turu #shorts",
@@ -25,19 +116,6 @@
       "duration": 36,
       "short": true,
       "url": "https://www.youtube.com/watch?v=0LHw7ZcMisk"
-     },
-     {
-      "id": "9raxzahyJnk",
-      "title": "Kış Testi: Kutuplar ve Soğuk Ülkeler ❄️",
-      "published": "2026-12-24T20:04:47Z",
-      "publish_at": "2026-12-25T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 846,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=9raxzahyJnk"
      },
      {
       "id": "Y-o4ZlsWbW8",
@@ -58,7 +136,7 @@
       "published": "2026-12-24T18:45:48Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -123,7 +201,7 @@
       "published": "2026-12-23T21:20:56Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 849,
@@ -656,7 +734,7 @@
       "published": "2026-12-15T16:30:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1010,
+      "views": 1011,
       "likes": 9,
       "comments": 1,
       "duration": 83,
@@ -1031,10 +1109,46 @@
    },
    "instagram": {
     "username": "quizmakinesi",
-    "followers": 5,
+    "followers": 6,
     "following": 0,
-    "posts": 30,
+    "posts": 34,
     "list": [
+     {
+      "id": "18045753308647594",
+      "type": "REELS",
+      "caption": "EMOJİDEN DİZİ BUL · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi",
+      "time": "2026-12-25T19:40:07+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhYjIustYSA/"
+     },
+     {
+      "id": "18657373432015557",
+      "type": "REELS",
+      "caption": "4 soruluk kış testi! Son sorunun cevabını yorumlara yaz ❄️ #quiz #genelkültür #kış #kutupl",
+      "time": "2026-12-25T19:38:35+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhYi9U0t2H-/"
+     },
+     {
+      "id": "17962531020289064",
+      "type": "REELS",
+      "caption": "EMOJİDEN DİZİ BUL · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makines",
+      "time": "2026-12-25T13:53:58+0000",
+      "likes": 4,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhX7hDCJnFe/"
+     },
+     {
+      "id": "17927165055525004",
+      "type": "FEED",
+      "caption": "Kaydır, cevapla, son sayfada kontrol et! ❄️ #quiz #genelkültür #kış #kar",
+      "time": "2026-12-25T13:49:46+0000",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.instagram.com/p/DhX7Cw-kfnE/"
+     },
      {
       "id": "17963006652320667",
       "type": "FEED",
@@ -1076,7 +1190,7 @@
       "type": "REELS",
       "caption": "TÜRK EDEBİYATI · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\n",
       "time": "2026-12-25T07:56:41+0000",
-      "likes": 10,
+      "likes": 12,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhXSoYBsebv/"
      },
@@ -1094,7 +1208,7 @@
       "type": "REELS",
       "caption": "Bu eser kimin? 4 soruda edebiyat bilgini test et, son cevabı yorumlara yaz 📚 #quiz #genelk",
       "time": "2026-12-24T18:02:50+0000",
-      "likes": 9,
+      "likes": 10,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhVzM-rualU/"
      },
@@ -1309,9 +1423,9 @@
    },
    "ypp": {
     "as_of": "2026-12-23",
-    "long_watch_hours_365": 3.5,
-    "long_views_365": 110,
-    "shorts_views_90": 3474,
+    "long_watch_hours_365": 4.4,
+    "long_views_365": 193,
+    "shorts_views_90": 3751,
     "shorts_metric": "engagedViews",
     "videos": {
      "OzRhra-lzZo": {
@@ -1323,8 +1437,8 @@
       "avp": 31.6
      },
      "TKE8xnMwqy4": {
-      "avd": 37,
-      "avp": 45.2
+      "avd": 36,
+      "avp": 45.1
      },
      "QEwy0Fe_98U": {
       "avd": 28,
@@ -1332,15 +1446,15 @@
      },
      "tXunxP_wP-4": {
       "avd": 38,
-      "avp": 46.4
+      "avp": 46.5
      },
      "umLLKMP8zwM": {
       "avd": 40,
-      "avp": 46.9
+      "avp": 46.6
      },
      "75cR-lHyDE4": {
-      "avd": 42,
-      "avp": 50
+      "avd": 41,
+      "avp": 49.8
      },
      "xNSUYZzIInY": {
       "avd": 30,
@@ -1358,29 +1472,45 @@
       "avd": 19,
       "avp": 53.8
      },
+     "Je_1lia9jRU": {
+      "avd": 19,
+      "avp": 54.6
+     },
+     "vgjl3jEk9fo": {
+      "avd": 29,
+      "avp": 33.1
+     },
      "l2f16BcbxoI": {
       "avd": 32,
       "avp": 36.4
+     },
+     "zfTOvFTYFJo": {
+      "avd": 35,
+      "avp": 42.8
      },
      "DogOuo1pCPs": {
       "avd": 36,
       "avp": 44.0
      },
-     "zfTOvFTYFJo": {
-      "avd": 35,
-      "avp": 43.0
-     },
      "mr5XZotd-Hc": {
       "avd": 37,
       "avp": 43.2
+     },
+     "d754SenkeeM": {
+      "avd": 22,
+      "avp": 62.7
      },
      "B_QS7-MsQFE": {
       "avd": 27,
       "avp": 32.3
      },
-     "vgjl3jEk9fo": {
-      "avd": 31,
-      "avp": 35.6
+     "uuXX3m26eXI": {
+      "avd": 35,
+      "avp": 36.8
+     },
+     "JolWrL_Ei6Q": {
+      "avd": 30,
+      "avp": 32.9
      },
      "W9BQu8WlWU0": {
       "avd": 26,
@@ -1390,13 +1520,9 @@
       "avd": 21,
       "avp": 24.5
      },
-     "uuXX3m26eXI": {
-      "avd": 34,
-      "avp": 35.4
-     },
-     "JolWrL_Ei6Q": {
-      "avd": 30,
-      "avp": 33.0
+     "N67haICd5aI": {
+      "avd": 19,
+      "avp": 51.9
      },
      "YRcCdgL2UOk": {
       "avd": 23,
@@ -1434,13 +1560,13 @@
       "avd": 14,
       "avp": 39.1
      },
-     "d754SenkeeM": {
-      "avd": 22,
-      "avp": 63.5
-     },
      "o-6xqo2T98s": {
       "avd": 24,
       "avp": 66.7
+     },
+     "r4y81HdEJNc": {
+      "avd": 16,
+      "avp": 45.5
      },
      "32wixQGqKdk": {
       "avd": 11,
@@ -1470,6 +1596,10 @@
       "avd": 14,
       "avp": 40.2
      },
+     "mweTj0vCtp0": {
+      "avd": 80,
+      "avp": 9.6
+     },
      "6E_6alb7Qhs": {
       "avd": 16,
       "avp": 45.5
@@ -1477,6 +1607,10 @@
      "UAuUZVnpCwQ": {
       "avd": 31,
       "avp": 84.2
+     },
+     "AJwuzV2I9E8": {
+      "avd": 24,
+      "avp": 61.6
      },
      "wpxwOYlqr4Q": {
       "avd": 10,
@@ -1486,437 +1620,815 @@
       "avd": 22,
       "avp": 61.5
      },
-     "mweTj0vCtp0": {
-      "avd": 133,
-      "avp": 16.1
-     },
-     "0Y6vS5ltt5Y": {
-      "avd": 141,
-      "avp": 16.4
-     },
-     "KQtlRl3oi_s": {
-      "avd": 8,
-      "avp": 26.2
-     },
-     "kJuYrqXRPIM": {
-      "avd": 221,
-      "avp": 27.8
-     },
-     "Q44hTQUcN24": {
-      "avd": 12,
-      "avp": 3.3
-     },
-     "lAZbBYSyqYU": {
-      "avd": 24,
-      "avp": 2.9
-     },
-     "tLorMEtasQw": {
-      "avd": 42,
-      "avp": 10.8
+     "LBe14I4zAPA": {
+      "avd": 83,
+      "avp": 9.9
      }
     }
    },
    "retention": {
-    "mweTj0vCtp0": [
+    "LBe14I4zAPA": [
      [
       0.01,
-      0.357
+      0.6
      ],
      [
       0.02,
-      0.357
+      0.333
      ],
      [
       0.03,
-      0.5
+      0.467
      ],
      [
       0.04,
-      0.286
+      0.267
      ],
      [
       0.05,
-      0.214
+      0.2
      ],
      [
       0.06,
-      0.357
+      0.2
      ],
      [
       0.07,
-      0.214
+      0.2
      ],
      [
       0.08,
-      0.357
+      0.2
      ],
      [
       0.09,
-      0.357
+      0.133
      ],
      [
       0.1,
-      0.143
+      0.133
      ],
      [
       0.11,
-      0.143
+      0.2
      ],
      [
       0.12,
-      0.143
+      0.267
      ],
      [
       0.13,
-      0.214
+      0.133
      ],
      [
       0.14,
-      0.357
+      0.133
      ],
      [
       0.15,
-      0.214
+      0.133
      ],
      [
       0.16,
-      0.429
+      0.133
      ],
      [
       0.17,
-      0.286
+      0.133
      ],
      [
       0.18,
-      0.143
+      0.133
      ],
      [
       0.19,
-      0.143
+      0.133
      ],
      [
       0.2,
-      0.143
+      0.133
      ],
      [
       0.21,
-      0.143
+      0.133
      ],
      [
       0.22,
-      0.143
+      0.133
      ],
      [
       0.23,
-      0.143
+      0.133
      ],
      [
       0.24,
-      0.143
+      0.133
      ],
      [
       0.25,
-      0.143
+      0.133
      ],
      [
       0.26,
-      0.143
+      0.133
      ],
      [
       0.27,
-      0.143
+      0.133
      ],
      [
       0.28,
-      0.143
+      0.133
      ],
      [
       0.29,
-      0.143
+      0.133
      ],
      [
       0.3,
-      0.143
+      0.133
      ],
      [
       0.31,
-      0.143
+      0.133
      ],
      [
       0.32,
-      0.143
+      0.133
      ],
      [
       0.33,
-      0.143
+      0.067
      ],
      [
       0.34,
-      0.143
+      0.067
      ],
      [
       0.35,
-      0.143
+      0.067
      ],
      [
       0.36,
-      0.143
+      0.067
      ],
      [
       0.37,
-      0.143
+      0.067
      ],
      [
       0.38,
-      0.143
+      0.067
      ],
      [
       0.39,
-      0.143
+      0.067
      ],
      [
       0.4,
-      0.143
+      0.067
      ],
      [
       0.41,
-      0.143
+      0.067
      ],
      [
       0.42,
-      0.143
+      0.067
      ],
      [
       0.43,
-      0.143
+      0.067
      ],
      [
       0.44,
-      0.143
+      0.067
      ],
      [
       0.45,
-      0.143
+      0.067
      ],
      [
       0.46,
-      0.143
+      0.067
      ],
      [
       0.47,
-      0.143
+      0.067
      ],
      [
       0.48,
-      0.143
+      0.267
      ],
      [
       0.49,
-      0.143
+      0.2
      ],
      [
       0.5,
-      0.143
+      0.067
      ],
      [
       0.51,
-      0.143
+      0.067
      ],
      [
       0.52,
-      0.214
+      0.067
      ],
      [
       0.53,
-      0.214
+      0.067
      ],
      [
       0.54,
-      0.143
+      0.067
      ],
      [
       0.55,
-      0.143
+      0.067
      ],
      [
       0.56,
-      0.214
+      0.067
      ],
      [
       0.57,
-      0.214
+      0.067
      ],
      [
       0.58,
-      0.214
+      0.067
      ],
      [
       0.59,
-      0.143
+      0.067
      ],
      [
       0.6,
-      0.143
+      0.067
      ],
      [
       0.61,
-      0.143
+      0.067
      ],
      [
       0.62,
-      0.143
+      0.067
      ],
      [
       0.63,
-      0.143
+      0.067
      ],
      [
       0.64,
-      0.143
+      0.067
      ],
      [
       0.65,
-      0.143
+      0.067
      ],
      [
       0.66,
-      0.143
+      0.067
      ],
      [
       0.67,
-      0.214
+      0.067
      ],
      [
       0.68,
-      0.214
+      0.067
      ],
      [
       0.69,
-      0.286
+      0.067
      ],
      [
       0.7,
-      0.143
+      0.067
      ],
      [
       0.71,
-      0.143
+      0.067
      ],
      [
       0.72,
-      0.143
+      0.067
      ],
      [
       0.73,
-      0.214
+      0.067
      ],
      [
       0.74,
-      0.214
+      0.067
      ],
      [
       0.75,
-      0.429
+      0.067
      ],
      [
       0.76,
-      0.143
+      0.067
      ],
      [
       0.77,
-      0.214
+      0.067
      ],
      [
       0.78,
-      0.214
+      0.067
      ],
      [
       0.79,
-      0.143
+      0.067
      ],
      [
       0.8,
-      0.143
+      0.067
      ],
      [
       0.81,
-      0.214
+      0.067
      ],
      [
       0.82,
-      0.143
+      0.067
      ],
      [
       0.83,
-      0.214
+      0.067
      ],
      [
       0.84,
-      0.143
+      0.067
      ],
      [
       0.85,
-      0.143
+      0.067
      ],
      [
       0.86,
-      0.143
+      0.067
      ],
      [
       0.87,
-      0.143
+      0.067
      ],
      [
       0.88,
-      0.143
+      0.067
      ],
      [
       0.89,
-      0.143
+      0.067
      ],
      [
       0.9,
-      0.143
+      0.067
      ],
      [
       0.91,
-      0.143
+      0.067
      ],
      [
       0.92,
-      0.143
+      0.067
      ],
      [
       0.93,
-      0.143
+      0.067
      ],
      [
       0.94,
-      0.143
+      0.067
      ],
      [
       0.95,
-      0.143
+      0.067
      ],
      [
       0.96,
-      0.143
+      0.067
      ],
      [
       0.97,
-      0.143
+      0.067
      ],
      [
       0.98,
-      0.143
+      0.067
      ],
      [
       0.99,
-      0.143
+      0.067
      ],
      [
       1,
-      0.143
+      0.067
+     ]
+    ],
+    "mweTj0vCtp0": [
+     [
+      0.01,
+      0.461
+     ],
+     [
+      0.02,
+      0.538
+     ],
+     [
+      0.03,
+      0.538
+     ],
+     [
+      0.04,
+      0.231
+     ],
+     [
+      0.05,
+      0.192
+     ],
+     [
+      0.06,
+      0.269
+     ],
+     [
+      0.07,
+      0.154
+     ],
+     [
+      0.08,
+      0.231
+     ],
+     [
+      0.09,
+      0.231
+     ],
+     [
+      0.1,
+      0.077
+     ],
+     [
+      0.11,
+      0.077
+     ],
+     [
+      0.12,
+      0.077
+     ],
+     [
+      0.13,
+      0.115
+     ],
+     [
+      0.14,
+      0.192
+     ],
+     [
+      0.15,
+      0.115
+     ],
+     [
+      0.16,
+      0.231
+     ],
+     [
+      0.17,
+      0.154
+     ],
+     [
+      0.18,
+      0.077
+     ],
+     [
+      0.19,
+      0.077
+     ],
+     [
+      0.2,
+      0.077
+     ],
+     [
+      0.21,
+      0.077
+     ],
+     [
+      0.22,
+      0.077
+     ],
+     [
+      0.23,
+      0.077
+     ],
+     [
+      0.24,
+      0.077
+     ],
+     [
+      0.25,
+      0.077
+     ],
+     [
+      0.26,
+      0.077
+     ],
+     [
+      0.27,
+      0.077
+     ],
+     [
+      0.28,
+      0.077
+     ],
+     [
+      0.29,
+      0.077
+     ],
+     [
+      0.3,
+      0.077
+     ],
+     [
+      0.31,
+      0.077
+     ],
+     [
+      0.32,
+      0.077
+     ],
+     [
+      0.33,
+      0.077
+     ],
+     [
+      0.34,
+      0.077
+     ],
+     [
+      0.35,
+      0.077
+     ],
+     [
+      0.36,
+      0.077
+     ],
+     [
+      0.37,
+      0.077
+     ],
+     [
+      0.38,
+      0.077
+     ],
+     [
+      0.39,
+      0.077
+     ],
+     [
+      0.4,
+      0.077
+     ],
+     [
+      0.41,
+      0.077
+     ],
+     [
+      0.42,
+      0.077
+     ],
+     [
+      0.43,
+      0.077
+     ],
+     [
+      0.44,
+      0.077
+     ],
+     [
+      0.45,
+      0.077
+     ],
+     [
+      0.46,
+      0.077
+     ],
+     [
+      0.47,
+      0.077
+     ],
+     [
+      0.48,
+      0.077
+     ],
+     [
+      0.49,
+      0.077
+     ],
+     [
+      0.5,
+      0.077
+     ],
+     [
+      0.51,
+      0.077
+     ],
+     [
+      0.52,
+      0.115
+     ],
+     [
+      0.53,
+      0.115
+     ],
+     [
+      0.54,
+      0.077
+     ],
+     [
+      0.55,
+      0.077
+     ],
+     [
+      0.56,
+      0.115
+     ],
+     [
+      0.57,
+      0.115
+     ],
+     [
+      0.58,
+      0.115
+     ],
+     [
+      0.59,
+      0.077
+     ],
+     [
+      0.6,
+      0.077
+     ],
+     [
+      0.61,
+      0.077
+     ],
+     [
+      0.62,
+      0.077
+     ],
+     [
+      0.63,
+      0.077
+     ],
+     [
+      0.64,
+      0.077
+     ],
+     [
+      0.65,
+      0.077
+     ],
+     [
+      0.66,
+      0.077
+     ],
+     [
+      0.67,
+      0.115
+     ],
+     [
+      0.68,
+      0.115
+     ],
+     [
+      0.69,
+      0.192
+     ],
+     [
+      0.7,
+      0.115
+     ],
+     [
+      0.71,
+      0.077
+     ],
+     [
+      0.72,
+      0.077
+     ],
+     [
+      0.73,
+      0.115
+     ],
+     [
+      0.74,
+      0.115
+     ],
+     [
+      0.75,
+      0.231
+     ],
+     [
+      0.76,
+      0.077
+     ],
+     [
+      0.77,
+      0.115
+     ],
+     [
+      0.78,
+      0.154
+     ],
+     [
+      0.79,
+      0.115
+     ],
+     [
+      0.8,
+      0.077
+     ],
+     [
+      0.81,
+      0.115
+     ],
+     [
+      0.82,
+      0.077
+     ],
+     [
+      0.83,
+      0.115
+     ],
+     [
+      0.84,
+      0.077
+     ],
+     [
+      0.85,
+      0.077
+     ],
+     [
+      0.86,
+      0.115
+     ],
+     [
+      0.87,
+      0.077
+     ],
+     [
+      0.88,
+      0.077
+     ],
+     [
+      0.89,
+      0.115
+     ],
+     [
+      0.9,
+      0.077
+     ],
+     [
+      0.91,
+      0.077
+     ],
+     [
+      0.92,
+      0.077
+     ],
+     [
+      0.93,
+      0.077
+     ],
+     [
+      0.94,
+      0.077
+     ],
+     [
+      0.95,
+      0.077
+     ],
+     [
+      0.96,
+      0.077
+     ],
+     [
+      0.97,
+      0.077
+     ],
+     [
+      0.98,
+      0.077
+     ],
+     [
+      0.99,
+      0.077
+     ],
+     [
+      1,
+      0.077
      ]
     ],
     "0Y6vS5ltt5Y": [
@@ -2724,403 +3236,803 @@
      ],
      [
       0.01,
-      0.357
+      0.6
      ],
      [
       0.02,
-      0.357
+      0.333
      ],
      [
       0.03,
-      0.5
+      0.467
      ],
      [
       0.04,
-      0.286
+      0.267
      ],
      [
       0.05,
-      0.214
+      0.2
      ],
      [
       0.06,
-      0.357
+      0.2
      ],
      [
       0.07,
-      0.214
+      0.2
      ],
      [
       0.08,
-      0.357
+      0.2
      ],
      [
       0.09,
-      0.357
+      0.133
      ],
      [
       0.1,
-      0.143
+      0.133
      ],
      [
       0.11,
-      0.143
+      0.2
      ],
      [
       0.12,
-      0.143
+      0.267
      ],
      [
       0.13,
-      0.214
+      0.133
      ],
      [
       0.14,
-      0.357
+      0.133
      ],
      [
       0.15,
-      0.214
+      0.133
      ],
      [
       0.16,
-      0.429
+      0.133
      ],
      [
       0.17,
-      0.286
+      0.133
      ],
      [
       0.18,
-      0.143
+      0.133
      ],
      [
       0.19,
-      0.143
+      0.133
      ],
      [
       0.2,
-      0.143
+      0.133
      ],
      [
       0.21,
-      0.143
+      0.133
      ],
      [
       0.22,
-      0.143
+      0.133
      ],
      [
       0.23,
-      0.143
+      0.133
      ],
      [
       0.24,
-      0.143
+      0.133
      ],
      [
       0.25,
-      0.143
+      0.133
      ],
      [
       0.26,
-      0.143
+      0.133
      ],
      [
       0.27,
-      0.143
+      0.133
      ],
      [
       0.28,
-      0.143
+      0.133
      ],
      [
       0.29,
-      0.143
+      0.133
      ],
      [
       0.3,
-      0.143
+      0.133
      ],
      [
       0.31,
-      0.143
+      0.133
      ],
      [
       0.32,
-      0.143
+      0.133
      ],
      [
       0.33,
-      0.143
+      0.067
      ],
      [
       0.34,
-      0.143
+      0.067
      ],
      [
       0.35,
-      0.143
+      0.067
      ],
      [
       0.36,
-      0.143
+      0.067
      ],
      [
       0.37,
-      0.143
+      0.067
      ],
      [
       0.38,
-      0.143
+      0.067
      ],
      [
       0.39,
-      0.143
+      0.067
      ],
      [
       0.4,
-      0.143
+      0.067
      ],
      [
       0.41,
-      0.143
+      0.067
      ],
      [
       0.42,
-      0.143
+      0.067
      ],
      [
       0.43,
-      0.143
+      0.067
      ],
      [
       0.44,
-      0.143
+      0.067
      ],
      [
       0.45,
-      0.143
+      0.067
      ],
      [
       0.46,
-      0.143
+      0.067
      ],
      [
       0.47,
-      0.143
+      0.067
      ],
      [
       0.48,
-      0.143
+      0.267
      ],
      [
       0.49,
-      0.143
+      0.2
      ],
      [
       0.5,
-      0.143
+      0.067
      ],
      [
       0.51,
-      0.143
+      0.067
      ],
      [
       0.52,
-      0.214
+      0.067
      ],
      [
       0.53,
-      0.214
+      0.067
      ],
      [
       0.54,
-      0.143
+      0.067
      ],
      [
       0.55,
-      0.143
+      0.067
      ],
      [
       0.56,
-      0.214
+      0.067
      ],
      [
       0.57,
-      0.214
+      0.067
      ],
      [
       0.58,
-      0.214
+      0.067
      ],
      [
       0.59,
-      0.143
+      0.067
      ],
      [
       0.6,
-      0.143
+      0.067
      ],
      [
       0.61,
-      0.143
+      0.067
      ],
      [
       0.62,
-      0.143
+      0.067
      ],
      [
       0.63,
-      0.143
+      0.067
      ],
      [
       0.64,
-      0.143
+      0.067
      ],
      [
       0.65,
-      0.143
+      0.067
      ],
      [
       0.66,
-      0.143
+      0.067
      ],
      [
       0.67,
-      0.214
+      0.067
      ],
      [
       0.68,
-      0.214
+      0.067
      ],
      [
       0.69,
-      0.286
+      0.067
      ],
      [
       0.7,
-      0.143
+      0.067
      ],
      [
       0.71,
-      0.143
+      0.067
      ],
      [
       0.72,
-      0.143
+      0.067
      ],
      [
       0.73,
-      0.214
+      0.067
      ],
      [
       0.74,
-      0.214
+      0.067
      ],
      [
       0.75,
-      0.429
+      0.067
      ],
      [
       0.76,
-      0.143
+      0.067
      ],
      [
       0.77,
-      0.214
+      0.067
      ],
      [
       0.78,
-      0.214
+      0.067
      ],
      [
       0.79,
-      0.143
+      0.067
      ],
      [
       0.8,
-      0.143
+      0.067
      ],
      [
       0.81,
-      0.214
+      0.067
      ],
      [
       0.82,
-      0.143
+      0.067
      ],
      [
       0.83,
-      0.214
+      0.067
      ],
      [
       0.84,
-      0.143
+      0.067
      ],
      [
       0.85,
-      0.143
+      0.067
      ],
      [
       0.86,
-      0.143
+      0.067
      ],
      [
       0.87,
-      0.143
+      0.067
      ],
      [
       0.88,
-      0.143
+      0.067
      ],
      [
       0.89,
-      0.143
+      0.067
      ],
      [
       0.9,
-      0.143
+      0.067
      ],
      [
       0.91,
-      0.143
+      0.067
      ],
      [
       0.92,
-      0.143
+      0.067
      ],
      [
       0.93,
-      0.143
+      0.067
      ],
      [
       0.94,
-      0.143
+      0.067
      ],
      [
       0.95,
-      0.143
+      0.067
      ],
      [
       0.96,
-      0.143
+      0.067
      ],
      [
       0.97,
-      0.143
+      0.067
      ],
      [
       0.98,
-      0.143
+      0.067
      ],
      [
       0.99,
-      0.143
+      0.067
      ],
      [
       1,
-      0.143
+      0.067
+     ],
+     [
+      0.01,
+      0.461
+     ],
+     [
+      0.02,
+      0.538
+     ],
+     [
+      0.03,
+      0.538
+     ],
+     [
+      0.04,
+      0.231
+     ],
+     [
+      0.05,
+      0.192
+     ],
+     [
+      0.06,
+      0.269
+     ],
+     [
+      0.07,
+      0.154
+     ],
+     [
+      0.08,
+      0.231
+     ],
+     [
+      0.09,
+      0.231
+     ],
+     [
+      0.1,
+      0.077
+     ],
+     [
+      0.11,
+      0.077
+     ],
+     [
+      0.12,
+      0.077
+     ],
+     [
+      0.13,
+      0.115
+     ],
+     [
+      0.14,
+      0.192
+     ],
+     [
+      0.15,
+      0.115
+     ],
+     [
+      0.16,
+      0.231
+     ],
+     [
+      0.17,
+      0.154
+     ],
+     [
+      0.18,
+      0.077
+     ],
+     [
+      0.19,
+      0.077
+     ],
+     [
+      0.2,
+      0.077
+     ],
+     [
+      0.21,
+      0.077
+     ],
+     [
+      0.22,
+      0.077
+     ],
+     [
+      0.23,
+      0.077
+     ],
+     [
+      0.24,
+      0.077
+     ],
+     [
+      0.25,
+      0.077
+     ],
+     [
+      0.26,
+      0.077
+     ],
+     [
+      0.27,
+      0.077
+     ],
+     [
+      0.28,
+      0.077
+     ],
+     [
+      0.29,
+      0.077
+     ],
+     [
+      0.3,
+      0.077
+     ],
+     [
+      0.31,
+      0.077
+     ],
+     [
+      0.32,
+      0.077
+     ],
+     [
+      0.33,
+      0.077
+     ],
+     [
+      0.34,
+      0.077
+     ],
+     [
+      0.35,
+      0.077
+     ],
+     [
+      0.36,
+      0.077
+     ],
+     [
+      0.37,
+      0.077
+     ],
+     [
+      0.38,
+      0.077
+     ],
+     [
+      0.39,
+      0.077
+     ],
+     [
+      0.4,
+      0.077
+     ],
+     [
+      0.41,
+      0.077
+     ],
+     [
+      0.42,
+      0.077
+     ],
+     [
+      0.43,
+      0.077
+     ],
+     [
+      0.44,
+      0.077
+     ],
+     [
+      0.45,
+      0.077
+     ],
+     [
+      0.46,
+      0.077
+     ],
+     [
+      0.47,
+      0.077
+     ],
+     [
+      0.48,
+      0.077
+     ],
+     [
+      0.49,
+      0.077
+     ],
+     [
+      0.5,
+      0.077
+     ],
+     [
+      0.51,
+      0.077
+     ],
+     [
+      0.52,
+      0.115
+     ],
+     [
+      0.53,
+      0.115
+     ],
+     [
+      0.54,
+      0.077
+     ],
+     [
+      0.55,
+      0.077
+     ],
+     [
+      0.56,
+      0.115
+     ],
+     [
+      0.57,
+      0.115
+     ],
+     [
+      0.58,
+      0.115
+     ],
+     [
+      0.59,
+      0.077
+     ],
+     [
+      0.6,
+      0.077
+     ],
+     [
+      0.61,
+      0.077
+     ],
+     [
+      0.62,
+      0.077
+     ],
+     [
+      0.63,
+      0.077
+     ],
+     [
+      0.64,
+      0.077
+     ],
+     [
+      0.65,
+      0.077
+     ],
+     [
+      0.66,
+      0.077
+     ],
+     [
+      0.67,
+      0.115
+     ],
+     [
+      0.68,
+      0.115
+     ],
+     [
+      0.69,
+      0.192
+     ],
+     [
+      0.7,
+      0.115
+     ],
+     [
+      0.71,
+      0.077
+     ],
+     [
+      0.72,
+      0.077
+     ],
+     [
+      0.73,
+      0.115
+     ],
+     [
+      0.74,
+      0.115
+     ],
+     [
+      0.75,
+      0.231
+     ],
+     [
+      0.76,
+      0.077
+     ],
+     [
+      0.77,
+      0.115
+     ],
+     [
+      0.78,
+      0.154
+     ],
+     [
+      0.79,
+      0.115
+     ],
+     [
+      0.8,
+      0.077
+     ],
+     [
+      0.81,
+      0.115
+     ],
+     [
+      0.82,
+      0.077
+     ],
+     [
+      0.83,
+      0.115
+     ],
+     [
+      0.84,
+      0.077
+     ],
+     [
+      0.85,
+      0.077
+     ],
+     [
+      0.86,
+      0.115
+     ],
+     [
+      0.87,
+      0.077
+     ],
+     [
+      0.88,
+      0.077
+     ],
+     [
+      0.89,
+      0.115
+     ],
+     [
+      0.9,
+      0.077
+     ],
+     [
+      0.91,
+      0.077
+     ],
+     [
+      0.92,
+      0.077
+     ],
+     [
+      0.93,
+      0.077
+     ],
+     [
+      0.94,
+      0.077
+     ],
+     [
+      0.95,
+      0.077
+     ],
+     [
+      0.96,
+      0.077
+     ],
+     [
+      0.97,
+      0.077
+     ],
+     [
+      0.98,
+      0.077
+     ],
+     [
+      0.99,
+      0.077
+     ],
+     [
+      1,
+      0.077
      ]
     ]
    }
@@ -3133,10 +4045,101 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1056,
-    "videos": 75,
+    "views": 1066,
+    "videos": 77,
     "verified": true,
     "list": [
+     {
+      "id": "yKDcpWnAY24",
+      "title": "MENTAL MATH | Expert Level Round #shorts",
+      "published": "2026-12-25T19:30:25Z",
+      "publish_at": "2026-12-27T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=yKDcpWnAY24"
+     },
+     {
+      "id": "MhuOgqbt2VE",
+      "title": "MENTAL MATH | Hard Level Round #shorts",
+      "published": "2026-12-25T19:30:20Z",
+      "publish_at": "2026-12-27T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 32,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=MhuOgqbt2VE"
+     },
+     {
+      "id": "jB5NQMaPFY8",
+      "title": "MENTAL MATH | Medium Level Round #shorts",
+      "published": "2026-12-25T19:30:17Z",
+      "publish_at": "2026-12-27T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 35,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=jB5NQMaPFY8"
+     },
+     {
+      "id": "7bwJVxMH2FI",
+      "title": "MENTAL MATH | Easy Level Round #shorts",
+      "published": "2026-12-25T19:30:14Z",
+      "publish_at": "2026-12-27T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 34,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=7bwJVxMH2FI"
+     },
+     {
+      "id": "puBaXlAMEQs",
+      "title": "Mental Math Challenge: No Calculator! 🧮",
+      "published": "2026-12-25T19:30:05Z",
+      "publish_at": "2026-12-26T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 950,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=puBaXlAMEQs"
+     },
+     {
+      "id": "KhqmnwNnS5c",
+      "title": "CLASSIC LITERATURE | Expert Level Round #shorts",
+      "published": "2026-12-25T17:00:23Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 41,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=KhqmnwNnS5c"
+     },
+     {
+      "id": "zXGs8YCXZF0",
+      "title": "CLASSIC LITERATURE | Hard Level Round #shorts",
+      "published": "2026-12-25T14:00:00Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=zXGs8YCXZF0"
+     },
      {
       "id": "TNZVTm1FmCw",
       "title": "CLASSIC LITERATURE | Medium Level Round #shorts",
@@ -3240,32 +4243,6 @@
       "duration": 952,
       "short": false,
       "url": "https://www.youtube.com/watch?v=s2qHFumFtrk"
-     },
-     {
-      "id": "KhqmnwNnS5c",
-      "title": "CLASSIC LITERATURE | Expert Level Round #shorts",
-      "published": "2026-12-24T18:45:49Z",
-      "publish_at": "2026-12-25T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 41,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=KhqmnwNnS5c"
-     },
-     {
-      "id": "zXGs8YCXZF0",
-      "title": "CLASSIC LITERATURE | Hard Level Round #shorts",
-      "published": "2026-12-24T18:45:45Z",
-      "publish_at": "2026-12-25T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 38,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=zXGs8YCXZF0"
      },
      {
       "id": "XIsa7twm-3E",
@@ -3572,7 +4549,7 @@
       "published": "2026-12-20T11:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 18,
+      "views": 19,
       "likes": 0,
       "comments": 1,
       "duration": 91,
@@ -4209,8 +5186,26 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 17,
+    "posts": 19,
     "list": [
+     {
+      "id": "18124788737057271",
+      "type": "FEED",
+      "caption": "Swipe, answer, check on the last page! 🎄 #quiz #trivia #christmas #holidays",
+      "time": "2026-12-25T16:39:06+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/p/DhYOdwfCHIV/"
+     },
+     {
+      "id": "18045886289644385",
+      "type": "REELS",
+      "caption": "CLASSIC LITERATURE · Medium level round! How many did you get? 👇\nFull quiz on YouTube: Qui",
+      "time": "2026-12-25T16:34:15+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhYN3K6JAaL/"
+     },
      {
       "id": "17891831241691498",
       "type": "REELS",
@@ -4368,9 +5363,9 @@
    },
    "ypp": {
     "as_of": "2026-12-23",
-    "long_watch_hours_365": 0.0,
-    "long_views_365": 12,
-    "shorts_views_90": 290,
+    "long_watch_hours_365": 0.1,
+    "long_views_365": 13,
+    "shorts_views_90": 311,
     "shorts_metric": "engagedViews",
     "videos": {
      "pAo_N0FvlQU": {
@@ -4393,6 +5388,14 @@
       "avd": 8,
       "avp": 22.4
      },
+     "Nxt_OCKkjwQ": {
+      "avd": 16,
+      "avp": 43.2
+     },
+     "AmjPaqkuBKY": {
+      "avd": 35,
+      "avp": 92.1
+     },
      "pT_mWkUYrxw": {
       "avd": 52,
       "avp": 52.4
@@ -4405,6 +5408,10 @@
       "avd": 10,
       "avp": 27.6
      },
+     "7M74Ke6Ub-8": {
+      "avd": 69,
+      "avp": 71.3
+     },
      "dV01RU47bkE": {
       "avd": 43,
       "avp": 47.9
@@ -4416,10 +5423,6 @@
      "uKVFfh6k1tg": {
       "avd": 18,
       "avp": 49.0
-     },
-     "7M74Ke6Ub-8": {
-      "avd": 65,
-      "avp": 66.9
      },
      "QWwgj9HsuwE": {
       "avd": 0,
@@ -4469,6 +5472,14 @@
       "avd": 24,
       "avp": 65.5
      },
+     "Ie0H3_LRuPo": {
+      "avd": 19,
+      "avp": 19.9
+     },
+     "xFDJVn2OUG4": {
+      "avd": 39,
+      "avp": 42.5
+     },
      "L9vgImp_ayQ": {
       "avd": 32,
       "avp": 33.8
@@ -4481,6 +5492,10 @@
       "avd": 33,
       "avp": 35.0
      },
+     "Yk7yUzURo0U": {
+      "avd": 32,
+      "avp": 33.1
+     },
      "sRih0PPj0uM": {
       "avd": 1,
       "avp": 5.0
@@ -4489,21 +5504,9 @@
       "avd": 36,
       "avp": 31.8
      },
-     "xFDJVn2OUG4": {
-      "avd": 39,
-      "avp": 42.5
-     },
-     "Yk7yUzURo0U": {
-      "avd": 32,
-      "avp": 33.1
-     },
      "gZ1qnBxeAkE": {
       "avd": 42,
       "avp": 114.3
-     },
-     "Ie0H3_LRuPo": {
-      "avd": 17,
-      "avp": 17.2
      },
      "6nFUCmspWWw": {
       "avd": 54,
@@ -4512,6 +5515,10 @@
      "TSTNv0RSU9c": {
       "avd": 50,
       "avp": 48.5
+     },
+     "T_UTYVnirm4": {
+      "avd": 12,
+      "avp": 32.1
      },
      "X4wBBJZ5iow": {
       "avd": 87,
@@ -4528,6 +5535,10 @@
      "FU8D0RqD2OM": {
       "avd": 17,
       "avp": 47.8
+     },
+     "tsu96x49xD4": {
+      "avd": 16,
+      "avp": 43.2
      },
      "w22cJB8DhTU": {
       "avd": 6,
@@ -4554,22 +5565,6 @@
       "avp": 0
      },
      "EeK-0vuZAsI": {
-      "avd": 0,
-      "avp": 0
-     },
-     "FJhQjz2k5ag": {
-      "avd": 6,
-      "avp": 1.8
-     },
-     "QETPnhqP13M": {
-      "avd": 57,
-      "avp": 60.9
-     },
-     "XMDSj60IP8E": {
-      "avd": 97,
-      "avp": 97.2
-     },
-     "h7-esOxJmts": {
       "avd": 0,
       "avp": 0
      }
@@ -4839,19 +5834,19 @@
   {
    "date": "2026-12-25",
    "tr_yt_subs": 17,
-   "tr_yt_views": 15100,
-   "tr_yt_short_views": 14913,
-   "tr_yt_long_views": 191,
-   "tr_watch_hours": 3.5,
-   "tr_shorts_90": 3474,
-   "tr_ig_followers": 5,
-   "tr_ig_likes": 40,
+   "tr_yt_views": 15104,
+   "tr_yt_short_views": 14916,
+   "tr_yt_long_views": 193,
+   "tr_watch_hours": 4.4,
+   "tr_shorts_90": 3751,
+   "tr_ig_followers": 6,
+   "tr_ig_likes": 47,
    "en_yt_subs": 3,
-   "en_yt_views": 1056,
-   "en_yt_short_views": 1060,
+   "en_yt_views": 1066,
+   "en_yt_short_views": 1061,
    "en_yt_long_views": 15,
-   "en_watch_hours": 0.0,
-   "en_shorts_90": 290,
+   "en_watch_hours": 0.1,
+   "en_shorts_90": 311,
    "en_ig_followers": 0,
    "en_ig_likes": 0
   }
@@ -4990,8 +5985,8 @@
      "sub": "soru 1/3",
      "theme": "Christmas Around the World",
      "at": "2026-12-25T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18022218776958442",
      "error": null
     },
     {
@@ -5001,8 +5996,8 @@
      "sub": "soru 2/3",
      "theme": "Christmas Around the World",
      "at": "2026-12-25T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17977463877178442",
      "error": null
     },
     {
@@ -5012,8 +6007,8 @@
      "sub": "soru 3/3",
      "theme": "Christmas Around the World",
      "at": "2026-12-25T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18102723017657221",
      "error": null
     },
     {
@@ -5023,7 +6018,7 @@
      "sub": "Zor",
      "theme": "Classic Literature",
      "at": "2026-12-25T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "zXGs8YCXZF0",
      "error": null
     },
@@ -5034,8 +6029,8 @@
      "sub": null,
      "theme": "Christmas Around the World",
      "at": "2026-12-25T19:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18124788737057271",
      "error": null
     },
     {
@@ -5045,7 +6040,7 @@
      "sub": "Uzman",
      "theme": "Classic Literature",
      "at": "2026-12-25T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "KhqmnwNnS5c",
      "error": null
     },
@@ -5056,7 +6051,7 @@
      "sub": null,
      "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
      "at": "2026-12-25T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "9raxzahyJnk",
      "error": null
     },
@@ -5067,8 +6062,8 @@
      "sub": "yeni video",
      "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
      "at": "2026-12-25T20:15:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18131653331311735",
      "error": null
     },
     {
@@ -5078,8 +6073,8 @@
      "sub": null,
      "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
      "at": "2026-12-25T21:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18657373432015557",
      "error": null
     },
     {
@@ -5100,8 +6095,8 @@
      "sub": "cevaplar",
      "theme": "Christmas Around the World",
      "at": "2026-12-25T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18669681352054420",
      "error": null
     }
    ]
@@ -5283,8 +6278,8 @@
      "sub": null,
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "H8j4FWpmmLA",
      "error": null
     },
     {
@@ -5316,8 +6311,8 @@
      "sub": "Orta",
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T21:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "avYAhIHqTww",
      "error": null
     },
     {
@@ -6114,47 +7109,47 @@
  "system": {
   "sets_ready_until": "2026-12-28",
   "sets_ahead_days": 3,
-  "questions_used": 1170,
+  "questions_used": 1260,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-24T19:25:49Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51652566079"
+    "at": "2026-12-25T18:28:48Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51829320309"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-25T11:27:48Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51777820616"
+    "at": "2026-12-25T19:37:15Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51837573011"
    },
    {
     "name": "İstatistik",
-    "status": "in_progress",
-    "at": "2026-12-25T13:20:12Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51791405708"
+    "status": "pending",
+    "at": "2026-12-25T20:02:52Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51840547918"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 1903,
+   "used": 2002,
    "limit": 2000,
-   "used_usd": 10.47,
+   "used_usd": 10.94,
    "limit_usd": 12.0,
-   "per_day_usd": 0.94,
-   "projected_usd": 16.53,
-   "per_month_usd": 29.15,
-   "per_day": 179,
-   "projected": 3058,
-   "per_month_at_pace": 5558,
+   "per_day_usd": 0.958,
+   "projected_usd": 16.84,
+   "per_month_usd": 29.7,
+   "per_day": 185,
+   "projected": 3144,
+   "per_month_at_pace": 5744,
    "by_workflow": {
-    "Günlük üretim": 726,
-    "Instagram paylaşımları": 366,
+    "Günlük üretim": 789,
+    "Instagram paylaşımları": 396,
     "Simülasyon deneme": 206,
+    "İstatistik": 151,
     "Videoyu yeniden üret": 151,
-    "İstatistik": 149,
     "Format örneği": 80,
-    "Görsel önizleme": 68,
+    "Görsel önizleme": 72,
     "Seslendirmeli video testi": 55,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
@@ -6174,16 +7169,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 6.95,
+   "gemini_usd": 7.69,
    "cap_usd": 20.0,
-   "gemini_min": 457.8,
-   "chirp_chars": 337,
+   "gemini_min": 506.8,
+   "chirp_chars": 3172,
    "chirp_free": 1000000,
-   "fallbacks": 6,
+   "fallbacks": 65,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 293.05
+   "trial_credit_left_est": 292.31
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
