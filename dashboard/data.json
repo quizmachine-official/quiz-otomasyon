@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:03:50.595034+03:00",
+ "updated": "2026-12-25T16:21:46.207848+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -6131,28 +6131,28 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-25T13:03:00Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51789276493"
+    "at": "2026-12-25T13:20:12Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51791405708"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 1901,
+   "used": 1903,
    "limit": 2000,
    "used_usd": 10.47,
    "limit_usd": 12.0,
-   "per_day_usd": 0.941,
-   "projected_usd": 16.54,
-   "per_month_usd": 29.16,
+   "per_day_usd": 0.94,
+   "projected_usd": 16.53,
+   "per_month_usd": 29.15,
    "per_day": 179,
-   "projected": 3057,
-   "per_month_at_pace": 5553,
+   "projected": 3058,
+   "per_month_at_pace": 5558,
    "by_workflow": {
     "Günlük üretim": 726,
     "Instagram paylaşımları": 366,
     "Simülasyon deneme": 206,
     "Videoyu yeniden üret": 151,
-    "İstatistik": 147,
+    "İstatistik": 149,
     "Format örneği": 80,
     "Görsel önizleme": 68,
     "Seslendirmeli video testi": 55,
