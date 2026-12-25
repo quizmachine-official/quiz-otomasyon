@@ -60,7 +60,8 @@
    "a": 2,
    "why": "An eagle is two under par, a bogey is one over.",
    "lvl": "easy",
-   "img": "Golf ball"
+   "img": "Golf ball",
+   "img_onay": true
   },
   {
    "q": "In tennis, what word is used for a score of zero?",
@@ -73,7 +74,8 @@
    "a": 2,
    "why": "Points go love, 15, 30, 40.",
    "lvl": "easy",
-   "img": "Tennis court"
+   "img": "Tennis court",
+   "img_onay": true
   },
   {
    "q": "Which flag ends a Formula 1 race?",
@@ -98,7 +100,7 @@
    "a": 3,
    "why": "Traditional shuttlecocks are made with goose feathers.",
    "lvl": "easy",
-   "img": "Shuttlecock"
+   "img": "Feather shuttlecock"
   },
   {
    "q": "In baseball, how many strikes make an out?",
@@ -111,7 +113,8 @@
    "a": 1,
    "why": "Three strikes and the batter is out.",
    "lvl": "easy",
-   "img": "Baseball field"
+   "img": "Baseball field",
+   "img_onay": true
   },
   {
    "q": "Which sport uses a puck?",
@@ -124,7 +127,8 @@
    "a": 0,
    "why": "A puck is made of hard rubber and frozen before games.",
    "lvl": "easy",
-   "img": "Ice hockey puck"
+   "img": "Ice hockey puck",
+   "img_onay": true
   },
   {
    "q": "What is the score for knocking down all ten bowling pins at once?",
@@ -137,7 +141,7 @@
    "a": 3,
    "why": "A strike with your first ball ends the frame.",
    "lvl": "easy",
-   "img": "Bowling pins"
+   "img": "Ten-pin bowling pins"
   },
   {
    "q": "In which sport would you perform a slam dunk?",
@@ -150,7 +154,8 @@
    "a": 3,
    "why": "The NBA has held a Slam Dunk Contest since 1984.",
    "lvl": "easy",
-   "img": "Basketball hoop"
+   "img": "Basketball hoop",
+   "img_onay": true
   },
   {
    "q": "Which US city hosts the Kentucky Derby?",
@@ -164,7 +169,8 @@
    "why": "The horse race is run at Churchill Downs.",
    "lvl": "easy",
    "img": "Churchill Downs",
-   "bubble_reveal": "And they're off!"
+   "bubble_reveal": "And they're off!",
+   "img_onay": true
   },
   {
    "q": "Wimbledon is played on which surface?",
@@ -178,7 +184,8 @@
    "why": "It is the only Grand Slam still played on grass.",
    "lvl": "medium",
    "img": "Wimbledon Centre Court",
-   "fact": "Wimbledon players must wear almost entirely white, right down to the soles of their shoes."
+   "fact": "Wimbledon players must wear almost entirely white, right down to the soles of their shoes.",
+   "img_onay": true
   },
   {
    "q": "Who invented basketball in 1891?",
@@ -192,7 +199,8 @@
    "why": "The PE teacher nailed up two peach baskets as goals.",
    "lvl": "medium",
    "img": "Peach basket",
-   "fact": "Early basketball baskets had closed bottoms: someone had to fetch the ball after each score."
+   "fact": "Early basketball baskets had closed bottoms: someone had to fetch the ball after each score.",
+   "img_onay": true
   },
   {
    "q": "How high is a basketball rim above the floor?",
@@ -205,7 +213,8 @@
    "a": 1,
    "why": "That is 3.05 metres, the same height Naismith started with.",
    "lvl": "medium",
-   "img": "Backboard (basketball)"
+   "img": "Backboard (basketball)",
+   "img_onay": true
   },
   {
    "q": "What colour jersey does the Tour de France leader wear?",
@@ -218,7 +227,8 @@
    "a": 1,
    "why": "The yellow jersey is called the 'maillot jaune'.",
    "lvl": "medium",
-   "img": "Alpe d'Huez"
+   "img": "Alpe d'Huez",
+   "img_onay": true
   },
   {
    "q": "In cricket, what is it called when a batter scores zero?",
@@ -231,7 +241,8 @@
    "a": 3,
    "why": "Getting out first ball is known as a golden duck.",
    "lvl": "medium",
-   "img": "Cricket ball"
+   "img": "Cricket ball",
+   "img_onay": true
   },
   {
    "q": "How many players does a rugby union team have on the pitch?",
@@ -244,7 +255,8 @@
    "a": 2,
    "why": "Rugby league teams have thirteen.",
    "lvl": "medium",
-   "img": "Rugby ball"
+   "img": "Rugby ball",
+   "img_onay": true
   },
   {
    "q": "The 'All Blacks' represent which country in rugby?",
@@ -257,7 +269,7 @@
    "a": 3,
    "why": "They are famous for performing the haka before matches.",
    "lvl": "medium",
-   "img": "Eden Park"
+   "img": "Eden Park rugby"
   },
   {
    "q": "Sumo wrestling comes from which country?",
@@ -310,7 +322,8 @@
    "why": "The name comes from a mock newspaper obituary in 1882.",
    "lvl": "hard",
    "img": "Ashes urn",
-   "fact": "The Ashes 'trophy' is a tiny terracotta urn, only about 11 cm (4 inches) tall."
+   "fact": "The Ashes 'trophy' is a tiny terracotta urn, only about 11 cm (4 inches) tall.",
+   "img_onay": true
   },
   {
    "q": "What is the maximum classic break in snooker?",
@@ -349,7 +362,7 @@
    "a": 0,
    "why": "It was first awarded in 1893.",
    "lvl": "hard",
-   "img": "Ice hockey rink"
+   "img": "Stanley Cup trophy"
   },
   {
    "q": "Which Grand Slam tennis tournament is played on clay?",
@@ -362,7 +375,8 @@
    "a": 0,
    "why": "It is held at Roland Garros in Paris.",
    "lvl": "hard",
-   "img": "Roland Garros clay court"
+   "img": "Roland Garros clay court",
+   "img_onay": true
   },
   {
    "q": "How many events are in a decathlon?",
@@ -389,7 +403,8 @@
    "why": "William Morgan invented it in Holyoke, Massachusetts.",
    "lvl": "expert",
    "img": "Volleyball ball",
-   "bubble_ask": "Expert round, no time-outs!"
+   "bubble_ask": "Expert round, no time-outs!",
+   "img_onay": true
   },
   {
    "q": "Granite for Olympic curling stones comes from which island?",
@@ -402,7 +417,8 @@
    "a": 3,
    "why": "The uninhabited island lies off the west coast of Scotland.",
    "lvl": "expert",
-   "img": "Ailsa Craig"
+   "img": "Ailsa Craig",
+   "img_onay": true
   },
   {
    "q": "Which driver won five F1 titles in the 1950s?",
@@ -415,7 +431,7 @@
    "a": 2,
    "why": "Fangio took the titles with four different teams.",
    "lvl": "expert",
-   "img": "Alfa Romeo 159",
+   "img": "Alfa Romeo 158 Alfetta",
    "fact": "Stirling Moss never won an F1 title: he finished runner-up four years in a row, 1955 to 1958."
   },
   {
@@ -429,7 +445,7 @@
    "a": 0,
    "why": "It began in 1900 as a match between the USA and Britain.",
    "lvl": "expert",
-   "img": "Davis Cup trophy",
+   "img": "Davis Cup trophy silver bowl",
    "bubble_ask": "Match point!",
    "bubble_reveal": "Game, set and match!"
   }
