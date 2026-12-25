@@ -198,7 +198,8 @@
    "a": 2,
    "why": "Suez opened in 1869, Panama in 1914.",
    "lvl": "medium",
-   "img": "Suez Canal Bridge"
+   "img": "Suez Canal Bridge",
+   "img_onay": true
   },
   {
    "q": "Which happened first?",
@@ -309,8 +310,7 @@
    ],
    "a": 3,
    "why": "Johann Sebastian Bach was born in 1685.",
-   "lvl": "medium",
-   "img": "Thomaskirche Leipzig"
+   "lvl": "medium"
   },
   {
    "q": "Which began first?",
@@ -379,7 +379,8 @@
    "a": 1,
    "why": "Homer's epic dates from around the 8th century BC.",
    "lvl": "hard",
-   "img": "Ambrosian Iliad"
+   "img": "Ambrosian Iliad",
+   "img_onay": true
   },
   {
    "q": "Which was built first?",
