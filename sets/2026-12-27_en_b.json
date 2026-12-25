@@ -47,7 +47,8 @@
    "lvl": "easy",
    "img": "Basketball court",
    "bubble_ask": "Tip-off time!",
-   "bubble_reveal": "Nothing but net!"
+   "bubble_reveal": "Nothing but net!",
+   "img_onay": true
   },
   {
    "q": "In golf, what is a score of one under par called?",
@@ -99,8 +100,7 @@
    ],
    "a": 3,
    "why": "Traditional shuttlecocks are made with goose feathers.",
-   "lvl": "easy",
-   "img": "Feather shuttlecock"
+   "lvl": "easy"
   },
   {
    "q": "In baseball, how many strikes make an out?",
@@ -140,8 +140,7 @@
    ],
    "a": 3,
    "why": "A strike with your first ball ends the frame.",
-   "lvl": "easy",
-   "img": "Ten-pin bowling pins"
+   "lvl": "easy"
   },
   {
    "q": "In which sport would you perform a slam dunk?",
@@ -268,8 +267,7 @@
    ],
    "a": 3,
    "why": "They are famous for performing the haka before matches.",
-   "lvl": "medium",
-   "img": "Eden Park rugby"
+   "lvl": "medium"
   },
   {
    "q": "Sumo wrestling comes from which country?",
@@ -281,8 +279,7 @@
    ],
    "a": 3,
    "why": "The ring is called a dohyō.",
-   "lvl": "medium",
-   "img": "Ryōgoku Kokugikan"
+   "lvl": "medium"
   },
   {
    "q": "What is the highest score with three darts?",
@@ -296,7 +293,8 @@
    "why": "Three treble twenties make 180.",
    "lvl": "medium",
    "img": "Dartboard",
-   "bubble_ask": "Grab a calculator and a dart!"
+   "bubble_ask": "Grab a calculator and a dart!",
+   "img_onay": true
   },
   {
    "q": "Which race is run on 26.2 miles of road?",
@@ -335,8 +333,7 @@
    ],
    "a": 1,
    "why": "It takes 15 reds, 15 blacks and then all the colours.",
-   "lvl": "hard",
-   "img": "Snooker table"
+   "lvl": "hard"
   },
   {
    "q": "The 'Fosbury flop' changed which athletics event?",
@@ -361,8 +358,7 @@
    ],
    "a": 0,
    "why": "It was first awarded in 1893.",
-   "lvl": "hard",
-   "img": "Stanley Cup trophy"
+   "lvl": "hard"
   },
   {
    "q": "Which Grand Slam tennis tournament is played on clay?",
@@ -388,8 +384,7 @@
    ],
    "a": 2,
    "why": "The ten events are spread across two days.",
-   "lvl": "hard",
-   "img": "Decathlon athletics"
+   "lvl": "hard"
   },
   {
    "q": "Volleyball was first given what name in 1895?",
@@ -432,7 +427,8 @@
    "why": "Fangio took the titles with four different teams.",
    "lvl": "expert",
    "img": "Alfa Romeo 158 Alfetta",
-   "fact": "Stirling Moss never won an F1 title: he finished runner-up four years in a row, 1955 to 1958."
+   "fact": "Stirling Moss never won an F1 title: he finished runner-up four years in a row, 1955 to 1958.",
+   "img_onay": true
   },
   {
    "q": "The Davis Cup is a team competition in which sport?",
@@ -445,7 +441,6 @@
    "a": 0,
    "why": "It began in 1900 as a match between the USA and Britain.",
    "lvl": "expert",
-   "img": "Davis Cup trophy silver bowl",
    "bubble_ask": "Match point!",
    "bubble_reveal": "Game, set and match!"
   }
