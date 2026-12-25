@@ -46,7 +46,8 @@
    "lvl": "easy",
    "img": "Great Pyramid of Giza",
    "bubble_ask": "Fasten your seat belts!",
-   "bubble_reveal": "The pharaohs win easily!"
+   "bubble_reveal": "The pharaohs win easily!",
+   "img_onay": true
   },
   {
    "q": "Which event happened first?",
@@ -71,7 +72,8 @@
    "a": 2,
    "why": "The Declaration of Independence was adopted in 1776.",
    "lvl": "easy",
-   "img": "Independence Hall"
+   "img": "Independence Hall",
+   "img_onay": true
   },
   {
    "q": "Which happened first?",
@@ -84,7 +86,8 @@
    "a": 2,
    "why": "The big dinosaurs died out about 66 million years ago.",
    "lvl": "easy",
-   "img": "Sue (dinosaur)"
+   "img": "Sue (dinosaur)",
+   "img_onay": true
   },
   {
    "q": "Which empire rose first?",
@@ -97,7 +100,8 @@
    "a": 2,
    "why": "Augustus became the first Roman emperor in 27 BC.",
    "lvl": "easy",
-   "img": "Colosseum"
+   "img": "Colosseum",
+   "img_onay": true
   },
   {
    "q": "Which space milestone came first?",
@@ -110,7 +114,8 @@
    "a": 2,
    "why": "Sputnik 1 went into orbit on 4 October 1957.",
    "lvl": "easy",
-   "img": "Sputnik 1 replica"
+   "img": "Sputnik 1 replica",
+   "img_onay": true
   },
   {
    "q": "Which revolution came first?",
@@ -123,7 +128,8 @@
    "a": 1,
    "why": "The French Revolution began in 1789.",
    "lvl": "easy",
-   "img": "Storming of the Bastille"
+   "img": "Storming of the Bastille",
+   "img_onay": true
   },
   {
    "q": "Which ruler lived first?",
@@ -148,7 +154,8 @@
    "a": 2,
    "why": "The Great Fire burned in 1666.",
    "lvl": "easy",
-   "img": "Monument to the Great Fire of London"
+   "img": "Monument to the Great Fire of London",
+   "img_onay": true
   },
   {
    "q": "Which US president served first?",
@@ -162,7 +169,8 @@
    "why": "Jefferson was the third US president.",
    "lvl": "easy",
    "img": "Monticello",
-   "bubble_reveal": "Fun fact: the two Roosevelts were cousins!"
+   "bubble_reveal": "Fun fact: the two Roosevelts were cousins!",
+   "img_onay": true
   },
   {
    "q": "Which event was Cleopatra's life closer to?",
@@ -176,7 +184,8 @@
    "why": "She lived about 2,500 years after the pyramid, 2,000 before Apollo.",
    "lvl": "medium",
    "img": "Apollo 11 Lunar Module",
-   "fact": "Cleopatra ruled Egypt, but her family descended from Ptolemy, a Macedonian Greek general."
+   "fact": "Cleopatra ruled Egypt, but her family descended from Ptolemy, a Macedonian Greek general.",
+   "img_onay": true
   },
   {
    "q": "Which canal opened first?",
@@ -189,7 +198,7 @@
    "a": 2,
    "why": "Suez opened in 1869, Panama in 1914.",
    "lvl": "medium",
-   "img": "Suez Canal"
+   "img": "Suez Canal Bridge"
   },
   {
    "q": "Which happened first?",
@@ -202,7 +211,8 @@
    "a": 2,
    "why": "King John sealed Magna Carta in 1215.",
    "lvl": "medium",
-   "img": "Magna Carta"
+   "img": "Magna Carta",
+   "img_onay": true
   },
   {
    "q": "Which structure is the oldest?",
@@ -217,7 +227,8 @@
    "lvl": "medium",
    "img": "Göbekli Tepe",
    "bubble_ask": "Think older. No, even older!",
-   "fact": "Göbekli Tepe was built before pottery or writing, some 6,000 years before Stonehenge."
+   "fact": "Göbekli Tepe was built before pottery or writing, some 6,000 years before Stonehenge.",
+   "img_onay": true
   },
   {
    "q": "Which country gave women the national vote first?",
@@ -242,7 +253,8 @@
    "a": 0,
    "why": "William the Conqueror won at Hastings in 1066.",
    "lvl": "medium",
-   "img": "Bayeux Tapestry"
+   "img": "Bayeux Tapestry",
+   "img_onay": true
   },
   {
    "q": "Which happened first?",
@@ -255,7 +267,8 @@
    "a": 2,
    "why": "Construction of the Berlin Wall began in August 1961.",
    "lvl": "medium",
-   "img": "Berlin Wall"
+   "img": "Berlin Wall",
+   "img_onay": true
   },
   {
    "q": "Which ended first?",
@@ -268,7 +281,8 @@
    "a": 2,
    "why": "The Western Empire fell in 476, Byzantium in 1453.",
    "lvl": "medium",
-   "img": "Roman Forum"
+   "img": "Roman Forum",
+   "img_onay": true
   },
   {
    "q": "Which company was founded first?",
@@ -282,7 +296,8 @@
    "why": "Nintendo began in 1889 making playing cards.",
    "lvl": "medium",
    "img": "Hanafuda cards",
-   "bubble_reveal": "Older than the Titanic!"
+   "bubble_reveal": "Older than the Titanic!",
+   "img_onay": true
   },
   {
    "q": "Which composer was born first?",
@@ -295,7 +310,7 @@
    "a": 3,
    "why": "Johann Sebastian Bach was born in 1685.",
    "lvl": "medium",
-   "img": "St. Thomas Church, Leipzig"
+   "img": "Thomaskirche Leipzig"
   },
   {
    "q": "Which began first?",
@@ -309,7 +324,8 @@
    "why": "Teaching existed at Oxford by 1096; Tenochtitlan dates to 1325.",
    "lvl": "hard",
    "img": "Radcliffe Camera",
-   "bubble_ask": "Don't trust your gut here!"
+   "bubble_ask": "Don't trust your gut here!",
+   "img_onay": true
   },
   {
    "q": "Which was founded first?",
@@ -322,7 +338,8 @@
    "a": 2,
    "why": "Harvard dates from 1636, before Newton published his law of gravity.",
    "lvl": "hard",
-   "img": "Harvard Yard"
+   "img": "Harvard Yard",
+   "img_onay": true
   },
   {
    "q": "Which was patented first?",
@@ -348,7 +365,8 @@
    "a": 0,
    "why": "Damascus is among the oldest continuously inhabited cities.",
    "lvl": "hard",
-   "img": "Umayyad Mosque"
+   "img": "Umayyad Mosque",
+   "img_onay": true
   },
   {
    "q": "Which of these works came first?",
@@ -361,7 +379,7 @@
    "a": 1,
    "why": "Homer's epic dates from around the 8th century BC.",
    "lvl": "hard",
-   "img": "Venetus A"
+   "img": "Ambrosian Iliad"
   },
   {
    "q": "Which was built first?",
@@ -374,7 +392,8 @@
    "a": 3,
    "why": "Stonehenge was begun around 3000 BC.",
    "lvl": "hard",
-   "img": "Stonehenge"
+   "img": "Stonehenge",
+   "img_onay": true
   },
   {
    "q": "Which plague came first?",
@@ -400,7 +419,8 @@
    "a": 0,
    "why": "Marathon 490 BC, Issus 333, Zama 202, Actium 31 BC.",
    "lvl": "expert",
-   "img": "Tumulus of Marathon"
+   "img": "Tumulus of Marathon",
+   "img_onay": true
   },
   {
    "q": "Which building was begun first?",
@@ -413,7 +433,8 @@
    "a": 2,
    "why": "Angkor Wat dates from the first half of the 12th century.",
    "lvl": "expert",
-   "img": "Angkor Wat"
+   "img": "Angkor Wat",
+   "img_onay": true
   },
   {
    "q": "Which traveller got home first?",
