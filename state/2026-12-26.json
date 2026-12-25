@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-26",
+ "done": {
+  "youtube:tr:video:2026-12-26T20:00:00+03:00": {
+   "id": "H8j4FWpmmLA",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-25T22:29:55.829219+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-26T21:30:00+03:00": {
+   "id": "avYAhIHqTww",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-25T22:30:00.193529+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-27T10:00:00+03:00": {
+   "id": "hloXoxkqWVE",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-25T22:30:04.537915+03:00",
+   "playlisted": true
+  },
+  "youtube:en:video:2026-12-27T01:00:00+03:00": {
+   "id": "puBaXlAMEQs",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-25T22:30:12.470610+03:00"
+  },
+  "youtube:en:short:2026-12-27T12:00:00+03:00": {
+   "id": "7bwJVxMH2FI",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-25T22:30:16.400199+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-27T14:00:00+03:00": {
+   "id": "jB5NQMaPFY8",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-25T22:30:19.452074+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-27T17:00:00+03:00": {
+   "id": "MhuOgqbt2VE",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-25T22:30:23.738679+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-27T20:00:00+03:00": {
+   "id": "yKDcpWnAY24",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-25T22:30:27.059519+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:video:2026-12-26T12:00:00+03:00": {
+   "id": "CrpNx56YTDA",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-25T22:30:39.259382+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-26T14:00:00+03:00": {
+   "id": "zyO5All4gDk",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-25T22:30:45.673918+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-26T16:00:00+03:00": {
+   "id": "PDgUG9CObAs",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-25T22:30:51.548691+03:00",
+   "playlisted": true
+  }
+ },
+ "errors": [],
+ "cancelled": false
+}
