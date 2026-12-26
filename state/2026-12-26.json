@@ -78,7 +78,8 @@
    "channel": "tr",
    "slot": "b",
    "at": "2026-12-25T22:30:51.548691+03:00",
-   "playlisted": true
+   "playlisted": true,
+   "commented": "2026-12-26T16:40:59.311414+03:00"
   },
   "instagram:tr:story:2026-12-26T10:00:00+03:00": {
    "id": "18001973586100746",
@@ -105,8 +106,25 @@
    "id": "18120821993612701",
    "channel": "tr",
    "at": "2026-12-26T14:19:18.427434+03:00"
+  },
+  "instagram:en:story:2026-12-26T16:00:00+03:00": {
+   "id": "17927625144465383",
+   "channel": "en",
+   "at": "2026-12-26T16:34:39.745709+03:00"
+  },
+  "instagram:en:story:2026-12-26T16:00:01+03:00": {
+   "id": "17979858432179270",
+   "channel": "en",
+   "at": "2026-12-26T16:34:39.745709+03:00"
+  },
+  "instagram:en:story:2026-12-26T16:00:02+03:00": {
+   "id": "18141122242741260",
+   "channel": "en",
+   "at": "2026-12-26T16:34:39.745709+03:00"
   }
  },
- "errors": [],
+ "errors": [
+  "instagram:tr:reel:2026-12-26T16:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+ ],
  "cancelled": false
 }
