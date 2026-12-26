@@ -58,8 +58,7 @@
    ],
    "a": 1,
    "why": "It went with baggy trousers, big shoes and a tiny moustache.",
-   "lvl": "easy",
-   "img": "Bowler hat"
+   "lvl": "easy"
   },
   {
    "q": "In which city was Charlie Chaplin born?",
@@ -72,7 +71,8 @@
    "a": 1,
    "why": "He was born in 1889 and grew up in south London.",
    "lvl": "easy",
-   "img": "Tower Bridge"
+   "img": "Tower Bridge",
+   "img_onay": true
   },
   {
    "q": "Chaplin became a star in which type of films?",
@@ -96,8 +96,7 @@
    ],
    "a": 0,
    "why": "He is famously pulled through the giant gears of a machine.",
-   "lvl": "easy",
-   "img": "Highland Park Ford Plant"
+   "lvl": "easy"
   },
   {
    "q": "In 'The Gold Rush', what does the hungry hero famously eat?",
@@ -125,7 +124,8 @@
    "a": 3,
    "why": "The cane became part of one of cinema's best-known outlines.",
    "lvl": "easy",
-   "img": "Walking stick"
+   "img": "Walking stick",
+   "img_onay": true
   },
   {
    "q": "Which 1921 film paired Chaplin with a small boy?",
@@ -164,7 +164,6 @@
    "a": 2,
    "why": "The 1931 film is often ranked among the greatest ever made.",
    "lvl": "medium",
-   "img": "Bloemenmarkt",
    "bubble_reveal": "Say it with flowers!"
   },
   {
@@ -190,8 +189,7 @@
    ],
    "a": 0,
    "why": "He lived in Corsier-sur-Vevey, near Lake Geneva.",
-   "lvl": "medium",
-   "img": "Lake Geneva Vevey"
+   "lvl": "medium"
   },
   {
    "q": "Besides acting and directing, what did Chaplin do for his films?",
@@ -203,8 +201,7 @@
    ],
    "a": 0,
    "why": "He wrote the scores for many of them, starting with 'City Lights'.",
-   "lvl": "medium",
-   "img": "Music manuscript"
+   "lvl": "medium"
   },
   {
    "q": "The melody of the song 'Smile' comes from which Chaplin film?",
@@ -217,7 +214,6 @@
    "a": 2,
    "why": "Chaplin wrote the tune; the lyrics were added in 1954.",
    "lvl": "hard",
-   "img": "Sheet music",
    "bubble_ask": "Smile, it's a hard one!"
   },
   {
@@ -256,7 +252,8 @@
    "why": "It is often called the longest standing ovation in Oscar history.",
    "lvl": "hard",
    "img": "Dorothy Chandler Pavilion",
-   "bubble_reveal": "The applause is still going!"
+   "bubble_reveal": "The applause is still going!",
+   "img_onay": true
   },
   {
    "q": "Which silent comedy great appears with Chaplin in 'Limelight'?",
@@ -268,8 +265,7 @@
    ],
    "a": 1,
    "why": "The 1952 film brought the two legends together on screen.",
-   "lvl": "expert",
-   "img": "Limelight stage lighting"
+   "lvl": "expert"
   },
   {
    "q": "In what film did Chaplin make his screen debut in 1914?",
@@ -295,7 +291,6 @@
    "a": 0,
    "why": "The 1967 film also starred Sophia Loren.",
    "lvl": "expert",
-   "img": "Victoria Harbour Hong Kong",
    "bubble_ask": "One last scene!",
    "bubble_reveal": "Curtain down, take a bow!",
    "fact": "'Limelight' won Chaplin an Oscar for its music in 1973, more than 20 years after its premiere."
