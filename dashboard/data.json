@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:03:38.163138+03:00",
+ "updated": "2026-12-26T09:03:47.594189+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,7 +9,7 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 15104,
+    "views": 15113,
     "videos": 78,
     "verified": true,
     "list": [
@@ -97,7 +97,7 @@
       "published": "2026-12-25T17:00:08Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 846,
@@ -110,7 +110,7 @@
       "published": "2026-12-25T07:00:21Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 36,
@@ -136,7 +136,7 @@
       "published": "2026-12-24T18:45:48Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -175,7 +175,7 @@
       "published": "2026-12-24T10:51:47Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 853,
@@ -201,7 +201,7 @@
       "published": "2026-12-23T21:20:56Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "duration": 849,
@@ -279,7 +279,7 @@
       "published": "2026-12-22T18:30:17Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 346,
+      "views": 343,
       "likes": 0,
       "comments": 1,
       "duration": 36,
@@ -422,7 +422,7 @@
       "published": "2026-12-20T15:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 10,
       "likes": 1,
       "comments": 1,
       "duration": 822,
@@ -474,7 +474,7 @@
       "published": "2026-12-19T16:30:12Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1001,
+      "views": 1002,
       "likes": 5,
       "comments": 3,
       "duration": 82,
@@ -487,7 +487,7 @@
       "published": "2026-12-19T15:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "duration": 817,
@@ -1109,7 +1109,7 @@
    },
    "instagram": {
     "username": "quizmakinesi",
-    "followers": 6,
+    "followers": 7,
     "following": 0,
     "posts": 34,
     "list": [
@@ -1118,7 +1118,7 @@
       "type": "REELS",
       "caption": "EMOJİDEN DİZİ BUL · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi",
       "time": "2026-12-25T19:40:07+0000",
-      "likes": 0,
+      "likes": 4,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhYjIustYSA/"
      },
@@ -1127,7 +1127,7 @@
       "type": "REELS",
       "caption": "4 soruluk kış testi! Son sorunun cevabını yorumlara yaz ❄️ #quiz #genelkültür #kış #kutupl",
       "time": "2026-12-25T19:38:35+0000",
-      "likes": 0,
+      "likes": 5,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhYi9U0t2H-/"
      },
@@ -1136,7 +1136,7 @@
       "type": "REELS",
       "caption": "EMOJİDEN DİZİ BUL · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makines",
       "time": "2026-12-25T13:53:58+0000",
-      "likes": 4,
+      "likes": 5,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhX7hDCJnFe/"
      },
@@ -1422,10 +1422,10 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "long_watch_hours_365": 4.4,
     "long_views_365": 193,
-    "shorts_views_90": 3751,
+    "shorts_views_90": 3748,
     "shorts_metric": "engagedViews",
     "videos": {
      "OzRhra-lzZo": {
@@ -1450,7 +1450,7 @@
      },
      "umLLKMP8zwM": {
       "avd": 40,
-      "avp": 46.6
+      "avp": 46.1
      },
      "75cR-lHyDE4": {
       "avd": 41,
@@ -4046,9 +4046,22 @@
     "handle": "@quizmachinee",
     "subs": 3,
     "views": 1066,
-    "videos": 77,
+    "videos": 78,
     "verified": true,
     "list": [
+     {
+      "id": "s2qHFumFtrk",
+      "title": "Christmas Around the World Quiz 🎄",
+      "published": "2026-12-25T22:00:08Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 952,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=s2qHFumFtrk"
+     },
      {
       "id": "yKDcpWnAY24",
       "title": "MENTAL MATH | Expert Level Round #shorts",
@@ -4133,7 +4146,7 @@
       "published": "2026-12-25T14:00:00Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 38,
@@ -4232,19 +4245,6 @@
       "url": "https://www.youtube.com/watch?v=yzoJXbevDHM"
      },
      {
-      "id": "s2qHFumFtrk",
-      "title": "Christmas Around the World Quiz 🎄",
-      "published": "2026-12-24T20:04:56Z",
-      "publish_at": "2026-12-25T22:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 952,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=s2qHFumFtrk"
-     },
-     {
       "id": "XIsa7twm-3E",
       "title": "WHICH CAME FIRST? | Expert Level Round #shorts",
       "published": "2026-12-24T17:00:19Z",
@@ -4302,7 +4302,7 @@
       "published": "2026-12-23T22:00:00Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 924,
@@ -5186,8 +5186,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 19,
+    "posts": 20,
     "list": [
+     {
+      "id": "18014273837990522",
+      "type": "REELS",
+      "caption": "4 Christmas questions from around the world! Drop the last answer below 🎄 #quiz #trivia #c",
+      "time": "2026-12-25T23:22:38+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhY8mLFyTyE/"
+     },
      {
       "id": "18124788737057271",
       "type": "FEED",
@@ -5362,7 +5371,7 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "long_watch_hours_365": 0.1,
     "long_views_365": 13,
     "shorts_views_90": 311,
@@ -5849,258 +5858,28 @@
    "en_shorts_90": 311,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-26",
+   "tr_yt_subs": 17,
+   "tr_yt_views": 15113,
+   "tr_yt_short_views": 14917,
+   "tr_yt_long_views": 202,
+   "tr_watch_hours": 4.4,
+   "tr_shorts_90": 3748,
+   "tr_ig_followers": 7,
+   "tr_ig_likes": 57,
+   "en_yt_subs": 3,
+   "en_yt_views": 1066,
+   "en_yt_short_views": 1062,
+   "en_yt_long_views": 16,
+   "en_watch_hours": 0.1,
+   "en_shorts_90": 311,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-25",
-   "theme_tr": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-   "theme_en": "Christmas Around the World",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Classic Literature",
-     "at": "2026-12-25T01:00:00+03:00",
-     "status": "yayında",
-     "id": "IbO8SzD9Hwc",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Classic Literature",
-     "at": "2026-12-25T02:00:00+03:00",
-     "status": "yayında",
-     "id": "17891831241691498",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Classic Literature",
-     "at": "2026-12-25T02:30:00+03:00",
-     "status": "yayında",
-     "id": "18188214628438933",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Türk Edebiyatı",
-     "at": "2026-12-25T10:00:00+03:00",
-     "status": "yayında",
-     "id": "0LHw7ZcMisk",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T10:00:00+03:00",
-     "status": "yayında",
-     "id": "18099871265168275",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T10:00:01+03:00",
-     "status": "yayında",
-     "id": "18116178389274238",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T10:00:02+03:00",
-     "status": "yayında",
-     "id": "18108591899552887",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Classic Literature",
-     "at": "2026-12-25T12:00:00+03:00",
-     "status": "yayında",
-     "id": "KFqQoyko9UM",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "carousel",
-     "sub": null,
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T12:00:00+03:00",
-     "status": "hata",
-     "id": null,
-     "error": "Instagram API hatası 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Dahili bi"
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Classic Literature",
-     "at": "2026-12-25T14:00:00+03:00",
-     "status": "yayında",
-     "id": "TNZVTm1FmCw",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T14:00:00+03:00",
-     "status": "yayında",
-     "id": "18500517577128771",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Christmas Around the World",
-     "at": "2026-12-25T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18022218776958442",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Christmas Around the World",
-     "at": "2026-12-25T16:00:01+03:00",
-     "status": "yayında",
-     "id": "17977463877178442",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Christmas Around the World",
-     "at": "2026-12-25T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18102723017657221",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Classic Literature",
-     "at": "2026-12-25T17:00:00+03:00",
-     "status": "yayında",
-     "id": "zXGs8YCXZF0",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "carousel",
-     "sub": null,
-     "theme": "Christmas Around the World",
-     "at": "2026-12-25T19:00:00+03:00",
-     "status": "yayında",
-     "id": "18124788737057271",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Classic Literature",
-     "at": "2026-12-25T20:00:00+03:00",
-     "status": "yayında",
-     "id": "KhqmnwNnS5c",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T20:00:00+03:00",
-     "status": "yayında",
-     "id": "9raxzahyJnk",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T20:15:00+03:00",
-     "status": "yayında",
-     "id": "18131653331311735",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T21:00:00+03:00",
-     "status": "yayında",
-     "id": "18657373432015557",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Kış ve Kar: Soğuk Ülkeler, Kutuplar",
-     "at": "2026-12-25T21:30:00+03:00",
-     "status": "hata",
-     "id": null,
-     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the nu"
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Christmas Around the World",
-     "at": "2026-12-25T22:00:00+03:00",
-     "status": "yayında",
-     "id": "18669681352054420",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-26",
    "theme_tr": "Matematik: giderek zorlaşan işlemler",
@@ -6113,7 +5892,7 @@
      "sub": null,
      "theme": "Christmas Around the World",
      "at": "2026-12-26T01:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "s2qHFumFtrk",
      "error": null
     },
@@ -6124,8 +5903,8 @@
      "sub": null,
      "theme": "Christmas Around the World",
      "at": "2026-12-26T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18014273837990522",
      "error": null
     },
     {
@@ -6135,8 +5914,8 @@
      "sub": "yeni video",
      "theme": "Christmas Around the World",
      "at": "2026-12-26T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18224887057343523",
      "error": null
     },
     {
@@ -6322,6 +6101,233 @@
      "sub": "cevaplar",
      "theme": "Mental Math Challenge",
      "at": "2026-12-26T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "theme_tr": "Spor: Futbol Tarihi",
+   "theme_en": "Sports: Football History",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Mental Math Challenge",
+     "at": "2026-12-27T01:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "puBaXlAMEQs",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Mental Math Challenge",
+     "at": "2026-12-27T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Mental Math Challenge",
+     "at": "2026-12-27T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Matematik: giderek zorlaşan işlemler",
+     "at": "2026-12-27T10:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "hloXoxkqWVE",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Spor: Futbol Tarihi",
+     "at": "2026-12-27T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Spor: Futbol Tarihi",
+     "at": "2026-12-27T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Spor: Futbol Tarihi",
+     "at": "2026-12-27T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "Mental Math Challenge",
+     "at": "2026-12-27T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "7bwJVxMH2FI",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Mental Math Challenge",
+     "at": "2026-12-27T14:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "jB5NQMaPFY8",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Spor: Futbol Tarihi",
+     "at": "2026-12-27T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Sports: Football History",
+     "at": "2026-12-27T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Sports: Football History",
+     "at": "2026-12-27T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Sports: Football History",
+     "at": "2026-12-27T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Mental Math Challenge",
+     "at": "2026-12-27T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "MhuOgqbt2VE",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Uzman",
+     "theme": "Mental Math Challenge",
+     "at": "2026-12-27T20:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "yKDcpWnAY24",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Spor: Futbol Tarihi",
+     "at": "2026-12-27T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Spor: Futbol Tarihi",
+     "at": "2026-12-27T20:15:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Spor: Futbol Tarihi",
+     "at": "2026-12-27T21:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Spor: Futbol Tarihi",
+     "at": "2026-12-27T21:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Sports: Football History",
+     "at": "2026-12-27T22:00:00+03:00",
      "status": "bekliyor",
      "id": null,
      "error": null
@@ -6938,14 +6944,6 @@
  ],
  "calendar_b": [
   {
-   "date": "2026-12-25",
-   "tr": "Emojilerden diziyi tahmin et (Türk dizileri)",
-   "en": "Guess the Movie from Emojis",
-   "playlist_tr": "Popüler Kültür Testleri",
-   "playlist_en": "Pop Culture Quizzes",
-   "questions": "30"
-  },
-  {
    "date": "2026-12-26",
    "tr": "Hangisi önce oldu? Dünya tarihi",
    "en": "Which Came First? World History",
@@ -7108,7 +7106,7 @@
  ],
  "system": {
   "sets_ready_until": "2026-12-28",
-  "sets_ahead_days": 3,
+  "sets_ahead_days": 2,
   "questions_used": 1260,
   "runs": [
    {
@@ -7120,33 +7118,33 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-25T19:37:15Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51837573011"
+    "at": "2026-12-26T04:32:59Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51897256193"
    },
    {
     "name": "İstatistik",
-    "status": "pending",
-    "at": "2026-12-25T20:02:52Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51840547918"
+    "status": "in_progress",
+    "at": "2026-12-26T06:02:52Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51906579716"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2002,
+   "used": 2014,
    "limit": 2000,
-   "used_usd": 10.94,
+   "used_usd": 10.96,
    "limit_usd": 12.0,
-   "per_day_usd": 0.958,
-   "projected_usd": 16.84,
-   "per_month_usd": 29.7,
-   "per_day": 185,
-   "projected": 3144,
-   "per_month_at_pace": 5744,
+   "per_day_usd": 0.955,
+   "projected_usd": 16.45,
+   "per_month_usd": 29.62,
+   "per_day": 186,
+   "projected": 3083,
+   "per_month_at_pace": 5766,
    "by_workflow": {
     "Günlük üretim": 789,
-    "Instagram paylaşımları": 396,
+    "Instagram paylaşımları": 402,
     "Simülasyon deneme": 206,
-    "İstatistik": 151,
+    "İstatistik": 157,
     "Videoyu yeniden üret": 151,
     "Format örneği": 80,
     "Görsel önizleme": 72,
