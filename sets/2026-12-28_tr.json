@@ -148,7 +148,8 @@
    "a": 1,
    "why": "11 Kasım 1944'te İstanbul'da dünyaya geldi.",
    "lvl": "medium",
-   "img": "Galata Tower"
+   "img": "Galata Tower",
+   "img_onay": true
   },
   {
    "q": "Kemal Sunal hangi liseden mezun oldu?",
@@ -161,7 +162,6 @@
    "a": 2,
    "why": "Sahneye olan ilgisi lise yıllarında başladı.",
    "lvl": "medium",
-   "img": "Vefa Lisesi",
    "bubble_ask": "Okul sorusu, ama Mahmut Hoca'nınki değil!"
   },
   {
@@ -288,7 +288,6 @@
    "a": 0,
    "why": "Marmara Üniversitesi'nden 1995'te mezun oldu.",
    "lvl": "expert",
-   "img": "Marmara University Göztepe campus",
    "bubble_ask": "Son soru, final sahnesi!",
    "bubble_reveal": "Perde kapanır, alkışlar sana!",
    "fact": "Kemal Sunal yüksek lisans da yaptı; tezinin konusu kendi güldürüsü ve filmleriydi."
