@@ -73,8 +73,7 @@
    ],
    "a": 3,
    "why": "It was the first crewed Moon mission since 1972.",
-   "lvl": "easy",
-   "img": "Full moon"
+   "lvl": "easy"
   },
   {
    "q": "Which team won Super Bowl LX in February 2026?",
@@ -87,7 +86,8 @@
    "a": 0,
    "why": "Seattle beat the Patriots 29-13.",
    "lvl": "easy",
-   "img": "American football ball"
+   "img": "American football ball",
+   "img_onay": true
   },
   {
    "q": "Which country hosted the 2026 Winter Olympics?",
@@ -113,8 +113,7 @@
    ],
    "a": 0,
    "why": "The path of totality also crossed Greenland.",
-   "lvl": "easy",
-   "img": "Solar eclipse totality corona"
+   "lvl": "easy"
   },
   {
    "q": "Which country won Eurovision 2026?",
@@ -127,7 +126,8 @@
    "a": 2,
    "why": "Singer Dara won in Vienna with 'Bangaranga'.",
    "lvl": "easy",
-   "img": "Alexander Nevsky Cathedral, Sofia"
+   "img": "Alexander Nevsky Cathedral, Sofia",
+   "img_onay": true
   },
   {
    "q": "Which team won the 2026 NBA championship?",
@@ -169,7 +169,8 @@
    "a": 0,
    "why": "It is based on Homer's ancient Greek poem.",
    "lvl": "easy",
-   "img": "Ithaca Vathy harbour"
+   "img": "Ithaca Vathy harbour",
+   "img_onay": true
   },
   {
    "q": "Which film won Best Picture at the 2026 Oscars?",
@@ -222,8 +223,7 @@
    ],
    "a": 0,
    "why": "The French striker scored 10 goals.",
-   "lvl": "medium",
-   "img": "Football goal net"
+   "lvl": "medium"
   },
   {
    "q": "Which artist won Album of the Year at the 2026 Grammys?",
@@ -248,7 +248,8 @@
    "a": 2,
    "why": "The Mercedes driver became the youngest champion ever.",
    "lvl": "medium",
-   "img": "Formula One car"
+   "img": "Formula One car",
+   "img_onay": true
   },
   {
    "q": "Which country won the most golds at the 2026 Winter Olympics?",
@@ -260,8 +261,7 @@
    ],
    "a": 3,
    "why": "Norway won 18, a Winter Games record.",
-   "lvl": "medium",
-   "img": "Olympic gold medal"
+   "lvl": "medium"
   },
   {
    "q": "Who won the men's singles at Wimbledon in 2026?",
@@ -275,7 +275,8 @@
    "why": "He beat Alexander Zverev in the final.",
    "lvl": "medium",
    "img": "Wimbledon Centre Court",
-   "bubble_ask": "Strawberries, cream and an answer?"
+   "bubble_ask": "Strawberries, cream and an answer?",
+   "img_onay": true
   },
   {
    "q": "Who won the 2026 Tour de France?",
@@ -289,7 +290,8 @@
    "why": "It was the Slovenian's fifth Tour victory.",
    "lvl": "medium",
    "img": "Alpe d Huez",
-   "fact": "Five Tour wins put Pogačar level with Anquetil, Merckx, Hinault and Indurain."
+   "fact": "Five Tour wins put Pogačar level with Anquetil, Merckx, Hinault and Indurain.",
+   "img_onay": true
   },
   {
    "q": "How many teams played at the 2026 World Cup?",
@@ -315,8 +317,7 @@
    ],
    "a": 2,
    "why": "He also won it the year before.",
-   "lvl": "hard",
-   "img": "Augusta National Golf Club"
+   "lvl": "hard"
   },
   {
    "q": "Which team won the 2026 World Series?",
@@ -386,8 +387,7 @@
    ],
    "a": 3,
    "why": "The Spanish midfielder was named best player.",
-   "lvl": "hard",
-   "img": "FIFA World Cup Trophy"
+   "lvl": "hard"
   },
   {
    "q": "What name did the Artemis II crew give their spacecraft?",
@@ -400,7 +400,6 @@
    "a": 0,
    "why": "Four astronauts flew in the Orion capsule.",
    "lvl": "expert",
-   "img": "Orion spacecraft",
    "fact": "The Artemis II crew travelled 252,756 miles from Earth, farther than any humans before them."
   },
   {
@@ -426,7 +425,8 @@
    "a": 2,
    "why": "It is inspired by Florida and includes Vice City.",
    "lvl": "expert",
-   "img": "Miami Beach"
+   "img": "Miami Beach",
+   "img_onay": true
   },
   {
    "q": "In 2026, Cherie DeVaux became the first woman to train the winner of what?",
@@ -442,7 +442,8 @@
    "img": "Churchill Downs",
    "bubble_ask": "Final lap of 2026!",
    "bubble_reveal": "See you in 2027, champion!",
-   "fact": "Golden Tempo went on to win the Belmont Stakes in June as well."
+   "fact": "Golden Tempo went on to win the Belmont Stakes in June as well.",
+   "img_onay": true
   }
  ],
  "reel_picks": [
