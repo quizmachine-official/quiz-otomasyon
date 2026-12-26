@@ -46,7 +46,8 @@
    "lvl": "easy",
    "img": "Football pitch",
    "bubble_ask": "Let's rewind the year!",
-   "bubble_reveal": "Champion memory!"
+   "bubble_reveal": "Champion memory!",
+   "img_onay": true
   },
   {
    "q": "Which long-awaited game came out on 19 November 2026?",
@@ -59,7 +60,8 @@
    "a": 2,
    "why": "It also won Game of the Year at The Game Awards.",
    "lvl": "easy",
-   "img": "Game controller"
+   "img": "Game controller",
+   "img_onay": true
   },
   {
    "q": "In April 2026, Artemis II took astronauts around what?",
@@ -72,7 +74,7 @@
    "a": 3,
    "why": "It was the first crewed Moon mission since 1972.",
    "lvl": "easy",
-   "img": "Kennedy Space Center"
+   "img": "Full moon"
   },
   {
    "q": "Which team won Super Bowl LX in February 2026?",
@@ -85,7 +87,7 @@
    "a": 0,
    "why": "Seattle beat the Patriots 29-13.",
    "lvl": "easy",
-   "img": "American football field"
+   "img": "American football ball"
   },
   {
    "q": "Which country hosted the 2026 Winter Olympics?",
@@ -98,7 +100,8 @@
    "a": 1,
    "why": "The Games were held in Milan and Cortina.",
    "lvl": "easy",
-   "img": "Skiing piste"
+   "img": "Skiing piste",
+   "img_onay": true
   },
   {
    "q": "What did people in Spain and Iceland see on 12 August 2026?",
@@ -111,7 +114,7 @@
    "a": 0,
    "why": "The path of totality also crossed Greenland.",
    "lvl": "easy",
-   "img": "Sky"
+   "img": "Solar eclipse totality corona"
   },
   {
    "q": "Which country won Eurovision 2026?",
@@ -124,7 +127,7 @@
    "a": 2,
    "why": "Singer Dara won in Vienna with 'Bangaranga'.",
    "lvl": "easy",
-   "img": "Concert stage"
+   "img": "Alexander Nevsky Cathedral, Sofia"
   },
   {
    "q": "Which team won the 2026 NBA championship?",
@@ -138,7 +141,8 @@
    "why": "It was the Knicks' first title since 1973.",
    "lvl": "easy",
    "img": "Basketball court",
-   "bubble_reveal": "New York, New York!"
+   "bubble_reveal": "New York, New York!",
+   "img_onay": true
   },
   {
    "q": "Which country switched to the euro on 1 January 2026?",
@@ -151,7 +155,8 @@
    "a": 2,
    "why": "It became the 21st member of the euro area.",
    "lvl": "easy",
-   "img": "Euro coins"
+   "img": "Euro coins",
+   "img_onay": true
   },
   {
    "q": "Which Christopher Nolan epic hit cinemas in 2026?",
@@ -164,7 +169,7 @@
    "a": 0,
    "why": "It is based on Homer's ancient Greek poem.",
    "lvl": "easy",
-   "img": "Aegean Sea"
+   "img": "Ithaca Vathy harbour"
   },
   {
    "q": "Which film won Best Picture at the 2026 Oscars?",
@@ -177,7 +182,8 @@
    "a": 0,
    "why": "Paul Thomas Anderson also won Best Director.",
    "lvl": "medium",
-   "img": "Dolby Theatre"
+   "img": "Dolby Theatre",
+   "img_onay": true
   },
   {
    "q": "Who won Best Actor at the 2026 Oscars?",
@@ -189,8 +195,7 @@
    ],
    "a": 0,
    "why": "He won for his double role in 'Sinners'.",
-   "lvl": "medium",
-   "img": "Red carpet"
+   "lvl": "medium"
   },
   {
    "q": "Which animated film won an Oscar in 2026?",
@@ -204,7 +209,8 @@
    "why": "Its hit 'Golden' also won Best Original Song.",
    "lvl": "medium",
    "img": "Seoul",
-   "fact": "'KPop Demon Hunters' became a streaming hit first and then went on to win two Oscars."
+   "fact": "'KPop Demon Hunters' became a streaming hit first and then went on to win two Oscars.",
+   "img_onay": true
   },
   {
    "q": "Who won the Golden Boot at the 2026 World Cup?",
@@ -217,7 +223,7 @@
    "a": 0,
    "why": "The French striker scored 10 goals.",
    "lvl": "medium",
-   "img": "Goal net football"
+   "img": "Football goal net"
   },
   {
    "q": "Which artist won Album of the Year at the 2026 Grammys?",
@@ -229,8 +235,7 @@
    ],
    "a": 2,
    "why": "His was the first Spanish-language album to win it.",
-   "lvl": "medium",
-   "img": "Gramophone"
+   "lvl": "medium"
   },
   {
    "q": "Who won the 2026 Formula 1 drivers' title?",
@@ -243,7 +248,7 @@
    "a": 2,
    "why": "The Mercedes driver became the youngest champion ever.",
    "lvl": "medium",
-   "img": "Formula One steering wheel"
+   "img": "Formula One car"
   },
   {
    "q": "Which country won the most golds at the 2026 Winter Olympics?",
@@ -256,7 +261,7 @@
    "a": 3,
    "why": "Norway won 18, a Winter Games record.",
    "lvl": "medium",
-   "img": "Olympic medal"
+   "img": "Olympic gold medal"
   },
   {
    "q": "Who won the men's singles at Wimbledon in 2026?",
@@ -269,7 +274,7 @@
    "a": 2,
    "why": "He beat Alexander Zverev in the final.",
    "lvl": "medium",
-   "img": "Tennis racket",
+   "img": "Wimbledon Centre Court",
    "bubble_ask": "Strawberries, cream and an answer?"
   },
   {
@@ -283,7 +288,7 @@
    "a": 2,
    "why": "It was the Slovenian's fifth Tour victory.",
    "lvl": "medium",
-   "img": "Alps road",
+   "img": "Alpe d Huez",
    "fact": "Five Tour wins put Pogačar level with Anquetil, Merckx, Hinault and Indurain."
   },
   {
@@ -297,7 +302,8 @@
    "a": 2,
    "why": "It was the first men's World Cup with more than 32 teams.",
    "lvl": "medium",
-   "img": "Football (ball)"
+   "img": "Football (ball)",
+   "img_onay": true
   },
   {
    "q": "Who won the 2026 Masters golf tournament?",
@@ -310,7 +316,7 @@
    "a": 2,
    "why": "He also won it the year before.",
    "lvl": "hard",
-   "img": "Golf course"
+   "img": "Augusta National Golf Club"
   },
   {
    "q": "Which team won the 2026 World Series?",
@@ -324,7 +330,8 @@
    "why": "The Brewers beat Tampa Bay 4-1.",
    "lvl": "hard",
    "img": "Baseball field",
-   "bubble_ask": "Batter up!"
+   "bubble_ask": "Batter up!",
+   "img_onay": true
   },
   {
    "q": "Who won the 2026 Nobel Prize in Literature?",
@@ -337,7 +344,8 @@
    "a": 0,
    "why": "The Canadian poet was honoured in October 2026.",
    "lvl": "hard",
-   "img": "Stockholm City Hall"
+   "img": "Stockholm City Hall",
+   "img_onay": true
   },
   {
    "q": "Which club won the 2026 men's Champions League final?",
@@ -350,7 +358,8 @@
    "a": 1,
    "why": "The final was played in Budapest on 30 May.",
    "lvl": "hard",
-   "img": "Puskás Aréna"
+   "img": "Puskás Aréna",
+   "img_onay": true
   },
   {
    "q": "How many golds did skier Johannes Klæbo win at the 2026 Games?",
@@ -364,7 +373,8 @@
    "why": "He won all six of the events he entered.",
    "lvl": "hard",
    "img": "Cross-country skiing track",
-   "bubble_reveal": "Six out of six, robot-level!"
+   "bubble_reveal": "Six out of six, robot-level!",
+   "img_onay": true
   },
   {
    "q": "Who won the Golden Ball at the 2026 World Cup?",
@@ -377,7 +387,7 @@
    "a": 3,
    "why": "The Spanish midfielder was named best player.",
    "lvl": "hard",
-   "img": "Trophy cabinet"
+   "img": "FIFA World Cup Trophy"
   },
   {
    "q": "What name did the Artemis II crew give their spacecraft?",
@@ -390,7 +400,7 @@
    "a": 0,
    "why": "Four astronauts flew in the Orion capsule.",
    "lvl": "expert",
-   "img": "Space capsule",
+   "img": "Orion spacecraft",
    "fact": "The Artemis II crew travelled 252,756 miles from Earth, farther than any humans before them."
   },
   {
@@ -403,8 +413,7 @@
    ],
    "a": 0,
    "why": "It had taken over $2.5 billion worldwide by mid-December.",
-   "lvl": "expert",
-   "img": "Movie theater"
+   "lvl": "expert"
   },
   {
    "q": "What is the fictional US state in Grand Theft Auto VI called?",
@@ -417,7 +426,7 @@
    "a": 2,
    "why": "It is inspired by Florida and includes Vice City.",
    "lvl": "expert",
-   "img": "Palm trees beach"
+   "img": "Miami Beach"
   },
   {
    "q": "In 2026, Cherie DeVaux became the first woman to train the winner of what?",
@@ -430,7 +439,7 @@
    "a": 1,
    "why": "Her horse Golden Tempo won the race in May.",
    "lvl": "expert",
-   "img": "Horseshoe",
+   "img": "Churchill Downs",
    "bubble_ask": "Final lap of 2026!",
    "bubble_reveal": "See you in 2027, champion!",
    "fact": "Golden Tempo went on to win the Belmont Stakes in June as well."
