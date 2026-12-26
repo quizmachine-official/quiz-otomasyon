@@ -30,6 +30,7 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
    - `data/kliseler.txt` listesindeki klişeler ve `data/used_questions.jsonl` içindeki kullanılmış sorular tekrar edilmez.
    - Siyaset, din tartışması, saldırgan içerik yok. Türk kanalında milli ve dini konulara saygılı dil.
    - Uzunluk: soru ≤ 80 karakter, şık ≤ 26, açıklama (why) ≤ 85, bilgi kartı (fact) ≤ 105.
+   - Az bilinen ad kuralı (26 Ara 2026, izleyici yorumu üzerine): Türk izleyicinin okulda farklı adla öğrendiği ya da yeni kabul edilen adlar şıkta tek başına kullanılmaz. Şıkta Türkiye'de en bilinen adı kullan (≤26 karaktere sığıyorsa diğerini parantezle ekle), diğer adı `why` açıklamasında ver. Örnek: şık "Antarktika Okyanusu", why "Güney Okyanusu olarak da bilinir; 2021'de 5. okyanus kabul edildi." Diğer örnekler: Myanmar (Burma), Eswatini (Svaziland), Çekya (Çek Cumhuriyeti), Türkiye'nin eski/yeni il-ilçe adları, yeni gezegen/cüce gezegen sınıflamaları. İngilizce setlerde de aynı mantık (ör. "Southern (Antarctic) Ocean").
    - Soru sayısı (kullanıcı isteği, video süresini kısaltmak için): **81 İl, Ülkeler, Topluluklar ve
      ünlü serileri (Oyuncular, Sporcular, Şarkıcılar, Bilim İnsanları, Tarihî Şahsiyetler, Yazarlar ve Şairler) 20 soru** (7 kolay, 6 orta, 4 zor, 3 uzman; ~9-10 dk video). Diğer konular 30 soru
      (10 kolay, 10 orta, 6 zor, 4 uzman; ~14 dk). Bu sırayla (`lvl`: easy/medium/hard/expert). 20 soruluk
