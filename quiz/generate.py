@@ -168,13 +168,13 @@ def generate(lang, theme, special, series, model):
         S, _ = ai.ask_json(SYSTEM, build_prompt(lang, theme, special, series, extra), model, max_tokens=16000)
         errs = check_set(S, lang)
         if not errs:
-            return normalize(S)
+            return normalize(S, lang)
         if len(errs) <= 4 and len(S.get("questions", [])) == 30:
             bad = sorted({int(e.split(":")[0].split()[1]) - 1 for e in errs if e.startswith("soru ")})
             if bad:
                 S = replace_questions(S, bad, lang, theme, model, reason="; ".join(errs))
                 if not check_set(S, lang):
-                    return normalize(S)
+                    return normalize(S, lang)
         extra = "PREVIOUS ATTEMPT HAD THESE PROBLEMS, FIX THEM:\n" + "\n".join(errs[:20])
     raise RuntimeError("Geçerli soru seti üretilemedi: " + "; ".join(errs[:5]))
 

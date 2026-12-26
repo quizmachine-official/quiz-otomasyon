@@ -353,7 +353,7 @@ def build_slot(day, slot, row, langs, offline_sets, out, record):
                                                       web_search=CFG["models"].get("verify_web_search", False), log=log)
                 if unresolved:
                     manifest["warnings"].append(f"{lang}: {len(unresolved)} soru doğrulanamadı (soru no: {[i + 1 for i in unresolved]})")
-                S = generate.normalize(S) if not unresolved else S
+                S = generate.normalize(S, lang) if not unresolved else S
             else:
                 msg = f"{lang}{sfx}: {day} için soru seti yok (sets/{day}_{lang}{sfx}.json bulunamadı), atlandı"
                 log(msg); manifest["warnings"].append(msg)
