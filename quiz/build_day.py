@@ -345,7 +345,7 @@ def build_slot(day, slot, row, langs, offline_sets, out, record):
                 errs = [e for e in errs if "daha önce kullanılmış" not in e or not os.environ.get("QUIZ_IGNORE_DUP")]
                 if errs:
                     manifest["warnings"].append(f"{lang}: hazır sette sorunlar: {errs[:5]}")
-                S = assemble(generate.normalize(G), lang, series, theme)
+                S = assemble(generate.normalize(G, lang), lang, series, theme)
             elif os.environ.get("ANTHROPIC_API_KEY") and not slot:
                 G = generate.generate(lang, theme, row.get("special", ""), series, CFG["models"]["generate"])
                 S = assemble(G, lang, series, theme)

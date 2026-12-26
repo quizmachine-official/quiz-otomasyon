@@ -1,5 +1,5 @@
 """Günün soru setini Claude API ile üretir, kurallara göre denetler ve gerekirse sorunlu soruları yeniletir."""
-import json, os, random
+import json, re, os, random
 from collections import Counter
 from . import ai, db
 
@@ -109,8 +109,27 @@ def check_set(S, lang):
         seen.append(key)
     return errs
 
-def normalize(S):
+# Outfit yazı tipinde olmayan karakterler (kutu □ olarak görünür): üst simgeler ⁰⁵⁶⁷⁸⁹, alt simgeler, √ π ≈ ≠ ≤ ≥ ∞ ⅓
+_SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
+_NOGLYPH = set("⁰⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉√π∞≈≠≤≥⅓⅔")
+def glyph_fix(t, lang):
+    """Yazı tipinde olmayan matematik simgelerini okunur yazıya çevirir (videoda/görselde kutu çıkmasın)."""
+    if not isinstance(t, str) or not any(c in _NOGLYPH for c in t): return t
+    tr = lang == "tr"
+    t = re.sub(r"(\d+)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)", lambda m: f"{m[1]} üzeri {m[2].translate(_SUP)}" if tr else f"{m[1]} to the power of {m[2].translate(_SUP)}", t)
+    for a, b_tr, b_en in [("√", "karekök ", "square root of "), ("π", "pi", "pi"), ("≈", "yaklaşık", "approx."), ("≠", "eşit değil", "is not"),
+                          ("≤", "küçük eşit", "<="), ("≥", "büyük eşit", ">="), ("∞", "sonsuz", "infinity"), ("⅓", "1/3", "1/3"), ("⅔", "2/3", "2/3")]:
+        t = t.replace(a, b_tr if tr else b_en)
+    return t.translate(str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789"))
+
+def normalize(S, lang=None):
     """Seviyeleri sabitler, yorum ve bilgi kartı sayısını sınırlar, cevap harflerini dengeli karıştırır."""
+    lang = lang or S.get("lang") or "tr"
+    for q in S["questions"]:
+        for k, v in list(q.items()):
+            if k in ("img", "thumb_img", "emoji"): continue
+            if isinstance(v, str): q[k] = glyph_fix(v, lang)
+            elif isinstance(v, list): q[k] = [glyph_fix(x, lang) for x in v]
     qs = S["questions"][:30]
     if 20 <= len(qs) < 30: qs = qs[:20]
     LV = levels_for(len(qs)); n = len(qs)

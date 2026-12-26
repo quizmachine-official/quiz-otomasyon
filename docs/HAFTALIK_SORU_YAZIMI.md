@@ -156,3 +156,8 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
 }
 ```
 Not: Şıkların sırası ve doğru cevabın harfi üretim sırasında otomatik karıştırılır; `a` doğru şıkkın indeksidir (0-3).
+
+
+## Yazı tipi uyumu (26 Ara 2026)
+Videolardaki yazı tipi (Outfit) şu simgeleri içermez, ekranda □ kutusu çıkar: ⁰ ⁵ ⁶ ⁷ ⁸ ⁹, alt simgeler (₀…₉), √ π ∞ ≈ ≠ ≤ ≥ ⅓ ⅔.
+Bunları kullanma; "2 üzeri 8", "karekök 144", "pi" gibi yaz (² ve ³, × ÷ − kullanılabilir). Sistem yine de otomatik çevirir.
