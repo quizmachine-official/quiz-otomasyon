@@ -45,7 +45,6 @@
    "a": 2,
    "why": "He first appeared on screen in 1914.",
    "lvl": "easy",
-   "img": "Walking stick",
    "bubble_ask": "Hats off, here we go!",
    "bubble_reveal": "A gentleman's answer!"
   },
@@ -60,7 +59,7 @@
    "a": 1,
    "why": "It went with baggy trousers, big shoes and a tiny moustache.",
    "lvl": "easy",
-   "img": "Hat shop"
+   "img": "Bowler hat"
   },
   {
    "q": "In which city was Charlie Chaplin born?",
@@ -73,7 +72,7 @@
    "a": 1,
    "why": "He was born in 1889 and grew up in south London.",
    "lvl": "easy",
-   "img": "Music hall"
+   "img": "Tower Bridge"
   },
   {
    "q": "Chaplin became a star in which type of films?",
@@ -85,8 +84,7 @@
    ],
    "a": 0,
    "why": "He kept making silent films even after sound had arrived.",
-   "lvl": "easy",
-   "img": "Movie projector"
+   "lvl": "easy"
   },
   {
    "q": "In 'Modern Times', where does Chaplin's character work at first?",
@@ -99,7 +97,7 @@
    "a": 0,
    "why": "He is famously pulled through the giant gears of a machine.",
    "lvl": "easy",
-   "img": "Clock"
+   "img": "Highland Park Ford Plant"
   },
   {
    "q": "In 'The Gold Rush', what does the hungry hero famously eat?",
@@ -113,7 +111,8 @@
    "why": "The prop boot was made of liquorice.",
    "lvl": "easy",
    "img": "Gold panning",
-   "fact": "In the same film, Chaplin makes two bread rolls on forks dance like a pair of little feet."
+   "fact": "In the same film, Chaplin makes two bread rolls on forks dance like a pair of little feet.",
+   "img_onay": true
   },
   {
    "q": "Which prop did Chaplin's best-known character twirl?",
@@ -126,7 +125,7 @@
    "a": 3,
    "why": "The cane became part of one of cinema's best-known outlines.",
    "lvl": "easy",
-   "img": "Shoe"
+   "img": "Walking stick"
   },
   {
    "q": "Which 1921 film paired Chaplin with a small boy?",
@@ -138,8 +137,7 @@
    ],
    "a": 3,
    "why": "Child actor Jackie Coogan played the boy.",
-   "lvl": "medium",
-   "img": "Film reel"
+   "lvl": "medium"
   },
   {
    "q": "Which 1940 film was Chaplin's satire of Adolf Hitler?",
@@ -152,7 +150,8 @@
    "a": 0,
    "why": "It was also his first true talking picture.",
    "lvl": "medium",
-   "img": "Globe"
+   "img": "Globe",
+   "img_onay": true
   },
   {
    "q": "In 'City Lights', the hero falls in love with a blind girl who sells what?",
@@ -165,7 +164,7 @@
    "a": 2,
    "why": "The 1931 film is often ranked among the greatest ever made.",
    "lvl": "medium",
-   "img": "Street light",
+   "img": "Bloemenmarkt",
    "bubble_reveal": "Say it with flowers!"
   },
   {
@@ -179,7 +178,6 @@
    "a": 2,
    "why": "It let the artists control their own films.",
    "lvl": "medium",
-   "img": "Hollywood",
    "fact": "His co-founders at United Artists were Mary Pickford, Douglas Fairbanks and D. W. Griffith."
   },
   {
@@ -193,7 +191,7 @@
    "a": 0,
    "why": "He lived in Corsier-sur-Vevey, near Lake Geneva.",
    "lvl": "medium",
-   "img": "Suitcase"
+   "img": "Lake Geneva Vevey"
   },
   {
    "q": "Besides acting and directing, what did Chaplin do for his films?",
@@ -206,7 +204,7 @@
    "a": 0,
    "why": "He wrote the scores for many of them, starting with 'City Lights'.",
    "lvl": "medium",
-   "img": "Film reel"
+   "img": "Music manuscript"
   },
   {
    "q": "The melody of the song 'Smile' comes from which Chaplin film?",
@@ -232,8 +230,7 @@
    ],
    "a": 0,
    "why": "She also appeared in 'The Great Dictator'.",
-   "lvl": "hard",
-   "img": "Open road"
+   "lvl": "hard"
   },
   {
    "q": "What is the name of the dictator Chaplin plays in the 1940 film?",
@@ -245,8 +242,7 @@
    ],
    "a": 1,
    "why": "He plays the ruler and a Jewish barber who looks just like him.",
-   "lvl": "hard",
-   "img": "Microphone"
+   "lvl": "hard"
   },
   {
    "q": "Chaplin received an honorary Oscar in 1972. How long was the ovation?",
@@ -259,7 +255,7 @@
    "a": 1,
    "why": "It is often called the longest standing ovation in Oscar history.",
    "lvl": "hard",
-   "img": "Dolby Theatre",
+   "img": "Dorothy Chandler Pavilion",
    "bubble_reveal": "The applause is still going!"
   },
   {
@@ -273,7 +269,7 @@
    "a": 1,
    "why": "The 1952 film brought the two legends together on screen.",
    "lvl": "expert",
-   "img": "Theatre stage lights"
+   "img": "Limelight stage lighting"
   },
   {
    "q": "In what film did Chaplin make his screen debut in 1914?",
@@ -286,7 +282,6 @@
    "a": 0,
    "why": "It was made at Mack Sennett's Keystone studio.",
    "lvl": "expert",
-   "img": "Clapperboard",
    "bubble_ask": "The very first reel!"
   },
   {
@@ -300,7 +295,7 @@
    "a": 0,
    "why": "The 1967 film also starred Sophia Loren.",
    "lvl": "expert",
-   "img": "Ocean liner",
+   "img": "Victoria Harbour Hong Kong",
    "bubble_ask": "One last scene!",
    "bubble_reveal": "Curtain down, take a bow!",
    "fact": "'Limelight' won Chaplin an Oscar for its music in 1973, more than 20 years after its premiere."
