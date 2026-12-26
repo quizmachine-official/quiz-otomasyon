@@ -46,7 +46,8 @@
    "lvl": "easy",
    "img": "MetLife Stadium",
    "bubble_ask": "2026 turu başlıyor!",
-   "bubble_reveal": "Hafızan da şampiyon!"
+   "bubble_reveal": "Hafızan da şampiyon!",
+   "img_onay": true
   },
   {
    "q": "Türkiye, Dünya Kupası'na kaç yıl aradan sonra katıldı?",
@@ -58,8 +59,7 @@
    ],
    "a": 2,
    "why": "Türkiye en son 2002'de Dünya Kupası'nda oynamıştı.",
-   "lvl": "easy",
-   "img": "Turkey national football team"
+   "lvl": "easy"
   },
   {
    "q": "Filenin Sultanları 2026'da hangi kupayı üst üste ikinci kez aldı?",
@@ -72,7 +72,6 @@
    "a": 0,
    "why": "İstanbul'daki finalde İtalya'yı 3-2 yendiler.",
    "lvl": "easy",
-   "img": "Sinan Erdem Dome",
    "fact": "Sultanlar 2026'da Milletler Ligi'ni de kazandı: Aynı yıl iki büyük kupa Türkiye'ye geldi!"
   },
   {
@@ -86,7 +85,8 @@
    "a": 2,
    "why": "Şampiyonluk, bitime bir hafta kala Antalyaspor maçıyla geldi.",
    "lvl": "easy",
-   "img": "RAMS Park stadium"
+   "img": "RAMS Park stadium",
+   "img_onay": true
   },
   {
    "q": "2026 Kış Olimpiyatları hangi ülkede yapıldı?",
@@ -99,7 +99,8 @@
    "a": 1,
    "why": "Oyunlara Milano ve Cortina ev sahipliği yaptı.",
    "lvl": "easy",
-   "img": "Cortina d'Ampezzo"
+   "img": "Cortina d'Ampezzo",
+   "img_onay": true
   },
   {
    "q": "Kasım 2026'da çıkan ve yılın oyunu seçilen yapım hangisi?",
@@ -112,7 +113,8 @@
    "a": 3,
    "why": "Oyun, Florida'dan esinlenen kurgusal Leonida eyaletinde geçiyor.",
    "lvl": "easy",
-   "img": "Game controller"
+   "img": "Game controller",
+   "img_onay": true
   },
   {
    "q": "Bulgaristan 2026'da hangi yarışmayı kazandı?",
@@ -125,7 +127,8 @@
    "a": 1,
    "why": "Şarkıcı Dara, Viyana'daki finalde birinci oldu.",
    "lvl": "easy",
-   "img": "Eurovision stage"
+   "img": "Eurovision stage",
+   "img_onay": true
   },
   {
    "q": "12 Ağustos 2026'da Avrupa'da hangi gök olayı izlendi?",
@@ -138,7 +141,8 @@
    "a": 1,
    "why": "Tutulma İspanya ve İzlanda gibi ülkelerden tam olarak görüldü.",
    "lvl": "easy",
-   "img": "Solar eclipse"
+   "img": "Solar eclipse",
+   "img_onay": true
   },
   {
    "q": "Nisan 2026'da Artemis II astronotları nereye gitti?",
@@ -151,7 +155,7 @@
    "a": 1,
    "why": "1972'den beri Ay'a yapılan ilk insanlı uçuştu.",
    "lvl": "easy",
-   "img": "Kennedy Space Center",
+   "img": "Moon",
    "bubble_reveal": "Ay'a kadar gidip döndüler!"
   },
   {
@@ -165,7 +169,8 @@
    "a": 1,
    "why": "Bulgaristan, avro bölgesinin 21. üyesi oldu.",
    "lvl": "easy",
-   "img": "Euro coins"
+   "img": "Euro coins",
+   "img_onay": true
   },
   {
    "q": "Türkiye, 2026 Dünya Kupası'nda hangi takımı 3-2 yendi?",
@@ -178,7 +183,6 @@
    "a": 2,
    "why": "Türkiye gruptaki tek galibiyetini ev sahibi ABD'ye karşı aldı.",
    "lvl": "medium",
-   "img": "Stadium floodlights",
    "bubble_ask": "Sabaha karşı uyanık mıydın?"
   },
   {
@@ -192,7 +196,7 @@
    "a": 1,
    "why": "Baklava ustalığı, Türkiye ve Azerbaycan'ın ortak dosyasıyla girdi.",
    "lvl": "medium",
-   "img": "UNESCO headquarters",
+   "img": "Baklava",
    "fact": "Aynı dönemde yoğurt yapımı, keçecilik ve yaylacılık da Türkiye adına listeye eklendi."
   },
   {
@@ -205,8 +209,7 @@
    ],
    "a": 1,
    "why": "Türkiye finali 3-1 kazandı.",
-   "lvl": "medium",
-   "img": "Volleyball net"
+   "lvl": "medium"
   },
   {
    "q": "Türkiye'de Google'da 2026'nın en çok aranan dizisi hangisi oldu?",
@@ -218,8 +221,7 @@
    ],
    "a": 0,
    "why": "Onu Masumiyet Müzesi ve Tuzlu Kahve izledi.",
-   "lvl": "medium",
-   "img": "Television remote"
+   "lvl": "medium"
   },
   {
    "q": "2026'da en iyi film Oscar'ını hangi film aldı?",
@@ -232,7 +234,8 @@
    "a": 0,
    "why": "Paul Thomas Anderson en iyi yönetmen ödülünü de kazandı.",
    "lvl": "medium",
-   "img": "Dolby Theatre"
+   "img": "Dolby Theatre",
+   "img_onay": true
   },
   {
    "q": "Bad Bunny'nin 2026'da Grammy'de yılın albümü seçilen eseri hangi dilde?",
@@ -244,8 +247,7 @@
    ],
    "a": 0,
    "why": "Bu ödülü alan ilk İspanyolca albüm oldu.",
-   "lvl": "medium",
-   "img": "Gramophone"
+   "lvl": "medium"
   },
   {
    "q": "2026 Dünya Kupası'nda gol kralı kim oldu?",
@@ -257,8 +259,7 @@
    ],
    "a": 1,
    "why": "Fransız yıldız turnuvayı 10 golle tamamladı.",
-   "lvl": "medium",
-   "img": "Goal net football"
+   "lvl": "medium"
   },
   {
    "q": "2026'da Formula 1 dünya şampiyonu kim oldu?",
@@ -271,7 +272,7 @@
    "a": 0,
    "why": "Mercedes pilotu, F1 tarihinin en genç şampiyonu oldu.",
    "lvl": "medium",
-   "img": "Formula One steering wheel"
+   "img": "Formula One car"
   },
   {
    "q": "Emre Sakçı 2026'da hangi dalda dünya şampiyonu oldu?",
@@ -284,7 +285,8 @@
    "a": 3,
    "why": "50 metre kurbağalamada kısa kulvar dünya şampiyonu oldu.",
    "lvl": "medium",
-   "img": "Swimming pool lanes"
+   "img": "Swimming pool lanes",
+   "img_onay": true
   },
   {
    "q": "Kasım 2026'da BM İklim Zirvesi COP31 hangi şehirde yapıldı?",
@@ -297,7 +299,7 @@
    "a": 2,
    "why": "Zirve ilk kez Türkiye'de toplandı.",
    "lvl": "medium",
-   "img": "Conference hall"
+   "img": "Antalya Konyaaltı Beach"
   },
   {
    "q": "2025-26 Türkiye Kupası'nı hangi takım kazandı?",
@@ -311,7 +313,8 @@
    "why": "Trabzonspor sezonu kupayla kapattı.",
    "lvl": "hard",
    "img": "Türkiye Kupası trophy",
-   "bubble_ask": "Lig değil, kupa soruluyor!"
+   "bubble_ask": "Lig değil, kupa soruluyor!",
+   "img_onay": true
   },
   {
    "q": "Milano-Cortina'da en çok altın madalyayı hangi ülke aldı?",
@@ -323,8 +326,7 @@
    ],
    "a": 1,
    "why": "Norveç 18 altınla Kış Oyunları rekoru kırdı.",
-   "lvl": "hard",
-   "img": "Olympic medal"
+   "lvl": "hard"
   },
   {
    "q": "Toprak Razgatlıoğlu 2026'da hangi seride yarışan ilk Türk oldu?",
@@ -337,7 +339,7 @@
    "a": 1,
    "why": "Superbike şampiyonluklarının ardından MotoGP'ye geçti.",
    "lvl": "hard",
-   "img": "MotoGP motorcycle"
+   "img": "MotoGP motorcycle racing"
   },
   {
    "q": "Klæbo 2026 Kış Olimpiyatları'nda kaç altın madalya kazandı?",
@@ -351,7 +353,8 @@
    "why": "Norveçli kayakçı katıldığı altı yarışın altısını da kazandı.",
    "lvl": "hard",
    "img": "Cross-country skiing track",
-   "bubble_reveal": "Altıda altı, robot gibi!"
+   "bubble_reveal": "Altıda altı, robot gibi!",
+   "img_onay": true
   },
   {
    "q": "2026 Dünya Kupası'nın en iyi oyuncusu kim seçildi?",
@@ -363,8 +366,7 @@
    ],
    "a": 1,
    "why": "İspanyol orta saha oyuncusu Altın Top ödülünü aldı.",
-   "lvl": "hard",
-   "img": "Trophy cabinet"
+   "lvl": "hard"
   },
   {
    "q": "2026 Şampiyonlar Ligi'ni hangi takım kazandı?",
@@ -377,7 +379,8 @@
    "a": 3,
    "why": "Final 30 Mayıs'ta Budapeşte'de oynandı.",
    "lvl": "hard",
-   "img": "Puskás Aréna"
+   "img": "Puskás Aréna",
+   "img_onay": true
   },
   {
    "q": "Artemis II ekibinin uzay aracına verdiği isim nedir?",
@@ -390,7 +393,6 @@
    "a": 1,
    "why": "Orion kapsülünün adı 'dürüstlük, bütünlük' anlamına gelir.",
    "lvl": "expert",
-   "img": "Space capsule",
    "fact": "Artemis II ekibi Dünya'dan 406.771 km uzaklaşarak insanlığın mesafe rekorunu kırdı."
   },
   {
@@ -404,7 +406,8 @@
    "a": 2,
    "why": "Kanadalı şair ve yazar, ödülü Ekim 2026'da kazandı.",
    "lvl": "expert",
-   "img": "Stockholm City Hall"
+   "img": "Stockholm City Hall",
+   "img_onay": true
   },
   {
    "q": "Eurovision 2026'yı kazanan şarkının adı nedir?",
@@ -416,8 +419,7 @@
    ],
    "a": 1,
    "why": "Şarkıyı Bulgaristan adına Dara seslendirdi.",
-   "lvl": "expert",
-   "img": "Vienna"
+   "lvl": "expert"
   },
   {
    "q": "2026 Dünya Kupası finali hangi stadyumda oynandı?",
@@ -430,7 +432,7 @@
    "a": 2,
    "why": "Stadyum, New York yakınındaki New Jersey eyaletindedir.",
    "lvl": "expert",
-   "img": "New York City skyline",
+   "img": "MetLife Stadium",
    "bubble_ask": "2026'nın son düdüğü!",
    "bubble_reveal": "2026'yı tam not alarak kapattın!",
    "fact": "2026 Dünya Kupası, 48 takımla oynanan ilk turnuvaydı. Üç ülke birlikte ev sahipliği yaptı."
