@@ -26,7 +26,8 @@
    "id": "KJJYy7I2psM",
    "channel": "en",
    "slot": "",
-   "at": "2026-12-26T22:41:31.576083+03:00"
+   "at": "2026-12-26T22:41:31.576083+03:00",
+   "playlisted": true
   },
   "youtube:en:short:2026-12-28T12:00:00+03:00": {
    "id": "gYuchChJJME",
@@ -60,7 +61,8 @@
    "id": "qPMb3HaRLDY",
    "channel": "tr",
    "slot": "b",
-   "at": "2026-12-26T22:41:52.469945+03:00"
+   "at": "2026-12-26T22:41:52.469945+03:00",
+   "playlisted": true
   },
   "youtube:tr:short:2026-12-27T14:00:00+03:00": {
    "id": "RrOdlHErrK4",
