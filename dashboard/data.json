@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:11:08.582131+03:00",
+ "updated": "2026-12-26T16:03:50.515046+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -10,15 +10,15 @@
     "handle": "@quizmakinesi",
     "subs": 17,
     "views": 15113,
-    "videos": 78,
+    "videos": 81,
     "verified": true,
     "list": [
      {
       "id": "PDgUG9CObAs",
       "title": "HANGİSİ ÖNCE? | Zor Seviye Turu #shorts",
-      "published": "2026-12-25T19:30:48Z",
-      "publish_at": "2026-12-26T13:00:00Z",
-      "privacy": "private",
+      "published": "2026-12-26T13:00:10Z",
+      "publish_at": null,
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -29,12 +29,12 @@
      {
       "id": "zyO5All4gDk",
       "title": "HANGİSİ ÖNCE? | Orta Seviye Turu #shorts",
-      "published": "2026-12-25T19:30:43Z",
-      "publish_at": "2026-12-26T11:00:00Z",
-      "privacy": "private",
+      "published": "2026-12-26T11:00:04Z",
+      "publish_at": null,
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 40,
       "short": true,
       "url": "https://www.youtube.com/watch?v=zyO5All4gDk"
@@ -42,12 +42,12 @@
      {
       "id": "CrpNx56YTDA",
       "title": "Hangisi Önce Oldu? Dünya Tarihi Zaman Çizelgesi Testi 🕰️",
-      "published": "2026-12-25T19:30:28Z",
-      "publish_at": "2026-12-26T09:00:00Z",
-      "privacy": "private",
+      "published": "2026-12-26T09:00:38Z",
+      "publish_at": null,
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 906,
       "short": false,
       "url": "https://www.youtube.com/watch?v=CrpNx56YTDA"
@@ -97,7 +97,7 @@
       "published": "2026-12-25T17:00:08Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 846,
@@ -734,7 +734,7 @@
       "published": "2026-12-15T16:30:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1011,
+      "views": 1012,
       "likes": 9,
       "comments": 1,
       "duration": 83,
@@ -1109,10 +1109,37 @@
    },
    "instagram": {
     "username": "quizmakinesi",
-    "followers": 7,
+    "followers": 8,
     "following": 0,
-    "posts": 34,
+    "posts": 37,
     "list": [
+     {
+      "id": "18137966644775815",
+      "type": "REELS",
+      "caption": "Tarihi sıralamak sandığın kadar kolay değil! Son cevabı yorumlara yaz 🕰️ #quiz #genelkültü",
+      "time": "2026-12-26T09:33:49+0000",
+      "likes": 1,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhaCipZTZ_Y/"
+     },
+     {
+      "id": "18152721370606192",
+      "type": "REELS",
+      "caption": "KIŞ TESTİ · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\nGörsel",
+      "time": "2026-12-26T09:32:56+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhaCbn1BNby/"
+     },
+     {
+      "id": "18086223044424464",
+      "type": "REELS",
+      "caption": "KIŞ TESTİ · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\nGörse",
+      "time": "2026-12-26T07:43:29+0000",
+      "likes": 1,
+      "comments": 2,
+      "url": "https://www.instagram.com/reel/DhZ16hgv2Rw/"
+     },
      {
       "id": "18045753308647594",
       "type": "REELS",
@@ -1136,7 +1163,7 @@
       "type": "REELS",
       "caption": "EMOJİDEN DİZİ BUL · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makines",
       "time": "2026-12-25T13:53:58+0000",
-      "likes": 5,
+      "likes": 6,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhX7hDCJnFe/"
      },
@@ -4046,9 +4073,35 @@
     "handle": "@quizmachinee",
     "subs": 3,
     "views": 1077,
-    "videos": 78,
+    "videos": 80,
     "verified": true,
     "list": [
+     {
+      "id": "1FqamAjvomI",
+      "title": "CHRISTMAS QUIZ | Medium Level Round #shorts",
+      "published": "2026-12-26T11:00:20Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=1FqamAjvomI"
+     },
+     {
+      "id": "yzoJXbevDHM",
+      "title": "CHRISTMAS QUIZ | Easy Level Round #shorts",
+      "published": "2026-12-26T09:00:03Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 40,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=yzoJXbevDHM"
+     },
      {
       "id": "s2qHFumFtrk",
       "title": "Christmas Around the World Quiz 🎄",
@@ -4217,32 +4270,6 @@
       "duration": 41,
       "short": true,
       "url": "https://www.youtube.com/watch?v=soHp70VM7mg"
-     },
-     {
-      "id": "1FqamAjvomI",
-      "title": "CHRISTMAS QUIZ | Medium Level Round #shorts",
-      "published": "2026-12-24T20:05:09Z",
-      "publish_at": "2026-12-26T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 42,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=1FqamAjvomI"
-     },
-     {
-      "id": "yzoJXbevDHM",
-      "title": "CHRISTMAS QUIZ | Easy Level Round #shorts",
-      "published": "2026-12-24T20:05:06Z",
-      "publish_at": "2026-12-26T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 40,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=yzoJXbevDHM"
      },
      {
       "id": "XIsa7twm-3E",
@@ -5863,12 +5890,12 @@
    "date": "2026-12-26",
    "tr_yt_subs": 17,
    "tr_yt_views": 15113,
-   "tr_yt_short_views": 14917,
-   "tr_yt_long_views": 202,
+   "tr_yt_short_views": 14918,
+   "tr_yt_long_views": 203,
    "tr_watch_hours": 4.4,
    "tr_shorts_90": 3748,
-   "tr_ig_followers": 7,
-   "tr_ig_likes": 57,
+   "tr_ig_followers": 8,
+   "tr_ig_likes": 60,
    "en_yt_subs": 3,
    "en_yt_views": 1077,
    "en_yt_short_views": 1062,
@@ -5936,8 +5963,8 @@
      "sub": "soru 1/3",
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T10:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18001973586100746",
      "error": null
     },
     {
@@ -5947,8 +5974,8 @@
      "sub": "soru 2/3",
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T10:00:01+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18142743538640918",
      "error": null
     },
     {
@@ -5958,8 +5985,8 @@
      "sub": "soru 3/3",
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T10:00:02+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18084791228738650",
      "error": null
     },
     {
@@ -5969,7 +5996,7 @@
      "sub": "Kolay",
      "theme": "Christmas Around the World",
      "at": "2026-12-26T12:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "yzoJXbevDHM",
      "error": null
     },
@@ -5980,7 +6007,7 @@
      "sub": "Orta",
      "theme": "Christmas Around the World",
      "at": "2026-12-26T14:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "1FqamAjvomI",
      "error": null
     },
@@ -5991,8 +6018,8 @@
      "sub": "cevaplar",
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T14:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18120821993612701",
      "error": null
     },
     {
@@ -6002,7 +6029,7 @@
      "sub": "soru 1/3",
      "theme": "Mental Math Challenge",
      "at": "2026-12-26T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -6013,7 +6040,7 @@
      "sub": "soru 2/3",
      "theme": "Mental Math Challenge",
      "at": "2026-12-26T16:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -6024,7 +6051,7 @@
      "sub": "soru 3/3",
      "theme": "Mental Math Challenge",
      "at": "2026-12-26T16:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -7118,33 +7145,33 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-26T04:32:59Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51897256193"
+    "at": "2026-12-26T11:18:24Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51940111619"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-26T06:10:00Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51907324158"
+    "at": "2026-12-26T13:02:54Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51951549242"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2016,
+   "used": 2027,
    "limit": 2000,
-   "used_usd": 10.96,
+   "used_usd": 10.99,
    "limit_usd": 12.0,
-   "per_day_usd": 0.956,
-   "projected_usd": 16.45,
-   "per_month_usd": 29.64,
-   "per_day": 186,
-   "projected": 3086,
-   "per_month_at_pace": 5775,
+   "per_day_usd": 0.955,
+   "projected_usd": 16.2,
+   "per_month_usd": 29.6,
+   "per_day": 187,
+   "projected": 3048,
+   "per_month_at_pace": 5801,
    "by_workflow": {
     "Günlük üretim": 789,
-    "Instagram paylaşımları": 402,
+    "Instagram paylaşımları": 411,
     "Simülasyon deneme": 206,
-    "İstatistik": 159,
+    "İstatistik": 161,
     "Videoyu yeniden üret": 151,
     "Format örneği": 80,
     "Görsel önizleme": 72,
