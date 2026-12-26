@@ -156,7 +156,8 @@
    "why": "1972'den beri Ay'a yapılan ilk insanlı uçuştu.",
    "lvl": "easy",
    "img": "Moon",
-   "bubble_reveal": "Ay'a kadar gidip döndüler!"
+   "bubble_reveal": "Ay'a kadar gidip döndüler!",
+   "img_onay": true
   },
   {
    "q": "1 Ocak 2026'da avroya geçen ülke hangisidir?",
@@ -196,7 +197,6 @@
    "a": 1,
    "why": "Baklava ustalığı, Türkiye ve Azerbaycan'ın ortak dosyasıyla girdi.",
    "lvl": "medium",
-   "img": "Baklava",
    "fact": "Aynı dönemde yoğurt yapımı, keçecilik ve yaylacılık da Türkiye adına listeye eklendi."
   },
   {
@@ -272,7 +272,8 @@
    "a": 0,
    "why": "Mercedes pilotu, F1 tarihinin en genç şampiyonu oldu.",
    "lvl": "medium",
-   "img": "Formula One car"
+   "img": "Formula One car",
+   "img_onay": true
   },
   {
    "q": "Emre Sakçı 2026'da hangi dalda dünya şampiyonu oldu?",
@@ -299,7 +300,8 @@
    "a": 2,
    "why": "Zirve ilk kez Türkiye'de toplandı.",
    "lvl": "medium",
-   "img": "Antalya Konyaaltı Beach"
+   "img": "Antalya Konyaaltı Beach",
+   "img_onay": true
   },
   {
    "q": "2025-26 Türkiye Kupası'nı hangi takım kazandı?",
@@ -338,8 +340,7 @@
    ],
    "a": 1,
    "why": "Superbike şampiyonluklarının ardından MotoGP'ye geçti.",
-   "lvl": "hard",
-   "img": "MotoGP motorcycle racing"
+   "lvl": "hard"
   },
   {
    "q": "Klæbo 2026 Kış Olimpiyatları'nda kaç altın madalya kazandı?",
@@ -435,7 +436,8 @@
    "img": "MetLife Stadium",
    "bubble_ask": "2026'nın son düdüğü!",
    "bubble_reveal": "2026'yı tam not alarak kapattın!",
-   "fact": "2026 Dünya Kupası, 48 takımla oynanan ilk turnuvaydı. Üç ülke birlikte ev sahipliği yaptı."
+   "fact": "2026 Dünya Kupası, 48 takımla oynanan ilk turnuvaydı. Üç ülke birlikte ev sahipliği yaptı.",
+   "img_onay": true
   }
  ],
  "reel_picks": [
