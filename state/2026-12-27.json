@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-27",
+ "done": {
+  "youtube:tr:video:2026-12-27T20:00:00+03:00": {
+   "id": "hEBokGfTMqk",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-26T22:41:16.610340+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-27T21:30:00+03:00": {
+   "id": "bF7sMSG68B4",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-26T22:41:20.151464+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-28T10:00:00+03:00": {
+   "id": "PW8lr3JqdJU",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-26T22:41:24.238335+03:00",
+   "playlisted": true
+  },
+  "youtube:en:video:2026-12-28T01:00:00+03:00": {
+   "id": "KJJYy7I2psM",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-26T22:41:31.576083+03:00"
+  },
+  "youtube:en:short:2026-12-28T12:00:00+03:00": {
+   "id": "gYuchChJJME",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-26T22:41:36.106869+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-28T14:00:00+03:00": {
+   "id": "PNF-URMgV2c",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-26T22:41:39.406696+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-28T17:00:00+03:00": {
+   "id": "Q6dmSHvLvAM",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-26T22:41:42.121586+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-28T20:00:00+03:00": {
+   "id": "llb_LcWW7b4",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-26T22:41:45.204932+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:video:2026-12-27T12:00:00+03:00": {
+   "id": "qPMb3HaRLDY",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-26T22:41:52.469945+03:00"
+  },
+  "youtube:tr:short:2026-12-27T14:00:00+03:00": {
+   "id": "RrOdlHErrK4",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-26T22:41:56.119978+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-27T16:00:00+03:00": {
+   "id": "o_E1LuxQ09M",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-26T22:41:59.756512+03:00",
+   "playlisted": true
+  }
+ },
+ "errors": [],
+ "cancelled": false
+}
