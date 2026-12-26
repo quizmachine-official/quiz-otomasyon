@@ -124,6 +124,7 @@
   }
  },
  "errors": [
+  "instagram:tr:reel:2026-12-26T16:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "instagram:tr:reel:2026-12-26T16:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  ],
  "cancelled": false

@@ -38,7 +38,8 @@
    "channel": "en",
    "slot": "",
    "at": "2026-12-24T23:05:14.585647+03:00",
-   "playlisted": true
+   "playlisted": true,
+   "commented": "2026-12-26T19:29:26.980703+03:00"
   },
   "youtube:en:short:2026-12-26T20:00:00+03:00": {
    "id": "oIS72Vlc7QQ",
@@ -154,7 +155,8 @@
   "youtube:tr:short:2026-12-25T16:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
   "instagram:tr:carousel:2026-12-25T12:00:00+03:00: Instagram API hatası 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Dahili bir sunucu hatası oluştu. Lütfen daha sonra tekrar deneyin.\",\"error_user_title\":\"Genel Dahili Hata\",\"fbtrace_id\":\"Asb1YMGHdXRY9gcLzoi7xFR\"}}",
   "instagram:tr:carousel:2026-12-25T12:00:00+03:00: Instagram API hatası 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Dahili bir sunucu hatası oluştu. Lütfen daha sonra tekrar deneyin.\",\"error_user_title\":\"Genel Dahili Hata\",\"fbtrace_id\":\"AWJ_jRsVoKlmEcfQAD_slNb\"}}",
-  "instagram:tr:carousel:2026-12-25T12:00:00+03:00: Instagram API hatası 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Dahili bir sunucu hatası oluştu. Lütfen daha sonra tekrar deneyin.\",\"error_user_title\":\"Genel Dahili Hata\",\"fbtrace_id\":\"ALPIi_KFLVfKRzg5cil1XSC\"}}"
+  "instagram:tr:carousel:2026-12-25T12:00:00+03:00: Instagram API hatası 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Dahili bir sunucu hatası oluştu. Lütfen daha sonra tekrar deneyin.\",\"error_user_title\":\"Genel Dahili Hata\",\"fbtrace_id\":\"ALPIi_KFLVfKRzg5cil1XSC\"}}",
+  "instagram:en:reel:2026-12-26T18:00:00+03:00: Instagram yükleme hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  ],
  "cancelled": false
 }
