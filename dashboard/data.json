@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:15:57.225547+03:00",
+ "updated": "2026-12-26T22:59:17.727137+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,10 +9,114 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 15113,
-    "videos": 81,
+    "views": 15121,
+    "videos": 83,
     "verified": true,
     "list": [
+     {
+      "id": "o_E1LuxQ09M",
+      "title": "SPOR TESTİ | Zor Seviye Turu #shorts",
+      "published": "2026-12-26T19:41:57Z",
+      "publish_at": "2026-12-27T13:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=o_E1LuxQ09M"
+     },
+     {
+      "id": "RrOdlHErrK4",
+      "title": "SPOR TESTİ | Orta Seviye Turu #shorts",
+      "published": "2026-12-26T19:41:54Z",
+      "publish_at": "2026-12-27T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=RrOdlHErrK4"
+     },
+     {
+      "id": "qPMb3HaRLDY",
+      "title": "Spor Testi #1: Futbol Dışında Her Şey! 🏐 | Spor Günü",
+      "published": "2026-12-26T19:41:46Z",
+      "publish_at": "2026-12-27T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 860,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=qPMb3HaRLDY"
+     },
+     {
+      "id": "PW8lr3JqdJU",
+      "title": "FUTBOL TARİHİ | Zor Seviye Turu #shorts",
+      "published": "2026-12-26T19:41:21Z",
+      "publish_at": "2026-12-28T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 39,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=PW8lr3JqdJU"
+     },
+     {
+      "id": "bF7sMSG68B4",
+      "title": "FUTBOL TARİHİ | Orta Seviye Turu #shorts",
+      "published": "2026-12-26T19:41:18Z",
+      "publish_at": "2026-12-27T18:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=bF7sMSG68B4"
+     },
+     {
+      "id": "hEBokGfTMqk",
+      "title": "Futbol Tarihi Testi: Gerçek Taraftar Bunları Bilir ⚽",
+      "published": "2026-12-26T19:41:10Z",
+      "publish_at": "2026-12-27T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 880,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=hEBokGfTMqk"
+     },
+     {
+      "id": "avYAhIHqTww",
+      "title": "ZİHİNDEN HESAPLA | Orta Seviye Turu #shorts",
+      "published": "2026-12-26T18:30:17Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 36,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=avYAhIHqTww"
+     },
+     {
+      "id": "H8j4FWpmmLA",
+      "title": "Zihinden Hesapla: Hesap Makinesiz Kaçını Çözersin? 🧮",
+      "published": "2026-12-26T17:00:32Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 862,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=H8j4FWpmmLA"
+     },
      {
       "id": "PDgUG9CObAs",
       "title": "HANGİSİ ÖNCE? | Zor Seviye Turu #shorts",
@@ -21,7 +125,7 @@
       "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 35,
       "short": true,
       "url": "https://www.youtube.com/watch?v=PDgUG9CObAs"
@@ -64,32 +168,6 @@
       "duration": 35,
       "short": true,
       "url": "https://www.youtube.com/watch?v=hloXoxkqWVE"
-     },
-     {
-      "id": "avYAhIHqTww",
-      "title": "ZİHİNDEN HESAPLA | Orta Seviye Turu #shorts",
-      "published": "2026-12-25T19:29:57Z",
-      "publish_at": "2026-12-26T18:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 36,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=avYAhIHqTww"
-     },
-     {
-      "id": "H8j4FWpmmLA",
-      "title": "Zihinden Hesapla: Hesap Makinesiz Kaçını Çözersin? 🧮",
-      "published": "2026-12-25T19:29:49Z",
-      "publish_at": "2026-12-26T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 862,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=H8j4FWpmmLA"
      },
      {
       "id": "9raxzahyJnk",
@@ -292,7 +370,7 @@
       "published": "2026-12-22T17:00:22Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 57,
+      "views": 58,
       "likes": 0,
       "comments": 1,
       "duration": 833,
@@ -487,7 +565,7 @@
       "published": "2026-12-19T15:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "duration": 817,
@@ -747,7 +825,7 @@
       "published": "2026-12-15T15:00:16Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 796,
@@ -1111,8 +1189,35 @@
     "username": "quizmakinesi",
     "followers": 8,
     "following": 0,
-    "posts": 37,
+    "posts": 40,
     "list": [
+     {
+      "id": "17923147515551013",
+      "type": "REELS",
+      "caption": "HANGİSİ ÖNCE OLDU? · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makines",
+      "time": "2026-12-26T19:31:58+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhbG_pAyRc1/"
+     },
+     {
+      "id": "18066850613802475",
+      "type": "REELS",
+      "caption": "Hesap makinesi yasak! 4 soruda zihnini test et, son cevabı yorumlara yaz 🧮 #quiz #matemati",
+      "time": "2026-12-26T19:30:24+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhbG0MByzyr/"
+     },
+     {
+      "id": "17898694368621878",
+      "type": "REELS",
+      "caption": "HANGİSİ ÖNCE OLDU? · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makine",
+      "time": "2026-12-26T17:22:35+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dha4LjQKMqU/"
+     },
      {
       "id": "18137966644775815",
       "type": "REELS",
@@ -1136,8 +1241,8 @@
       "type": "REELS",
       "caption": "KIŞ TESTİ · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\nGörse",
       "time": "2026-12-26T07:43:29+0000",
-      "likes": 1,
-      "comments": 2,
+      "likes": 2,
+      "comments": 3,
       "url": "https://www.instagram.com/reel/DhZ16hgv2Rw/"
      },
      {
@@ -4072,18 +4177,174 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1077,
-    "videos": 80,
+    "views": 1078,
+    "videos": 82,
     "verified": true,
     "list": [
+     {
+      "id": "llb_LcWW7b4",
+      "title": "FOOTBALL HISTORY | Expert Level Round #shorts",
+      "published": "2026-12-26T19:41:43Z",
+      "publish_at": "2026-12-28T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 40,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=llb_LcWW7b4"
+     },
+     {
+      "id": "Q6dmSHvLvAM",
+      "title": "FOOTBALL HISTORY | Hard Level Round #shorts",
+      "published": "2026-12-26T19:41:40Z",
+      "publish_at": "2026-12-28T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Q6dmSHvLvAM"
+     },
+     {
+      "id": "PNF-URMgV2c",
+      "title": "FOOTBALL HISTORY | Medium Level Round #shorts",
+      "published": "2026-12-26T19:41:37Z",
+      "publish_at": "2026-12-28T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 43,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=PNF-URMgV2c"
+     },
+     {
+      "id": "gYuchChJJME",
+      "title": "FOOTBALL HISTORY | Easy Level Round #shorts",
+      "published": "2026-12-26T19:41:34Z",
+      "publish_at": "2026-12-28T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=gYuchChJJME"
+     },
+     {
+      "id": "KJJYy7I2psM",
+      "title": "Football History Quiz: Only True Fans Know ⚽",
+      "published": "2026-12-26T19:41:25Z",
+      "publish_at": "2026-12-27T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 952,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=KJJYy7I2psM"
+     },
+     {
+      "id": "-9-aZI6kLgY",
+      "title": "MENTAL MATH | Expert Level Round #shorts",
+      "published": "2026-12-26T18:40:12Z",
+      "publish_at": "2026-12-27T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 35,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=-9-aZI6kLgY"
+     },
+     {
+      "id": "RqREHEm4T7Q",
+      "title": "MENTAL MATH | Hard Level Round #shorts",
+      "published": "2026-12-26T18:40:10Z",
+      "publish_at": "2026-12-27T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 33,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=RqREHEm4T7Q"
+     },
+     {
+      "id": "9C21JRfM58s",
+      "title": "MENTAL MATH | Medium Level Round #shorts",
+      "published": "2026-12-26T18:40:08Z",
+      "publish_at": "2026-12-27T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 35,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=9C21JRfM58s"
+     },
+     {
+      "id": "RXX57ihw8uQ",
+      "title": "MENTAL MATH | Easy Level Round #shorts",
+      "published": "2026-12-26T18:40:05Z",
+      "publish_at": "2026-12-27T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 33,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=RXX57ihw8uQ"
+     },
+     {
+      "id": "lDTVKOS_YWI",
+      "title": "Mental Math Challenge: No Calculator! 🧮",
+      "published": "2026-12-26T18:39:58Z",
+      "publish_at": "2026-12-26T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 972,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=lDTVKOS_YWI"
+     },
+     {
+      "id": "oIS72Vlc7QQ",
+      "title": "CHRISTMAS QUIZ | Expert Level Round #shorts",
+      "published": "2026-12-26T17:00:28Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "duration": 41,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=oIS72Vlc7QQ"
+     },
+     {
+      "id": "soHp70VM7mg",
+      "title": "CHRISTMAS QUIZ | Hard Level Round #shorts",
+      "published": "2026-12-26T14:00:25Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 39,
+      "likes": 3,
+      "comments": 1,
+      "duration": 41,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=soHp70VM7mg"
+     },
      {
       "id": "1FqamAjvomI",
       "title": "CHRISTMAS QUIZ | Medium Level Round #shorts",
       "published": "2026-12-26T11:00:20Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
+      "views": 12,
+      "likes": 1,
       "comments": 1,
       "duration": 42,
       "short": true,
@@ -4095,7 +4356,7 @@
       "published": "2026-12-26T09:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 40,
@@ -4116,77 +4377,12 @@
       "url": "https://www.youtube.com/watch?v=s2qHFumFtrk"
      },
      {
-      "id": "yKDcpWnAY24",
-      "title": "MENTAL MATH | Expert Level Round #shorts",
-      "published": "2026-12-25T19:30:25Z",
-      "publish_at": "2026-12-27T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 36,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=yKDcpWnAY24"
-     },
-     {
-      "id": "MhuOgqbt2VE",
-      "title": "MENTAL MATH | Hard Level Round #shorts",
-      "published": "2026-12-25T19:30:20Z",
-      "publish_at": "2026-12-27T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 32,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=MhuOgqbt2VE"
-     },
-     {
-      "id": "jB5NQMaPFY8",
-      "title": "MENTAL MATH | Medium Level Round #shorts",
-      "published": "2026-12-25T19:30:17Z",
-      "publish_at": "2026-12-27T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 35,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=jB5NQMaPFY8"
-     },
-     {
-      "id": "7bwJVxMH2FI",
-      "title": "MENTAL MATH | Easy Level Round #shorts",
-      "published": "2026-12-25T19:30:14Z",
-      "publish_at": "2026-12-27T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 34,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=7bwJVxMH2FI"
-     },
-     {
-      "id": "puBaXlAMEQs",
-      "title": "Mental Math Challenge: No Calculator! 🧮",
-      "published": "2026-12-25T19:30:05Z",
-      "publish_at": "2026-12-26T22:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 950,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=puBaXlAMEQs"
-     },
-     {
       "id": "KhqmnwNnS5c",
       "title": "CLASSIC LITERATURE | Expert Level Round #shorts",
       "published": "2026-12-25T17:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 41,
@@ -4199,8 +4395,8 @@
       "published": "2026-12-25T14:00:00Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
-      "likes": 0,
+      "views": 11,
+      "likes": 1,
       "comments": 1,
       "duration": 38,
       "short": true,
@@ -4225,7 +4421,7 @@
       "published": "2026-12-25T09:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -4244,32 +4440,6 @@
       "duration": 941,
       "short": false,
       "url": "https://www.youtube.com/watch?v=IbO8SzD9Hwc"
-     },
-     {
-      "id": "oIS72Vlc7QQ",
-      "title": "CHRISTMAS QUIZ | Expert Level Round #shorts",
-      "published": "2026-12-24T20:05:15Z",
-      "publish_at": "2026-12-26T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 41,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=oIS72Vlc7QQ"
-     },
-     {
-      "id": "soHp70VM7mg",
-      "title": "CHRISTMAS QUIZ | Hard Level Round #shorts",
-      "published": "2026-12-24T20:05:13Z",
-      "publish_at": "2026-12-26T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 41,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=soHp70VM7mg"
      },
      {
       "id": "XIsa7twm-3E",
@@ -5213,8 +5383,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 20,
+    "posts": 21,
     "list": [
+     {
+      "id": "18126140423517392",
+      "type": "REELS",
+      "caption": "CHRISTMAS QUIZ · Medium level round! How many did you get? 👇\nFull quiz on YouTube: Quiz Ma",
+      "time": "2026-12-26T17:19:28+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dha308Vqzen/"
+     },
      {
       "id": "18014273837990522",
       "type": "REELS",
@@ -5889,16 +6068,16 @@
   {
    "date": "2026-12-26",
    "tr_yt_subs": 17,
-   "tr_yt_views": 15113,
+   "tr_yt_views": 15121,
    "tr_yt_short_views": 14918,
-   "tr_yt_long_views": 203,
+   "tr_yt_long_views": 206,
    "tr_watch_hours": 4.4,
    "tr_shorts_90": 3748,
    "tr_ig_followers": 8,
-   "tr_ig_likes": 60,
+   "tr_ig_likes": 61,
    "en_yt_subs": 3,
-   "en_yt_views": 1077,
-   "en_yt_short_views": 1062,
+   "en_yt_views": 1078,
+   "en_yt_short_views": 1132,
    "en_yt_long_views": 16,
    "en_watch_hours": 0.1,
    "en_shorts_90": 311,
@@ -6029,8 +6208,8 @@
      "sub": "soru 1/3",
      "theme": "Mental Math Challenge",
      "at": "2026-12-26T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17927625144465383",
      "error": null
     },
     {
@@ -6040,8 +6219,8 @@
      "sub": "soru 2/3",
      "theme": "Mental Math Challenge",
      "at": "2026-12-26T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17979858432179270",
      "error": null
     },
     {
@@ -6051,8 +6230,8 @@
      "sub": "soru 3/3",
      "theme": "Mental Math Challenge",
      "at": "2026-12-26T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18141122242741260",
      "error": null
     },
     {
@@ -6062,7 +6241,7 @@
      "sub": "Zor",
      "theme": "Christmas Around the World",
      "at": "2026-12-26T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "soHp70VM7mg",
      "error": null
     },
@@ -6073,7 +6252,7 @@
      "sub": "Uzman",
      "theme": "Christmas Around the World",
      "at": "2026-12-26T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "oIS72Vlc7QQ",
      "error": null
     },
@@ -6084,7 +6263,7 @@
      "sub": null,
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "H8j4FWpmmLA",
      "error": null
     },
@@ -6095,8 +6274,8 @@
      "sub": "yeni video",
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T20:15:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18200455159394709",
      "error": null
     },
     {
@@ -6106,8 +6285,8 @@
      "sub": null,
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T21:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18066850613802475",
      "error": null
     },
     {
@@ -6117,7 +6296,7 @@
      "sub": "Orta",
      "theme": "Matematik: giderek zorlaşan işlemler",
      "at": "2026-12-26T21:30:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "avYAhIHqTww",
      "error": null
     },
@@ -6128,8 +6307,8 @@
      "sub": "cevaplar",
      "theme": "Mental Math Challenge",
      "at": "2026-12-26T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18064503974559891",
      "error": null
     }
    ]
@@ -6147,7 +6326,7 @@
      "theme": "Mental Math Challenge",
      "at": "2026-12-27T01:00:00+03:00",
      "status": "zamanlandı",
-     "id": "puBaXlAMEQs",
+     "id": "lDTVKOS_YWI",
      "error": null
     },
     {
@@ -6224,7 +6403,7 @@
      "theme": "Mental Math Challenge",
      "at": "2026-12-27T12:00:00+03:00",
      "status": "zamanlandı",
-     "id": "7bwJVxMH2FI",
+     "id": "RXX57ihw8uQ",
      "error": null
     },
     {
@@ -6235,7 +6414,7 @@
      "theme": "Mental Math Challenge",
      "at": "2026-12-27T14:00:00+03:00",
      "status": "zamanlandı",
-     "id": "jB5NQMaPFY8",
+     "id": "9C21JRfM58s",
      "error": null
     },
     {
@@ -6290,7 +6469,7 @@
      "theme": "Mental Math Challenge",
      "at": "2026-12-27T17:00:00+03:00",
      "status": "zamanlandı",
-     "id": "MhuOgqbt2VE",
+     "id": "RqREHEm4T7Q",
      "error": null
     },
     {
@@ -6301,7 +6480,7 @@
      "theme": "Mental Math Challenge",
      "at": "2026-12-27T20:00:00+03:00",
      "status": "zamanlandı",
-     "id": "yKDcpWnAY24",
+     "id": "-9-aZI6kLgY",
      "error": null
     },
     {
@@ -6311,8 +6490,8 @@
      "sub": null,
      "theme": "Spor: Futbol Tarihi",
      "at": "2026-12-27T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "hEBokGfTMqk",
      "error": null
     },
     {
@@ -6344,8 +6523,8 @@
      "sub": "Orta",
      "theme": "Spor: Futbol Tarihi",
      "at": "2026-12-27T21:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "bF7sMSG68B4",
      "error": null
     },
     {
@@ -7134,47 +7313,47 @@
  "system": {
   "sets_ready_until": "2026-12-28",
   "sets_ahead_days": 2,
-  "questions_used": 1260,
+  "questions_used": 1350,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-25T18:28:48Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51829320309"
+    "at": "2026-12-26T18:23:10Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51989278384"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-26T11:18:24Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51940111619"
+    "at": "2026-12-26T19:28:59Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51997197151"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-26T13:15:10Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51952940160"
+    "at": "2026-12-26T19:58:33Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52000658361"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2029,
+   "used": 2153,
    "limit": 2000,
-   "used_usd": 10.99,
+   "used_usd": 11.62,
    "limit_usd": 12.0,
-   "per_day_usd": 0.955,
-   "projected_usd": 16.19,
-   "per_month_usd": 29.59,
-   "per_day": 187,
-   "projected": 3049,
-   "per_month_at_pace": 5806,
+   "per_day_usd": 1.006,
+   "projected_usd": 16.81,
+   "per_month_usd": 31.18,
+   "per_day": 199,
+   "projected": 3179,
+   "per_month_at_pace": 6156,
    "by_workflow": {
-    "Günlük üretim": 789,
-    "Instagram paylaşımları": 411,
+    "Günlük üretim": 851,
+    "Instagram paylaşımları": 437,
     "Simülasyon deneme": 206,
-    "İstatistik": 163,
-    "Videoyu yeniden üret": 151,
+    "Videoyu yeniden üret": 173,
+    "İstatistik": 165,
+    "Görsel önizleme": 83,
     "Format örneği": 80,
-    "Görsel önizleme": 72,
     "Seslendirmeli video testi": 55,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
@@ -7187,23 +7366,24 @@
     "Kanal banner güncelle": 1,
     "Bildirim testi": 1,
     "Instagram bağlantı kontrolü": 1,
-    "Videoyu acil kaldır": 1
+    "Videoyu acil kaldır": 1,
+    "Instagram yorum yanıtı": 1
    },
    "resets": "2027-01-01",
    "billing_url": "https://github.com/settings/billing/usage"
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 7.69,
+   "gemini_usd": 8.07,
    "cap_usd": 20.0,
-   "gemini_min": 506.8,
-   "chirp_chars": 3172,
+   "gemini_min": 531.9,
+   "chirp_chars": 6063,
    "chirp_free": 1000000,
-   "fallbacks": 65,
-   "engine": "gemini",
+   "fallbacks": 126,
+   "engine": "chirp",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 292.31
+   "trial_credit_left_est": 291.93
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
