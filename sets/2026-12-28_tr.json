@@ -85,7 +85,8 @@
    "lvl": "easy",
    "img": "Street broom",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "BroomsforSale.jpg"
   },
   {
    "q": "Kemal Sunal filmografisinde en çok hangi türle tanınır?",
@@ -122,9 +123,7 @@
    "a": 0,
    "why": "Seyit, kurnazlığıyla apartmanın düzenini değiştirir.",
    "lvl": "easy",
-   "img": "Apartment building",
-   "fact": "'Kral' unvanlı filmleri az değil: Kapıcılar, Çöpçüler, Bekçiler ve Gol Kralı!",
-   "img_onay": true
+   "fact": "'Kral' unvanlı filmleri az değil: Kapıcılar, Çöpçüler, Bekçiler ve Gol Kralı!"
   },
   {
    "q": "'Hababam Sınıfı' hangi yazarın eserinden uyarlanmıştır?",
@@ -150,7 +149,8 @@
    "why": "11 Kasım 1944'te İstanbul'da dünyaya geldi.",
    "lvl": "medium",
    "img": "Galata Tower",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Galata Bridge from Galata Tower.JPG"
   },
   {
    "q": "Kemal Sunal hangi liseden mezun oldu?",
@@ -216,7 +216,8 @@
    "img": "Antalya Kaleiçi harbour",
    "bubble_reveal": "Kral tacını da takmış!",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "Falezlerden Antalya Konyaaltı Plajına doğru bir görünüm.jpg"
   },
   {
    "q": "İlk filmi 'Tatlı Dillim'in yönetmeni kimdir?",

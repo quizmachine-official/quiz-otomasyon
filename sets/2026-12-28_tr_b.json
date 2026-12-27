@@ -48,7 +48,8 @@
    "bubble_ask": "2026 turu başlıyor!",
    "bubble_reveal": "Hafızan da şampiyon!",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "Metlife stadium (Aerial view).jpg"
   },
   {
    "q": "Türkiye, Dünya Kupası'na kaç yıl aradan sonra katıldı?",
@@ -85,9 +86,7 @@
    ],
    "a": 2,
    "why": "Şampiyonluk, bitime bir hafta kala Antalyaspor maçıyla geldi.",
-   "lvl": "easy",
-   "img": "RAMS Park stadium",
-   "img_onay": true
+   "lvl": "easy"
   },
   {
    "q": "2026 Kış Olimpiyatları hangi ülkede yapıldı?",
@@ -101,7 +100,8 @@
    "why": "Oyunlara Milano ve Cortina ev sahipliği yaptı.",
    "lvl": "easy",
    "img": "Cortina d'Ampezzo",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Faloria Cortina d'Ampezzo 10.jpg"
   },
   {
    "q": "Kasım 2026'da çıkan ve yılın oyunu seçilen yapım hangisi?",
@@ -116,7 +116,8 @@
    "lvl": "easy",
    "img": "Game controller",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "SNES-Controller-in-Hand.jpg"
   },
   {
    "q": "Bulgaristan 2026'da hangi yarışmayı kazandı?",
@@ -128,9 +129,7 @@
    ],
    "a": 1,
    "why": "Şarkıcı Dara, Viyana'daki finalde birinci oldu.",
-   "lvl": "easy",
-   "img": "Eurovision stage",
-   "img_onay": true
+   "lvl": "easy"
   },
   {
    "q": "12 Ağustos 2026'da Avrupa'da hangi gök olayı izlendi?",
@@ -144,7 +143,8 @@
    "why": "Tutulma İspanya ve İzlanda gibi ülkelerden tam olarak görüldü.",
    "lvl": "easy",
    "img": "Solar eclipse",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Solar eclipse 1999 4.jpg"
   },
   {
    "q": "Nisan 2026'da Artemis II astronotları nereye gitti?",
@@ -159,7 +159,8 @@
    "lvl": "easy",
    "img": "Moon",
    "bubble_reveal": "Ay'a kadar gidip döndüler!",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "FullMoon2010.jpg"
   },
   {
    "q": "1 Ocak 2026'da avroya geçen ülke hangisidir?",
@@ -174,7 +175,8 @@
    "lvl": "easy",
    "img": "Euro coins",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "Piéce 2 euros commémorative.jpg"
   },
   {
    "q": "Türkiye, 2026 Dünya Kupası'nda hangi takımı 3-2 yendi?",
@@ -239,7 +241,8 @@
    "lvl": "medium",
    "img": "Dolby Theatre",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "Dolby Theater (September 2025).jpg"
   },
   {
    "q": "Bad Bunny'nin 2026'da Grammy'de yılın albümü seçilen eseri hangi dilde?",
@@ -275,9 +278,7 @@
    ],
    "a": 0,
    "why": "Mercedes pilotu, F1 tarihinin en genç şampiyonu oldu.",
-   "lvl": "medium",
-   "img": "Formula One car",
-   "img_onay": true
+   "lvl": "medium"
   },
   {
    "q": "Emre Sakçı 2026'da hangi dalda dünya şampiyonu oldu?",
@@ -291,7 +292,8 @@
    "why": "50 metre kurbağalamada kısa kulvar dünya şampiyonu oldu.",
    "lvl": "medium",
    "img": "Swimming pool lanes",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Baku Aquatic Palace, Olympic Pool.jpg"
   },
   {
    "q": "Kasım 2026'da BM İklim Zirvesi COP31 hangi şehirde yapıldı?",
@@ -305,7 +307,8 @@
    "why": "Zirve ilk kez Türkiye'de toplandı.",
    "lvl": "medium",
    "img": "Antalya Konyaaltı Beach",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Falezlerden Antalya Konyaaltı Plajına doğru bir görünüm.jpg"
   },
   {
    "q": "2025-26 Türkiye Kupası'nı hangi takım kazandı?",
@@ -321,7 +324,8 @@
    "img": "Türkiye Kupası trophy",
    "bubble_ask": "Lig değil, kupa soruluyor!",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "Ziraatturkiyekupasi.JPG"
   },
   {
    "q": "Milano-Cortina'da en çok altın madalyayı hangi ülke aldı?",
@@ -361,7 +365,8 @@
    "img": "Cross-country skiing track",
    "bubble_reveal": "Altıda altı, robot gibi!",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "Trip to Skorafjell 1.jpg"
   },
   {
    "q": "2026 Dünya Kupası'nın en iyi oyuncusu kim seçildi?",
@@ -385,10 +390,7 @@
    ],
    "a": 3,
    "why": "Final 30 Mayıs'ta Budapeşte'de oynandı.",
-   "lvl": "hard",
-   "img": "Puskás Aréna",
-   "img_onay": true,
-   "img_acik": true
+   "lvl": "hard"
   },
   {
    "q": "Artemis II ekibinin uzay aracına verdiği isim nedir?",
@@ -416,7 +418,8 @@
    "lvl": "expert",
    "img": "Stockholm City Hall",
    "img_onay": true,
-   "img_acik": true
+   "img_acik": true,
+   "img_dosya": "Stockholms stadshus February 2026 02.jpg"
   },
   {
    "q": "Eurovision 2026'yı kazanan şarkının adı nedir?",
@@ -445,7 +448,8 @@
    "bubble_ask": "2026'nın son düdüğü!",
    "bubble_reveal": "2026'yı tam not alarak kapattın!",
    "fact": "2026 Dünya Kupası, 48 takımla oynanan ilk turnuvaydı. Üç ülke birlikte ev sahipliği yaptı.",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Metlife stadium (Aerial view).jpg"
   }
  ],
  "reel_picks": [
