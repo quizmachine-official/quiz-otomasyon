@@ -65,7 +65,9 @@
    "konu_img": "Atatürk Olympic Stadium",
    "konu_alt": [
     "FIFA World Cup trophy replica"
-   ]
+   ],
+   "konu_dosya": "Istanbul Atatürk Olympic Stadium 1.jpg",
+   "konu_onay": true
   },
   {
    "q": "Filenin Sultanları 2026'da hangi kupayı üst üste ikinci kez aldı?",
@@ -82,7 +84,9 @@
    "konu_img": "Volleyball ball",
    "konu_alt": [
     "Volleyball on court"
-   ]
+   ],
+   "konu_dosya": "Volleyball ball - le ballon de volley-ball - كرة الكرة الطائرة Espérance sportive de Tunis photo2.jpg",
+   "konu_onay": true
   },
   {
    "q": "2025-26 sezonunda Süper Lig şampiyonu hangi takım oldu?",
@@ -98,7 +102,9 @@
    "konu_img": "Süper Lig trophy",
    "konu_alt": [
     "Turkish Super League trophy"
-   ]
+   ],
+   "konu_dosya": "2006–07 Süper Lig Cup.jpg",
+   "konu_onay": true
   },
   {
    "q": "2026 Kış Olimpiyatları hangi ülkede yapıldı?",
@@ -208,7 +214,9 @@
    "konu_img": "Football goal",
    "konu_alt": [
     "Soccer goal post"
-   ]
+   ],
+   "konu_dosya": "ov:d14788e2-39a7-41ab-8656-635f9d0d19ef",
+   "konu_onay": true
   },
   {
    "q": "Aralık 2026'da hangi tatlı UNESCO kültürel miras listesine girdi?",
@@ -222,10 +230,7 @@
    "why": "Baklava ustalığı, Türkiye ve Azerbaycan'ın ortak dosyasıyla girdi.",
    "lvl": "medium",
    "fact": "Aynı dönemde yoğurt yapımı, keçecilik ve yaylacılık da Türkiye adına listeye eklendi.",
-   "konu_img": "UNESCO Headquarters Paris",
-   "konu_alt": [
-    "Maison de l'UNESCO"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Filenin Sultanları Milletler Ligi 2026 finalinde kimi yendi?",
@@ -238,10 +243,7 @@
    "a": 1,
    "why": "Türkiye finali 3-1 kazandı.",
    "lvl": "medium",
-   "konu_img": "Volleyball close-up",
-   "konu_alt": [
-    "Mikasa volleyball"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Türkiye'de Google'da 2026'nın en çok aranan dizisi hangisi oldu?",
@@ -288,7 +290,9 @@
    "konu_img": "Vinyl record turntable",
    "konu_alt": [
     "Phonograph record"
-   ]
+   ],
+   "konu_dosya": "12in-Vinyl-LP-Record-Angle.jpg",
+   "konu_onay": true
   },
   {
    "q": "2026 Dünya Kupası'nda gol kralı kim oldu?",
@@ -301,10 +305,7 @@
    "a": 1,
    "why": "Fransız yıldız turnuvayı 10 golle tamamladı.",
    "lvl": "medium",
-   "konu_img": "Football boots",
-   "konu_alt": [
-    "Soccer cleats"
-   ]
+   "konu_yok": true
   },
   {
    "q": "2026'da Formula 1 dünya şampiyonu kim oldu?",
@@ -321,7 +322,9 @@
    "konu_alt": [
     "Formula One tyres",
     "Pit lane garage"
-   ]
+   ],
+   "konu_dosya": "2010 Malaysian GP opening lap.jpg",
+   "konu_onay": true
   },
   {
    "q": "Emre Sakçı 2026'da hangi dalda dünya şampiyonu oldu?",
@@ -428,10 +431,7 @@
    "a": 1,
    "why": "İspanyol orta saha oyuncusu Altın Top ödülünü aldı.",
    "lvl": "hard",
-   "konu_img": "Football on grass",
-   "konu_alt": [
-    "Soccer ball on pitch"
-   ]
+   "konu_yok": true
   },
   {
    "q": "2026 Şampiyonlar Ligi'ni hangi takım kazandı?",
@@ -447,7 +447,9 @@
    "konu_img": "UEFA Champions League trophy",
    "konu_alt": [
     "European Champion Clubs' Cup"
-   ]
+   ],
+   "konu_dosya": "2006 Champions League Trophy.jpg",
+   "konu_onay": true
   },
   {
    "q": "Artemis II ekibinin uzay aracına verdiği isim nedir?",
@@ -465,7 +467,9 @@
    "konu_alt": [
     "Space Launch System rocket",
     "Artemis II"
-   ]
+   ],
+   "konu_dosya": "Artemis I SLS Core Stage Prep for Lift Mate platform view.jpg",
+   "konu_onay": true
   },
   {
    "q": "2026 Nobel Edebiyat Ödülü'nü kim kazandı?",
@@ -512,10 +516,7 @@
    "bubble_ask": "2026'nın son düdüğü!",
    "bubble_reveal": "2026'yı tam not alarak kapattın!",
    "fact": "2026 Dünya Kupası, 48 takımla oynanan ilk turnuvaydı. Üç ülke birlikte ev sahipliği yaptı.",
-   "konu_img": "Football pitch aerial view",
-   "konu_alt": [
-    "Football field from above"
-   ]
+   "konu_yok": true
   }
  ],
  "reel_picks": [

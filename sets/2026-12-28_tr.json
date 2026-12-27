@@ -50,7 +50,9 @@
    "konu_img": "Old school desk",
    "konu_alt": [
     "Wooden school desks"
-   ]
+   ],
+   "konu_dosya": "Skagit City School desk.jpg",
+   "konu_onay": true
   },
   {
    "q": "'Yeşil Vadi' için iki ailenin çekiştiği Kemal Sunal filmi hangisi?",
@@ -81,7 +83,9 @@
    "konu_img": "Wooden yalı Bosphorus",
    "konu_alt": [
     "Old wooden mansion Istanbul"
-   ]
+   ],
+   "konu_dosya": "Wooden building on the Bosphorus.jpg",
+   "konu_onay": true
   },
   {
    "q": "Kemal Sunal, 'Çöpçüler Kralı' filminde hangi adı taşır?",
@@ -113,7 +117,9 @@
    "konu_img": "Movie theater interior",
    "konu_alt": [
     "Cinema hall seats"
-   ]
+   ],
+   "konu_dosya": "RZ Metro Movie Theater interior 2023-03 (3).jpg",
+   "konu_onay": true
   },
   {
    "q": "Hababam Sınıfı'nda 'Hafize Ana'yı kim canlandırdı?",
@@ -129,7 +135,9 @@
    "konu_img": "Theatre masks sculpture",
    "konu_alt": [
     "Comedy and tragedy masks"
-   ]
+   ],
+   "konu_dosya": "Tragedy and Comedy (8094737104).jpg",
+   "konu_onay": true
   },
   {
    "q": "Seyit'in koca apartmanı avucunun içine aldığı film hangisidir?",
@@ -143,10 +151,7 @@
    "why": "Seyit, kurnazlığıyla apartmanın düzenini değiştirir.",
    "lvl": "easy",
    "fact": "'Kral' unvanlı filmleri az değil: Kapıcılar, Çöpçüler, Bekçiler ve Gol Kralı!",
-   "konu_img": "Clapperboard",
-   "konu_alt": [
-    "Film slate"
-   ]
+   "konu_yok": true
   },
   {
    "q": "'Hababam Sınıfı' hangi yazarın eserinden uyarlanmıştır?",
@@ -193,7 +198,9 @@
    "konu_img": "School bell",
    "konu_alt": [
     "Old school bell"
-   ]
+   ],
+   "konu_dosya": "Junction Park State School, 1988 school bell, 2025.jpg",
+   "konu_onay": true
   },
   {
    "q": "Kemal Sunal'ın sahneye çıktığı ünlü kabare tiyatrosu hangisidir?",
@@ -225,7 +232,9 @@
    "konu_img": "35 mm film reel",
    "konu_alt": [
     "Film reel"
-   ]
+   ],
+   "konu_dosya": "ov:e01af1aa-d7ee-45b2-b511-766a5b136d14",
+   "konu_onay": true
   },
   {
    "q": "'Salako' filminin Kemal Sunal'ın kariyerindeki önemi nedir?",
@@ -273,7 +282,9 @@
    "konu_img": "Director's chair film set",
    "konu_alt": [
     "Film director chair"
-   ]
+   ],
+   "konu_dosya": "Under the Dome - Director's Chair (17109021635).jpg",
+   "konu_onay": true
   },
   {
    "q": "'Zübük' filmi hangi yazarın romanından uyarlanmıştır?",
@@ -289,7 +300,9 @@
    "konu_img": "Stack of old books",
    "konu_alt": [
     "Old books"
-   ]
+   ],
+   "konu_dosya": "Old Books 01.JPG",
+   "konu_onay": true
   },
   {
    "q": "Kemal Sunal'ın tamamladığı son sinema filmi hangisidir?",
@@ -318,10 +331,7 @@
    "a": 1,
    "why": "Filmde Kemal Sunal ile Metin Akpınar birlikte rol aldı.",
    "lvl": "expert",
-   "konu_img": "Film camera on set",
-   "konu_alt": [
-    "Movie set lights"
-   ]
+   "konu_yok": true
   },
   {
    "q": "1989'da Ankara Film Festivali'nde hangi filmle ödül aldı?",
@@ -355,7 +365,9 @@
    "konu_img": "Graduation cap",
    "konu_alt": [
     "University campus"
-   ]
+   ],
+   "konu_dosya": "McGill University downtown campus August 2017 01.jpg",
+   "konu_onay": true
   }
  ],
  "reel_picks": [
