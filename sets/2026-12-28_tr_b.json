@@ -230,10 +230,12 @@
    "why": "Baklava ustalığı, Türkiye ve Azerbaycan'ın ortak dosyasıyla girdi.",
    "lvl": "medium",
    "fact": "Aynı dönemde yoğurt yapımı, keçecilik ve yaylacılık da Türkiye adına listeye eklendi.",
-   "konu_img": "Paris",
-   "konu_dosya": "La Tour Eiffel vue de la Tour Saint-Jacques, Paris août 2014 (2).jpg",
-   "konu_onay": true,
-   "konu_genel": true
+   "img": "Baklava",
+   "img_ara": [
+    "Turkish baklava",
+    "Gaziantep baklava",
+    "Antep fıstıklı baklava"
+   ]
   },
   {
    "q": "Filenin Sultanları Milletler Ligi 2026 finalinde kimi yendi?",
