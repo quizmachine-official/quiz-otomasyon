@@ -26,9 +26,9 @@ TXT = {
 
 
 V2 = {
-    "tr": dict(hook="Bu soruyu bilen çok az kişi var! Cevabı videonun en sonunda, İMKANSIZ soruda. Kolaydan başlıyoruz, her doğru cevap puan kazandırır. Hazırsan başlayalım!",
+    "tr": dict(hook="Bu soruyu bilen çok az kişi var! Cevabı videonun en sonunda.",
                q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Beş puan değerinde."),
-    "en": dict(hook="Very few people know this one! The answer is at the very end, in the IMPOSSIBLE question. We start easy, every right answer earns points. Ready? Let's go!",
+    "en": dict(hook="Very few people know this one! The answer is at the very end.",
                q="Question {n}.", ans="The answer is: {o}!", imp="And here is the IMPOSSIBLE question from the start! Worth five points."),
 }
 

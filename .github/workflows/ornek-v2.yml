@@ -19,6 +19,7 @@ jobs:
         env:
           GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Sonucu ornek-v2 dalına koy
         run: |
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com

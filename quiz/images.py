@@ -156,12 +156,12 @@ def _gemini_vision(b64, prompt):
     names = [_GM["m"]] if _GM.get("m") else GEMINI_MODELS; last = None
     for m in names:
         import time
-        for wait in (0, 6, 20):
+        for wait in (0, 15, 40, 80):
             if wait: time.sleep(wait)
             r = requests.post(f"https://aiplatform.googleapis.com/v1/publishers/google/models/{m}:generateContent",
                               params={"key": os.environ["GEMINI_TTS_KEY"]}, json=body, timeout=60)
             if r.status_code not in (403, 429, 500, 503): break
-        time.sleep(1.2)
+        time.sleep(4)   # dakikalık kota: istekleri yay
         if r.status_code == 404: last = m; continue
         r.raise_for_status(); _GM["m"] = m
         parts = r.json()["candidates"][0]["content"].get("parts") or [{"text": ""}]
@@ -236,7 +236,7 @@ def relevant(path, q, info, log=print):
             txt = fn(); verdicts.append((name, txt.strip().upper().startswith("EVET"), " ".join(txt.split())[:80])); _GM["fail_" + name] = 0
         except Exception as e:
             _GM["fail_" + name] = _GM.get("fail_" + name, 0) + 1
-            if _GM["fail_" + name] >= 2: _GM["off_" + name] = True
+            if _GM["fail_" + name] >= 4: _GM["off_" + name] = True
             log(f"::warning::[görsel] {name} kontrolü yapılamadı ({e!s:.80})")
     if not verdicts:
         if q.get("img_onay"):   # denetçi çalışmadı ama görsel elle onaylı: yalnız bu durumda kullan
@@ -296,6 +296,10 @@ def attach(S, out_dir, log=print):
             except Exception as e:
                 log(f"[görsel] emoji kartı üretilemedi: {e!s:.80}")
         info = None; checks = 0
+        if tinfo and q.get("img") and q["img"].strip().lower() == str(tq).strip().lower():
+            # kapaktaki fotoğrafla aynı konu: önce kapak fotoğrafını dene (kapaktaki görsel videoda da görünsün)
+            if quality(tinfo["path"], tinfo, log) and relevant(tinfo["path"], q, tinfo, log):
+                q["_img"] = tinfo["path"]; q["_credit"] = credit_of(tinfo); continue
         queries = ([q["img"]] + [a for a in _alt_queries(q["img"]) if len(a.split()) > 1]) if q.get("img") else []
         for cand_q in queries:
             for c in candidates(cand_q, k=4):

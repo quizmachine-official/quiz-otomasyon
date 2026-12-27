@@ -248,16 +248,16 @@ def frame_hook(t, S, dur=None):
     img = (blur_bg(q["_img"], (W, H), 0.3) if has_img else BG).copy()
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     paste_mascot(img, 74, 92, 70); brand(d, 150, 44, 40, S)
-    a0 = ease(t / 0.4); fade = 1 - ease((t - ((dur or 6) - 0.3)) / 0.3)
+    a0 = ease(t / 0.25); fade = 1 - ease((t - ((dur or 5) - 0.3)) / 0.3)
     # üst: "VİDEONUN SONUNDA" + kırmızı İMKANSIZ etiketi
     ft = font(F_BOLD, 44); ctext(d, W / 2, 140, L["hook_top"], ft, with_alpha(SOFT, 255 * a0 * fade))
-    lv = S["levels"]["impossible"]; fl = font(F_BOLD, 96); tw = d.textlength(lv, font=fl); k = pop((t - 0.2) / 0.5)
+    lv = S["levels"]["impossible"]; fl = font(F_BOLD, 96); tw = d.textlength(lv, font=fl); k = pop((t - 0.1) / 0.35)
     if k > 0:
         bw, bh = (tw + 120) * k, 140 * k
         d.rounded_rectangle((W / 2 - bw / 2, 205, W / 2 + bw / 2, 205 + bh), radius=int(40 * k), fill=with_alpha(RED, 255 * fade))
         if k > 0.85: ctext(d, W / 2, 210, lv, fl, with_alpha(WHITE, 255 * fade))
     # soru + bulanık fotoğraf
-    a1 = ease((t - 0.7) / 0.4) * fade
+    a1 = ease((t - 0.35) / 0.3) * fade
     if has_img: photo_panel(img, (150, 400, 760, 860), q["_img"], None, a1, 0, 1.0)
     fq = font(F_BOLD, 58); x_c = 1290 if has_img else W / 2; mw = 1000 if has_img else 1500
     lines = wrap(d, q["q"], fq, mw)
@@ -266,7 +266,7 @@ def frame_hook(t, S, dur=None):
     for ln in lines: ctext(d, x_c, y + (1 - a1) * 20, ln, fq, with_alpha(WHITE, 255 * a1)); y += int(fq.size * 1.25)
     fo = font(F_BOLD, 40); bw, bh = (470, 92) if has_img else (560, 100); x0 = x_c - bw - 12; y0 = max(y + 30, 640)
     for i, o in enumerate(q["opts"][:4]):
-        ap = ease((t - 1.0 - i * 0.12) / 0.3) * fade
+        ap = ease((t - 0.55 - i * 0.08) / 0.25) * fade
         if ap <= 0: continue
         xx = x0 + (i % 2) * (bw + 24); yy = y0 + (i // 2) * (bh + 18)
         d.rounded_rectangle((xx, yy, xx + bw, yy + bh), radius=28, fill=(20, 14, 12, int(225 * ap)), outline=with_alpha(ORANGE, 255 * ap), width=3)
@@ -274,7 +274,7 @@ def frame_hook(t, S, dur=None):
         fo2 = fo
         while d.textlength(o, font=fo2) > bw - 120 and fo2.size > 24: fo2 = font(F_BOLD, fo2.size - 2)
         d.text((xx + 98, yy + bh / 2 - fo2.size * 0.62), o, font=fo2, fill=with_alpha(WHITE, 255 * ap))
-    a2 = ease((t - 1.8) / 0.4) * fade
+    a2 = ease((t - 1.0) / 0.3) * fade
     ctext(d, x_c, min(H - 90, y0 + 2 * (bh + 18) + 22), L["hook_sub"], font(F_BOLD, 46), with_alpha((255, 214, 0), 255 * a2))
     img.alpha_composite(ov)
     return img
@@ -562,7 +562,7 @@ T_ASK_VOICED = 5.0   # seslendirmeli videoda soru okunduktan sonraki düşünme 
 def timeline(S):
     v = S.get("_vod") or {}
     if S.get("_v2"):
-        dh = max(6.0, v.get("intro", 0) + 1.0); scenes = [("hook", dh, {"dur": dh})]
+        dh = max(4.5, v.get("intro", 0) + 0.9); scenes = [("hook", dh, {"dur": dh})]
     else:
         scenes = [("intro", max(T_INTRO, v.get("intro", 0) + 1.2), {})]
     qs = S["questions"]; prev = None
@@ -603,7 +603,7 @@ def static_window(kind, dur, kw):
     if kind in ("intro", "outro"):
         return [(2.2, dur)]
     if kind == "hook":
-        return [(2.4, dur - 0.35)]
+        return [(1.4, dur - 0.35)]
     if kind == "score":
         return [(2.4, dur)]
     return []
@@ -646,6 +646,12 @@ def tone(freq, dur, vol=0.3, decay=6.0, harm=(1.0, 0.3)):
     w = sum(a * np.sin(2 * np.pi * freq * (i + 1) * t) for i, a in enumerate(harm))
     return vol * w * np.exp(-decay * t) * np.minimum(1, t * 400)
 
+def soft_tick(freq=660, vol=0.11):
+    """Yumuşak, ahşap/marimba benzeri tık: yavaş atak, hızlı sönüm, tiz harmonik yok."""
+    t = np.arange(int(SR * 0.22)) / SR
+    w = np.sin(2 * np.pi * freq * t) + 0.12 * np.sin(2 * np.pi * freq * 4 * t) * np.exp(-60 * t)
+    return vol * w * np.exp(-22 * t) * np.minimum(1, t * 150)
+
 def build_audio(S, scenes, path, vo=None):
     """Efektler + (varsa) sunucu sesleri. Ses izinin zarfını müziği kısmak için döndürür."""
     vo = vo or {}
@@ -666,7 +672,7 @@ def build_audio(S, scenes, path, vo=None):
         elif kind == "hook":
             add(tone(110, 1.2, 0.35, decay=2.5, harm=(1.0, 0.5, 0.25)), t0 + 0.2)          # derin vuruş
             for k, f in enumerate([392, 466.16, 587.33]): add(tone(f, 0.5, 0.18), t0 + 0.25 + k * 0.14)
-            say("intro", t0 + 0.6)
+            say("intro", t0 + 0.35)
         elif kind == "section":
             say(f"sec_{kw['lvl']}", t0 + 0.4)
             n = np.random.default_rng(1).standard_normal(int(SR * 0.5))
@@ -679,8 +685,8 @@ def build_audio(S, scenes, path, vo=None):
             v2 = S.get("_v2")
             for s in range(int(TA)):
                 hi = TA - s <= 3
-                if v2:  # belirgin saat tik-tak sesi
-                    add(tone(2200 if s % 2 else 1800, 0.05, 0.28 if hi else 0.2, decay=80, harm=(1.0, 0.4)), t0 + R + s + 0.02)
+                if v2:  # yumuşak tık; son 3 saniyede biraz daha tiz ve belirgin
+                    add(soft_tick(784 if hi else 660, 0.14 if hi else 0.10), t0 + R + s + 0.02)
                 else:
                     add(tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + R + s + 0.02)
             if v2:  # parlak "ding" (zil)
