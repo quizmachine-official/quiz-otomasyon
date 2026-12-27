@@ -128,14 +128,15 @@ def qcard(im, box, label, q, opts, big=True):
     if l2: d.text((x0 + 30, ty + lh), l2, font=fq, fill=WHITE)
     oh = 72 if big else 44; gap = 16 if big else 10; ow = (w - 60 - 12) // 2
     top = ty + lh * 2 + (20 if big else 12)
+    rr0 = (72 if big else 44) * 0.31; room = ow - 12 - 2 * rr0 - 14 - 12; fo = T.mont(29 if big else 21, 700)
+    while max(d.textlength(str(o), font=fo) for o in opts[:4]) > room and fo.size > 14: fo = T.mont(fo.size - 1, 700)  # tüm şıklar aynı boyutta
     for i, o in enumerate(opts[:4]):
         cx = x0 + 30 + (i % 2) * (ow + 12); cy = top + (i // 2) * (oh + gap)
         rr(im, (cx, cy, cx + ow, cy + oh), oh // 2, (255, 255, 255, 22), (255, 255, 255, 70), 2); d = ImageDraw.Draw(im)
         r = oh * 0.31; ccx = cx + 12 + r; ccy = cy + oh / 2
         d.ellipse((ccx - r, ccy - r, ccx + r, ccy + r), fill=ORA + (255,))
         d.text((ccx, ccy), "ABCD"[i], font=T.mont(24 if big else 17, 900), fill=WHITE, anchor="mm")
-        fo = T.mont(29 if big else 21, 700); tx = ccx + r + 14
-        while d.textlength(o, font=fo) > cx + ow - tx - 12 and fo.size > 14: fo = T.mont(fo.size - 1, 700)
+        tx = ccx + r + 14
         d.text((tx, ccy), o, font=fo, fill=WHITE, anchor="lm")
     return True
 
