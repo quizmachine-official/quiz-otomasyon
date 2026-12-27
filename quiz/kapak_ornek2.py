@@ -39,7 +39,7 @@ def grad(im, stops, horizontal=False, col=(8, 10, 20)):
 # 1) VS: iki fotoğraf yan yana, ortada şimşekli VS, üstte karşılaştırma
 def vs(a, b):
     im = Image.new("RGBA", (W, H), INK)
-    L = pop(cover(a, 700, H, 0.35)); R = pop(cover(b, 700, H, 0.4))
+    L = pop(cover(a, 700, H, 0.35)); b = b.crop((0, 0, b.width, int(b.height * 0.66))); R = pop(cover(b, 700, H, 0.0))
     m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).polygon([(0, 0), (700, 0), (580, H), (0, H)], fill=255)
     lay = Image.new("RGBA", (W, H)); lay.paste(L, (0, 0)); im.paste(lay, (0, 0), m)
     m2 = Image.new("L", (W, H), 0); ImageDraw.Draw(m2).polygon([(700, 0), (W, 0), (W, H), (580, H)], fill=255)
@@ -58,7 +58,7 @@ def vs(a, b):
 
 # 2) Büyüteç: fotoğraf bulanık, maskotun büyüteci bir bölümü net gösteriyor
 def buyutec(ph):
-    base = pop(cover(ph, W, H)); blur = ImageEnhance.Brightness(base.filter(ImageFilter.GaussianBlur(22))).enhance(0.55).convert("RGBA")
+    from PIL import ImageOps; base = pop(cover(ImageOps.mirror(ph), W, H)); blur = ImageEnhance.Brightness(base.filter(ImageFilter.GaussianBlur(22))).enhance(0.55).convert("RGBA")
     cx, cy, r = 880, 330, 210
     m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).ellipse((cx - r, cy - r, cx + r, cy + r), fill=255)
     blur.paste(base.convert("RGBA"), (0, 0), m)
@@ -83,7 +83,7 @@ def skor():
     T.chip(im, 60, 560, "30 SORU · ZİHİNDEN", fill=True, size=30)
     box = (760, 120, 1220, 600); T.glass(im, box, glow="#FF6B1A"); d = ImageDraw.Draw(im)
     e = T.emoji("🧮", 150); T.paste_c(im, e, 990, 230)
-    d.text((990, 400), "__ / 30", font=T.anton(140), fill=WHITE, anchor="mm")
+    d.text((990, 400), "? / 30", font=T.anton(140), fill=WHITE, anchor="mm")
     x0, x1, y = 800, 1180, 520; cols = [(22, 196, 107), (245, 183, 0), (255, 107, 26), (229, 57, 53)]; seg = (x1 - x0) / 4
     for i, c in enumerate(cols): d.rounded_rectangle((x0 + i * seg + 3, y, x0 + (i + 1) * seg - 3, y + 22), 11, fill=c + (255,))
     for t, xx, an in (("KOLAY", x0, "lm"), ("UZMAN", x1, "rm")): d.text((xx, y + 48), t, font=T.mont(20, 800), fill=WHITE, anchor=an)
