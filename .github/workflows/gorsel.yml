@@ -21,5 +21,5 @@ jobs:
           GORSEL_KONTROL: ${{ inputs.kontrol }}
       - run: |
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
-          mkdir /tmp/o && cp /tmp/onizleme.jpg /tmp/onizleme.jpg.log /tmp/o/ && cd /tmp/o && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel-${{ github.run_id }}
+          mkdir /tmp/o && cp /tmp/onizleme.jpg /tmp/onizleme.jpg.log /tmp/o/ && (cp /tmp/onizleme_kapak.jpg /tmp/onizleme_kapak.jpg.txt /tmp/o/ 2>/dev/null || true) && cd /tmp/o && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel-${{ github.run_id }}
           git add . && git commit -qm onizleme && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:gorsel-${{ github.run_id }}

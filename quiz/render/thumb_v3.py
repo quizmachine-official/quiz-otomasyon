@@ -15,6 +15,8 @@ Set alanları (hepsi isteğe bağlı; yoksa makul varsayılan):
   thumb_vs     ["FRANSA", "RUSYA"] ve thumb_img2 (VS'nin ikinci fotoğrafı)
   thumb_sticker kırmızı çıkartma yazısı, ör. "ŞAŞIRACAKSIN!" (yalnız doğruysa: "EN ZOR SORU!" sadece son/uzman soruda)
   thumb_kart   false → buyutec/vs/premium'da küçük soru kartını gösterme
+  thumb_img_onay true → kapak görseli (ve VS'de thumb_img2) elle onaylı. Onaysızsa kapak görseli yalnız aynı görseli kullanan
+               onaylı bir soru varsa kullanılır; yoksa arka plan seçilen sorunun kendi (onaylı) fotoğrafı olur, premium/VS kart'a döner.
 """
 import math, os, zlib
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageOps
@@ -166,10 +168,18 @@ def bang(im, x, y, rot, size=110):
 
 
 # ---------- seçim ----------
+def thumb_ok(S):
+    """Kapak görseli elle onaylı mı? (thumb_img_onay ya da aynı görseli kullanan onaylı bir soru)"""
+    m = S.get("meta") or {}; timg = m.get("thumb_img")
+    if not S.get("_thumb_img"): return False
+    return bool(m.get("thumb_img_onay")) or any(q.get("img") == timg and q.get("img_onay") for q in S.get("questions") or [])
+
+
 def candidates(S):
     """Kapak sorusu adayları, öncelik sırasıyla: [(index, soru, fotoğraf yolu)]. Fotoğraf her zaman soruyla ilgilidir:
     kapak görseliyle aynı görseli kullanan soruda kapak görseli, değilse sorunun kendi fotoğrafı."""
-    m = S.get("meta") or {}; qs = S.get("questions") or []; timg = m.get("thumb_img"); tpath = S.get("_thumb_img")
+    m = S.get("meta") or {}; qs = S.get("questions") or []; timg = m.get("thumb_img")
+    tpath = S.get("_thumb_img") if thumb_ok(S) else None
     ok = lambda q: isinstance(q.get("opts"), list) and len(q["opts"]) >= 2
     has = lambda q: q.get("_img") and os.path.exists(q["_img"])
     out, seen = [], set()
@@ -246,7 +256,8 @@ def st_premium(S, lang, ph, qi, q, mini=True):
 def st_vs(S, lang, a, b, qi, q, mini=True):
     m = S.get("meta") or {}; names = [up(x, lang) for x in (m.get("thumb_vs") or ["?", "?"])[:2]]
     im = Image.new("RGBA", (W, H), INK)
-    L = grade(cover(a, 700, H, 0.5, 0.35)); R = grade(cover(b, 700, H, 0.5, 0.35))
+    top = lambda x: x.crop((0, 0, x.width, int(x.height * 0.7)))  # alt kısım (meydan, kalabalık) kırpılır
+    L = grade(cover(top(a), 700, H, 0.5, 0.0)); R = grade(cover(top(b), 700, H, 0.5, 0.0))
     m1 = Image.new("L", (W, H), 0); ImageDraw.Draw(m1).polygon([(0, 0), (700, 0), (580, H), (0, H)], fill=255)
     lay = Image.new("RGBA", (W, H)); lay.paste(L, (0, 0)); im.paste(lay, (0, 0), m1)
     m2 = Image.new("L", (W, H), 0); ImageDraw.Draw(m2).polygon([(700, 0), (W, 0), (W, H), (580, H)], fill=255)
@@ -271,7 +282,7 @@ def st_skor(S, lang):
     h = m.get("thumb_hook")
     l1, l2 = (up(h[0], lang), up(h[1], lang) if len(h) > 1 else "") if isinstance(h, list) and h else (TX[lang]["score"], TX[lang]["score2"])
     title(im, l1, l2, y=182, size=150)
-    chip(im, 60, 560, TX[lang]["n"].format(n=n))
+    chip(im, 60, 604, TX[lang]["n"].format(n=n))
     box = (760, 120, 1220, 600); T.glass(im, box, glow="#FF7A1A"); d = ImageDraw.Draw(im)
     em = T.EMOJI_RE.findall(m.get("youtube_title") or S.get("title") or "")
     e = T.emoji(em[-1], 150) if em else None
@@ -300,9 +311,10 @@ def make(S, out, lang=None):
     if pick and S.get("_thumb_img") and (m.get("thumb_q") is None) and pick[2] != S.get("_thumb_img") and style in ("premium", "vs"):
         pass  # premium/VS'de arka plan kapak görselidir; soru kartı yine de günün sorusudur
     qi, q, ppath = pick if pick else (None, None, S.get("_thumb_img"))
-    if style in ("premium", "vs") and S.get("_thumb_img"): ppath = S["_thumb_img"]
+    if style in ("premium", "vs") and thumb_ok(S): ppath = S["_thumb_img"]
     ph = _img(ppath)
     drawn = False
+    if style in ("premium", "vs") and not thumb_ok(S): style = "kart"   # onaysız kapak görseli tam ekran kullanılmaz
     if style == "vs":
         a, b = _img(S.get("_thumb_img")), _img(S.get("_thumb_img2"))
         if a and b and m.get("thumb_vs"): im, drawn = st_vs(S, lang, a, b, qi, q, mini)

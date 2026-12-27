@@ -38,6 +38,18 @@ def main(paths):
         imgs = [q.get("img", "").strip().lower() for q in qs if q.get("img")]
         if len(imgs) - len(set(imgs)) > 2: errs.append("img aramalarının çoğu tekrar ediyor; her soruya ayrı görsel seç")
         if not (G.get("thumb_img") or (G.get("meta") or {}).get("thumb_img")): errs.append("thumb_img (kapak görseli) eksik")
+        st = G.get("thumb_style")
+        if st is not None and st not in ("kart", "buyutec", "vs", "premium", "skor") and not str(st).startswith("spor") \
+                and st not in ("film", "muzik", "bilim", "tarih", "edebiyat"):
+            errs.append(f"thumb_style geçersiz: {st} (kart | buyutec | vs | premium | skor)")
+        hk = G.get("thumb_hook")
+        if hk is not None and not (isinstance(hk, list) and 1 <= len(hk) <= 2 and all(isinstance(x, str) and 0 < len(x) <= 20 for x in hk)):
+            errs.append("thumb_hook 1–2 satırlık liste olmalı, satır başına en fazla 20 karakter")
+        tq = G.get("thumb_q")
+        if tq is not None and not (isinstance(tq, int) and 1 <= tq <= len(qs)): errs.append(f"thumb_q geçersiz: {tq}")
+        if st == "vs" and not (isinstance(G.get("thumb_vs"), list) and len(G["thumb_vs"]) == 2 and G.get("thumb_img2")):
+            errs.append("vs kapağı için thumb_vs (iki ad) ve thumb_img2 gerekli")
+        if G.get("thumb_sticker") and len(G["thumb_sticker"]) > 26: errs.append("thumb_sticker en fazla 26 karakter")
         if errs:
             ok = False; print(f"✗ {p}"); [print("   -", e) for e in errs]
         else:

@@ -414,7 +414,7 @@ def make(S, out, lang=None):
                              "sports legends series", "legends series", "music legends series", "great minds series",
                              "history makers series", "great writers series")):
         return make_celeb(S, out, lang)
-    if os.environ.get("THUMB_V3") == "1":  # deneme bitince varsayılan olacak
+    if os.environ.get("THUMB_V3") != "0":  # v3 kapak sistemi (THUMB_V3=0 ile eski Pro+ tasarım)
         try:
             import thumb_v3
             return thumb_v3.make(S, out, lang)

@@ -52,6 +52,26 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
    - Kapak: sete `thumb_img` alanı ekle: kapakta merak uyandıracak, alışılmadık ama konuyla ilgili bir görselin
      İngilizce arama ifadesi (ör. dünya mutfakları için pizza değil "Mole poblano"; futbol için "Estadio Centenario").
      İnsan içeren görsel seçme.
+   - KAPAK SİSTEMİ (v3, 27 Ara 2026; kullanıcı onaylı). Ünlü serileri (Oyuncular, Sporcular, Şarkıcılar, Bilim insanları,
+     Tarihî şahsiyetler, Yazarlar) eskisi gibi isimli kapakla çıkar; DİĞER tüm setlere şu alanları yaz:
+     * `thumb_style`: format. Hedef oran: "kart" ~%60 (varsayılan, çoğu set), "buyutec" ~%20 (fotoğrafı çok güçlü konular:
+       yemek, yer, hayvan, eser), "vs" ~%15 (iki şeyi karşılaştıran bir soru varsa), "premium" ~%5 (özel günler, seri
+       finalleri, belgesel tadında konular), "skor" (fotoğrafı olamayan setler: matematik, kelime, mantık).
+     * `thumb_hook`: kapaktaki büyük başlık, 2 satır, satır başına ≤ 14 karakter (en fazla 20). Kategori adı DEĞİL, merak
+       uyandıran bir kanca: ["BU SOSUN", "SIRRI NE?"], ["HARİTA SENİ", "KANDIRIYOR!"], ["HESAP MAKİNESİ", "YASAK!"].
+       Kategori adı `thumb_top`'ta kalır (kapakta küçük üst satır olur). EN'de İngilizce yaz.
+     * `thumb_q`: kapakta küçük kartta gösterilecek sorunun sırası (1'den). Soru KAPAK FOTOĞRAFIYLA İLGİLİ olmalı (en iyisi
+       `img`'si `thumb_img` ile aynı olan soru), cevabı fotoğraftan anlaşılmamalı, şaşırtıcı/merak uyandırıcı olmalı (zor ya da
+       uzman seviyesi tercih), soru metni ≤ 60 karakter, şıklar kısa (≤ 14 karakter). Örnek: mole poblano fotoğrafı +
+       "Mole poblano sosundaki şaşırtıcı malzeme hangisidir?" (Çikolata/Bal/Yoğurt/Zeytin).
+     * `thumb_sticker` (isteğe bağlı, haftada 3–4 sette): kırmızı clickbait etiketi, ≤ 26 karakter, ör. "ŞAŞIRACAKSIN!",
+       "BUNU KİMSE TAHMİN ETMEZ!", "KOLAY MI SANDIN?". İddia içeriyorsa DOĞRU olmalı ("EN ZOR SORU!" yalnız kapak sorusu setin
+       son/uzman sorusuysa). Uydurma yüzde/istatistik ("%97 bilemedi") YASAK.
+     * VS için: `thumb_vs` (iki ad, ör. ["Fransa", "Rusya"]) ve `thumb_img2` (ikincinin fotoğrafı; iki görsel de o ülkenin/şeyin
+       tanınır bir yapısı ya da nesnesi — bayrak/harita/kişi YASAK) ve `thumb_q` o karşılaştırma sorusu.
+     * `thumb_kart: false` yalnız küçük soru kartı istenmiyorsa (premium'da çok sade bir kapak için).
+     Kapak görselleri her gün soru görselleriyle birlikte elle onaylanır (`thumb_img_onay: true`); onaysız kapak görseli tam ekran
+     kullanılmaz, sistem onaylı soru fotoğrafına döner. Sistem kartta ok/halkayla ASLA şıkları göstermez.
 5. Her seti yazdıktan sonra her cevabı ayrıca kontrol et (gerekirse web araması). Emin olmadığın soruyu değiştir.
 6. Biçim denetimi: `python -m quiz.check_sets sets/....json` → hepsi ✓ olana kadar düzelt.
 7. Commit ve push: `git add sets && git commit -m "Haftalık soru setleri ..." && git push`.
