@@ -27,9 +27,13 @@ TXT = {
 
 V2 = {
     "tr": dict(hook="Bu soruyu bilen çok az kişi var! Cevabı videonun en sonunda.",
-               q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Beş puan değerinde."),
+               q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Beş puan değerinde.",
+               rule="Kural basit: bildiğin her sorunun puanını topla, sonda seviyeni göreceğiz!", wait="İMKANSIZ soru hâlâ seni bekliyor!",
+               outro="Kaç puan topladın? Yorumlara yaz! Sıradaki videoda: {nx}. Kaçırmamak için abone ol!"),
     "en": dict(hook="Very few people know this one! The answer is at the very end.",
-               q="Question {n}.", ans="The answer is: {o}!", imp="And here is the IMPOSSIBLE question from the start! Worth five points."),
+               q="Question {n}.", ans="The answer is: {o}!", imp="And here is the IMPOSSIBLE question from the start! Worth five points.",
+               rule="Simple rule: add up the points of every question you get right, and see your level at the end!", wait="The IMPOSSIBLE question is still waiting!",
+               outro="How many points did you get? Tell us in the comments! Next video: {nx}. Subscribe so you don't miss it!"),
 }
 
 
@@ -41,13 +45,16 @@ def script_v2(S):
         lv = q.get("lvl")
         if lv not in seen:
             seen.add(lv)
-            sb = T["imp"] if lv == "impossible" else (S.get("section_bubbles") or {}).get(lv)
+            sb = T["imp"] if lv == "impossible" else ((S.get("section_bubbles") or {}).get(lv) or "")
+            if lv == "easy": sb = (T["rule"] + " " + sb).strip()
+            if lv in ("medium", "expert"): sb = (sb + " " + T["wait"]).strip()
             if sb: out.append((f"sec_{lv}", "co", sb))
         out.append((f"q{i}", "host", f'{T["q"].format(n=q.get("_no") or i + 1)} {q["q"]}'))
         out.append((f"a{i}", "co", T["ans"].format(o=q["opts"][q["a"]])))
         if q.get("fact"):
             out.append((f"f{i}", "co", q["fact"]))
-    out.append(("outro", "co", TXT[lang]["outro"]))
+    nx = S.get("_next")
+    out.append(("outro", "co", T["outro"].format(nx=nx[1]) if nx else TXT[lang]["outro"]))
     return out
 
 

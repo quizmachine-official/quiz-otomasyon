@@ -47,6 +47,19 @@ def calendar_row(day, slot=""):
     return {"date": str(day), "series": series, "tr_theme": tr, "en_theme": en, "special": "",
             "instagram": "Reel + Carousel" if day.weekday() in (1, 4) else "Reel + Story", "tr_title": "", "en_title": ""}
 
+def next_video(day, slot, lang="tr"):
+    """Bitiş ekranında duyurulacak sıradaki uzun video: (ne zaman, konu) ya da None."""
+    import datetime as _dt
+    d = day if not isinstance(day, str) else _dt.date.fromisoformat(day)
+    try:
+        if slot == "b": r, when = calendar_row(d, ""), ("Bu akşam 20:00'de" if lang == "tr" else "Tonight")
+        else: r, when = calendar_row(d + _dt.timedelta(days=1), "b") or calendar_row(d + _dt.timedelta(days=1), ""), ("Yarın" if lang == "tr" else "Tomorrow")
+        th = (r or {}).get("tr_theme" if lang == "tr" else "en_theme")
+        return (when, th) if th else None
+    except Exception:
+        return None
+
+
 def music_for(series, theme):
     m = CFG["music"]; t = theme.lower()
     for k, v in m["by_keyword"].items():
@@ -154,7 +167,8 @@ def render_all(S, day, outdir, row, log=log):
         V = S
         if lang in (CFG.get("long_v2") or {}).get("langs", []):  # v2 format (27 Ara): kanca, puan, İMKANSIZ soru — Shorts/Reel etkilenmez
             import copy
-            V = quiz_long.prepare_v2(copy.deepcopy(S)); log(f"[{lang}] uzun video v2, İMKANSIZ: {V['questions'][-1]['q'][:60]}")
+            V = quiz_long.prepare_v2(copy.deepcopy(S)); V["_next"] = next_video(day, slot, lang)
+            log(f"[{lang}] uzun video v2, İMKANSIZ: {V['questions'][-1]['q'][:60]}")
         vo = None
         if CFG.get("voiceover", {}).get("enabled"):
             from quiz.narrate import narrate

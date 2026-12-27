@@ -35,9 +35,31 @@ THINK = {"easy": 3.0, "medium": 4.0, "hard": 5.0, "expert": 5.0, "impossible": 5
 POINTS = {"easy": 1, "medium": 2, "hard": 3, "expert": 4, "impossible": 5}
 LV_COL = {"easy": (34, 197, 94), "medium": (255, 170, 30), "hard": (255, 107, 26), "expert": (168, 85, 247), "impossible": (239, 68, 68)}
 V2TXT = {"tr": {"hook_top": "VİDEONUN SONUNDA", "hook_sub": "Cevabı en sonda!", "pts": "PUAN", "total": "Toplam {p} puan",
-                "imp": "Sadece 1 soru, 5 puan!"},
+                "imp": "Sadece 1 soru, 5 puan!", "rule": "Bildiğin her sorunun puanını topla!", "cum": "Şu ana kadar en fazla {p} puan",
+                "wait": "İMKANSIZ soru seni bekliyor…", "next": "SIRADAKİ VİDEO", "noimg": "?"},
          "en": {"hook_top": "AT THE END OF THIS VIDEO", "hook_sub": "Answer at the very end!", "pts": "PTS", "total": "{p} points total",
-                "imp": "Just 1 question, 5 points!"}}
+                "imp": "Just 1 question, 5 points!", "rule": "Add up the points of every question you get right!", "cum": "Up to {p} points so far",
+                "wait": "The IMPOSSIBLE question is waiting…", "next": "NEXT VIDEO", "noimg": "?"}}
+THINK["impossible"] = 7.0
+MUSIC_LV = {"easy": 0.85, "medium": 0.95, "hard": 1.05, "expert": 1.15, "impossible": 0.55}
+
+
+def placeholder(lvl, out_dir="/tmp/qm_ph"):
+    """Görseli olmayan soru için seviye renginde kart (düzen hep aynı kalsın)."""
+    os.makedirs(out_dir, exist_ok=True); p = os.path.join(out_dir, f"ph2_{lvl}.jpg")
+    if os.path.exists(p): return p
+    w, h = 1200, 760; c = np.array(LV_COL.get(lvl, ORANGE[:3]), np.float32)
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    k = np.clip(np.hypot(xx - w * 0.5, yy - h * 0.45) / (w * 0.75), 0, 1)[..., None]
+    arr = c * 0.55 * (1 - k) + np.array((14, 12, 22), np.float32) * k
+    im = Image.fromarray(arr.astype(np.uint8)).convert("RGBA"); d = ImageDraw.Draw(im)
+    m = Image.open(A("mascot.png")).convert("RGBA").resize((400, 400), Image.LANCZOS)
+    gl = Image.new("RGBA", (w, h), (0, 0, 0, 0)); ImageDraw.Draw(gl).ellipse((w / 2 - 260, h / 2 - 260, w / 2 + 260, h / 2 + 260), fill=tuple(int(v) for v in c) + (150,))
+    im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(60)))
+    im.alpha_composite(m, (w // 2 - 200, h // 2 - 200))
+    im.convert("RGB").save(p, quality=92)
+    return p
+
 
 
 def pick_impossible(S):
@@ -64,6 +86,10 @@ def prepare_v2(S):
     labs = [r[1] for r in S.get("score_rows") or []] or ["", "", "", ""]
     S["score_rows"] = [[f"{cuts[k] + (1 if k else 0)}–{cuts[k + 1]}", labs[k] if k < len(labs) else ""] for k in range(4)]
     S["_max_points"] = mx
+    for q in qs:
+        if not q.get("_img") and not q.get("emoji"):
+            try: q["_img"] = placeholder(q["lvl"]); q["_ph"] = True; q["img_acik"] = True
+            except Exception: pass
     sb = S.setdefault("section_bubbles", {})
     sb.setdefault("impossible", "Ve geldik İMKANSIZ soruya!" if S.get("lang", "tr") == "tr" else "Here comes the IMPOSSIBLE question!")
     return S
@@ -109,10 +135,29 @@ def make_bg(motif=None):
 
 BG = None
 MASCOT = None
+LBG = {}
 def init(motif=None):
     global BG, MASCOT
     BG = make_bg(motif)
     MASCOT = Image.open(A("mascot.png")).convert("RGBA")
+    LBG.clear()
+
+def bgl(S, lvl):
+    """v2: seviyeye göre renklenen sahne (kolay ferah yeşil → İMKANSIZ kırmızı ve karanlık)."""
+    if not S.get("_v2") or not lvl: return BG
+    if lvl not in LBG:
+        c = LV_COL.get(lvl, ORANGE[:3])
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        k = np.clip(np.hypot(xx - 960, yy - 140) / 1250, 0, 1)
+        base = np.asarray(BG.convert("RGB"), np.float32)
+        strength = {"easy": 0.30, "medium": 0.30, "hard": 0.32, "expert": 0.36, "impossible": 0.42}.get(lvl, 0.3)
+        tint = np.array(c, np.float32)[None, None, :] * (1 - k[..., None]) * strength
+        arr = base * (0.82 if lvl == "impossible" else 1.0) + tint
+        if lvl == "impossible":  # kenarlarda koyu kırmızı vinyet
+            vg = np.clip((np.hypot(xx - 960, yy - 540) / 1100 - 0.45) * 1.6, 0, 1)[..., None]
+            arr = arr * (1 - 0.6 * vg) + np.array((60, 0, 0), np.float32) * 0.6 * vg
+        LBG[lvl] = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
+    return LBG[lvl]
 
 _mc = {}
 def mascot(size):
@@ -244,8 +289,8 @@ def brand_ov(img, S):
 def frame_hook(t, S, dur=None):
     """Kanca açılış: videonun sonundaki İMKANSIZ soru gösterilir (cevap verilmez)."""
     q = S["questions"][-1]; L = V2TXT[S.get("lang", "tr")]
-    has_img = bool(q.get("_img"))
-    img = (blur_bg(q["_img"], (W, H), 0.3) if has_img else BG).copy()
+    has_img = bool(q.get("_img")) and not q.get("_ph")
+    img = (blur_bg(q["_img"], (W, H), 0.3) if has_img else bgl(S, "impossible")).copy()
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     paste_mascot(img, 74, 92, 70); brand(d, 150, 44, 40, S)
     a0 = ease(t / 0.25); fade = 1 - ease((t - ((dur or 5) - 0.3)) / 0.3)
@@ -277,10 +322,15 @@ def frame_hook(t, S, dur=None):
     a2 = ease((t - 1.0) / 0.3) * fade
     ctext(d, x_c, min(H - 90, y0 + 2 * (bh + 18) + 22), L["hook_sub"], font(F_BOLD, 46), with_alpha((255, 214, 0), 255 * a2))
     img.alpha_composite(ov)
+    z = 1 + 0.08 * (1 - ease(t / 0.6))  # içeri doğru hızlı yakınlaşma
+    if z > 1.001:
+        zw, zh = int(W * z), int(H * z); img = img.resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
+    fl = max(0.0, 0.45 * (1 - t / 0.35))  # açılışta kırmızı flaş
+    if fl > 0: img = Image.blend(img, Image.new(img.mode, (W, H), (200, 20, 30, 255)), fl)
     return img
 
-def frame_section(t, S, lvl, a, b, dur=None):
-    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+def frame_section(t, S, lvl, a, b, dur=None, cum=0, first=False):
+    img = bgl(S, lvl).copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     k = pop(t / 0.5)
     fade = 1 - ease((t - ((dur or T_SECTION) - 0.35)) / 0.35)
     paste_mascot(img, 220, W / 2, 380, scale=max(0.01, k), alpha=fade)
@@ -290,19 +340,27 @@ def frame_section(t, S, lvl, a, b, dur=None):
     sub = (V2TXT[S.get("lang", "tr")]["imp"] if lvl == "impossible" else S["section_range"].format(a=a, b=b)) if S.get("_v2") else S["section_range"].format(a=a, b=b)
     if S.get("_v2") and lvl != "impossible": sub += f'  ·  +{POINTS.get(lvl, 1)} {V2TXT[S.get("lang", "tr")]["pts"]}'
     ctext(d, W / 2, 740, sub, font(F_REG, 48), with_alpha(RED if lvl == "impossible" else ORANGE, 255 * ease((t - 0.3) / 0.4) * fade))
+    if S.get("_v2"):  # puan kuralı / ara toplam + İMKANSIZ hatırlatması
+        L = V2TXT[S.get("lang", "tr")]; a3 = ease((t - 0.6) / 0.4) * fade
+        if first: ctext(d, W / 2, 830, L["rule"], font(F_BOLD, 50), with_alpha((255, 214, 0), 255 * a3))
+        elif lvl != "impossible": ctext(d, W / 2, 830, L["cum"].format(p=cum), font(F_BOLD, 46), with_alpha((255, 214, 0), 255 * a3))
+        if lvl in ("medium", "hard", "expert"):
+            a4 = ease((t - 0.9) / 0.4) * fade; fw = font(F_BOLD, 42); tx = L["wait"]; tw = d.textlength(tx, font=fw)
+            d.rounded_rectangle((W / 2 - tw / 2 - 40, 930, W / 2 + tw / 2 + 40, 1000), radius=35, fill=with_alpha((150, 20, 25), 230 * a4))
+            ctext(d, W / 2, 940, tx, fw, with_alpha(WHITE, 255 * a4))
     sb = S.get("section_bubbles", {}).get(lvl)
     if sb and not S.get("_vod"):
         bubble(d, W / 2 + 130, 380, sb, ease((t - 0.5) / 0.3) * fade, max_w=520, size=34)
     img.alpha_composite(ov)
     return img
 
-def ring(d, cx, cy, r, frac, col, label):
+def ring(d, cx, cy, r, frac, col, label, fsize=64):
     d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(0, 0, 0, 70))
     d.arc((cx - r, cy - r, cx + r, cy + r), 0, 360, fill=(255, 255, 255, 50), width=12)
     if frac > 0:
         d.arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * frac, fill=col, width=12)
-    f = font(F_BOLD, 64)
-    ctext(d, cx, cy - 42, label, f, WHITE)
+    f = font(F_BOLD, fsize)
+    ctext(d, cx, cy - fsize * 0.66, label, f, WHITE)
 
 _gc = {}
 def glow_layer(qi, revealed, gx0, gy0, bw, bh, gx, gy):
@@ -387,8 +445,15 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     hide = 1.0 if asking else max(0.0, 1 - ease((tm - TA) / 0.5))  # cevap gelene kadar fotoğraf gizli
     if q.get("emoji"): hide = 0.0  # emoji sorusunda görsel ipucunun kendisi: hep açık
     if q.get("img_acik") is True: hide = 0.0  # görsel cevabı ele vermiyor (soruyla ilgili): baştan net gösterilir
-    img = (blur_bg(q["_img"], (W, H)) if has_img else BG).copy()
-    if has_img and hide > 0: img = Image.blend(img, BG.copy().convert(img.mode), 0.7 * hide)
+    LB = bgl(S, q["lvl"])
+    if q.get("_ph"): img = LB.copy()
+    else:
+        img = (blur_bg(q["_img"], (W, H)) if has_img else LB).copy()
+        if has_img and hide > 0: img = Image.blend(img, LB.copy().convert(img.mode), 0.7 * hide)
+        if has_img and S.get("_v2"): img = Image.blend(img, LB.copy().convert(img.mode), 0.35)
+    if S.get("_v2") and q["lvl"] == "impossible" and asking and tm > 0:  # kalp atışıyla nabız gibi kızaran ekran
+        ph_ = (tm % 1.0); pulse = math.exp(-ph_ * 6) * 0.22
+        if pulse > 0.01: img = Image.blend(img, Image.new(img.mode, (W, H), (120, 0, 0, 255)), pulse)
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     top_bar(img, d, S, qi, q["lvl"])
 
@@ -402,7 +467,7 @@ def frame_question(t, S, qi, R=0.0, TA=None):
         y0 = 215 + max(0, (300 - lh * len(lines)) / 2); y = y0 + (1 - k) * 30
         for ln in lines:
             ctext(d, 1370, y, ln, fq, with_alpha(WHITE, 255 * k)); y += lh
-        cx, cy, r = 1370, 590, 66
+        cx, cy, r = 1370, 590, (84 if S.get("_v2") else 66)
     else:
         fq = font(F_BOLD, 66)
         lines = wrap(d, q["q"], fq, 1500)
@@ -418,14 +483,18 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     if asking:
         remain = min(TA, TA - tm)
         col = RED if remain <= 3 else ORANGE
-        ring(d, cx, cy, r, remain / TA, col, str(max(1, math.ceil(remain))))
+        rr_ = r
+        if S.get("_v2") and remain <= 3 and tm > 0:  # son 3 saniye: halka nabız gibi büyür
+            rr_ = r * (1 + 0.09 * math.exp(-((tm % 1.0)) * 7))
+        ring(d, cx, cy, rr_, remain / TA, col, str(max(1, math.ceil(remain))), fsize=82 if S.get("_v2") else 64)
     else:
         s = pop((tm - TA) / 0.35)
         rr = r * max(0.01, s)
         d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=GREEN)
         if s > 0.5:
-            pts = [(cx - 28, cy + 2), (cx - 6, cy + 26), (cx + 32, cy - 22)]
-            d.line(pts, fill=WHITE, width=13, joint="curve")
+            sc_ = r / 66
+            pts = [(cx - 28 * sc_, cy + 2 * sc_), (cx - 6 * sc_, cy + 26 * sc_), (cx + 32 * sc_, cy - 22 * sc_)]
+            d.line(pts, fill=WHITE, width=int(13 * sc_), joint="curve")
 
     if S.get("_v2") and not asking:  # cevapta "+N PUAN" fırlar
         pk = pop((tm - TA - 0.15) / 0.4)
@@ -464,6 +533,11 @@ def frame_question(t, S, qi, R=0.0, TA=None):
             else:
                 card = (20, 14, 12, 200); txt = (150, 140, 135); edge = with_alpha((90, 80, 75), 255)
                 lfill = with_alpha((90, 80, 75), 255)
+                if S.get("_v2"):
+                    st_ = (tm - TA)
+                    if 0 <= st_ < 0.35: x0 += 12 * math.sin(st_ * 60) * (1 - st_ / 0.35)  # kısa sarsıntı
+                    fl_ = max(0.0, 1 - st_ / 0.6)
+                    edge = with_alpha(tuple(int(RED[j] * fl_ + (90, 80, 75)[j] * (1 - fl_)) for j in range(3)), 255)
         d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), radius=32, fill=card, outline=edge, width=4)
         lx, ly = x0 + 68, y0 + bh / 2
         d.ellipse((lx - 40, ly - 40, lx + 40, ly + 40), fill=lfill)
@@ -472,6 +546,11 @@ def frame_question(t, S, qi, R=0.0, TA=None):
         while d.textlength(opt, font=fo2) > bw - 170 and fo2.size > 30:
             fo2 = font(F_BOLD, fo2.size - 2)
         d.text((x0 + 132, ly - fo2.size * 0.62), opt, font=fo2, fill=txt)
+        if S.get("_v2") and not asking and i != q["a"]:  # yanlış şıkların üstü kırmızı çizilir
+            sk = ease((tm - TA - 0.1) / 0.3)
+            if sk > 0:
+                tw_ = d.textlength(opt, font=fo2)
+                d.line((x0 + 124, ly, x0 + 124 + (tw_ + 16) * sk, ly), fill=with_alpha(RED, 220), width=6)
 
     # kart ışıması (önbellekli)
     ga = ease((t - 0.9) / 0.4)
@@ -554,6 +633,17 @@ def frame_outro(t, S):
         d.rounded_rectangle((420 - w2 / 2, 680 - h2 / 2, 420 + w2 / 2, 680 + h2 / 2), radius=int(48 * b), fill=RED)
         if b > 0.8: ctext(d, 420, 648, S["outro_1"], f, WHITE)
     ctext(d, 420, 770, S["outro_2"], font(F_REG, 44), with_alpha(SOFT, 255 * ease((t - 1.2) / 0.5)))
+    nx = S.get("_next")
+    if S.get("_v2") and nx:  # sıradaki video kartı (sağ taraf)
+        an = ease((t - 1.6) / 0.5); L = V2TXT[S.get("lang", "tr")]
+        x0, y0, x1, y1 = 900, 300, 1800, 760
+        d.rounded_rectangle((x0, y0 + (1 - an) * 40, x1, y1 + (1 - an) * 40), radius=40, fill=(20, 14, 12, int(225 * an)), outline=with_alpha(ORANGE, 255 * an), width=5)
+        ctext(d, (x0 + x1) / 2, y0 + 50, L["next"], font(F_BOLD, 44), with_alpha(ORANGE, 255 * an))
+        ctext(d, (x0 + x1) / 2, y0 + 120, nx[0], font(F_BOLD, 52), with_alpha((255, 214, 0), 255 * an))
+        ft = font(F_BOLD, 58); lines = wrap(d, nx[1], ft, x1 - x0 - 90)
+        while len(lines) > 3 and ft.size > 36: ft = font(F_BOLD, ft.size - 4); lines = wrap(d, nx[1], ft, x1 - x0 - 90)
+        yy = y0 + 230
+        for ln in lines: ctext(d, (x0 + x1) / 2, yy, ln, ft, with_alpha(WHITE, 255 * an)); yy += int(ft.size * 1.25)
     img.alpha_composite(ov)
     return img
 
@@ -566,15 +656,18 @@ def timeline(S):
         dh = max(4.5, v.get("intro", 0) + 0.9); scenes = [("hook", dh, {"dur": dh})]
     else:
         scenes = [("intro", max(T_INTRO, v.get("intro", 0) + 1.2), {})]
-    qs = S["questions"]; prev = None
+    qs = S["questions"]; prev = None; cum = 0; first = True
     for i, q in enumerate(qs):
         if q["lvl"] != prev:
             j = i
             while j + 1 < len(qs) and qs[j + 1]["lvl"] == q["lvl"]: j += 1
             d = max(T_SECTION, v.get(f"sec_{q['lvl']}", 0) + 0.9)
             if S.get("_v2"): d = max(2.2, v.get(f"sec_{q['lvl']}", 0) + 0.6)
-            scenes.append(("section", d, {"lvl": q["lvl"], "a": qs[i].get("_no") or i + 1, "b": qs[j].get("_no") or j + 1, "dur": d}))
+            kw_ = {"lvl": q["lvl"], "a": qs[i].get("_no") or i + 1, "b": qs[j].get("_no") or j + 1, "dur": d}
+            if S.get("_v2"): kw_.update(cum=cum, first=first); first = False
+            scenes.append(("section", d, kw_))
             prev = q["lvl"]
+        cum += POINTS.get(q["lvl"], 1)
         if S.get("_v2"):
             TA = THINK.get(q["lvl"], 4.0)
             R = (v[f"q{i}"] + 0.3) if f"q{i}" in v else 1.2
@@ -590,7 +683,7 @@ def timeline(S):
             d = max(T_FACT, v.get(f"f{i}", 0) + 1.2)
             scenes.append(("fact", d, {"qi": i, "dur": d}))
     scenes.append(("score", T_SCORE, {}))
-    scenes.append(("outro", max(T_OUTRO, v.get("outro", 0) + 1.5), {}))
+    scenes.append(("outro", max(16.0 if S.get("_v2") else T_OUTRO, v.get("outro", 0) + 2.0), {}))
     return scenes
 
 def static_window(kind, dur, kw):
@@ -671,6 +764,7 @@ def build_audio(S, scenes, path, vo=None):
                 add(tone(f, 0.6, 0.22), t0 + 0.15 + k * 0.12)
             say("intro", t0 + 0.9)
         elif kind == "hook":
+            add(tone(55, 1.6, 0.6, decay=2.2, harm=(1.0, 0.6, 0.3)), t0 + 0.0)             # sinematik bas vuruşu
             add(tone(110, 1.2, 0.35, decay=2.5, harm=(1.0, 0.5, 0.25)), t0 + 0.2)          # derin vuruş
             for k, f in enumerate([392, 466.16, 587.33]): add(tone(f, 0.5, 0.18), t0 + 0.25 + k * 0.14)
             say("intro", t0 + 0.35)
@@ -684,7 +778,12 @@ def build_audio(S, scenes, path, vo=None):
             R, TA = kw.get("R", 0.0), kw.get("TA") or T_ASK
             say(f"q{kw['qi']}", t0 + 0.3)
             v2 = S.get("_v2")
+            imp = v2 and S["questions"][kw["qi"]]["lvl"] == "impossible"
             for s in range(int(TA)):
+                if imp:  # kalp atışı (tık yerine)
+                    add(tone(62, 0.25, 0.55, decay=14, harm=(1.0, 0.35)), t0 + R + s + 0.02)
+                    add(tone(55, 0.25, 0.40, decay=14, harm=(1.0, 0.35)), t0 + R + s + 0.24)
+                    continue
                 hi = TA - s <= 3
                 if v2:  # yumuşak tık; son 3 saniyede biraz daha tiz ve belirgin
                     add(soft_tick(784 if hi else 660, 0.14 if hi else 0.10), t0 + R + s + 0.02)
@@ -777,12 +876,20 @@ def render_video(S, out, workers=None, vo=None):
         if env is not None:
             e = np.interp(np.arange(len(x)) / music2.SR, np.arange(len(env)) / SR, env)
             x = x * (1 - 0.65 * e)
+        if S.get("_v2"):  # seviye ilerledikçe müzik yükselir; İMKANSIZ'da geri çekilir (kalp atışı öne çıksın)
+            g = np.ones(len(x)); tt = 0.0; cur = 0.85
+            for k_, d_, kw_ in scenes:
+                if k_ == "section": cur = MUSIC_LV.get(kw_["lvl"], 1.0)
+                if k_ in ("score", "outro"): cur = 0.9
+                a_, b_ = int(tt * music2.SR), int((tt + d_) * music2.SR); g[a_:b_] = cur; tt += d_
+            k_ = int(0.8 * music2.SR); g = np.convolve(g, np.ones(k_) / k_, mode="same")
+            x = x * g
         st = np.stack([x, np.roll(x, int(0.012 * music2.SR))], axis=1)
         with wave.open(mus, "wb") as w:
             w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR)
             w.writeframes((st * 32767).astype(np.int16).tobytes())
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-i", mus, "-filter_complex",
-                        "[2:a]volume=0.22[m];[1:a]aformat=channel_layouts=stereo[s];[s][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]",
+                        "[2:a]volume=0.22[m];[1:a]aformat=channel_layouts=stereo[s];[s][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=" + ("-14" if S.get("_v2") else "-16") + ":TP=-1.5:LRA=11[a]",
                         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", tmp], check=True)
     else:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-map", "0:v", "-map", "1:a",
