@@ -277,12 +277,15 @@ def attach(S, out_dir, log=print):
     credits = []
     tq = (S.get("meta") or {}).get("thumb_img") or S.get("thumb_img")
     tinfo = fetch(tq, out_dir) if tq else None
+    if tinfo and str(tinfo.get("title", "")).lower().endswith((".svg", ".png.svg")):  # çizim/şema kapak olmaz
+        log(f"[görsel] kapak görseli çizim (svg), kullanılmadı: {tinfo.get('title')}"); tinfo = None
     if tinfo:
         S["_thumb_img"] = tinfo["path"]; S["_thumb_credit"] = credit_of(tinfo)
     elif tq:
         log(f"[görsel] kapak görseli bulunamadı: \"{tq}\"")
     tq2 = (S.get("meta") or {}).get("thumb_img2") or S.get("thumb_img2")
     t2 = fetch(tq2, out_dir) if tq2 else None
+    if t2 and str(t2.get("title", "")).lower().endswith(".svg"): t2 = None
     if t2: S["_thumb_img2"] = t2["path"]; S["_thumb_credit2"] = credit_of(t2)
     elif tq2: log(f"[görsel] VS ikinci kapak görseli bulunamadı: \"{tq2}\"")
     fallback_used = []
