@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 21
+kapak görseli (thumb_img): Solar eclipse 1999 4.jpg — Luc Viatour (CC BY-SA 3.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/ba1c23169391.jpg
