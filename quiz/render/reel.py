@@ -11,7 +11,7 @@ from quiz_long import font, ease, pop, wrap, with_alpha, F_BOLD, F_REG, ORANGE, 
 W, H, FPS = 1080, 1920, 30
 LEVEL_COLORS = {"easy": (46, 204, 113), "medium": (255, 140, 26), "hard": (231, 76, 60), "expert": (155, 89, 182)}
 MODE = {"level": None}  # seviye Shorts'u üretilirken {"level": "easy"} vb.
-T_HOOK, T_ASK, T_REV, T_END = 2.2, 5.0, 2.6, 3.8
+T_HOOK, T_ASK, T_REV, T_END = 2.2, 3.0, 2.6, 3.8   # Shorts düşünme süresi 3 sn (28 Ara)
 IG_MAX_SEC = 46  # Instagram API Reel yüklemesi (Aralık 2026 testi): 45 sn geçiyor, 55 sn reddediliyor
 TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
