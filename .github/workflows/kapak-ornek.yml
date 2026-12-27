@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -q -r requirements.txt
-      - run: python -m quiz.kapak_ornek
+      - run: python -m quiz.kapak_ornek2
       - run: |
           cp -r out/ornek /tmp/o && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
           git checkout --orphan kapak-ornek && git rm -rq --cached . && git clean -fdq
