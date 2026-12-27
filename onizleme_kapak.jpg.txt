@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 2
+kapak görseli (thumb_img): Projecteur cinématographique 35mm.jpg — This photo was taken by Roman Bonnefoy (  Romanceor [parlons-en]). Feel free to  (CC BY-SA 3.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/1521929b760c.jpg
