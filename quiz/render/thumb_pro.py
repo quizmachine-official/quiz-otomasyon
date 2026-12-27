@@ -412,7 +412,9 @@ def make(S, out, lang=None):
     if any(k in th for k in ("ünlüler serisi", "oyuncular serisi", "sporcular serisi", "şarkıcılar serisi", "bilim insanları serisi",
                              "tarihî şahsiyetler serisi", "tarihi şahsiyetler serisi", "yazarlar ve şairler serisi", "movie stars series",
                              "sports legends series", "legends series", "music legends series", "great minds series",
-                             "history makers series", "great writers series")):
+                             "history makers series", "great writers series")) \
+            or (m.get("thumb_style") or "").lower() in ("film", "muzik", "bilim", "tarih", "edebiyat") \
+            or (m.get("thumb_style") or "").lower().startswith("spor"):
         return make_celeb(S, out, lang)
     if os.environ.get("THUMB_V3") != "0":  # v3 kapak sistemi (THUMB_V3=0 ile eski Pro+ tasarım)
         try:
