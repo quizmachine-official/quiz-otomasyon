@@ -9,6 +9,8 @@ W, H = 1280, 720; OUT = "out/ornek"; os.makedirs(OUT, exist_ok=True)
 PAL = {  # zemin karartması, kart dolgusu, kart kenarı, harf dairesi, harf rengi, şık dolgusu, vurgu (üst satır ve 2. başlık satırı)
     "gece":  dict(shade=(6, 9, 20), card=(10, 14, 30, 236), edge=(245, 183, 0, 255), dot=(245, 183, 0), dotink=(10, 14, 30), opt=(255, 255, 255, 22), optedge=(255, 255, 255, 70), acc=(245, 183, 0)),
     "sicak": dict(shade=(24, 10, 4), card=(34, 14, 6, 238), edge=(255, 122, 26, 255), dot=(255, 122, 26), dotink=(255, 255, 255), opt=(255, 240, 225, 26), optedge=(255, 200, 160, 80), acc=(255, 160, 60)),
+    "turuncu": dict(shade=(6, 9, 20), card=(10, 14, 30, 236), edge=(255, 122, 26, 255), dot=(255, 122, 26), dotink=(255, 255, 255), opt=(255, 255, 255, 22), optedge=(255, 255, 255, 70), acc=(255, 122, 26)),
+    "karma": dict(shade=(6, 9, 20), card=(10, 14, 30, 236), edge=(255, 122, 26, 255), dot=(255, 122, 26), dotink=(255, 255, 255), opt=(255, 255, 255, 22), optedge=(255, 255, 255, 70), acc=(245, 183, 0)),
     "acik":  dict(shade=(14, 10, 8), card=(255, 252, 247, 250), edge=(255, 122, 26, 255), dot=(255, 122, 26), dotink=(255, 255, 255), opt=(255, 122, 26, 20), optedge=(255, 122, 26, 90), acc=(255, 170, 40), dark=True),
 }
 
