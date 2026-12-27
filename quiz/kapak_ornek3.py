@@ -82,8 +82,9 @@ def kart(ph, p, out):
 
 
 ph = None
-for q in ("ChickRedMole", "Mole poblano"):
+for q in ("Mole poblano",):
     info = images.fetch(q, "/tmp/ornek_img")
-    if info: ph = Image.open(info["path"]).convert("RGB"); print(q, "→", info["title"], ph.size); break
+    if info and "mole" in info["title"].lower() and "snake" not in info["title"].lower() and ("poblano" in info["title"].lower() or "chick" in info["title"].lower()): ph = Image.open(info["path"]).convert("RGB"); print(q, "→", info["title"], ph.size); break
+assert ph is not None, "doğru mole poblano fotoğrafı bulunamadı"
 for p in PAL: kart(ph, p, f"{OUT}/kart_{p}.jpg")
 print("tamam")
