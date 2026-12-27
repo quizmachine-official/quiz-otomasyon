@@ -10,7 +10,7 @@ tr:
   outro_1: "Abone ol"
   outro_2: "Yeni testleri kaçırma!"
   fact_title: "BUNU BİLİYOR MUYDUN?"
-  levels: {easy: KOLAY, medium: ORTA, hard: ZOR, expert: UZMAN}
+  levels: {easy: KOLAY, medium: ORTA, hard: ZOR, expert: UZMAN, impossible: İMKANSIZ}
   thumb_n: "{n} SORU"
   thumb_badge_default: "KOLAYDAN ZORA"
   hashtags: ["#genelkültür", "#quiz", "#bilgiyarışması"]
@@ -29,7 +29,7 @@ en:
   outro_1: "Subscribe"
   outro_2: "Don't miss new quizzes!"
   fact_title: "DID YOU KNOW?"
-  levels: {easy: EASY, medium: MEDIUM, hard: HARD, expert: EXPERT}
+  levels: {easy: EASY, medium: MEDIUM, hard: HARD, expert: EXPERT, impossible: IMPOSSIBLE}
   thumb_n: "{n} QUESTIONS"
   thumb_badge_default: "EASY TO HARD"
   hashtags: ["#trivia", "#quiz", "#generalknowledge"]

@@ -25,8 +25,35 @@ TXT = {
 }
 
 
+V2 = {
+    "tr": dict(hook="Bu soruyu bilen çok az kişi var! Cevabı videonun en sonunda, İMKANSIZ soruda. Kolaydan başlıyoruz, her doğru cevap puan kazandırır. Hazırsan başlayalım!",
+               q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Beş puan değerinde."),
+    "en": dict(hook="Very few people know this one! The answer is at the very end, in the IMPOSSIBLE question. We start easy, every right answer earns points. Ready? Let's go!",
+               q="Question {n}.", ans="The answer is: {o}!", imp="And here is the IMPOSSIBLE question from the start! Worth five points."),
+}
+
+
+def script_v2(S):
+    """v2: kanca açılış; sunucu sadece soruyu okur, süre bitince sadece cevabı söyler."""
+    lang = S["lang"]; T = V2[lang]; out = [("intro", "co", T["hook"])]
+    seen = set()
+    for i, q in enumerate(S["questions"]):
+        lv = q.get("lvl")
+        if lv not in seen:
+            seen.add(lv)
+            sb = T["imp"] if lv == "impossible" else (S.get("section_bubbles") or {}).get(lv)
+            if sb: out.append((f"sec_{lv}", "co", sb))
+        out.append((f"q{i}", "host", f'{T["q"].format(n=q.get("_no") or i + 1)} {q["q"]}'))
+        out.append((f"a{i}", "co", T["ans"].format(o=q["opts"][q["a"]])))
+        if q.get("fact"):
+            out.append((f"f{i}", "co", q["fact"]))
+    out.append(("outro", "co", TXT[lang]["outro"]))
+    return out
+
+
 def script(S):
     """(anahtar, rol, metin) listesi."""
+    if S.get("_v2"): return script_v2(S)
     lang = S["lang"]; T = TXT[lang]; out = []
     out.append(("intro", "co", T["intro"].format(bubble=S.get("intro_bubble") or "", title=S["title"]).strip()))
     seen = set()

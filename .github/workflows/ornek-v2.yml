@@ -1,0 +1,29 @@
+name: Uzun video v2 örneği
+on:
+  workflow_dispatch:
+    inputs:
+      gun: {description: "set tarihi", required: true, default: "2026-12-22"}
+      imkansiz: {description: "İMKANSIZ soru no", required: true, default: "25"}
+permissions:
+  contents: write
+jobs:
+  ornek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - run: python -m quiz.ornek_v2 ${{ inputs.gun }} ${{ inputs.imkansiz }} /tmp/o
+        env:
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      - name: Sonucu ornek-v2 dalına koy
+        run: |
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          F=/tmp/o/ornek_v2.mp4
+          if [ $(stat -c%s $F) -gt 90000000 ]; then ffmpeg -y -loglevel error -i $F -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 25 -c:a copy /tmp/k.mp4 && F=/tmp/k.mp4; fi
+          mkdir -p /tmp/p && cp $F /tmp/p/ornek_v2.mp4 && cp /tmp/o/timeline.json /tmp/p/
+          git stash -q -u || true; git checkout -q --orphan ornek-v2 && git rm -rqf --cached . && git clean -fdq
+          cp /tmp/p/* . && git add ornek_v2.mp4 timeline.json && git commit -qm "v2 örnek" && git push -qf origin ornek-v2
