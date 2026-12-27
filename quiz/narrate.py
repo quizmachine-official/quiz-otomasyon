@@ -27,11 +27,11 @@ TXT = {
 
 V2 = {
     "tr": dict(hook="Bu soruyu bilen çok az kişi var! Cevabı videonun en sonunda. Kolaydan imkansıza {n} soru… Puanları topla, seviyeni gör!",
-               q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Beş puan değerinde.",
+               q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Tam yüz puan değerinde!",
                rule="Kural basit: bildiğin her sorunun puanını topla, sonda seviyeni göreceğiz!", wait="İMKANSIZ soru hâlâ seni bekliyor!",
                outro="Kaç puan topladın? Yorumlara yaz! Sıradaki videoda: {nx}. Kaçırmamak için abone ol!"),
     "en": dict(hook="Very few people know this one! The answer is at the very end. {n} questions, from easy to impossible… Collect the points, find your level!",
-               q="Question {n}.", ans="The answer is: {o}!", imp="And here is the IMPOSSIBLE question from the start! Worth five points.",
+               q="Question {n}.", ans="The answer is: {o}!", imp="And here is the IMPOSSIBLE question from the start! Worth a hundred points!",
                rule="Simple rule: add up the points of every question you get right, and see your level at the end!", wait="The IMPOSSIBLE question is still waiting!",
                outro="How many points did you get? Tell us in the comments! Next video: {nx}. Subscribe so you don't miss it!"),
 }

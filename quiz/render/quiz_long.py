@@ -32,13 +32,13 @@ T_INTRO, T_SECTION, T_ASK, T_REVEAL, T_SCORE, T_OUTRO = 5.0, 2.6, 7.0, 4.0, 7.0,
 T_FACT = 6.5
 # --- v2 format (27 Ara 2026): kanca açılış, zorluğa göre düşünme süresi, puan sistemi, tek İMKANSIZ soru ---
 THINK = {"easy": 3.0, "medium": 4.0, "hard": 5.0, "expert": 5.0, "impossible": 5.0}
-POINTS = {"easy": 1, "medium": 2, "hard": 3, "expert": 4, "impossible": 5}
+POINTS = {"easy": 10, "medium": 20, "hard": 30, "expert": 50, "impossible": 100}
 LV_COL = {"easy": (34, 197, 94), "medium": (255, 170, 30), "hard": (255, 107, 26), "expert": (168, 85, 247), "impossible": (239, 68, 68)}
 V2TXT = {"tr": {"hook_top": "VİDEONUN SONUNDA", "hook_sub": "Cevabı en sonda!", "pts": "PUAN", "total": "Toplam {p} puan",
-                "imp": "Sadece 1 soru, 5 puan!", "rule": "Puanları topla, seviyeni gör!", "cum": "Şu ana kadar en fazla {p} puan",
+                "imp": "Sadece 1 soru, 100 puan!", "rule": "Puanları topla, seviyeni gör!", "cum": "Şu ana kadar en fazla {p} puan",
                 "wait": "İMKANSIZ soru seni bekliyor…", "next": "SIRADAKİ VİDEO", "noimg": "?"},
          "en": {"hook_top": "AT THE END OF THIS VIDEO", "hook_sub": "Answer at the very end!", "pts": "PTS", "total": "{p} points total",
-                "imp": "Just 1 question, 5 points!", "rule": "Collect the points, find your level!", "cum": "Up to {p} points so far",
+                "imp": "Just 1 question, 100 points!", "rule": "Collect the points, find your level!", "cum": "Up to {p} points so far",
                 "wait": "The IMPOSSIBLE question is waiting…", "next": "NEXT VIDEO", "noimg": "?"}}
 THINK["impossible"] = 7.0
 MUSIC_LV = {"easy": 0.85, "medium": 0.95, "hard": 1.05, "expert": 1.15, "impossible": 0.55}
@@ -82,9 +82,9 @@ def prepare_v2(S):
     S["questions"] = qs; S["_v2"] = True; S["_v2_ready"] = True
     S.setdefault("levels", {}).setdefault("impossible", "İMKANSIZ" if S.get("lang", "tr") == "tr" else "IMPOSSIBLE")
     mx = sum(POINTS.get(q["lvl"], 1) for q in qs)
-    cuts = [0, round(mx * 0.25), round(mx * 0.5), round(mx * 0.75), mx]
+    cuts = [0, round(mx * 0.25 / 10) * 10, round(mx * 0.5 / 10) * 10, round(mx * 0.75 / 10) * 10, mx]
     labs = [r[1] for r in S.get("score_rows") or []] or ["", "", "", ""]
-    S["score_rows"] = [[f"{cuts[k] + (1 if k else 0)}–{cuts[k + 1]}", labs[k] if k < len(labs) else ""] for k in range(4)]
+    S["score_rows"] = [[f"{cuts[k] + (10 if k else 0)}–{cuts[k + 1]}", labs[k] if k < len(labs) else ""] for k in range(4)]
     S["_max_points"] = mx
     for q in qs:
         if not q.get("_img") and not q.get("emoji"):
