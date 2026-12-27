@@ -4,6 +4,7 @@ on:
     inputs:
       set: { description: "Set dosyası", required: true }
       sorular: { description: "Soru noları (boş = hepsi)", required: false, default: "" }
+      konu: { description: "1 = görselsiz sorular için konu fotoğrafı adayları", required: false, default: "0" }
 permissions:
   contents: write
 jobs:
@@ -15,6 +16,8 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -q -r requirements.txt
       - run: python -m quiz.tools.gorsel_adaylar "${{ inputs.set }}" /tmp/aday "${{ inputs.sorular }}"
+        env:
+          KONU: ${{ inputs.konu }}
       - run: |
-          cd /tmp/aday && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel-aday
-          git add . && git commit -qm adaylar && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:gorsel-aday
+          cd /tmp/aday && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel-aday-${{ github.run_id }}
+          git add . && git commit -qm adaylar && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:gorsel-aday-${{ github.run_id }}
