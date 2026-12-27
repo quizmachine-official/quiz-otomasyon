@@ -126,6 +126,13 @@ def story_slots(ig, n):
     slots = [(f"soru {k + 1}/{n}", f"{q}:{k:02d}") for k in range(n)]
     return slots + [("cevaplar", ig["story_answer_time"]), ("yeni video", ig["story_new_video_time"])]
 
+def cover_ms(path):
+    """reel.py'nin yazdığı Instagram kapak anı (ms); reel_<lv>.mp4 kopyası için kaynak short_<lv>.mp4'ün değeri."""
+    for c in (path, os.path.join(os.path.dirname(path), os.path.basename(path).replace("reel_", "short_", 1))):
+        try: return int(open(c + ".kapak_ms").read().strip())
+        except Exception: pass
+    return None
+
 def ig_safe(path, log=log, max_mb=90):
     """Instagram Reel kurallarına uygun yeniden kodlama: 30 fps sabit, kapalı GOP (2 sn), en çok ~5 Mbps,
     AAC 128 kbps 48 kHz, moov başta, 90 sn üstü kırpılmaz ama boyut 90 MB altında tutulur."""
@@ -335,7 +342,8 @@ def manifest_entries(S, files, day, row):
         cap = (m.get("reel_caption") or "") + "\n" + s["reel_tail"]
         rc = images.credit_block(S, m.get("reel_picks") or [], lang)
         if rc: cap = (cap + "\n\n" + rc)[:2150]
-        E.append(dict(platform="instagram", channel=lang, kind="reel", file=files["reel"], caption=cap, publish_at=at(day, ig["reel_time"])))
+        E.append(dict(platform="instagram", channel=lang, kind="reel", file=files["reel"], caption=cap, publish_at=at(day, ig["reel_time"]),
+                      **({"thumb_offset": cover_ms(files["reel"])} if cover_ms(files["reel"]) else {})))
         for er in ig.get("extra_reels", []):
             lv = er["level"]
             if not files.get(f"reel_{lv}"): continue
@@ -345,7 +353,8 @@ def manifest_entries(S, files, day, row):
                     + "\n" + s["reel_tail"])
             if cr: ecap += "\n\n" + ("Görsel kaynakları ve lisansları YouTube'daki ana videonun açıklamasında." if lang == "tr" else "Image sources and licences are in the main YouTube video's description.")
             E.append(dict(platform="instagram", channel=lang, kind="reel", sub=lv, file=files[f"reel_{lv}"],
-                          caption=ecap, publish_at=at(day, er["time"])))
+                          caption=ecap, publish_at=at(day, er["time"]),
+                          **({"thumb_offset": cover_ms(files[f"reel_{lv}"])} if cover_ms(files[f"reel_{lv}"]) else {})))
         n = int(ig.get("story_questions", 1)) if not ig.get("no_stories") else 0
         for k, (sub, t) in enumerate(story_slots(ig, n) if n else [], 1):
             E.append(dict(platform="instagram", channel=lang, kind="story", sub=sub, file=files[f"story{k}"], publish_at=at(day, t)))

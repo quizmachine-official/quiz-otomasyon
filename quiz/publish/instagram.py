@@ -54,9 +54,10 @@ def _post(url, token, **data):
         raise RuntimeError(f"Instagram API hatası {r.status_code}: {r.text[:400]}")
     return r.json()
 
-def _container(channel, media_type, caption=None, carousel_item=False):
+def _container(channel, media_type, caption=None, carousel_item=False, thumb_offset=None):
     uid, token = _creds(channel)
     data = {"media_type": media_type, "upload_type": "resumable"}
+    if thumb_offset is not None and media_type == "REELS": data["thumb_offset"] = str(int(thumb_offset))  # kapak karesi (ms)
     if caption: data["caption"] = caption
     if carousel_item: data["is_carousel_item"] = "true"
     return _post(f"{HOST}/{VER}/{uid}/media", token, **data)["id"]
@@ -88,10 +89,10 @@ def _publish(channel, creation_id):
     uid, token = _creds(channel)
     return _post(f"{HOST}/{VER}/{uid}/media_publish", token, creation_id=creation_id)["id"]
 
-def _video(channel, path, media_type, caption=None, carousel_item=False):
+def _video(channel, path, media_type, caption=None, carousel_item=False, thumb_offset=None):
     """Yükleme sunucusu ara sıra 'ProcessingFailedError' veriyor; yeni kapsayıcıyla 3 kez denenir."""
     for attempt in range(3):
-        cid = _container(channel, media_type, caption, carousel_item)
+        cid = _container(channel, media_type, caption, carousel_item, thumb_offset)
         try:
             _upload(channel, cid, path); _wait(channel, cid)
             return cid
@@ -102,7 +103,7 @@ def _video(channel, path, media_type, caption=None, carousel_item=False):
 def publish(entry, log=print):
     ch, kind = entry["channel"], entry["kind"]
     if kind == "reel":
-        mid = _publish(ch, _video(ch, entry["file"], "REELS", entry.get("caption")))
+        mid = _publish(ch, _video(ch, entry["file"], "REELS", entry.get("caption"), thumb_offset=entry.get("thumb_offset")))
     elif kind == "story":
         mid = _publish(ch, _video(ch, entry["file"], "STORIES"))
     elif kind == "carousel":

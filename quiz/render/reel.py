@@ -310,6 +310,10 @@ def render_reel(S, picks, out, frames=False, voice=None):
                     "[2:a]volume=0.25[m];[1:a]aformat=channel_layouts=stereo[s];[s][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=" + ("-14" if S.get("_v3") else "-16") + ":TP=-1.5:LRA=11[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", out + ".tmp.mp4"], check=True)
     os.replace(out + ".tmp.mp4", out); os.remove(tmp); os.remove(wav); os.remove(mus)
+    try:  # Instagram kapağı: ilk sorunun soru + 4 şık ekrandayken (cevap açılmadan) karesi; build_day okur
+        c = sc[0][1] + (sc[1][2].get("R", 0.0) if len(sc) > 1 else 0) + 1.2
+        with open(out + ".kapak_ms", "w") as f: f.write(str(int(c * 1000)))
+    except Exception: pass
     return sum(d for _, d, _ in sc)
 
 if __name__ == "__main__":
