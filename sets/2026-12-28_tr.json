@@ -30,7 +30,7 @@
  "thumb_top": "Kemal Sunal",
  "thumb_badge": "GERÇEK HAYRANLAR 20/20",
  "thumb_img": "Movie projector",
- "thumb_style": "film",
+ "thumb_style": "kart",
  "reel_caption": "Kemal Sunal filmlerini ne kadar tanıyorsun? Son cevabı yorumlara yaz 🎬 #quiz #kemalsunal #yeşilçam #türksineması",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🎬 #quiz #kemalsunal #hababamsınıfı #yeşilçam",
  "questions": [
@@ -390,5 +390,10 @@
   16
  ],
  "story_pick": 3,
- "imkansiz_q": 20
+ "imkansiz_q": 20,
+ "thumb_q": 2,
+ "thumb_hook": [
+  "KEMAL SUNAL",
+  "GERÇEK HAYRAN MISIN?"
+ ]
 }
