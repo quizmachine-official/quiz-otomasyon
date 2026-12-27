@@ -367,6 +367,33 @@ def attach(S, out_dir, log=print):
             if info or checks >= 6: break
         if info:
             q["_img"] = info["path"]; q["_credit"] = credit_of(info)
+    # aynı videoda aynı fotoğraf tekrar etmesin (kullanıcı isteği, 28 Ara): ikinci kullanım düşer
+    used = set()
+    for q in S["questions"]:
+        if q.get("_img") and not q.get("emoji"):
+            key = (q.get("_credit") or q["_img"]).split(" — ")[0]
+            if key in used: q.pop("_img", None); q.pop("_credit", None)
+            else: used.add(key)
+    # görseli olmayan soru: sorunun KONUSUNU gösteren fotoğraf (konu_img araması; elle onaylı konu_dosya)
+    preview = os.environ.get("GORSEL_KONTROL") == "0"
+    for i, q in enumerate(S["questions"]):
+        if q.get("_img") or q.get("emoji") or not (q.get("konu_img") or q.get("konu_dosya")): continue
+        c = None
+        try:
+            if q.get("konu_dosya") and q.get("konu_onay"):
+                c = images_exact(q["konu_dosya"], out_dir)
+                if c and c["title"].replace("File:", "") in used: c = None
+            elif preview and q.get("konu_img"):   # önizleme: onay için ilk uygun aday
+                for cand in candidates(q["konu_img"], k=6):
+                    if cand["title"].replace("File:", "") in used: continue
+                    try: cand = download(cand, out_dir)
+                    except Exception: continue
+                    if quality(cand["path"], cand, log): c = cand; break
+        except Exception as e:
+            log(f"[görsel] konu görseli alınamadı ({i + 1}. soru): {e!s:.80}")
+        if c:
+            q["_img"] = c["path"]; q["_credit"] = credit_of(c); q["_konu"] = True; q["img_acik"] = True
+            used.add(c["title"].replace("File:", ""))
     # uygun görsel bulunamayan soru: yalnız setin konu (kapak) görseli; başka sorunun görseli ASLA kullanılmaz (alakasız olur)
     for i, q in enumerate(S["questions"]):
         if not q.get("_img") and S.get("_thumb_img") and S.get("konu_gorseli_yedek"):

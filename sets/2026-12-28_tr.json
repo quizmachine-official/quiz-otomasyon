@@ -46,7 +46,8 @@
    "why": "İnek Şaban, Kemal Sunal'ın en sevilen karakterlerinden biridir.",
    "lvl": "easy",
    "bubble_ask": "Yoklama başladı, burada mısın?",
-   "bubble_reveal": "Sınıfın yıldızını bildin!"
+   "bubble_reveal": "Sınıfın yıldızını bildin!",
+   "konu_img": "School classroom"
   },
   {
    "q": "'Yeşil Vadi' için iki ailenin çekiştiği Kemal Sunal filmi hangisi?",
@@ -58,7 +59,8 @@
    ],
    "a": 1,
    "why": "Tellioğulları ile Seferoğulları'nın rekabetini anlatır.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_img": "Ottoman mansion"
   },
   {
    "q": "'Süt Kardeşler' filminde konağa korku salan yaratığın adı nedir?",
@@ -70,7 +72,8 @@
    ],
    "a": 3,
    "why": "Gulyabani sahneleri filmin en çok hatırlanan anlarındandır.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_img": "Abandoned house"
   },
   {
    "q": "Kemal Sunal, 'Çöpçüler Kralı' filminde hangi adı taşır?",
@@ -98,7 +101,8 @@
    ],
    "a": 0,
    "why": "Oyunculuğu, Türk sinemasında güldürünün simgesi oldu.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_img": "Cinema seats"
   },
   {
    "q": "Hababam Sınıfı'nda 'Hafize Ana'yı kim canlandırdı?",
@@ -110,7 +114,8 @@
    ],
    "a": 1,
    "why": "Adile Naşit, Kemal Sunal'la pek çok filmde birlikte oynadı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_img": "Theatre stage"
   },
   {
    "q": "Seyit'in koca apartmanı avucunun içine aldığı film hangisidir?",
@@ -123,7 +128,8 @@
    "a": 0,
    "why": "Seyit, kurnazlığıyla apartmanın düzenini değiştirir.",
    "lvl": "easy",
-   "fact": "'Kral' unvanlı filmleri az değil: Kapıcılar, Çöpçüler, Bekçiler ve Gol Kralı!"
+   "fact": "'Kral' unvanlı filmleri az değil: Kapıcılar, Çöpçüler, Bekçiler ve Gol Kralı!",
+   "konu_img": "Film clapperboard"
   },
   {
    "q": "'Hababam Sınıfı' hangi yazarın eserinden uyarlanmıştır?",
@@ -135,7 +141,8 @@
    ],
    "a": 0,
    "why": "Rıfat Ilgaz'ın öyküleri önce Dolmuş dergisinde yayımlandı.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_img": "Typewriter"
   },
   {
    "q": "Kemal Sunal hangi şehirde doğdu?",
@@ -163,7 +170,8 @@
    "a": 2,
    "why": "Sahneye olan ilgisi lise yıllarında başladı.",
    "lvl": "medium",
-   "bubble_ask": "Okul sorusu, ama Mahmut Hoca'nınki değil!"
+   "bubble_ask": "Okul sorusu, ama Mahmut Hoca'nınki değil!",
+   "konu_img": "Blackboard"
   },
   {
    "q": "Kemal Sunal'ın sahneye çıktığı ünlü kabare tiyatrosu hangisidir?",
@@ -175,7 +183,8 @@
    ],
    "a": 1,
    "why": "Sinemaya geçişi bu topluluktaki yıllarında oldu.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_img": "Theatre curtain"
   },
   {
    "q": "Kemal Sunal'ın rol aldığı ilk sinema filmi hangisidir?",
@@ -188,7 +197,8 @@
    "a": 1,
    "why": "Filmde bir basketbolcuyu canlandırdı.",
    "lvl": "medium",
-   "fact": "'Tatlı Dillim'in başrollerinde Tarık Akan ve Filiz Akın vardı; Sunal küçük bir roldeydi."
+   "fact": "'Tatlı Dillim'in başrollerinde Tarık Akan ve Filiz Akın vardı; Sunal küçük bir roldeydi.",
+   "konu_img": "Film reel"
   },
   {
    "q": "'Salako' filminin Kemal Sunal'ın kariyerindeki önemi nedir?",
@@ -200,7 +210,8 @@
    ],
    "a": 3,
    "why": "1974 yapımı film, onun ilk başrolü kabul edilir.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_img": "Movie camera"
   },
   {
    "q": "1977'de Antalya'da en iyi erkek oyuncu ödülünü hangi filmle aldı?",
@@ -229,7 +240,8 @@
    ],
    "a": 0,
    "why": "Eğilmez, Hababam Sınıfı filmleriyle de ünlüdür.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "konu_img": "Director's chair"
   },
   {
    "q": "'Zübük' filmi hangi yazarın romanından uyarlanmıştır?",
@@ -241,7 +253,8 @@
    ],
    "a": 1,
    "why": "Sunal, 1980 yapımı filmde İbrahim Zübükzade'yi oynadı.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "konu_img": "Old books library"
   },
   {
    "q": "Kemal Sunal'ın tamamladığı son sinema filmi hangisidir?",
@@ -254,7 +267,8 @@
    "a": 3,
    "why": "1999 yapımı filmde bir gümrük memurunu canlandırdı.",
    "lvl": "hard",
-   "bubble_ask": "Sınırda geçen bir hikâye!"
+   "bubble_ask": "Sınırda geçen bir hikâye!",
+   "konu_img": "Film projector"
   },
   {
    "q": "Son filmi 'Propaganda'nın yönetmeni kimdir?",
@@ -266,7 +280,8 @@
    ],
    "a": 1,
    "why": "Filmde Kemal Sunal ile Metin Akpınar birlikte rol aldı.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "konu_img": "Film set lighting"
   },
   {
    "q": "1989'da Ankara Film Festivali'nde hangi filmle ödül aldı?",
@@ -278,7 +293,8 @@
    ],
    "a": 1,
    "why": "Filmde canlandırdığı karakterin adı Dütdüt Mehmet'ti.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "konu_img": "Atakule Ankara"
   },
   {
    "q": "Üniversiteyi yıllar sonra bitiren Kemal Sunal hangi bölümden mezun oldu?",
@@ -293,7 +309,8 @@
    "lvl": "expert",
    "bubble_ask": "Son soru, final sahnesi!",
    "bubble_reveal": "Perde kapanır, alkışlar sana!",
-   "fact": "Kemal Sunal yüksek lisans da yaptı; tezinin konusu kendi güldürüsü ve filmleriydi."
+   "fact": "Kemal Sunal yüksek lisans da yaptı; tezinin konusu kendi güldürüsü ve filmleriydi.",
+   "konu_img": "University lecture hall"
   }
  ],
  "reel_picks": [

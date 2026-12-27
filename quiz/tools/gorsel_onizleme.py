@@ -18,7 +18,7 @@ for i, q in enumerate(S["questions"]):
         except Exception as e: d.text((x + 10, y + 100), str(e)[:40], font=F(16), fill=(255, 80, 80))
     else: d.text((x + 10, y + 100), "GÖRSEL YOK", font=F(24), fill=(255, 80, 80))
     d.text((x + 10, y + 6), f"{i + 1}. {ans}"[:34], font=F(22), fill=(255, 200, 60))
-    d.text((x + 10, y + 30), (q.get("img") or "")[:44], font=F(14), fill=(180, 190, 220))
+    d.text((x + 10, y + 30), (("KONU: " + q.get("konu_img", "")) if q.get("_konu") else (q.get("img") or ""))[:44], font=F(14), fill=(120, 220, 255) if q.get("_konu") else (180, 190, 220))
     d.text((x + 10, y + 276), (q.get("_credit") or "")[:52], font=F(13), fill=(150, 160, 190))
 json.dump({str(i + 1): (q.get("_credit") or "").split(" — ")[0] for i, q in enumerate(S["questions"]) if q.get("_img")},
           open(sys.argv[2].replace(".jpg", "_dosyalar.json"), "w"), ensure_ascii=False, indent=1)
