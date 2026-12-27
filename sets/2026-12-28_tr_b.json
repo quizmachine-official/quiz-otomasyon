@@ -29,7 +29,7 @@
  ],
  "thumb_top": "2026'NIN ÖZETİ",
  "thumb_badge": "KAÇINI HATIRLIYORSUN?",
- "thumb_img": "Solar eclipse",
+ "thumb_img": "MetLife Stadium",
  "reel_caption": "2026'yı ne kadar hatırlıyorsun? Son cevabı yorumlara yaz 📅 #quiz #2026 #genelkültür #yılınözeti",
  "carousel_caption": "Kaydır, hatırla, son sayfada kontrol et! 📅 #quiz #2026 #genelkültür #yılsonu",
  "questions": [
@@ -544,5 +544,9 @@
   27
  ],
  "story_pick": 2,
- "imkansiz_q": 27
+ "imkansiz_q": 27,
+ "thumb_q": 1,
+ "thumb_dosya": "Metlife stadium (Aerial view).jpg",
+ "thumb_img_onay": true,
+ "thumb_style": "kart"
 }
