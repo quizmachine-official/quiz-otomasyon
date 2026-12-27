@@ -36,9 +36,9 @@ def make_bg():
     return img
 
 BG = None
-def init():
+def init(v3=False):
     global BG
-    Q.init(); BG = make_bg()
+    Q.init(None, v3); BG = make_bg()
 
 def ct(d, cx, y, t, f, fill):
     d.text((cx - d.textlength(t, font=f) / 2, y), t, font=f, fill=fill)
@@ -181,12 +181,17 @@ def static_window(kind, dur, kw):
     return [(1.6, dur)]
 
 def draw(kind, t, S, T, kw, n):
+    if S.get("_v3"):   # uzun yatay videoyla aynı v3 görünüm
+        import reel_v3 as V
+        if kind == "hook": return V.frame_hook(t, S, T, n, MODE["level"])
+        if kind == "end": return V.frame_end(t, S, T, len(S["questions"]), MODE["level"])
+        return V.frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, kw["final"], kw.get("R", 0.0), MODE["level"], T_ASK)
     if kind == "hook": return frame_hook(t, S, T, n)
     if kind == "end": return frame_end(t, S, T)
     R = kw.get("R", 0.0)
     return frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, t - R >= T_ASK, kw["final"], R)
 
-def audio(sc, path, vo=None):
+def audio(sc, path, vo=None, v3=False):
     vo = vo or {}
     SR = Q.SR; total = sum(d for _, d, _ in sc)
     buf = np.zeros(int(SR * (total + 0.3))); voice = np.zeros_like(buf)
@@ -206,11 +211,16 @@ def audio(sc, path, vo=None):
             say("end", t0 + 0.4)
         else:
             R = kw.get("R", 0.0); j = kw["idx"]
+            if v3: add(Q.whoosh(0.4, 0.13, seed=j), t0)
             say(f"q{j}", t0 + 0.2)
             for s in range(int(T_ASK)):
                 hi = T_ASK - s <= 2
-                add(Q.tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + R + s + 0.02)
-            if kw["final"]:
+                if v3: add(Q.soft_tick(784 if hi else 660, 0.14 if hi else 0.10), t0 + R + s + 0.02)
+                else: add(Q.tone(1500 if hi else 1000, 0.07, 0.16 if hi else 0.1, decay=60, harm=(1.0,)), t0 + R + s + 0.02)
+            if v3 and not kw["final"]:
+                add(Q.tone(1318.5, 1.4, 0.32, decay=3.2, harm=(1.0, 0.5, 0.18, 0.08)), t0 + R + T_ASK)
+                add(Q.tone(1975.5, 1.0, 0.16, decay=4.0, harm=(1.0, 0.3)), t0 + R + T_ASK + 0.04)
+            elif kw["final"]:
                 add(Q.tone(392, 0.6, 0.2), t0 + R + T_ASK); add(Q.tone(523.25, 0.9, 0.2), t0 + R + T_ASK + 0.15)
             else:
                 add(Q.tone(659.25, 0.5, 0.2), t0 + R + T_ASK); add(Q.tone(987.77, 0.8, 0.2), t0 + R + T_ASK + 0.12)
@@ -259,7 +269,7 @@ def render_reel(S, picks, out, frames=False, voice=None):
                 print("[reel] sesli Reel çok uzun, seslendirmesiz 4 soruyla üretiliyor"); vo = vod = None; picks = orig_picks
         except Exception as e:
             print(f"[reel] seslendirme yok: {e!s:.150}"); vo = vod = None; picks = orig_picks
-    init(); sc = scenes(S, picks, vod); n = len(picks)
+    init(S.get("_v3")); sc = scenes(S, picks, vod); n = len(picks)
     if frames:
         last = sc[-1]
         fr = [draw("hook", 1.5, S, T, {}, n), draw("q", 3.0, S, T, sc[1][2], n), draw("q", 6.5, S, T, sc[1][2], n),
@@ -271,7 +281,10 @@ def render_reel(S, picks, out, frames=False, voice=None):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     for kind, dur, kw in sc:
-        wins = static_window(kind, dur, kw); cache = {}
+        wins = [] if (S.get("_v3") and kind in ("hook", "end")) else static_window(kind, dur, kw)
+        if S.get("_v3") and kind == "q" and not (S["questions"][kw["qi"]].get("_img") and not S["questions"][kw["qi"]].get("_ph")):
+            wins = [w for w in wins if w[0] > kw.get("R", 0.0)]   # maskot süzülürken önbellek yok
+        cache = {}
         for f in range(int(round(dur * FPS))):
             t = f / FPS
             w = next((i for i, (a, b) in enumerate(wins) if a <= t < b), None)
@@ -281,7 +294,7 @@ def render_reel(S, picks, out, frames=False, voice=None):
             if w is not None: cache[w] = fr
             p.stdin.write(fr)
     p.stdin.close(); p.wait()
-    wav = out + ".wav"; env = audio(sc, wav, vo)
+    wav = out + ".wav"; env = audio(sc, wav, vo, v3=bool(S.get("_v3")))
     import music2
     total = sum(d for _, d, _ in sc); mus = out + ".m.wav"
     ms = S.get("music_seed")
@@ -294,7 +307,7 @@ def render_reel(S, picks, out, frames=False, voice=None):
     with wave.open(mus, "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(music2.SR); w.writeframes((st * 32767).astype(np.int16).tobytes())
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-i", mus, "-filter_complex",
-                    "[2:a]volume=0.25[m];[1:a]aformat=channel_layouts=stereo[s];[s][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]",
+                    "[2:a]volume=0.25[m];[1:a]aformat=channel_layouts=stereo[s];[s][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=" + ("-14" if S.get("_v3") else "-16") + ":TP=-1.5:LRA=11[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", out + ".tmp.mp4"], check=True)
     os.replace(out + ".tmp.mp4", out); os.remove(tmp); os.remove(wav); os.remove(mus)
     return sum(d for _, d, _ in sc)

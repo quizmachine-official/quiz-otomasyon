@@ -198,6 +198,8 @@ def render_all(S, day, outdir, row, log=log):
         thumb.main(m.get("thumb_top") or S["title"], s["thumb_n"].format(n=len(S["questions"])),
                    m.get("thumb_badge") or s["thumb_badge_default"], p("thumbnail.png")); files["thumbnail"] = p("thumbnail.png")
     log(f"[{lang}] reel/shorts")
+    if lang in (CFG.get("long_v2") or {}).get("langs", []) and (CFG.get("long_v2") or {}).get("v3"):
+        S["_v3"] = True   # Shorts/Reels de uzun videoyla aynı v3 görünümde
     voice = None
     if CFG.get("voiceover", {}).get("enabled"):
         from quiz.narrate import narrate_short as voice
