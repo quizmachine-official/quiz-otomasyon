@@ -230,7 +230,10 @@
    "why": "Baklava ustalığı, Türkiye ve Azerbaycan'ın ortak dosyasıyla girdi.",
    "lvl": "medium",
    "fact": "Aynı dönemde yoğurt yapımı, keçecilik ve yaylacılık da Türkiye adına listeye eklendi.",
-   "konu_yok": true
+   "konu_img": "Paris",
+   "konu_dosya": "La Tour Eiffel vue de la Tour Saint-Jacques, Paris août 2014 (2).jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "Filenin Sultanları Milletler Ligi 2026 finalinde kimi yendi?",
@@ -243,7 +246,10 @@
    "a": 1,
    "why": "Türkiye finali 3-1 kazandı.",
    "lvl": "medium",
-   "konu_yok": true
+   "konu_img": "Volleyball",
+   "konu_dosya": "Mikasa VLS300 official beach volleyball.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "Türkiye'de Google'da 2026'nın en çok aranan dizisi hangisi oldu?",
@@ -305,7 +311,10 @@
    "a": 1,
    "why": "Fransız yıldız turnuvayı 10 golle tamamladı.",
    "lvl": "medium",
-   "konu_yok": true
+   "konu_img": "Football goal",
+   "konu_dosya": "Hoar frost on a soccer goal post at Brastad Arena 1.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "2026'da Formula 1 dünya şampiyonu kim oldu?",
@@ -431,7 +440,10 @@
    "a": 1,
    "why": "İspanyol orta saha oyuncusu Altın Top ödülünü aldı.",
    "lvl": "hard",
-   "konu_yok": true
+   "konu_img": "Football stadium",
+   "konu_dosya": "Puskás Aréna 05.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "2026 Şampiyonlar Ligi'ni hangi takım kazandı?",
