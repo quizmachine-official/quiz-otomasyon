@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:03:34.761165+03:00",
+ "updated": "2026-12-27T09:12:09.980037+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -4177,7 +4177,7 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1078,
+    "views": 1316,
     "videos": 83,
     "verified": true,
     "list": [
@@ -6104,7 +6104,7 @@
    "tr_ig_followers": 8,
    "tr_ig_likes": 64,
    "en_yt_subs": 3,
-   "en_yt_views": 1078,
+   "en_yt_views": 1316,
    "en_yt_short_views": 1317,
    "en_yt_long_views": 16,
    "en_watch_hours": 0.1,
@@ -7350,28 +7350,28 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-27T06:02:47Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52066296754"
+    "at": "2026-12-27T06:11:20Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52067174984"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2162,
+   "used": 2164,
    "limit": 2000,
    "used_usd": 11.64,
    "limit_usd": 12.0,
-   "per_day_usd": 1.003,
+   "per_day_usd": 1.004,
    "projected_usd": 16.4,
-   "per_month_usd": 31.1,
+   "per_month_usd": 31.12,
    "per_day": 199,
-   "projected": 3107,
-   "per_month_at_pace": 6169,
+   "projected": 3109,
+   "per_month_at_pace": 6178,
    "by_workflow": {
     "Günlük üretim": 851,
     "Instagram paylaşımları": 442,
     "Simülasyon deneme": 206,
     "Videoyu yeniden üret": 173,
-    "İstatistik": 169,
+    "İstatistik": 171,
     "Görsel önizleme": 83,
     "Format örneği": 80,
     "Seslendirmeli video testi": 55,
