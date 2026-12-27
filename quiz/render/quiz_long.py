@@ -90,7 +90,10 @@ def prepare_v2(S):
     S["score_rows"] = [[f"{cuts[k] + (10 if k else 0)}–{cuts[k + 1]}", labs[k] if k < len(labs) else ""] for k in range(4)]
     S["_max_points"] = mx
     if S.get("lang", "tr") == "tr": S["score_title"] = "Puanın kaç?"; S["score_cta"] = "Puanını yorumlara yaz!"
+    qs[-1].pop("fact", None)   # İMKANSIZ'dan sonra bilgi kartı yok: cevaptan doğrudan puan tablosuna
     for q in qs:
+        if not q.get("_img") and q.get("ikon") and not q.get("emoji"):
+            q["_ikon"] = q["ikon"]
         if not q.get("_img") and not q.get("emoji"):
             try: q["_img"] = placeholder(q["lvl"]); q["_ph"] = True; q["img_acik"] = True
             except Exception: pass
@@ -592,8 +595,8 @@ def frame_question(t, S, qi, R=0.0, TA=None):
 
 def frame_fact(t, S, qi, dur=None):
     q = S["questions"][qi]
-    img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    top_bar(img, d, S, qi, q["lvl"])
+    img = (bgl(S, q["lvl"]) if S.get("_v3") else BG).copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    (top_bar_v3 if S.get("_v3") else top_bar)(img, d, S, qi, q["lvl"])
     fade = 1 - ease((t - ((dur or T_FACT) - 0.35)) / 0.35)
     k = pop(t / 0.5)
     paste_mascot(img, 300, 400, 560, scale=max(0.01, k), alpha=fade)
@@ -614,7 +617,7 @@ def frame_fact(t, S, qi, dur=None):
 
 def frame_score(t, S):
     img = BG.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    top_bar(img, d, S)
+    (top_bar_v3 if S.get("_v3") else top_bar)(img, d, S)
     ctext(d, W / 2, 150, S["score_title"], font(F_DISP if S.get("_v3") else F_BOLD, 90), with_alpha(WHITE, 255 * ease(t / 0.4)))
     rows = S["score_rows"]
     for i, (rng, lab) in enumerate(rows):
@@ -625,6 +628,9 @@ def frame_score(t, S):
         d.rounded_rectangle((x0, y, x1, y + 106), radius=30, fill=with_alpha(ORANGE, 255 * a) if hi else (*CARD, int(220 * a)),
                             outline=with_alpha(ORANGE, 255 * a), width=4)
         d.text((x0 + 44, y + 22), rng, font=font(F_BOLD, 52), fill=with_alpha(WHITE, 255 * a))
+        if S.get("_v3"):
+            er = emoji_row(["🥉", "🥈", "🥇", "🏆"][i] if i < 4 else "⭐", 70)
+            if a > 0.95: ov.alpha_composite(er, (int(x1 - er.width - 20), int(y + 18)))
         d.text((x0 + 300, y + 26), lab, font=font(F_BOLD if hi else F_REG, 48), fill=with_alpha(WHITE, 255 * a))
     a = ease((t - 1.6) / 0.5)
     ctext(d, W / 2, 870, S["score_cta"], font(F_BOLD, 56), with_alpha(ORANGE, 255 * a))
@@ -640,6 +646,7 @@ def frame_outro(t, S):
     ctext(d, 420, 520, S["brand"][0] + " " + S["brand"][1], font(F_BOLD, 64), with_alpha(WHITE, 255 * a))
     # abone ol butonu
     b = pop((t - 0.8) / 0.5)
+    if S.get("_v3") and t > 1.5: b = 1 + 0.06 * math.exp(-((t - 1.5) % 1.2) * 5)  # abone ol düğmesi nabız gibi atar
     if b > 0:
         f = font(F_BOLD, 52)
         tw = d.textlength(S["outro_1"], font=f)
@@ -681,18 +688,50 @@ def cover_full(path, blur=0):
         _CV[k] = im
     return _CV[k]
 
+_EM = {}
+def emoji_row(text, size=220):
+    """Emojileri renkli çizer (Noto Color Emoji), şeffaf zeminli tek görsel."""
+    k = (text, size)
+    if k not in _EM:
+        f = ImageFont.truetype(A("fonts/NotoColorEmoji.ttf"), 109)
+        try:
+            import regex as _re; chars = [c for c in _re.findall(r"\X", text) if c.strip()]
+        except Exception:
+            chars = [c for c in text if c.strip() and ord(c) not in (0xFE0F, 0x200D)]
+        tiles = []
+        for c in chars[:3]:
+            im = Image.new("RGBA", (150, 150), (0, 0, 0, 0)); ImageDraw.Draw(im).text((75, 75), c, font=f, embedded_color=True, anchor="mm")
+            tiles.append(im.resize((size, size), Image.LANCZOS))
+        row = Image.new("RGBA", (max(1, len(tiles)) * (size + 40), size), (0, 0, 0, 0))
+        for i, im in enumerate(tiles): row.alpha_composite(im, (i * (size + 40) + 20, 0))
+        _EM[k] = row
+    return _EM[k]
+
+_FR = {}
+def is_framed(path):
+    """Dikey ya da küçük fotoğraf tam ekranda bulanık görünür: çerçeveli düzen kullanılır."""
+    if path not in _FR:
+        try:
+            w_, h_ = Image.open(path).size; _FR[path] = (w_ < 1100) or (w_ / h_ < 1.25)
+        except Exception: _FR[path] = True
+    return _FR[path]
+
 def chip_v3(d, S, lvl):
-    f = font(F_DISP, 30); t1 = S["levels"][lvl]; t2 = f"+{POINTS.get(lvl, 10)}"
-    w1, w2 = d.textlength(t1, font=f), d.textlength(t2, font=f); x1 = W - 60; x0 = x1 - (w1 + w2 + 84)
-    d.rounded_rectangle((x0, 38, x1, 96), radius=29, fill=with_alpha(LV_COL.get(lvl, ORANGE), 255))
-    d.text((x0 + 26, 45), t1, font=f, fill=WHITE); d.text((x0 + 26 + w1 + 18, 45), t2, font=f, fill=NAVY if lvl == "medium" else (255, 214, 0))
+    """Ayrı iki çip (kullanıcı tercihi): sarı çerçeveli "+10 PUAN" ve renkli seviye etiketi."""
+    f = font(F_DISP, 34); t1 = S["levels"][lvl]; t2 = f'+{POINTS.get(lvl, 10)} {V2TXT[S.get("lang", "tr")]["pts"]}'
+    w1 = d.textlength(t1, font=f); x1 = W - 60; x0 = x1 - w1 - 60
+    d.rounded_rectangle((x0, 34, x1, 98), radius=32, fill=with_alpha(LV_COL.get(lvl, ORANGE), 255))
+    d.text(((x0 + x1) / 2, 66), t1, font=f, fill=WHITE, anchor="mm")
+    w2 = d.textlength(t2, font=f); px1 = x0 - 16; px0 = px1 - w2 - 56
+    d.rounded_rectangle((px0, 34, px1, 98), radius=32, fill=(10, 12, 24, 210), outline=(255, 214, 0, 255), width=3)
+    d.text(((px0 + px1) / 2, 66), t2, font=f, fill=(255, 214, 0), anchor="mm")
 
 def top_bar_v3(img, d, S, qi=None, lvl=None):
     paste_mascot(img, 66, 88, 66); brand(d, 140, 44, 38, S)
     if qi is not None:
         n = S.get("_n_total") or len(S["questions"]); no = S["questions"][qi].get("_no") or qi + 1
-        ctext(d, W / 2, 46, f"{no} / {n}", font(F_DISP, 36), with_alpha(WHITE, 235))
-        qs = [q["lvl"] for q in S["questions"]]; x0, x1, y = 60, W - 60, 116; seg = (x1 - x0) / len(qs)
+        d.text((W / 2, 66), f"{no} / {n}", font=font(F_DISP, 44), fill=with_alpha(WHITE, 240), anchor="mm")
+        qs = [q["lvl"] for q in S["questions"]]; x0, x1, y = 60, W - 60, 118; seg = (x1 - x0) / len(qs)
         for k, lv in enumerate(qs):
             d.rectangle((x0 + k * seg + 1, y, x0 + (k + 1) * seg - 1, y + 6), fill=with_alpha(LV_COL.get(lv, ORANGE), 255 if k < no else 45))
     if lvl: chip_v3(d, S, lvl)
@@ -717,7 +756,9 @@ def frame_question_v3(t, S, qi, R=0.0, TA=None):
     if q.get("emoji") or q.get("img_acik") is True: hide = 0.0
     ph = q.get("_ph") or not q.get("_img")
     LB = bgl(S, q["lvl"])
+    framed = (not ph) and is_framed(q["_img"])
     if ph: img = LB.copy()
+    elif framed: img = cover_full(q["_img"], blur=1).copy()
     else:
         sharp = cover_full(q["_img"])
         img = sharp.copy() if hide <= 0 else (cover_full(q["_img"], blur=1).copy() if hide >= 1 else Image.blend(sharp, cover_full(q["_img"], blur=1), hide))
@@ -728,12 +769,20 @@ def frame_question_v3(t, S, qi, R=0.0, TA=None):
     top_bar_v3(img, d, S, qi, q["lvl"])
     # geçiş: içerik sağdan kayarak gelir
     k = ease(t / 0.35); dx = (1 - k) * 90
-    if ph:  # görselsiz: ortada seviye renginde parıltılı maskot
-        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(gl).ellipse((W / 2 - 230, 150, W / 2 + 230, 610), fill=with_alpha(LV_COL.get(q["lvl"], ORANGE), 110))
+    if ph:  # görselsiz: ortada seviye renginde parıltı + konu emojileri (yoksa maskot)
+        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(gl).ellipse((W / 2 - 300, 150, W / 2 + 300, 610), fill=with_alpha(LV_COL.get(q["lvl"], ORANGE), 110))
         img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(70)))
         bob = 6 * math.sin(t * 2.2) if asking else 0
-        paste_mascot(img, 230, W / 2 + dx, 360 + bob, scale=max(0.01, k))
-    elif hide > 0.02:  # bulanıkken ortada soru işareti
+        if q.get("_ikon"):
+            er = emoji_row(q["_ikon"], 200)
+            if k < 1: er = er.resize((max(1, int(er.width * k)), max(1, int(er.height * k))), Image.LANCZOS)
+            img.alpha_composite(er, (int(W / 2 - er.width / 2 + dx), int(370 + bob - er.height / 2)))
+        else:
+            paste_mascot(img, 230, W / 2 + dx, 360 + bob, scale=max(0.01, k))
+    elif framed:  # çerçeveli fotoğraf (dikey/küçük görseller pikselli görünmesin)
+        iw, ih = Image.open(q["_img"]).size; bh_ = 400; bw_ = min(1000, int(bh_ * iw / ih))
+        x0_ = int(W / 2 - bw_ / 2 + dx); photo_panel(img, (x0_, 150, x0_ + bw_, 150 + bh_), q["_img"], None, k, 0, hide)
+    elif hide > 0.02 and not framed:  # bulanıkken ortada soru işareti
         fqm = font(F_DISP, 230); ctext(d, W / 2 + dx, 190, "?", fqm, with_alpha(WHITE, 200 * hide * k))
     # SON SORU vurgusu
     if last_of_section(S, qi) and asking:
@@ -774,6 +823,15 @@ def frame_question_v3(t, S, qi, R=0.0, TA=None):
         if mk > 0 and not ph:
             hop = -26 * math.sin(min(1, (tm - TA - 0.2) / 0.5) * math.pi) if tm - TA - 0.2 < 0.5 else 0
             paste_mascot(img, 110, W - 150, 400 + hop, scale=max(0.01, mk))
+    # cevap açıklaması (şıkların hemen üstünde ince şerit)
+    if not asking and q.get("why"):
+        aw = ease((tm - TA - 0.5) / 0.4)
+        if aw > 0:
+            fw = font(F_BOLD, 34)
+            while d.textlength(q["why"], font=fw) > 1700 and fw.size > 24: fw = font(F_BOLD, fw.size - 2)
+            tw = d.textlength(q["why"], font=fw)
+            d.rounded_rectangle((W / 2 - tw / 2 - 30, 712, W / 2 + tw / 2 + 30, 766), radius=27, fill=(10, 12, 24, int(200 * aw)))
+            d.text((W / 2, 739), q["why"], font=fw, fill=with_alpha((220, 228, 245), 255 * aw), anchor="mm")
     # şıklar
     bw, bh, gx, gy = 860, 116, 40, 24; gx0 = (W - 2 * bw - gx) / 2; gy0 = 784
     fl = font(F_DISP, 36)
@@ -799,6 +857,55 @@ def frame_question_v3(t, S, qi, R=0.0, TA=None):
             if sk > 0:
                 tw_ = d.textlength(opt, font=fo); d.line((x0 + 116, y0 + bh / 2 + 3, x0 + 116 + (tw_ + 16) * sk, y0 + bh / 2 + 3), fill=with_alpha(RED, 220), width=6)
     img.alpha_composite(ov)
+    return img
+
+def frame_hook_v3(t, S, dur=None):
+    """Kanca (v3): İMKANSIZ soru, soru sahnesiyle aynı tasarımda; cevap verilmez."""
+    q = S["questions"][-1]; L = V2TXT[S.get("lang", "tr")]; dur = dur or 6
+    ph = q.get("_ph") or not q.get("_img")
+    img = (bgl(S, "impossible") if ph else cover_full(q["_img"], blur=1)).copy()
+    pulse = math.exp(-(t % 1.0) * 5) * 0.18
+    if pulse > 0.01: img = Image.blend(img, Image.new("RGBA", (W, H), (120, 0, 0, 255)), pulse)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    paste_mascot(img, 66, 88, 66); brand(d, 140, 44, 38, S)
+    fade = 1 - ease((t - (dur - 0.3)) / 0.3)
+    # kırmızı bant: VİDEONUN SONUNDA · İMKANSIZ
+    kb = pop((t - 0.05) / 0.35)
+    if kb > 0:
+        tx = f'{L["hook_top"]}  ·  {S["levels"]["impossible"]}'; fb = font(F_DISP, int(54 * max(0.4, kb)))
+        tw = d.textlength(tx, font=fb); d.rounded_rectangle((W / 2 - tw / 2 - 44, 140, W / 2 + tw / 2 + 44, 140 + fb.size + 40), radius=36, fill=with_alpha(RED, 245 * fade))
+        d.text((W / 2, 140 + (fb.size + 40) / 2), tx, font=fb, fill=with_alpha(WHITE, 255 * fade), anchor="mm")
+    if ph:
+        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(gl).ellipse((W / 2 - 260, 250, W / 2 + 260, 610), fill=(239, 68, 68, 120))
+        img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(70)))
+        if q.get("_ikon"):
+            er = emoji_row(q["_ikon"], 170); img.alpha_composite(er, (int(W / 2 - er.width / 2), int(440 - er.height / 2)))
+        else: paste_mascot(img, 190, W / 2, 440, scale=max(0.01, pop((t - 0.2) / 0.4)))
+    else:
+        d.text((W / 2, 440), "?", font=font(F_DISP, 200), fill=with_alpha(WHITE, 200 * fade), anchor="mm")
+    k = ease((t - 0.3) / 0.35) * fade
+    fq = font(F_BOLD, 68); lines = wrap(d, q["q"], fq, 1560)
+    while len(lines) > 2 and fq.size > 50: fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, 1560)
+    lh = int(fq.size * 1.22); y = 690 - len(lines) * lh
+    for ln in lines: d.text((W / 2, y), ln, font=fq, fill=with_alpha(WHITE, 255 * k), anchor="ma", stroke_width=2, stroke_fill=(0, 0, 0, int(110 * k))); y += lh
+    bw, bh, gx, gy = 860, 116, 40, 24; gx0 = (W - 2 * bw - gx) / 2
+    for i, opt in enumerate(q["opts"]):
+        ap = ease((t - 0.5 - i * 0.07) / 0.25) * fade
+        if ap <= 0: continue
+        x0 = gx0 + (i % 2) * (bw + gx); y0 = 784 + (i // 2) * (bh + gy)
+        d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), radius=26, fill=(16, 20, 36, int(225 * ap)), outline=(255, 255, 255, int(60 * ap)), width=3)
+        d.ellipse((x0 + 22, y0 + 21, x0 + 96, y0 + 95), fill=with_alpha(ORANGE, 255 * ap)); d.text((x0 + 59, y0 + 58), LETTERS[i], font=font(F_DISP, 36), fill=with_alpha(WHITE, 255 * ap), anchor="mm")
+        d.text((x0 + 122, y0 + bh / 2), opt, font=font(F_BOLD, 52), fill=with_alpha(WHITE, 255 * ap), anchor="lm")
+    a2 = pop((t - 1.1) / 0.4)
+    if a2 > 0:
+        tx = L["hook_sub"].upper(); f2 = font(F_DISP, int(50 * max(0.3, a2)))
+        d.text((W / 2, 268), tx, font=f2, fill=with_alpha((255, 214, 0), 255 * min(1, a2) * fade), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0, 150))
+    img.alpha_composite(ov)
+    z = 1 + 0.08 * (1 - ease(t / 0.6))
+    if z > 1.001:
+        zw, zh = int(W * z), int(H * z); img = img.resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
+    fl = max(0.0, 0.45 * (1 - t / 0.35))
+    if fl > 0: img = Image.blend(img, Image.new(img.mode, (W, H), (200, 20, 30, 255)), fl)
     return img
 
 def frame_section_v3(t, S, lvl, a, b, dur=None, cum=0, first=False):
@@ -828,7 +935,7 @@ T_ASK_VOICED = 5.0   # seslendirmeli videoda soru okunduktan sonraki düşünme 
 def timeline(S):
     v = S.get("_vod") or {}
     if S.get("_v2"):
-        dh = max(4.5, v.get("intro", 0) + 0.9); scenes = [("hook", dh, {"dur": dh})]
+        dh = max(4.5, v.get("intro", 0) + (0.5 if S.get("_v3") else 0.9)); scenes = [("hook", dh, {"dur": dh})]
     else:
         scenes = [("intro", max(T_INTRO, v.get("intro", 0) + 1.2), {})]
     qs = S["questions"]; prev = None; cum = 0; first = True
@@ -874,17 +981,19 @@ def static_window(kind, dur, kw):
         return []
     if kind in ("section", "fact"):
         return [(1.2, dur - 0.4)]
+    if kind == "outro" and kw.get("_v3"):
+        return []
     if kind in ("intro", "outro"):
         return [(2.2, dur)]
     if kind == "hook":
-        return [(1.4, dur - 0.35)]
+        return [] if kw.get("_v3") else [(1.4, dur - 0.35)]
     if kind == "score":
         return [(2.4, dur)]
     return []
 
 def draw(kind, t, S, kw):
     if kind == "intro": return frame_intro(t, S)
-    if kind == "hook": return frame_hook(t, S, kw.get("dur"))
+    if kind == "hook": return (frame_hook_v3 if S.get("_v3") else frame_hook)(t, S, kw.get("dur"))
     if kind == "section": return (frame_section_v3 if S.get("_v3") else frame_section)(t, S, **kw)
     if kind == "question": return (frame_question_v3 if S.get("_v3") else frame_question)(t, S, kw["qi"], kw.get("R", 0.0), kw.get("TA"))
     if kind == "score": return frame_score(t, S)
