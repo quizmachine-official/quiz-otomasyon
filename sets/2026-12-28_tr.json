@@ -47,12 +47,11 @@
    "lvl": "easy",
    "bubble_ask": "Yoklama başladı, burada mısın?",
    "bubble_reveal": "Sınıfın yıldızını bildin!",
-   "konu_img": "Old school desk",
+   "konu_img": "Istanbul Sinema Müzesi",
    "konu_alt": [
-    "Wooden school desks"
-   ],
-   "konu_dosya": "Skagit City School desk.jpg",
-   "konu_onay": true
+    "Atlas Pasajı",
+    "Istanbul cinema museum"
+   ]
   },
   {
    "q": "'Yeşil Vadi' için iki ailenin çekiştiği Kemal Sunal filmi hangisi?",
@@ -151,7 +150,11 @@
    "why": "Seyit, kurnazlığıyla apartmanın düzenini değiştirir.",
    "lvl": "easy",
    "fact": "'Kral' unvanlı filmleri az değil: Kapıcılar, Çöpçüler, Bekçiler ve Gol Kralı!",
-   "konu_yok": true
+   "konu_img": "Atlas Sineması",
+   "konu_alt": [
+    "Atlas Cinema Istanbul",
+    "Istanbul old cinema"
+   ]
   },
   {
    "q": "'Hababam Sınıfı' hangi yazarın eserinden uyarlanmıştır?",
@@ -213,9 +216,11 @@
    "a": 1,
    "why": "Sinemaya geçişi bu topluluktaki yıllarında oldu.",
    "lvl": "medium",
-   "konu_img": "Theatre curtain",
-   "konu_dosya": "London-St Martin's Theatre-Safety curtain.jpg",
-   "konu_onay": true
+   "konu_img": "Muhsin Ertuğrul Sahnesi",
+   "konu_alt": [
+    "Istanbul theatre stage",
+    "Harbiye Muhsin Ertuğrul"
+   ]
   },
   {
    "q": "Kemal Sunal'ın rol aldığı ilk sinema filmi hangisidir?",
@@ -331,7 +336,11 @@
    "a": 1,
    "why": "Filmde Kemal Sunal ile Metin Akpınar birlikte rol aldı.",
    "lvl": "expert",
-   "konu_yok": true
+   "konu_img": "Emek Sineması",
+   "konu_alt": [
+    "Emek Cinema Istanbul",
+    "Turkish cinema museum"
+   ]
   },
   {
    "q": "1989'da Ankara Film Festivali'nde hangi filmle ödül aldı?",
@@ -362,12 +371,11 @@
    "bubble_ask": "Son soru, final sahnesi!",
    "bubble_reveal": "Perde kapanır, alkışlar sana!",
    "fact": "Kemal Sunal yüksek lisans da yaptı; tezinin konusu kendi güldürüsü ve filmleriydi.",
-   "konu_img": "Graduation cap",
+   "konu_img": "Yeşilçam Sokağı",
    "konu_alt": [
-    "University campus"
-   ],
-   "konu_dosya": "McGill University downtown campus August 2017 01.jpg",
-   "konu_onay": true
+    "Beyoğlu Istiklal cinema",
+    "Yeşilçam Street Beyoğlu"
+   ]
   }
  ],
  "reel_picks": [
