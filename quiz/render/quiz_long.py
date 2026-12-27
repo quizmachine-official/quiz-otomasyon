@@ -258,7 +258,7 @@ def frame_hook(t, S, dur=None):
         if k > 0.85: ctext(d, W / 2, 210, lv, fl, with_alpha(WHITE, 255 * fade))
     # soru + bulanık fotoğraf
     a1 = ease((t - 0.35) / 0.3) * fade
-    if has_img: photo_panel(img, (150, 400, 760, 860), q["_img"], None, a1, 0, 1.0)
+    if has_img: photo_panel(img, (150, 400, 760, 860), q["_img"], None, a1, 0, 0.0 if q.get("img_acik") is True else 1.0)
     fq = font(F_BOLD, 58); x_c = 1290 if has_img else W / 2; mw = 1000 if has_img else 1500
     lines = wrap(d, q["q"], fq, mw)
     while len(lines) > 3 and fq.size > 40: fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, mw)
@@ -386,6 +386,7 @@ def frame_question(t, S, qi, R=0.0, TA=None):
     asking = tm < TA
     hide = 1.0 if asking else max(0.0, 1 - ease((tm - TA) / 0.5))  # cevap gelene kadar fotoğraf gizli
     if q.get("emoji"): hide = 0.0  # emoji sorusunda görsel ipucunun kendisi: hep açık
+    if q.get("img_acik") is True: hide = 0.0  # görsel cevabı ele vermiyor (soruyla ilgili): baştan net gösterilir
     img = (blur_bg(q["_img"], (W, H)) if has_img else BG).copy()
     if has_img and hide > 0: img = Image.blend(img, BG.copy().convert(img.mode), 0.7 * hide)
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)

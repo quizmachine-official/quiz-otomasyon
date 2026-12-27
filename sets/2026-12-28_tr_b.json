@@ -47,7 +47,8 @@
    "img": "MetLife Stadium",
    "bubble_ask": "2026 turu başlıyor!",
    "bubble_reveal": "Hafızan da şampiyon!",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Türkiye, Dünya Kupası'na kaç yıl aradan sonra katıldı?",
@@ -114,7 +115,8 @@
    "why": "Oyun, Florida'dan esinlenen kurgusal Leonida eyaletinde geçiyor.",
    "lvl": "easy",
    "img": "Game controller",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Bulgaristan 2026'da hangi yarışmayı kazandı?",
@@ -171,7 +173,8 @@
    "why": "Bulgaristan, avro bölgesinin 21. üyesi oldu.",
    "lvl": "easy",
    "img": "Euro coins",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Türkiye, 2026 Dünya Kupası'nda hangi takımı 3-2 yendi?",
@@ -235,7 +238,8 @@
    "why": "Paul Thomas Anderson en iyi yönetmen ödülünü de kazandı.",
    "lvl": "medium",
    "img": "Dolby Theatre",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Bad Bunny'nin 2026'da Grammy'de yılın albümü seçilen eseri hangi dilde?",
@@ -316,7 +320,8 @@
    "lvl": "hard",
    "img": "Türkiye Kupası trophy",
    "bubble_ask": "Lig değil, kupa soruluyor!",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Milano-Cortina'da en çok altın madalyayı hangi ülke aldı?",
@@ -355,7 +360,8 @@
    "lvl": "hard",
    "img": "Cross-country skiing track",
    "bubble_reveal": "Altıda altı, robot gibi!",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "2026 Dünya Kupası'nın en iyi oyuncusu kim seçildi?",
@@ -381,7 +387,8 @@
    "why": "Final 30 Mayıs'ta Budapeşte'de oynandı.",
    "lvl": "hard",
    "img": "Puskás Aréna",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Artemis II ekibinin uzay aracına verdiği isim nedir?",
@@ -408,7 +415,8 @@
    "why": "Kanadalı şair ve yazar, ödülü Ekim 2026'da kazandı.",
    "lvl": "expert",
    "img": "Stockholm City Hall",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Eurovision 2026'yı kazanan şarkının adı nedir?",

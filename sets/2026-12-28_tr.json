@@ -84,7 +84,8 @@
    "why": "Apti Şakrak, mahallenin çöpçüsüdür.",
    "lvl": "easy",
    "img": "Street broom",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Kemal Sunal filmografisinde en çok hangi türle tanınır?",
@@ -214,7 +215,8 @@
    "lvl": "hard",
    "img": "Antalya Kaleiçi harbour",
    "bubble_reveal": "Kral tacını da takmış!",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "İlk filmi 'Tatlı Dillim'in yönetmeni kimdir?",

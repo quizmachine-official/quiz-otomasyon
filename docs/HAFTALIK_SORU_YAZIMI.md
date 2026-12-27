@@ -73,6 +73,10 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
      SEÇİM ÖLÇÜTÜ (kullanıcı, 27 Ara): kapak fotoğrafı ve kapak sorusu, setin EN İLGİ ÇEKİCİ ikilisi olmalı — telefonda bile
      çarpıcı ve net bir fotoğraf + şaşırtıcı bir soru. Setteki en ilginç soru buysa onun görselini kapak yap (`thumb_img` = o
      sorunun `img`'si, `thumb_q` = o soru). Fotoğraf ile soru MUTLAKA doğrudan ilişkili; alakasız/mantıksız görsel ASLA.
+     `img_acik: true` (görsel onayı sırasında verilir): görsel cevabı ELE VERMİYORSA (sorunun konusunu gösteriyor ama cevap
+     görselden çıkarılamıyor; ör. "2026 Dünya Kupası'nı kim kazandı?" → stadyum fotoğrafı) fotoğraf baştan net gösterilir. Görsel
+     cevabı gösteriyor ya da ipucu veriyorsa (ör. "Kemal Sunal nerede doğdu?" → Galata Kulesi) alan yazılmaz, fotoğraf cevaba kadar
+     bulanık kalır. Emin değilsen yazma (varsayılan: bulanık).
      Kapak görselleri her gün soru görselleriyle birlikte elle onaylanır (`thumb_img_onay: true`); onaysız kapak görseli tam ekran
      kullanılmaz, sistem onaylı soru fotoğrafına döner. Sistem kartta ok/halkayla ASLA şıkları göstermez.
 5. Her seti yazdıktan sonra her cevabı ayrıca kontrol et (gerekirse web araması). Emin olmadığın soruyu değiştir.

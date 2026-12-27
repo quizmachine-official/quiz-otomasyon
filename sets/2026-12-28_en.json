@@ -111,7 +111,8 @@
    "lvl": "easy",
    "img": "Gold panning",
    "fact": "In the same film, Chaplin makes two bread rolls on forks dance like a pair of little feet.",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Which prop did Chaplin's best-known character twirl?",
@@ -253,7 +254,8 @@
    "lvl": "hard",
    "img": "Dorothy Chandler Pavilion",
    "bubble_reveal": "The applause is still going!",
-   "img_onay": true
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Which silent comedy great appears with Chaplin in 'Limelight'?",
