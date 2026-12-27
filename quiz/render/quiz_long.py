@@ -735,7 +735,7 @@ def set_chapters(S, scenes):
     """YouTube bölümleri (chapters) için sahne başlangıç zamanları."""
     t = 0.0; ch = []
     for k, d, kw in scenes:
-        if k == "intro": ch.append([0.0, "intro", None, None, None])
+        if k in ("intro", "hook"): ch.append([0.0, "intro", None, None, None])
         elif k == "section": ch.append([t, "section", kw["lvl"], kw["a"], kw["b"]])
         elif k == "score": ch.append([t, "score", None, None, None])
         t += d

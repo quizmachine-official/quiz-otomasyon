@@ -5,6 +5,10 @@ timezone: Europe/Istanbul
 voiceover:
   enabled: true
 
+# Uzun video v2 formatı (kanca açılış, seviyeye göre süre, puan sistemi, tek İMKANSIZ soru). Kapatmak için langs: []
+long_v2:
+  langs: [tr]
+
 models:
   generate: claude-sonnet-5-5     # soruları yazan model
   verify: claude-sonnet-5-5       # cevapları ayrıca kontrol eden model

@@ -73,7 +73,7 @@ def assemble(G, lang, series, theme):
         "reel_music": "neseli" if music_for(series, theme) != "neseli" else "yarisma",
         "bg_motif": motif_for(theme), "questions": G["questions"],
         "meta": {k: G.get(k) for k in ("youtube_title", "youtube_intro", "tags", "thumb_top", "thumb_badge", "thumb_img", "thumb_style",
-                                       "thumb_hook", "thumb_q", "thumb_vs", "thumb_img2", "thumb_sticker", "thumb_kart", "thumb_img_onay", "thumb_dosya",
+                                       "thumb_hook", "thumb_q", "thumb_vs", "thumb_img2", "thumb_sticker", "thumb_kart", "thumb_img_onay", "thumb_dosya", "imkansiz_q",
                                        "reel_caption", "carousel_caption", "reel_picks", "carousel_picks", "story_pick")},
     }
     return S
@@ -151,22 +151,27 @@ def render_all(S, day, outdir, row, log=log):
     reuse = os.environ.get("QUIZ_REUSE") == "1"  # geliştirme: var olan videoyu yeniden üretme
     log(f"[{lang}] uzun video")
     if not (reuse and os.path.exists(p("video.mp4"))):
+        V = S
+        if lang in (CFG.get("long_v2") or {}).get("langs", []):  # v2 format (27 Ara): kanca, puan, İMKANSIZ soru — Shorts/Reel etkilenmez
+            import copy
+            V = quiz_long.prepare_v2(copy.deepcopy(S)); log(f"[{lang}] uzun video v2, İMKANSIZ: {V['questions'][-1]['q'][:60]}")
         vo = None
         if CFG.get("voiceover", {}).get("enabled"):
             from quiz.narrate import narrate
-            vo, vod = narrate(S, log=log)
+            vo, vod = narrate(V, log=log)
             if vod:
-                S["_vod"] = vod
-                S["_note0"] = S["intro_note"]
-                S["intro_note"] = S["intro_note"].replace("7", "5")  # sesliyse okunduktan sonra 5 sn
+                V["_vod"] = vod
+                V["_note0"] = V["intro_note"]
+                V["intro_note"] = V["intro_note"].replace("7", "5")  # sesliyse okunduktan sonra 5 sn
         try:
-            quiz_long.render_video(S, p("video.mp4"), workers=4, vo=vo)
+            quiz_long.render_video(V, p("video.mp4"), workers=4, vo=vo)
         except Exception as e:
             if not vo:
                 raise
             log(f"[{lang}] seslendirmeli video başarısız ({e!s:.120}), seslendirmesiz yeniden üretiliyor")
-            S.pop("_vod", None); S["intro_note"] = S.get("_note0", S["intro_note"])
-            quiz_long.render_video(S, p("video.mp4"), workers=4)
+            V.pop("_vod", None); V["intro_note"] = V.get("_note0", V["intro_note"])
+            quiz_long.render_video(V, p("video.mp4"), workers=4)
+        if V is not S: S["_chapters"] = V.get("_chapters")
         S.pop("_vod", None); S["intro_note"] = S.pop("_note0", S["intro_note"])  # Shorts/Reel şimdilik eski (seslendirmesiz) zamanlamayla
     files["video"] = p("video.mp4")
     log(f"[{lang}] kapak")
@@ -250,7 +255,7 @@ def manifest_entries(S, files, day, row):
         for t0, kind, lvl, a, b in S["_chapters"]:
             if kind == "section":
                 nm = s["levels"].get(lvl, lvl)
-                label = (f"{nm.title()} sorular ({a}–{b})" if lang == "tr" else f"{nm.capitalize()} questions ({a}–{b})")
+                label = ("İmkansız soru" if lang == "tr" else "Impossible question") if lvl == "impossible" else (f"{nm.title()} sorular ({a}–{b})" if lang == "tr" else f"{nm.capitalize()} questions ({a}–{b})")
             else:
                 label = L[kind]
             if lines and t0 - lines[-1][0] < 10:  # 10 sn'den kısa bölüm olmaz: öncekinin yerine geçer
