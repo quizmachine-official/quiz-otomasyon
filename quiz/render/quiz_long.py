@@ -819,7 +819,7 @@ def frame_question_v3(t, S, qi, R=0.0, TA=None):
         pulse = math.exp(-(tm % per) * 6) * (0.38 if last3 else 0.22)
         if pulse > 0.01: img = Image.blend(img, Image.new("RGBA", (W, H), (120, 0, 0, 255)), pulse)
         if last3:
-            e_ = math.exp(-(tm % per) * 9); shake = (int(9 * e_ * math.sin(tm * 97)), int(6 * e_ * math.cos(tm * 83)))
+            e_ = math.exp(-(tm % per) * 9); shake = (int(3 * e_ * math.sin(tm * 97)), int(2 * e_ * math.cos(tm * 83)))
             vg = Image.new("L", (W, H), 0); ImageDraw.Draw(vg).ellipse((-300, -250, W + 300, H + 250), fill=255)
             vg = vg.filter(ImageFilter.GaussianBlur(160)).point(lambda v: int((255 - v) * (0.8 + 0.2 * e_)))
             dark = Image.new("RGBA", (W, H), (40, 0, 0, 255)); dark.putalpha(vg); img.alpha_composite(dark)
@@ -1144,12 +1144,6 @@ def build_audio(S, scenes, path, vo=None):
                     for off in ((0.0, 0.5) if last3 else (0.0,)):
                         add(tone(62, 0.25, 0.85 if last3 else 0.55, decay=14, harm=(1.0, 0.45, 0.2)), t0 + R + s + off + 0.02)
                         add(tone(55, 0.25, 0.65 if last3 else 0.40, decay=14, harm=(1.0, 0.45, 0.2)), t0 + R + s + off + 0.20)
-                    if s == 0:  # alttan gelen gerilim uğultusu + son 3 saniyede yükselen ses
-                        n_ = int(SR * TA); tt_ = np.arange(n_) / SR
-                        drone = 0.10 * np.sin(2 * np.pi * 41 * tt_) * np.minimum(1, tt_ / 1.5)
-                        a_ = max(0.0, TA - 3); fr = 180 + 520 * np.clip((tt_ - a_) / 3, 0, 1) ** 2
-                        riser = 0.07 * np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.clip((tt_ - a_) / 3, 0, 1)
-                        add(drone + riser, t0 + R)
                     continue
                 hi = TA - s <= 3
                 if v2:  # yumuşak tık; son 3 saniyede biraz daha tiz ve belirgin
