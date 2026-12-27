@@ -83,6 +83,10 @@ def vs(a, b):
 
 
 m = foto("Mole poblano", ("mole",)); buyutec(m).convert("RGB").save(f"{OUT}/m_buyutec.jpg", quality=94)
-pb = foto("Polar Bear - Alaska (cropped)", ("polar bear - alaska",)); premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
+pb = None
+for q in ("Polar bear Svalbard", "Polar bear walking on ice", "Polar bear Churchill Manitoba", "Ursus maritimus Svalbard", "Polar bear"):
+    try: pb = foto(q, ("polar bear", "ursus maritimus", "isbjørn"), ban=("plunge", "swim", "people", "festival", "tyrannus", "danger", "sign", "skull", "zoo", "statue")); break
+    except AssertionError as e: print(e)
+premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
 e = foto("Eiffel Tower", ("eiffel",)); s = foto("Saint Basil's Cathedral", ("basil",)); vs(e, s).convert("RGB").save(f"{OUT}/m_vs.jpg", quality=94)
 print("tamam")
