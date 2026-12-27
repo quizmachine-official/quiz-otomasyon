@@ -30,6 +30,14 @@ try:
     KEYS = ("youtube_title", "thumb_top", "thumb_badge", "thumb_img", "thumb_style", "thumb_hook", "thumb_q", "thumb_vs", "thumb_img2",
             "thumb_sticker", "thumb_kart", "thumb_img_onay", "thumb_kicker", "thumb_dosya")
     S2 = dict(S); S2["meta"] = {k: S.get(k, (S.get("meta") or {}).get(k)) for k in KEYS}; S2.setdefault("lang", "en" if "_en" in sys.argv[1] else "tr")
+    try:   # seri adı kapakta görünsün: tema takvimden
+        import re, datetime
+        from quiz import build_day as _B
+        mm = re.search(r"(\d{4}-\d{2}-\d{2})_(tr|en)(_b)?", sys.argv[1])
+        r = _B.calendar_row(datetime.date.fromisoformat(mm.group(1)), "b" if mm.group(3) else "")
+        S2["theme"] = (r or {}).get("tr_theme" if mm.group(2) == "tr" else "en_theme") or ""
+    except Exception as e:
+        print("tema bulunamadı:", e)
     kp = sys.argv[2].replace(".jpg", "_kapak.jpg"); thumb_pro.make(S2, kp, S2["lang"])
     info = S2.get("_thumb_info") or {}
     open(kp + ".txt", "w").write("\n".join([f"stil: {info.get('style')}  kapak sorusu: {info.get('q')}",

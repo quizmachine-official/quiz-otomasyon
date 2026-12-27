@@ -99,6 +99,28 @@ def chip(im, x, y, text, size=30):
     rr(im, (x, y, x + w, y + h), h // 2, ORA + (255,), shadow=120); ImageDraw.Draw(im).text((x + w / 2, y + h / 2), text, font=f, fill=WHITE, anchor="mm")
 
 
+def seri_name(S, lang):
+    """Seri adı: meta.thumb_seri ya da tema "X Serisi: …" / "Futbol Günü #1: …" ise iki noktadan önceki kısım."""
+    m = S.get("meta") or {}
+    if m.get("thumb_seri"): return up(m["thumb_seri"], lang)
+    th = str(S.get("theme") or "")
+    if ":" in th:
+        pre = th.split(":")[0].strip()
+        if any(k in pre for k in ("Seri", "Günü", "Series", "Sunday", "Day")): return up(pre, lang)
+    return ""
+
+
+def count_chip(im, S, lang, x, y, size=30):
+    """Soru sayısı çipi + (varsa) yanında seri adı çipi."""
+    n = len(S.get("questions") or []); t1 = TX[lang]["n"].format(n=n); chip(im, x, y, t1, size)
+    sn = seri_name(S, lang)
+    if sn:
+        f = T.mont(size, 800); d = ImageDraw.Draw(im); x2 = x + int(d.textlength(t1, font=f)) + 44 + 14
+        w = int(d.textlength(sn, font=f)) + 44; h = int(size * 1.9)
+        rr(im, (x2, y, x2 + w, y + h), h // 2, (12, 18, 40, 235), outline=ORA + (255,), width=3, shadow=120)
+        ImageDraw.Draw(im).text((x2 + w / 2, y + h / 2), sn, font=f, fill=YEL + (255,), anchor="mm")
+
+
 def mascot_badge(im, cx, cy, s=118, rot=-12):
     mm = Image.open(T.ASSET("mascot.png")).convert("RGBA"); mm = mm.crop(mm.getbbox()).resize((s, s), Image.LANCZOS)
     pad = 8; st = Image.new("RGBA", (s + 2 * pad, s + 2 * pad), (0, 0, 0, 0)); o = Image.new("RGBA", st.size, WHITE)
@@ -215,7 +237,7 @@ def st_kart(S, lang, ph, qi, q):
     grad(im, [(0, 0), (0.6, 0), (1, 170)])
     brand(im, lang); kicker(im, 60, 150, up((S.get("meta") or {}).get("thumb_kicker") or (S.get("meta") or {}).get("thumb_top") or S.get("title") or "", lang))
     l1, l2 = hook(S, lang); title(im, l1, l2)
-    n = len(S.get("questions") or []); chip(im, 60, 590, TX[lang]["n"].format(n=n))
+    count_chip(im, S, lang, 60, 590)
     drawn = q is not None and qcard(im, (700, 330, 1236, 672), label(qi, q, lang), q["q"], q["opts"], big=True)
     if drawn: mascot_badge(im, 1218, 312)
     return im, drawn
@@ -234,7 +256,7 @@ def st_buyutec(S, lang, ph, qi, q, mini=True):
     grad(im, [(0, 235), (0.42, 120), (0.6, 0), (1, 0)], True)
     brand(im, lang); kicker(im, 60, 150, up((S.get("meta") or {}).get("thumb_kicker") or (S.get("meta") or {}).get("thumb_top") or S.get("title") or "", lang))
     l1, l2 = hook(S, lang); title(im, l1, l2, y=190, size=150)
-    chip(im, 60, 580, TX[lang]["n"].format(n=len(S.get("questions") or [])))
+    count_chip(im, S, lang, 60, 580)
     drawn = mini and q is not None and qcard(im, (745, 486, 1236, 700), label(qi, q, lang), q["q"], q["opts"], big=False)
     return im, drawn
 
@@ -282,7 +304,7 @@ def st_skor(S, lang):
     h = m.get("thumb_hook")
     l1, l2 = (up(h[0], lang), up(h[1], lang) if len(h) > 1 else "") if isinstance(h, list) and h else (TX[lang]["score"], TX[lang]["score2"])
     title(im, l1, l2, y=182, size=150)
-    chip(im, 60, 604, TX[lang]["n"].format(n=n))
+    count_chip(im, S, lang, 60, 604)
     box = (760, 120, 1220, 600); T.glass(im, box, glow="#FF7A1A"); d = ImageDraw.Draw(im)
     em = T.EMOJI_RE.findall(m.get("youtube_title") or S.get("title") or "")
     e = T.emoji(em[-1], 150) if em else None
