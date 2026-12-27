@@ -267,6 +267,13 @@ def emoji_card(emojis, out_dir):
     card.save(path); return path
 
 
+def images_exact(fname, out_dir):
+    """Commons'taki belirli bir dosyayı (ad ile) indirir; lisansı uygun değilse None."""
+    info = _commons_info(fname.replace("File:", ""))
+    if not info or not OK_LIC.match(info["license"] or ""): return None
+    return download(info, out_dir)
+
+
 def attach(S, out_dir, log=print):
     """Her soruya görsel bağlar; görsel soruyla ALAKALI olmak zorunda (kullanıcı isteği, 24 Ara). Sıra: sorunun 'img'
     araması → çok kelimeli daha genel ifadeler (tek kelimeye düşülmez) → her aday Claude ile uygunluk kontrolünden geçer →
@@ -276,7 +283,12 @@ def attach(S, out_dir, log=print):
         return f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
     credits = []
     tq = (S.get("meta") or {}).get("thumb_img") or S.get("thumb_img")
-    tinfo = fetch(tq, out_dir) if tq else None
+    td = (S.get("meta") or {}).get("thumb_dosya") or S.get("thumb_dosya")
+    tinfo = None
+    if td:
+        try: tinfo = images_exact(td, out_dir)
+        except Exception as e: log(f"[görsel] onaylı kapak dosyası indirilemedi: {e!s:.80}")
+    if not tinfo: tinfo = fetch(tq, out_dir) if tq else None
     if tinfo and str(tinfo.get("title", "")).lower().endswith((".svg", ".png.svg")):  # çizim/şema kapak olmaz
         log(f"[görsel] kapak görseli çizim (svg), kullanılmadı: {tinfo.get('title')}"); tinfo = None
     if tinfo:
@@ -296,6 +308,14 @@ def attach(S, out_dir, log=print):
             except Exception as e:
                 log(f"[görsel] emoji kartı üretilemedi: {e!s:.80}")
         info = None; checks = 0
+        if q.get("img_dosya"):   # elle seçilip onaylanmış Commons dosyası: doğrudan kullan, yapay zekâ denetimi beklenmez
+            try:
+                c = images_exact(q["img_dosya"], out_dir)
+                if c and quality(c["path"], c, log):
+                    q["_img"] = c["path"]; q["_credit"] = credit_of(c); continue
+                log(f"::warning::[görsel] onaylı dosya kullanılamadı: {q['img_dosya']}")
+            except Exception as e:
+                log(f"::warning::[görsel] onaylı dosya indirilemedi ({q['img_dosya']}): {e!s:.80}")
         if tinfo and q.get("img") and q["img"].strip().lower() == str(tq).strip().lower():
             # kapaktaki fotoğrafla aynı konu: önce kapak fotoğrafını dene (kapaktaki görsel videoda da görünsün)
             if quality(tinfo["path"], tinfo, log) and relevant(tinfo["path"], q, tinfo, log):

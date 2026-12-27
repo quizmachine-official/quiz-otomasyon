@@ -1,0 +1,20 @@
+name: Görsel adayları
+on:
+  workflow_dispatch:
+    inputs:
+      set: { description: "Set dosyası", required: true }
+      sorular: { description: "Soru noları (boş = hepsi)", required: false, default: "" }
+permissions:
+  contents: write
+jobs:
+  aday:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python -m quiz.tools.gorsel_adaylar "${{ inputs.set }}" /tmp/aday "${{ inputs.sorular }}"
+      - run: |
+          cd /tmp/aday && git init -q && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com && git checkout -q -b gorsel-aday
+          git add . && git commit -qm adaylar && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:gorsel-aday
