@@ -9,3 +9,4 @@ pynacl>=1.5
 cryptography
 opencv-python-headless
 regex
+emoji

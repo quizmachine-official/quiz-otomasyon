@@ -71,6 +71,30 @@ def find_commons(query, min_w=800):
     return None
 
 
+OV = "https://api.openverse.org/v1/images/"
+def _ov_info(r):
+    lic = f'CC {str(r.get("license", "")).upper()} {r.get("license_version") or ""}'.replace("CC CC0", "CC0").strip()
+    return {"url": r.get("url"), "license": lic, "width": r.get("width") or 0, "height": r.get("height") or 1,
+            "credit": (r.get("creator") or "Openverse")[:80], "page": r.get("foreign_landing_url") or "",
+            "title": "ov:" + str(r.get("id")), "desc": _clean(r.get("title") or "")[:300], "src": "openverse"}
+
+def openverse(query, k=6, min_w=1000):
+    """Yedek kaynak: Openverse (Flickr vb. serbest lisanslı milyonlarca fotoğraf). Yalnız ticari kullanıma ve değiştirmeye izinli lisanslar."""
+    try:
+        r = requests.get(OV, params={"q": query, "license_type": "commercial,modification", "page_size": 20, "mature": "false"},
+                         headers=UA, timeout=30); r.raise_for_status()
+    except Exception:
+        return []
+    out = []
+    for x in r.json().get("results", []):
+        info = _ov_info(x)
+        if not info["url"] or info["width"] < min_w or info["width"] / max(1, info["height"]) < 0.6: continue
+        if str(x.get("filetype") or "").lower() in ("svg", "gif"): continue
+        if BAD_WORDS.search(info["desc"] + " " + " ".join(t.get("name", "") for t in (x.get("tags") or [])[:15])): continue
+        out.append(info)
+        if len(out) >= k: break
+    return out
+
 def candidates(query, min_w=800, k=6):
     """Bir arama için sırayla aday görseller: Vikipedi maddelerinin ana görselleri, sonra Commons sonuçları."""
     out, seen = [], set()
@@ -98,6 +122,9 @@ def candidates(query, min_w=800, k=6):
                                            "credit": _clean((md.get("Artist") or {}).get("value"))[:80] or "Wikimedia Commons",
                                            "page": ii.get("descriptionurl", ""), "title": title, "desc": desc})
     except Exception: pass
+    if len(out) < 3:   # Commons/Vikipedi yetersizse Openverse ile görsel havuzunu büyüt
+        for info in openverse(query, k=k):
+            if info["url"] not in seen: seen.add(info["url"]); out.append(info)
     return out[:k]
 
 
@@ -271,7 +298,10 @@ def emoji_card(emojis, out_dir):
 
 
 def images_exact(fname, out_dir):
-    """Commons'taki belirli bir dosyayı (ad ile) indirir; lisansı uygun değilse None."""
+    """Commons'taki (ya da "ov:<id>" ise Openverse'teki) belirli bir dosyayı indirir; lisansı uygun değilse None."""
+    if str(fname).startswith("ov:"):
+        r = requests.get(OV + fname[3:] + "/", headers=UA, timeout=30); r.raise_for_status()
+        return download(_ov_info(r.json()), out_dir)
     info = _commons_info(fname.replace("File:", ""))
     if not info or not OK_LIC.match(info["license"] or ""): return None
     return download(info, out_dir)
@@ -283,7 +313,7 @@ def attach(S, out_dir, log=print):
     hiçbiri uymazsa setin konu (kapak) görseli → o da yoksa görselsiz.
     Soruya _img (yol) ve _credit (atıf) yazar."""
     def credit_of(info):
-        return f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})'
+        return f'{info["title"].replace("File:", "")} — {info["credit"]} ({info["license"]})' + (f' {info.get("page", "")}' if info.get("src") == "openverse" else "")
     credits = []
     tq = (S.get("meta") or {}).get("thumb_img") or S.get("thumb_img")
     td = (S.get("meta") or {}).get("thumb_dosya") or S.get("thumb_dosya")

@@ -26,7 +26,7 @@ TXT = {
 
 
 V2 = {
-    "tr": dict(hook="Bu soruyu bilen çok az! Cevabı en sonda. Kolaydan imkansıza {n} soru, puanları topla!",
+    "tr": dict(hook="Bu soruyu çok az kişi biliyor. Cevabı en sonda! Kolaydan imkansıza {n} soru, puanları topla!",
                q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Tam yüz puan değerinde!",
                rule="Kural basit: bildiğin her sorunun puanını topla, sonda seviyeni göreceğiz!", wait="İMKANSIZ soru hâlâ seni bekliyor!",
                outro="Kaç puan topladın? Yorumlara yaz! Sıradaki videoda: {nx}. Kaçırmamak için abone ol!"),

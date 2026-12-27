@@ -44,7 +44,7 @@ V2TXT = {"tr": {"hook_top": "VİDEONUN SONUNDA", "hook_sub": "Cevabı en sonda!"
                 "imp": "Just 1 question, 100 points!", "rule": "Collect the points, find your level!", "cum": "Up to {p} points so far",
                 "wait": "The IMPOSSIBLE question is waiting…", "next": "NEXT VIDEO", "noimg": "?"}}
 THINK["impossible"] = 7.0
-MUSIC_LV = {"easy": 0.85, "medium": 0.95, "hard": 1.05, "expert": 1.15, "impossible": 0.55}
+MUSIC_LV = {"easy": 0.85, "medium": 0.95, "hard": 1.05, "expert": 1.15, "impossible": 0.3}
 
 
 def placeholder(lvl, out_dir="/tmp/qm_ph"):
@@ -688,6 +688,26 @@ def cover_full(path, blur=0):
         _CV[k] = im
     return _CV[k]
 
+FLUENT_DIR = os.environ.get("FLUENT_DIR", "/tmp/fluent")
+def fluent_png(ch):
+    """Microsoft Fluent 3D emoji (MIT lisanslı, gerçekçi 3B görünüm). Yoksa None (Noto'ya düşülür)."""
+    try:
+        import emoji as _em
+        nm = _em.demojize(ch).strip(":")
+    except Exception:
+        nm = {"⚽": "soccer_ball", "🏆": "trophy", "🚀": "rocket", "🌕": "full_moon", "🏁": "chequered_flag", "❄": "snowflake", "🥇": "1st_place_medal", "📺": "television", "🎶": "musical_notes"}.get(ch.replace("\ufe0f", ""))
+    if not nm: return None
+    fn = os.path.join(FLUENT_DIR, nm.lower() + ".png")
+    if os.path.exists(fn): return fn
+    try:
+        import urllib.request, urllib.parse
+        os.makedirs(FLUENT_DIR, exist_ok=True)
+        folder = nm.replace("_", " "); folder = folder[0].upper() + folder[1:]
+        url = "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/" + urllib.parse.quote(folder) + "/3D/" + urllib.parse.quote(nm.lower()) + "_3d.png"
+        urllib.request.urlretrieve(url, fn); return fn
+    except Exception:
+        return None
+
 _EM = {}
 def emoji_row(text, size=220):
     """Emojileri renkli çizer (Noto Color Emoji), şeffaf zeminli tek görsel."""
@@ -700,8 +720,16 @@ def emoji_row(text, size=220):
             chars = [c for c in text if c.strip() and ord(c) not in (0xFE0F, 0x200D)]
         tiles = []
         for c in chars[:3]:
-            im = Image.new("RGBA", (150, 150), (0, 0, 0, 0)); ImageDraw.Draw(im).text((75, 75), c, font=f, embedded_color=True, anchor="mm")
-            tiles.append(im.resize((size, size), Image.LANCZOS))
+            fp = fluent_png(c)
+            if fp:
+                im = Image.open(fp).convert("RGBA").resize((size, size), Image.LANCZOS)
+                sh = Image.new("RGBA", (size, size), (0, 0, 0, 0)); sh.putalpha(im.getchannel("A").point(lambda v: int(v * 0.55)))
+                sh = Image.merge("RGBA", (*Image.new("RGB", (size, size), (0, 0, 0)).split(), sh.getchannel("A"))).filter(ImageFilter.GaussianBlur(10))
+                t_ = Image.new("RGBA", (size, size + 30), (0, 0, 0, 0)); t_.alpha_composite(sh, (0, 24)); t_.alpha_composite(im, (0, 0))
+                tiles.append(t_.crop((0, 0, size, size)) if False else t_.resize((size, size), Image.LANCZOS))
+            else:
+                im = Image.new("RGBA", (150, 150), (0, 0, 0, 0)); ImageDraw.Draw(im).text((75, 75), c, font=f, embedded_color=True, anchor="mm")
+                tiles.append(im.resize((size, size), Image.LANCZOS))
         row = Image.new("RGBA", (max(1, len(tiles)) * (size + 40), size), (0, 0, 0, 0))
         for i, im in enumerate(tiles): row.alpha_composite(im, (i * (size + 40) + 20, 0))
         _EM[k] = row
@@ -715,6 +743,28 @@ def is_framed(path):
             w_, h_ = Image.open(path).size; _FR[path] = (w_ < 1100) or (w_ / h_ < 1.25)
         except Exception: _FR[path] = True
     return _FR[path]
+
+_IG = {}
+def integrated(path, hide=0.0):
+    """Dikey/küçük fotoğraf: arka planı kendi bulanık hâli; net fotoğraf tam boy ortada, kenarları yumuşakça zemine karışır."""
+    k = (path, round(hide, 2))
+    if k in _IG: return _IG[k].copy()
+    base = cover_full(path, blur=1).copy()
+    if hide < 1:
+        im = Image.open(path).convert("RGB"); r = H / im.height; im = im.resize((max(1, int(im.width * r)), H), Image.LANCZOS)
+        if im.width > W * 0.75: im = im.resize((int(W * 0.75), int(H * W * 0.75 / im.width)), Image.LANCZOS)
+        w_, h_ = im.size; feather = max(60, w_ // 6)
+        xa = np.minimum(np.arange(w_) / feather, (w_ - 1 - np.arange(w_)) / feather).clip(0, 1)
+        ya = np.minimum(np.arange(h_) / 80, 1)[:, None] * np.ones((1, w_))
+        a = (xa[None, :] * ya * (1 - hide) * 255).astype(np.uint8)
+        im = im.convert("RGBA"); im.putalpha(Image.fromarray(a, "L"))
+        base.alpha_composite(im, ((W - w_) // 2, (H - h_) // 2))
+        g = np.zeros((H, 1), np.float32); yy = np.arange(H) / H   # yazılar okunsun: aynı alt geçiş
+        g[:, 0] = np.clip((yy - 0.30) / 0.45, 0, 1) ** 0.9 * 0.93 + np.clip(1 - yy / 0.2, 0, 1) * 0.5
+        ov = Image.new("RGBA", (W, H), NAVY + (255,)); ov.putalpha(Image.fromarray((np.repeat(g, W, 1) * 255).astype(np.uint8), "L")); base.alpha_composite(ov)
+    if len(_IG) > 40: _IG.clear()
+    _IG[k] = base
+    return base.copy()
 
 def chip_v3(d, S, lvl):
     """Ayrı iki çip (kullanıcı tercihi): sarı çerçeveli "+10 PUAN" ve renkli seviye etiketi."""
@@ -758,13 +808,21 @@ def frame_question_v3(t, S, qi, R=0.0, TA=None):
     LB = bgl(S, q["lvl"])
     framed = (not ph) and is_framed(q["_img"])
     if ph: img = LB.copy()
-    elif framed: img = cover_full(q["_img"], blur=1).copy()
+    elif framed: img = integrated(q["_img"], hide)
     else:
         sharp = cover_full(q["_img"])
         img = sharp.copy() if hide <= 0 else (cover_full(q["_img"], blur=1).copy() if hide >= 1 else Image.blend(sharp, cover_full(q["_img"], blur=1), hide))
+    shake = (0, 0)
     if q["lvl"] == "impossible" and asking and tm > 0:
-        pulse = math.exp(-(tm % 1.0) * 6) * 0.22
+        last3 = TA - tm <= 3
+        per = 0.5 if last3 else 1.0   # son 3 saniyede kalp iki kat hızlı ve daha güçlü
+        pulse = math.exp(-(tm % per) * 6) * (0.38 if last3 else 0.22)
         if pulse > 0.01: img = Image.blend(img, Image.new("RGBA", (W, H), (120, 0, 0, 255)), pulse)
+        if last3:
+            e_ = math.exp(-(tm % per) * 9); shake = (int(9 * e_ * math.sin(tm * 97)), int(6 * e_ * math.cos(tm * 83)))
+            vg = Image.new("L", (W, H), 0); ImageDraw.Draw(vg).ellipse((-300, -250, W + 300, H + 250), fill=255)
+            vg = vg.filter(ImageFilter.GaussianBlur(160)).point(lambda v: int((255 - v) * (0.8 + 0.2 * e_)))
+            dark = Image.new("RGBA", (W, H), (40, 0, 0, 255)); dark.putalpha(vg); img.alpha_composite(dark)
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     top_bar_v3(img, d, S, qi, q["lvl"])
     # geçiş: içerik sağdan kayarak gelir
@@ -779,9 +837,8 @@ def frame_question_v3(t, S, qi, R=0.0, TA=None):
             img.alpha_composite(er, (int(W / 2 - er.width / 2 + dx), int(370 + bob - er.height / 2)))
         else:
             paste_mascot(img, 230, W / 2 + dx, 360 + bob, scale=max(0.01, k))
-    elif framed:  # çerçeveli fotoğraf (dikey/küçük görseller pikselli görünmesin)
-        iw, ih = Image.open(q["_img"]).size; bh_ = 400; bw_ = min(1000, int(bh_ * iw / ih))
-        x0_ = int(W / 2 - bw_ / 2 + dx); photo_panel(img, (x0_, 150, x0_ + bw_, 150 + bh_), q["_img"], None, k, 0, hide)
+    elif framed and hide > 0.02:
+        d.text((W / 2 + dx, 360), "?", font=font(F_DISP, 230), fill=with_alpha(WHITE, 200 * hide * k), anchor="mm")
     elif hide > 0.02 and not framed:  # bulanıkken ortada soru işareti
         fqm = font(F_DISP, 230); ctext(d, W / 2 + dx, 190, "?", fqm, with_alpha(WHITE, 200 * hide * k))
     # SON SORU vurgusu
@@ -857,6 +914,7 @@ def frame_question_v3(t, S, qi, R=0.0, TA=None):
             if sk > 0:
                 tw_ = d.textlength(opt, font=fo); d.line((x0 + 116, y0 + bh / 2 + 3, x0 + 116 + (tw_ + 16) * sk, y0 + bh / 2 + 3), fill=with_alpha(RED, 220), width=6)
     img.alpha_composite(ov)
+    if shake != (0, 0): img = Image.fromarray(np.roll(np.asarray(img), shake, axis=(1, 0)))
     return img
 
 def frame_hook_v3(t, S, dur=None):
@@ -1081,9 +1139,17 @@ def build_audio(S, scenes, path, vo=None):
             v2 = S.get("_v2")
             imp = v2 and S["questions"][kw["qi"]]["lvl"] == "impossible"
             for s in range(int(TA)):
-                if imp:  # kalp atışı (tık yerine)
-                    add(tone(62, 0.25, 0.55, decay=14, harm=(1.0, 0.35)), t0 + R + s + 0.02)
-                    add(tone(55, 0.25, 0.40, decay=14, harm=(1.0, 0.35)), t0 + R + s + 0.24)
+                if imp:  # kalp atışı (tık yerine); son 3 saniyede iki kat hızlı ve daha güçlü
+                    last3 = TA - s <= 3
+                    for off in ((0.0, 0.5) if last3 else (0.0,)):
+                        add(tone(62, 0.25, 0.85 if last3 else 0.55, decay=14, harm=(1.0, 0.45, 0.2)), t0 + R + s + off + 0.02)
+                        add(tone(55, 0.25, 0.65 if last3 else 0.40, decay=14, harm=(1.0, 0.45, 0.2)), t0 + R + s + off + 0.20)
+                    if s == 0:  # alttan gelen gerilim uğultusu + son 3 saniyede yükselen ses
+                        n_ = int(SR * TA); tt_ = np.arange(n_) / SR
+                        drone = 0.10 * np.sin(2 * np.pi * 41 * tt_) * np.minimum(1, tt_ / 1.5)
+                        a_ = max(0.0, TA - 3); fr = 180 + 520 * np.clip((tt_ - a_) / 3, 0, 1) ** 2
+                        riser = 0.07 * np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.clip((tt_ - a_) / 3, 0, 1)
+                        add(drone + riser, t0 + R)
                     continue
                 hi = TA - s <= 3
                 if v2:  # yumuşak tık; son 3 saniyede biraz daha tiz ve belirgin
