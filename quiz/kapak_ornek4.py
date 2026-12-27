@@ -82,8 +82,9 @@ def vs(a, b):
     return im
 
 
-m = foto("Mole poblano", ("mole",)); buyutec(m).convert("RGB").save(f"{OUT}/m_buyutec.jpg", quality=94)
-pb = foto("Aurora borealis", ("aurora",))
-premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
-e = foto("Eiffel Tower", ("eiffel",)); s = foto("Saint Basil's Cathedral", ("basil",)); vs(e, s).convert("RGB").save(f"{OUT}/m_vs.jpg", quality=94)
-print("tamam")
+if __name__ == "__main__":
+    m = foto("Mole poblano", ("mole",)); buyutec(m).convert("RGB").save(f"{OUT}/m_buyutec.jpg", quality=94)
+    pb = foto("Aurora borealis", ("aurora",))
+    premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
+    e = foto("Eiffel Tower", ("eiffel",)); s = foto("Saint Basil's Cathedral", ("basil",)); vs(e, s).convert("RGB").save(f"{OUT}/m_vs.jpg", quality=94)
+    print("tamam")
