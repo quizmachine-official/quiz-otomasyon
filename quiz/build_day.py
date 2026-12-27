@@ -205,16 +205,27 @@ def render_all(S, day, outdir, row, log=log):
         reel.render_reel(S, m["reel_picks"], p("reel.mp4"), voice=voice)
         ig_safe(p("reel.mp4"), log)
     files["reel"] = p("reel.mp4")
+    av = list(m.get("reel_picks") or ())
+    if lang in (CFG.get("long_v2") or {}).get("langs", []):  # İMKANSIZ soru Shorts/Reels'te cevaplanıp uzun videonun kancasını bozmasın
+        try: av.append(quiz_long.pick_impossible(S))
+        except Exception: pass
     for sh in ch["youtube"].get("shorts", []):
         lv = sh["level"]; log(f"[{lang}] shorts: {lv}")
         if not (reuse and os.path.exists(p(f"short_{lv}.mp4"))):
-            reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=m.get("reel_picks") or (), voice=voice)
+            reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=av, voice=voice)
         files[f"short_{lv}"] = p(f"short_{lv}.mp4")
+        try:  # Shorts kapağı (dikey, soru + şıklar): Shorts'un ilk sorusu
+            import short_cover
+            idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv]
+            pk = [i for i in idx if i not in av][:2] or idx[:1]
+            if pk: files[f"short_{lv}_kapak"] = short_cover.make(S, pk[0], lv, p(f"short_{lv}_kapak.jpg"), lang)
+        except Exception as e:
+            log(f"[{lang}] shorts kapağı ({lv}) üretilemedi: {e!s:.120}")
     for er in ch["instagram"].get("extra_reels", []) if ch["instagram"].get("enabled") else []:
         lv = er["level"]; src = files.get(f"short_{lv}")
         if not src:  # YouTube'a gitmeyen seviye: sadece Instagram için üret
             try:
-                reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=m.get("reel_picks") or (), voice=voice)
+                reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=av, voice=voice)
                 src = p(f"short_{lv}.mp4")
             except Exception as e:
                 log(f"[{lang}] ek reel ({lv}) üretilemedi: {e!s:.120}"); continue
@@ -292,7 +303,7 @@ def manifest_entries(S, files, day, row):
         for sh in yt.get("shorts", []):
             lv = sh["level"]
             stitle = f'{base_t} | {s["short_round"].format(lv=s["levels"][lv].capitalize() if lang == "en" else s["levels"][lv].title())} #shorts'
-            E.append(dict(platform="youtube", channel=lang, kind="short", level=lv, file=files[f"short_{lv}"],
+            E.append(dict(platform="youtube", channel=lang, kind="short", level=lv, file=files[f"short_{lv}"], **({"thumbnail": files[f"short_{lv}_kapak"]} if files.get(f"short_{lv}_kapak") else {}),
                           title=stitle[:100], description=s["short_desc"].format(n=len(S["questions"])) + "\n{video_url}\n\n" + " ".join(s["hashtags"][:4])
                           + (("\n\n" + ("Görsel kaynakları ve lisansları ana videonun açıklamasında." if lang == "tr" else "Image sources and licences are in the main video's description.")) if cr else ""),
                           tags=tags, category_id=yt["category_id"], language=yt["default_language"], publish_at=at(day, sh["time"])))
