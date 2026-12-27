@@ -1,0 +1,17 @@
+name: Kapak örnekleri
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  ornek:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python -m quiz.kapak_ornek
+      - run: |
+          cp -r out/ornek /tmp/o && git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          git checkout --orphan kapak-ornek && git rm -rq --cached . && git clean -fdq
+          cp /tmp/o/* . && git add . && git commit -qm "kapak örnekleri" && git push -qf origin kapak-ornek
