@@ -9,9 +9,9 @@ from quiz.kapak_ornek3 import rr, PAL
 OUT = "out/ornek"; os.makedirs(OUT, exist_ok=True); WHITE = (255, 255, 255, 255)
 
 
-def foto(q, must):
+def foto(q, must, ban=("plunge", "swim", "people", "festival", "snake")):
     info = images.fetch(q, "/tmp/ornek_img"); t = (info or {}).get("title", ""); print(q, "→", t)
-    assert info and any(k in t.lower() for k in must), f"görsel uygun değil: {q} → {t}"
+    assert info and any(k in t.lower() for k in must) and not any(b in t.lower() for b in ban), f"görsel uygun değil: {q} → {t}"
     return Image.open(info["path"]).convert("RGB")
 
 
@@ -43,7 +43,7 @@ def buyutec(ph):
     d.ellipse((cx - r - 12, cy - r - 12, cx + r + 12, cy + r + 12), outline=(255, 241, 226, 255), width=10)
     d.ellipse((cx - r - 24, cy - r - 24, cx + r + 24, cy + r + 24), outline=(240, 110, 30, 255), width=13)
     ang = math.radians(-40); x1, y1 = cx + (r + 28) * math.cos(ang), cy + (r + 28) * math.sin(ang)
-    for wdt, col in ((52, (255, 241, 226, 255)), (36, (240, 110, 30, 255))): d.line([(x1, y1), (x1 + 120, y1 - 100)], fill=col, width=wdt)
+    for wdt, col in ((52, (255, 241, 226, 255)), (36, (240, 110, 30, 255))): d.line([(x1, y1), (x1 + 80, y1 - 66)], fill=col, width=wdt)
     grad(im, [(0, 235), (0.42, 120), (0.6, 0), (1, 0)], True)
     T.brand(im, "tr"); T.kicker(im, 60, 150, "DÜNYA MUTFAKLARI")
     f = T.anton(150); T.white_text(im, (54, 190), "BU YEMEK", f); T.gold_text(im, (54, 352), "NEREDEN?", f)
@@ -75,12 +75,14 @@ def vs(a, b):
     grad(im, [(0, 200), (0.35, 0), (0.6, 0), (1, 230)])
     T.brand(im, "tr"); f = T.anton(118)
     shadow_text(im, (330, 160), "FRANSA", f, anchor="mm"); shadow_text(im, (960, 160), "RUSYA", f, anchor="mm")
-    T.gold_circle(im, 640, 330, 84, "VS", size=88)
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((556, 256, 724, 424), fill=(0, 0, 0, 170)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    d = ImageDraw.Draw(im); d.ellipse((554, 244, 726, 416), fill=T.hexc(T.GOLD), outline=(255, 255, 255, 255), width=6)
+    d.text((640, 332), "VS", font=T.anton(92), fill=T.INK, anchor="mm")
     mini(im, (395, 470, 885, 690), "SORU 30 · UZMAN", "Hangi ülke daha çok", "saat dilimi kullanır?", ["Fransa", "Rusya", "ABD", "Çin"])
     return im
 
 
 m = foto("Mole poblano", ("mole",)); buyutec(m).convert("RGB").save(f"{OUT}/m_buyutec.jpg", quality=94)
-pb = foto("Polar bear on sea ice", ("polar", "bear", "ursus")); premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
+pb = foto("Ursus maritimus", ("ursus maritimus", "polar bear", "eisbär")); premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
 e = foto("Eiffel Tower", ("eiffel",)); s = foto("Saint Basil's Cathedral", ("basil",)); vs(e, s).convert("RGB").save(f"{OUT}/m_vs.jpg", quality=94)
 print("tamam")
