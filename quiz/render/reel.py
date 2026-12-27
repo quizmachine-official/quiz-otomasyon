@@ -17,11 +17,11 @@ TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
            "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",
            "lv_big": "{lv} SEVİYE", "lv_sub": "{n} soru · kaçını bilirsin?", "lv_end1": "{total} sorunun tamamı kanalda!",
-           "lv_end2": "Skorunu yorumlara yaz!"},
+           "lv_end2": "Skorunu yorumlara yaz!", "open1": "CEVABI UZUN VİDEODA!", "open2": "Tahminini yorumlara yaz"},
     "en": {"hook_big": "{n} QUESTIONS", "hook_sub": "Can you get them all?", "q": "QUESTION", "end1": "Drop your answer below!",
            "end2": "Full quiz on YouTube", "bubble": "The last one is tough!",
            "lv_big": "{lv} LEVEL", "lv_sub": "{n} questions · how many can you get?", "lv_end1": "All {total} questions on the channel!",
-           "lv_end2": "Drop your score below!"},
+           "lv_end2": "Drop your score below!", "open1": "ANSWER IN THE FULL VIDEO!", "open2": "Drop your guess below"},
 }
 
 def make_bg():
@@ -140,8 +140,12 @@ def frame_q(t, S, T, q, idx, n, reveal, final, R=0.0):
         a = ease((t - T_ASK) / 0.35)
         yb = top + 4 * (bh + gap) + 10
         d.rounded_rectangle((90, yb, 990, yb + 170), radius=40, fill=with_alpha(ORANGE, 255 * a))
-        ct(d, W / 2, yb + 22, T["end1"], font(F_BOLD, 58), with_alpha(WHITE, 255 * a))
-        ct(d, W / 2, yb + 98, T["end2"] + ": " + " ".join(S["brand"]), font(F_REG, 40), with_alpha(WHITE, 255 * a))
+        if MODE["level"]:
+            ct(d, W / 2, yb + 22, T["open1"], font(F_BOLD, 58), with_alpha(WHITE, 255 * a))
+            ct(d, W / 2, yb + 98, T["open2"] + " · " + " ".join(S["brand"]), font(F_REG, 40), with_alpha(WHITE, 255 * a))
+        else:
+            ct(d, W / 2, yb + 22, T["end1"], font(F_BOLD, 58), with_alpha(WHITE, 255 * a))
+            ct(d, W / 2, yb + 98, T["end2"] + ": " + " ".join(S["brand"]), font(F_REG, 40), with_alpha(WHITE, 255 * a))
     img.alpha_composite(ov)
     return img
 
@@ -163,7 +167,7 @@ def scenes(S, picks, vod=None):
     n = len(picks); out = [("hook", max(T_HOOK, v.get("h", 0) + 0.8), {})]
     lvl = MODE["level"]
     for j, qi in enumerate(picks):
-        final = (j == n - 1) and not lvl
+        final = (j == n - 1) and (not lvl or MODE.get("open_last"))   # seviye Shorts'unda son soru açık uçlu: cevap uzun videoda
         R = v[f"q{j}"] + 0.5 if f"q{j}" in v else 0.0
         tail = max(T_END if final else T_REV, v.get(f"a{j}", 0) + 0.8)
         out.append(("q", R + T_ASK + tail, {"qi": qi, "idx": j, "final": final, "R": R}))
@@ -230,16 +234,16 @@ def main():
     S = json.load(open(src, encoding="utf-8"))
     render_reel(S, picks, out, frames="--frames" in sys.argv)
 
-def render_level_short(S, level, out, n=2, avoid=(), frames=False, voice=None):
+def render_level_short(S, level, out, n=3, avoid=(), frames=False, voice=None):
     """Uzun videonun bir zorluk bölümünden dikey Shorts: '<SEVİYE> TUR', n soru (hepsi cevaplı), sonda 'tamamı kanalda' kartı."""
     idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == level]
     pick = [i for i in idx if i not in avoid][:n]
     if len(pick) < n: pick += [i for i in idx if i not in pick][:n - len(pick)]
-    MODE["level"] = level
+    MODE["level"] = level; MODE["open_last"] = True
     try:
         return render_reel(S, pick, out, frames=frames, voice=voice)
     finally:
-        MODE["level"] = None
+        MODE["level"] = None; MODE["open_last"] = False
 
 def render_reel(S, picks, out, frames=False, voice=None):
     """voice: (S, picks, level) -> (vo, vod) veren fonksiyon; hata ya da None olursa seslendirmesiz üretilir."""

@@ -8,10 +8,10 @@ from quiz import tts
 L = "ABCD"
 SHORT = {
     "tr": dict(hook_lv="{lv} seviye turu! {n} soru geliyor.", hook="{n} soru geliyor! Sonuncusu çok zor, hazır mısın?",
-               ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!",
+               ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı uzun videoda! Tahminini yorumlara yaz.",
                end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!"),
     "en": dict(hook_lv="{lv} level round! {n} questions coming up.", hook="{n} questions coming up! The last one is tough, ready?",
-               ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!",
+               ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!", open="The answer is in the full video! Drop your guess in the comments.",
                end="All {total} questions are on the channel! Drop your score in the comments!"),
 }
 
@@ -114,8 +114,11 @@ def short_script(S, picks, level=None):
         q = S["questions"][qi]
         # Shorts ve Reel kısa ve hızlı olsun: şıklar ekranda, sadece soru okunur
         out.append((f"q{j}", "host", q["q"]))
-        final = (j == n - 1) and not level
-        out.append((f"a{j}", "co", T["fin"] if final else T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])))
+        final = (j == n - 1)
+        if final and level: txt = T["open"]          # seviye Shorts'u: son soru açık uçlu, cevap uzun videoda
+        elif final: txt = T["fin"]
+        else: txt = T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])
+        out.append((f"a{j}", "co", txt))
     if level:
         out.append(("end", "co", T["end"].format(total=len(S["questions"]))))
     return out
