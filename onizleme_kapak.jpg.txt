@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 1
+kapak görseli (thumb_img): Metlife stadium (Aerial view).jpg — Anthony Quintano from Hillsborough, NJ, United States (CC BY 2.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/8232e8e1c788.jpg
