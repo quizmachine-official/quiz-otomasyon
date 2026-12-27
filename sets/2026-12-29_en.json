@@ -88,7 +88,8 @@
    "a": 2,
    "why": "The University of Alabama is based in Tuscaloosa.",
    "lvl": "easy",
-   "img": "Bryant–Denny Stadium"
+   "img": "Bryant–Denny Stadium",
+   "img_onay": true
   },
   {
    "q": "Which state borders Alabama to the east?",
@@ -115,7 +116,8 @@
    "a": 0,
    "why": "Helen Keller was born in Tuscumbia in 1880.",
    "lvl": "easy",
-   "img": "Ivy Green"
+   "img": "Ivy Green",
+   "img_onay": true
   },
   {
    "q": "What does Alabama's state flag show on a white field?",
@@ -212,8 +214,7 @@
    ],
    "a": 0,
    "why": "FAME Studios helped make the 'Muscle Shoals sound'.",
-   "lvl": "medium",
-   "img": "FAME Studios"
+   "lvl": "medium"
   },
   {
    "q": "Which Alabama city claims America's oldest annual Mardi Gras?",
@@ -240,7 +241,6 @@
    "a": 0,
    "why": "Cahawba was capital from 1820 to 1826.",
    "lvl": "hard",
-   "img": "Old Cahawba Archeological Park ruins",
    "fact": "Old Cahawba is now a ghost town and archaeological park near Selma."
   },
   {
@@ -281,7 +281,8 @@
    "why": "Red hematite iron ore fed Birmingham's steel mills.",
    "lvl": "expert",
    "img": "Hematite",
-   "bubble_ask": "Expert round, dig deep!"
+   "bubble_ask": "Expert round, dig deep!",
+   "img_onay": true
   },
   {
    "q": "Alabama's state fossil, Basilosaurus, was what kind of animal?",

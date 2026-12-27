@@ -44,7 +44,6 @@
    "a": 1,
    "why": "Mario ve kardeşi Luigi tesisatçı olarak bilinir.",
    "lvl": "easy",
-   "img": "Pipe wrench",
    "bubble_ask": "Oyun başladı, hazır mısın?",
    "bubble_reveal": "Borular senden sorulur!"
   },
@@ -97,7 +96,6 @@
    "a": 2,
    "why": "Snake, Nokia telefonlarda milyonlarca kişiye ulaştı.",
    "lvl": "easy",
-   "img": "Nokia 3310",
    "bubble_reveal": "3310 nostaljisi geldi mi?"
   },
   {
@@ -166,8 +164,7 @@
    ],
    "a": 1,
    "why": "Oyuncu kuşları dev bir sapanla domuzlara fırlatır.",
-   "lvl": "easy",
-   "img": "Slingshot"
+   "lvl": "easy"
   },
   {
    "q": "Tetris ilk kez hangi ülkede geliştirildi?",
@@ -234,8 +231,7 @@
    ],
    "a": 1,
    "why": "Game Boy 1989'da Japonya'da satışa sunuldu.",
-   "lvl": "medium",
-   "img": "Game Boy"
+   "lvl": "medium"
   },
   {
    "q": "1996'da Japonya'da çıkan Tamagotchi nedir?",
@@ -327,8 +323,7 @@
    ],
    "a": 0,
    "why": "Pong, ticari başarı kazanan ilk video oyunlarındandır.",
-   "lvl": "hard",
-   "img": "Pong arcade cabinet"
+   "lvl": "hard"
   },
   {
    "q": "NES oyunu Duck Hunt'ta ördekleri vurmak için ne kullanılır?",
@@ -355,7 +350,8 @@
    "a": 1,
    "why": "PlayStation, Aralık 1994'te Japonya'da satışa sunuldu.",
    "lvl": "hard",
-   "img": "PlayStation SCPH-1001 console"
+   "img": "PlayStation SCPH-1001 console",
+   "img_onay": true
   },
   {
    "q": "Nintendo 1889'da kurulduğunda ne üretiyordu?",
@@ -407,8 +403,7 @@
    ],
    "a": 0,
    "why": "Oyun Japonya'da 'Puck Man' adıyla çıktı.",
-   "lvl": "expert",
-   "img": "Pac-Man arcade cabinet"
+   "lvl": "expert"
   },
   {
    "q": "'Tetris' adı hangi iki kelimenin birleşimidir?",
