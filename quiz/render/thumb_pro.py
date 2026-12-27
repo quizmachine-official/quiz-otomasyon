@@ -409,7 +409,8 @@ def make_celeb(S, out, lang):
 def make(S, out, lang=None):
     lang = lang or S.get("lang", "tr"); m = S.get("meta") or {}
     th = (S.get("theme") or "").replace("İ", "i").lower()
-    if any(k in th for k in ("ünlüler serisi", "oyuncular serisi", "sporcular serisi", "şarkıcılar serisi", "bilim insanları serisi",
+    v3_explicit = (m.get("thumb_style") or "").lower() in ("kart", "buyutec", "vs", "premium", "skor")
+    if not v3_explicit and any(k in th for k in ("ünlüler serisi", "oyuncular serisi", "sporcular serisi", "şarkıcılar serisi", "bilim insanları serisi",
                              "tarihî şahsiyetler serisi", "tarihi şahsiyetler serisi", "yazarlar ve şairler serisi", "movie stars series",
                              "sports legends series", "legends series", "music legends series", "great minds series",
                              "history makers series", "great writers series")) \
