@@ -12,6 +12,24 @@ D = lambda s: ImageFont.truetype(A("fonts/ArchivoBlack-Regular.ttf"), s)
 AN = lambda s: ImageFont.truetype(A("fonts/Anton-Regular.ttf"), s)
 NAVY = (14, 18, 32); ORA = (255, 122, 26); YEL = (255, 214, 0)
 LVC = {"easy": (34, 197, 94), "medium": (255, 170, 30), "hard": (255, 107, 26), "expert": (168, 85, 247), "impossible": (239, 68, 68)}
+HOOKS = {   # karışık kullanılır (kullanıcı 28 Ara); uydurma istatistik içeren ifade YOK
+    "tr": {"easy": ["3 SANİYEDE BİL!", "SENCE HANGİSİ?", "İLK TAHMİNİN NE?", "BUNU HERKES BİLİR… SEN?", "SEN BİLİR MİSİN?"],
+           "medium": ["SENCE HANGİSİ?", "BİLEN YORUMA!", "İLK TAHMİNİN NE?", "EMİN MİSİN?", "SEN BİLİR MİSİN?"],
+           "hard": ["BİLEN YORUMA!", "BİLEMEZSİN!", "SADECE UZMANLAR BİLİR!", "ZOR AMA İMKANSIZ DEĞİL!"],
+           "expert": ["SADECE UZMANLAR BİLİR!", "BİLEMEZSİN!", "BİLEN YORUMA!", "GERÇEK UZMAN MISIN?"]},
+    "en": {"easy": ["GUESS IN 3 SECONDS!", "WHICH ONE?", "FIRST GUESS?", "DO YOU KNOW IT?"],
+           "medium": ["WHICH ONE?", "COMMENT IF YOU KNOW!", "ARE YOU SURE?", "DO YOU KNOW IT?"],
+           "hard": ["COMMENT IF YOU KNOW!", "BET YOU CAN'T!", "ONLY EXPERTS KNOW!"],
+           "expert": ["ONLY EXPERTS KNOW!", "BET YOU CAN'T!", "TRUE EXPERT?"]}}
+
+
+def pick_hook(S, qi, level, lang):
+    import zlib
+    pool = HOOKS[lang].get(level) or [TX[lang]["hook"]]
+    k = zlib.crc32(f'{S.get("theme", "")}|{S["questions"][qi]["q"]}|{level}'.encode())
+    return pool[k % len(pool)]
+
+
 TX = {"tr": {"lv": {"easy": "KOLAY", "medium": "ORTA", "hard": "ZOR", "expert": "UZMAN", "impossible": "İMKANSIZ"}, "soru": "SORU", "hook": "SEN BİLİR MİSİN?"},
       "en": {"lv": {"easy": "EASY", "medium": "MEDIUM", "hard": "HARD", "expert": "EXPERT", "impossible": "IMPOSSIBLE"}, "soru": "QUESTION", "hook": "DO YOU KNOW IT?"}}
 
@@ -68,6 +86,8 @@ def make(S, qi, level, out, lang=None):
         while d.textlength(o, font=fo) > bw - 115 and fo.size > 26: fo = F(fo.size - 2)
         d.text((x + 96, yy + bh / 2), o, font=fo, fill="white", anchor="lm")
     y += 2 * (bh + 20)
-    d.text((W / 2, min(max(y + 40, 1420), 1500)), L["hook"], font=AN(110), fill=YEL, anchor="ma", stroke_width=4, stroke_fill=(0, 0, 0, 170))
+    hk = pick_hook(S, qi, level, lang); fh = AN(110)
+    while d.textlength(hk, font=fh) > 1000 and fh.size > 60: fh = AN(fh.size - 6)
+    d.text((W / 2, min(max(y + 40, 1420), 1500)), hk, font=fh, fill=YEL, anchor="ma", stroke_width=4, stroke_fill=(0, 0, 0, 170))
     img.convert("RGB").save(out, quality=92)
     return out
