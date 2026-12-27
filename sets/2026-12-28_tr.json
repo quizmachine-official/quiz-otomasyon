@@ -47,11 +47,12 @@
    "lvl": "easy",
    "bubble_ask": "Yoklama başladı, burada mısın?",
    "bubble_reveal": "Sınıfın yıldızını bildin!",
-   "konu_img": "Istanbul Sinema Müzesi",
+   "konu_img": "Old school desk",
    "konu_alt": [
-    "Atlas Pasajı",
-    "Istanbul cinema museum"
-   ]
+    "Wooden school desks"
+   ],
+   "konu_dosya": "Skagit City School desk.jpg",
+   "konu_onay": true
   },
   {
    "q": "'Yeşil Vadi' için iki ailenin çekiştiği Kemal Sunal filmi hangisi?",
@@ -152,9 +153,10 @@
    "fact": "'Kral' unvanlı filmleri az değil: Kapıcılar, Çöpçüler, Bekçiler ve Gol Kralı!",
    "konu_img": "Atlas Sineması",
    "konu_alt": [
-    "Atlas Cinema Istanbul",
-    "Istanbul old cinema"
-   ]
+    "Süreyya Opera House"
+   ],
+   "konu_dosya": "Süreyya Opera House in Istanbul, Turkey.jpg",
+   "konu_onay": true
   },
   {
    "q": "'Hababam Sınıfı' hangi yazarın eserinden uyarlanmıştır?",
@@ -218,9 +220,10 @@
    "lvl": "medium",
    "konu_img": "Muhsin Ertuğrul Sahnesi",
    "konu_alt": [
-    "Istanbul theatre stage",
-    "Harbiye Muhsin Ertuğrul"
-   ]
+    "Theatre building"
+   ],
+   "konu_dosya": "BahçeşehirMuhsinErtuğrulTheatre (2).JPG",
+   "konu_onay": true
   },
   {
    "q": "Kemal Sunal'ın rol aldığı ilk sinema filmi hangisidir?",
@@ -336,11 +339,7 @@
    "a": 1,
    "why": "Filmde Kemal Sunal ile Metin Akpınar birlikte rol aldı.",
    "lvl": "expert",
-   "konu_img": "Emek Sineması",
-   "konu_alt": [
-    "Emek Cinema Istanbul",
-    "Turkish cinema museum"
-   ]
+   "konu_yok": true
   },
   {
    "q": "1989'da Ankara Film Festivali'nde hangi filmle ödül aldı?",
@@ -371,11 +370,7 @@
    "bubble_ask": "Son soru, final sahnesi!",
    "bubble_reveal": "Perde kapanır, alkışlar sana!",
    "fact": "Kemal Sunal yüksek lisans da yaptı; tezinin konusu kendi güldürüsü ve filmleriydi.",
-   "konu_img": "Yeşilçam Sokağı",
-   "konu_alt": [
-    "Beyoğlu Istiklal cinema",
-    "Yeşilçam Street Beyoğlu"
-   ]
+   "konu_yok": true
   }
  ],
  "reel_picks": [
