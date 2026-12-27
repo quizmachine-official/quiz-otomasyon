@@ -46,7 +46,8 @@
    "lvl": "easy",
    "img": "Adana kebabı",
    "bubble_ask": "Acıya dayanıklı mısın?",
-   "bubble_reveal": "Acısı da tadı da yerinde!"
+   "bubble_reveal": "Acısı da tadı da yerinde!",
+   "img_onay": true
   },
   {
    "q": "Adana'da kebabın yanında içilen, mor havuçla yapılan içecek hangisi?",
@@ -59,7 +60,8 @@
    "a": 1,
    "why": "Şalgam suyu mor havuç, bulgur ve tuzla fermente edilir.",
    "lvl": "easy",
-   "img": "Şalgam"
+   "img": "Şalgam",
+   "img_onay": true
   },
   {
    "q": "Adana'nın üzerinde kurulduğu verimli ovanın adı nedir?",
@@ -72,7 +74,7 @@
    "a": 2,
    "why": "Seyhan ve Ceyhan'ın suladığı Çukurova, en verimli ovalarımızdandır.",
    "lvl": "easy",
-   "img": "Çukurova"
+   "img": "Çukurova Plain"
   },
   {
    "q": "Adana'daki Sabancı Merkez Camii'nin kaç minaresi vardır?",
@@ -86,7 +88,8 @@
    "why": "Seyhan kıyısındaki camide altı minare bulunur.",
    "lvl": "easy",
    "img": "Sabancı Central Mosque",
-   "fact": "Sabancı Merkez Camii 1998'de ibadete açıldı ve Türkiye'nin en büyük camilerinden biridir."
+   "fact": "Sabancı Merkez Camii 1998'de ibadete açıldı ve Türkiye'nin en büyük camilerinden biridir.",
+   "img_onay": true
   },
   {
    "q": "Seyhan Nehri üzerindeki, Roma döneminden kalan tarihî köprü hangisidir?",
@@ -99,7 +102,8 @@
    "a": 1,
    "why": "Taşköprü, dünyanın hâlâ ayakta olan en eski köprülerinden biri sayılır.",
    "lvl": "easy",
-   "img": "Taşköprü Adana bridge"
+   "img": "Taşköprü Adana bridge",
+   "img_onay": true
   },
   {
    "q": "Çukurova'da yaygın yetişen, 'beyaz altın' denen tarım ürünü hangisidir?",
@@ -112,7 +116,8 @@
    "a": 0,
    "why": "Çukurova, Türkiye'nin başlıca pamuk üretim bölgelerindendir.",
    "lvl": "easy",
-   "img": "Gossypium hirsutum"
+   "img": "Gossypium hirsutum",
+   "img_onay": true
   },
   {
    "q": "Hangi il Adana'ya komşu değildir?",
@@ -125,7 +130,8 @@
    "a": 3,
    "why": "Antalya ile Adana arasında Mersin bulunur.",
    "lvl": "easy",
-   "img": "Kaleiçi Antalya"
+   "img": "Kaleiçi Antalya",
+   "img_onay": true
   },
   {
    "q": "Hangisi Adana'nın ilçelerinden biridir?",
@@ -138,7 +144,8 @@
    "a": 1,
    "why": "Kozan Adana'nın ilçesidir; Tarsus ve Silifke Mersin'in, Dörtyol Hatay'ındır.",
    "lvl": "medium",
-   "img": "Kozan Castle"
+   "img": "Kozan Castle",
+   "img_onay": true
   },
   {
    "q": "Adana şehir merkezinin hemen kuzeyindeki büyük baraj hangisidir?",
@@ -151,7 +158,8 @@
    "a": 1,
    "why": "Seyhan Barajı 1956'da tamamlandı; gölü şehrin kuzeyindedir.",
    "lvl": "medium",
-   "img": "Seyhan Dam"
+   "img": "Seyhan Dam",
+   "img_onay": true
   },
   {
    "q": "Adana Ulu Camii'ni yaptıran, Adana'yı merkez edinen Türkmen beyliği?",
@@ -164,7 +172,7 @@
    "a": 2,
    "why": "Ramazanoğulları Beyliği uzun süre Adana merkezli hüküm sürdü.",
    "lvl": "medium",
-   "img": "Adana Great Mosque"
+   "img": "Ulu Mosque, Adana"
   },
   {
    "q": "Adana'da düzenlenen köklü 'Altın Koza' festivali hangi sanat dalındadır?",
@@ -177,7 +185,8 @@
    "a": 3,
    "why": "Altın Koza Film Festivali ilk kez 1969'da düzenlendi.",
    "lvl": "medium",
-   "img": "Movie projector"
+   "img": "Movie projector",
+   "img_onay": true
   },
   {
    "q": "Hangisi Adana'nın Akdeniz'e kıyısı olan ilçelerinden biridir?",
@@ -190,7 +199,8 @@
    "a": 0,
    "why": "Karataş ve Yumurtalık, Adana'nın kıyı ilçeleridir.",
    "lvl": "medium",
-   "img": "Karataş Adana"
+   "img": "Karataş Adana",
+   "img_onay": true
   },
   {
    "q": "Ceyhan ilçesinde, Ceyhan Nehri'ne bakan ünlü Orta Çağ kalesi hangisidir?",
@@ -203,7 +213,8 @@
    "a": 1,
    "why": "Yılankale, adını kalede yaşadığı anlatılan yılanlar efsanesinden alır.",
    "lvl": "medium",
-   "img": "Yılankale"
+   "img": "Yılankale",
+   "img_onay": true
   },
   {
    "q": "Ceyhan'da sona eren Bakü-Tiflis-Ceyhan boru hattı ne taşır?",
@@ -216,7 +227,8 @@
    "a": 1,
    "why": "Hazar petrolü bu hatla Ceyhan'daki terminale ulaşır.",
    "lvl": "hard",
-   "img": "Baku–Tbilisi–Ceyhan pipeline"
+   "img": "Baku–Tbilisi–Ceyhan pipeline",
+   "img_onay": true
   },
   {
    "q": "Karaisalı'daki Varda Köprüsü hangi demiryolu için yapılmıştır?",
@@ -231,7 +243,8 @@
    "lvl": "hard",
    "img": "Varda Viaduct",
    "bubble_reveal": "James Bond bile buradan geçti!",
-   "fact": "Varda Köprüsü, 2012 yapımı James Bond filmi Skyfall'daki tren sahnesinde kullanıldı."
+   "fact": "Varda Köprüsü, 2012 yapımı James Bond filmi Skyfall'daki tren sahnesinde kullanıldı.",
+   "img_onay": true
   },
   {
    "q": "Seyhan Nehri hangi iki akarsuyun birleşmesiyle oluşur?",
@@ -243,8 +256,7 @@
    ],
    "a": 1,
    "why": "Zamantı ve Göksu birleşerek Seyhan adını alır.",
-   "lvl": "hard",
-   "img": "Zamantı River"
+   "lvl": "hard"
   },
   {
    "q": "Ceyhan Nehri hangi ilin topraklarından doğar?",
@@ -257,7 +269,7 @@
    "a": 2,
    "why": "Ceyhan, Kahramanmaraş'ın Elbistan yöresinden doğar.",
    "lvl": "hard",
-   "img": "Ceyhan River"
+   "img": "Kahramanmaraş Castle"
   },
   {
    "q": "Kozan'daki Anavarza antik kentinde doğan ünlü antik hekim kimdir?",
@@ -271,7 +283,8 @@
    "why": "Bitkilerle tedaviyi anlatan 'De Materia Medica'nın yazarı Anavarzalıdır.",
    "lvl": "expert",
    "img": "Anazarbus",
-   "bubble_ask": "Uzmanlar sahneye!"
+   "bubble_ask": "Uzmanlar sahneye!",
+   "img_onay": true
   },
   {
    "q": "Misis (Mopsuestia) antik kenti bugün Adana'nın hangi ilçesindedir?",
@@ -284,7 +297,8 @@
    "a": 0,
    "why": "Misis, Ceyhan Nehri kıyısında, Yüreğir ilçesi sınırlarındadır.",
    "lvl": "expert",
-   "img": "Mopsuestia"
+   "img": "Mopsuestia",
+   "img_onay": true
   },
   {
    "q": "Seyhan Nehri'nin antik çağdaki adı nedir?",
@@ -297,7 +311,6 @@
    "a": 3,
    "why": "Antik adı Saros'tur; Ceyhan'ınki Piramos'tur.",
    "lvl": "expert",
-   "img": "Seyhan River",
    "bubble_reveal": "Antik çağ coğrafyası da tamam!",
    "fact": "Antik çağda Ceyhan'ın adı Piramos, Tarsus Çayı'nınki Kidnos, Silifke'deki Göksu'nunki Kalykadnos'tu."
   }
