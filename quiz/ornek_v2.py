@@ -13,12 +13,13 @@ S["meta"]["imkansiz_q"] = imp
 images.attach(S, os.path.join(out, "img"), log=print)
 S["music_seed"] = 4242; S["_slot"] = ""
 quiz_long.prepare_v2(S)
+S["_v3"] = os.environ.get("V3") == "1"
 S["_next"] = B.next_video(__import__("datetime").date.fromisoformat(day[:10]), "b" if day.endswith("_b") else "", "tr")
 print("sıradaki:", S["_next"])
 print("İMKANSIZ:", S["questions"][-1]["q"], "| görsel:", S["questions"][-1].get("_img"))
 vo, vod = narrate(S, log=print)
 if vod: S["_vod"] = vod
-quiz_long.init(S.get("bg_motif"))
+quiz_long.init(S.get("bg_motif"), S.get("_v3"))
 quiz_long.render_video(S, os.path.join(out, "ornek_v2.mp4"), workers=4, vo=vo)
 sc = quiz_long.timeline(S); t = 0; marks = []
 for kind, d, kw in sc:

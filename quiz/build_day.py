@@ -168,6 +168,7 @@ def render_all(S, day, outdir, row, log=log):
         if lang in (CFG.get("long_v2") or {}).get("langs", []):  # v2 format (27 Ara): kanca, puan, İMKANSIZ soru — Shorts/Reel etkilenmez
             import copy
             V = quiz_long.prepare_v2(copy.deepcopy(S)); V["_next"] = next_video(day, slot, lang)
+            V["_v3"] = bool((CFG.get("long_v2") or {}).get("v3"))
             log(f"[{lang}] uzun video v2, İMKANSIZ: {V['questions'][-1]['q'][:60]}")
         vo = None
         if CFG.get("voiceover", {}).get("enabled"):
