@@ -155,9 +155,31 @@ def slot_cfg(lang, slot=""):
     return ch
 
 
+def mix_levels(ch, S, day):
+    """Shorts/ek Reels seviyeleri karışık (28 Ara, kullanıcı isteği): kolay/orta/zor/uzman günden güne ve videodan videoya
+    rastgele; aynı videonun Shorts'ları farklı seviyede. Tohum gün+yuva+dil: yeniden üretimde aynı seçim çıkar."""
+    import random, zlib
+    av = set(S["meta"].get("reel_picks") or ())
+    if S["lang"] in (CFG.get("long_v2") or {}).get("langs", []):
+        try:
+            import quiz_long; av.add(quiz_long.pick_impossible(S))
+        except Exception: pass
+    have = [l for l in LV_ORDER if sum(q.get("lvl") == l and i not in av for i, q in enumerate(S["questions"])) >= 3]  # Shorts 3 soru
+    sh = ch["youtube"].get("shorts", [])
+    if len(have) < 2 or not sh: return ch
+    rng = random.Random(zlib.crc32(f'{day}|{S.get("_slot", "")}|{S["lang"]}'.encode()))
+    pool = []
+    while len(pool) < len(sh): pool += rng.sample(have, len(have))
+    old = [x["level"] for x in sh]
+    for x, lv in zip(sh, pool): x["level"] = lv
+    m = dict(zip(old, pool))
+    for er in ch["instagram"].get("extra_reels", []):  # ek Reels aynı videonun Shorts'larını kullanır
+        er["level"] = m.get(er["level"], er["level"])
+    return ch
+
 def render_all(S, day, outdir, row, log=log):
     import quiz_long, reel, thumb, social
-    lang = S["lang"]; m = S["meta"]; s = STR[lang]; slot = S.get("_slot", ""); ch = slot_cfg(lang, slot)
+    lang = S["lang"]; m = S["meta"]; s = STR[lang]; slot = S.get("_slot", ""); ch = slot_cfg(lang, slot); ch = mix_levels(ch, S, day)
     tag = lang + (f"_{slot}" if slot else "")
     p = lambda name: os.path.join(outdir, f"{day}_{tag}_{name}")
     files = {}
@@ -270,7 +292,7 @@ def render_all(S, day, outdir, row, log=log):
     return files
 
 def manifest_entries(S, files, day, row):
-    lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = slot_cfg(lang, S.get("_slot", ""))
+    lang = S["lang"]; m = S["meta"]; s = STR[lang]; ch = slot_cfg(lang, S.get("_slot", "")); ch = mix_levels(ch, S, day)
     title = (row.get(f"{lang}_title") if row.get("_series_native") else "") or m.get("youtube_title") or S["title"]
     from quiz import images
     cr = images.credit_block(S, lang=lang)
