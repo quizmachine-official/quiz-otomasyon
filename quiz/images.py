@@ -204,8 +204,9 @@ def relevant(path, q, info, log=print):
         return False
     if POLITICAL.search(title) and not re.search(r"bayra|flag", q.get("q", ""), re.I):  # bayrak/siyasi sembol: soru bayrak sormuyorsa ASLA
         return False
-    if q.get("img_onay") is True:   # görsel onayı adımında elle (gözle) onaylandı: yapay zekâ denetimi beklenmez
-        return True
+    if q.get("img_onay") is True and q.get("img_dosya") and \
+            str(info.get("title", "")).replace("File:", "").strip().lower() == str(q["img_dosya"]).replace("File:", "").strip().lower():
+        return True   # gözle onaylanan dosyanın TA KENDİSİ: yapay zekâ denetimi beklenmez (arama farklı dosya döndürürse denetim yine yapılır)
     import base64, io
     from PIL import Image
     try:

@@ -20,6 +20,8 @@ for i, q in enumerate(S["questions"]):
     d.text((x + 10, y + 6), f"{i + 1}. {ans}"[:34], font=F(22), fill=(255, 200, 60))
     d.text((x + 10, y + 30), (q.get("img") or "")[:44], font=F(14), fill=(180, 190, 220))
     d.text((x + 10, y + 276), (q.get("_credit") or "")[:52], font=F(13), fill=(150, 160, 190))
+json.dump({str(i + 1): (q.get("_credit") or "").split(" — ")[0] for i, q in enumerate(S["questions"]) if q.get("_img")},
+          open(sys.argv[2].replace(".jpg", "_dosyalar.json"), "w"), ensure_ascii=False, indent=1)
 sheet.save(sys.argv[2], quality=85); open(sys.argv[2] + ".log", "w").write("\n".join(log))
 # kapak önizlemesi: sistemin bu setle çizeceği gerçek kapak + kapak görseli bilgisi (elle onay için)
 try:

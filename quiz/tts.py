@@ -136,12 +136,12 @@ def speak(text, lang, role="host"):
     if lang == "tr": text = rakamlari_oku(text)
     g, c = VOICES[lang][role]
     if os.environ.get("GEMINI_TTS_KEY") and month_spend() < MONTHLY_CAP_USD:
-        for attempt in range(2):
+        for attempt in range(5):  # kota (429) geçicidir: sesler karışmasın diye Chirp'e geçmeden önce sabırla bekle
             try:
                 return _gemini(text, lang, g)
             except Exception as e:
                 err = e
-                import time; time.sleep(3 + attempt * 5)
+                import time; time.sleep((10, 20, 40, 60, 0)[attempt] if "429" in str(e) else 3 + attempt * 5)
         print(f"[tts] Gemini hatası, Chirp'e geçiliyor: {err!s:.150}")
         _record("chirp", fallbacks=1)
     return _chirp(text, lang, c)
