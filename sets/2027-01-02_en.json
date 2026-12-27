@@ -1,0 +1,451 @@
+{
+ "screen_title": "GENERAL KNOWLEDGE QUIZ",
+ "intro_bubble": "First Saturday of 2027: 30 mixed questions!",
+ "section_bubbles": {
+  "easy": "Things everyone should know!",
+  "medium": "A bit of history, a bit of science...",
+  "hard": "Into the library we go!",
+  "expert": "Walking encyclopedias only!"
+ },
+ "score_labels": [
+  "Back to the books",
+  "Curious reader",
+  "Trivia master!",
+  "Walking encyclopedia!"
+ ],
+ "youtube_title": "General Knowledge Quiz: 30 Mixed Questions 🧠",
+ "youtube_intro": "History, geography, science and music: 30 mixed trivia questions from easy to expert. How many can you get right?",
+ "tags": [
+  "quiz",
+  "general knowledge",
+  "trivia",
+  "mixed quiz",
+  "pub quiz",
+  "history",
+  "geography",
+  "science",
+  "trivia questions",
+  "brain quiz"
+ ],
+ "thumb_top": "GENERAL KNOWLEDGE",
+ "thumb_badge": "30 MIXED QUESTIONS",
+ "thumb_img": "Giant's Causeway",
+ "reel_caption": "Think your general knowledge is strong? Answer in the comments 🧠 #quiz #trivia #generalknowledge #pubquiz",
+ "carousel_caption": "Swipe, answer, check the last page! 🧠 #quiz #trivia #history #science",
+ "questions": [
+  {
+   "q": "How many keys does a standard piano have?",
+   "opts": [
+    "66",
+    "76",
+    "88",
+    "96"
+   ],
+   "a": 2,
+   "why": "52 white keys and 36 black keys.",
+   "lvl": "easy",
+   "img": "Piano keyboard",
+   "bubble_ask": "First quiz of the weekend!",
+   "bubble_reveal": "Perfect pitch!"
+  },
+  {
+   "q": "What structure do bees store their honey in?",
+   "opts": [
+    "Pollen sacs",
+    "Honeycomb",
+    "Nectar cups",
+    "Wax jars"
+   ],
+   "a": 1,
+   "why": "Honeycomb is made of six-sided beeswax cells.",
+   "lvl": "easy",
+   "img": "Honeycomb"
+  },
+  {
+   "q": "The Inca city of Machu Picchu is in which country?",
+   "opts": [
+    "Bolivia",
+    "Chile",
+    "Peru",
+    "Ecuador"
+   ],
+   "a": 2,
+   "why": "It sits high in the Andes of southern Peru.",
+   "lvl": "easy",
+   "img": "Machu Picchu"
+  },
+  {
+   "q": "Which of these is NOT a mammal?",
+   "opts": [
+    "Dolphin",
+    "Whale",
+    "Shark",
+    "Seal"
+   ],
+   "a": 2,
+   "why": "Sharks are fish; the others feed their young milk.",
+   "lvl": "easy",
+   "img": "Great white shark"
+  },
+  {
+   "q": "'Big Ben' is the nickname of the great bell in which city?",
+   "opts": [
+    "London",
+    "Edinburgh",
+    "Dublin",
+    "Manchester"
+   ],
+   "a": 0,
+   "why": "It hangs in the Elizabeth Tower at Westminster.",
+   "lvl": "easy",
+   "img": "Elizabeth Tower"
+  },
+  {
+   "q": "Which ocean lies between Africa and Australia?",
+   "opts": [
+    "Atlantic",
+    "Indian",
+    "Arctic",
+    "Southern"
+   ],
+   "a": 1,
+   "why": "The Indian Ocean washes both coasts.",
+   "lvl": "easy",
+   "img": "Indian Ocean"
+  },
+  {
+   "q": "Which European country is shaped like a boot?",
+   "opts": [
+    "Spain",
+    "Greece",
+    "Italy",
+    "Portugal"
+   ],
+   "a": 2,
+   "why": "The Italian peninsula looks like a boot kicking Sicily.",
+   "lvl": "easy",
+   "img": "Italian Peninsula"
+  },
+  {
+   "q": "Which continent has no permanent human population?",
+   "opts": [
+    "Australia",
+    "Antarctica",
+    "South America",
+    "Africa"
+   ],
+   "a": 1,
+   "why": "Only researchers live there, and only for a while.",
+   "lvl": "easy",
+   "img": "Antarctica"
+  },
+  {
+   "q": "Which hopping marsupial is a national symbol of Australia?",
+   "opts": [
+    "Koala",
+    "Kangaroo",
+    "Wombat",
+    "Platypus"
+   ],
+   "a": 1,
+   "why": "The kangaroo appears on Australia's coat of arms.",
+   "lvl": "easy",
+   "img": "Red kangaroo",
+   "bubble_reveal": "Hop, hop, correct!"
+  },
+  {
+   "q": "How many strings does a standard guitar have?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "a": 2,
+   "why": "A standard guitar has six strings.",
+   "lvl": "easy",
+   "img": "Acoustic guitar"
+  },
+  {
+   "q": "Which stone helped scholars decode Egyptian hieroglyphs?",
+   "opts": [
+    "Rosetta Stone",
+    "Code of Hammurabi",
+    "Mesha Stele",
+    "Kadesh Tablet"
+   ],
+   "a": 0,
+   "why": "It carries the same text in hieroglyphs, Demotic and Greek.",
+   "lvl": "medium",
+   "img": "Rosetta Stone",
+   "fact": "Jean-François Champollion announced his decipherment of the hieroglyphs in 1822."
+  },
+  {
+   "q": "Hagia Sophia stands in which city, once called Constantinople?",
+   "opts": [
+    "Athens",
+    "Istanbul",
+    "Rome",
+    "Alexandria"
+   ],
+   "a": 1,
+   "why": "Constantinople has been known as Istanbul for centuries.",
+   "lvl": "medium",
+   "img": "Hagia Sophia"
+  },
+  {
+   "q": "Which element has the chemical symbol 'Fe'?",
+   "opts": [
+    "Fluorine",
+    "Iron",
+    "Phosphorus",
+    "Fermium"
+   ],
+   "a": 1,
+   "why": "Fe comes from 'ferrum', Latin for iron.",
+   "lvl": "medium",
+   "img": "Iron ore"
+  },
+  {
+   "q": "Sound cannot travel through which of these?",
+   "opts": [
+    "Water",
+    "Air",
+    "A vacuum",
+    "Steel"
+   ],
+   "a": 2,
+   "why": "Sound needs matter to carry its vibrations.",
+   "lvl": "medium",
+   "img": "Bell jar"
+  },
+  {
+   "q": "How many squares are in a classic sudoku grid?",
+   "opts": [
+    "64",
+    "72",
+    "81",
+    "100"
+   ],
+   "a": 2,
+   "why": "9 rows × 9 columns = 81 squares.",
+   "lvl": "medium",
+   "img": "Sudoku"
+  },
+  {
+   "q": "On which planet is a day longer than a year?",
+   "opts": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Neptune"
+   ],
+   "a": 1,
+   "why": "Venus spins once in 243 days but orbits the Sun in 225.",
+   "lvl": "medium",
+   "img": "Venus",
+   "bubble_reveal": "A very long day!"
+  },
+  {
+   "q": "Which Wonder of the Ancient World stood at Alexandria?",
+   "opts": [
+    "A lighthouse",
+    "A temple",
+    "A statue",
+    "A tomb"
+   ],
+   "a": 0,
+   "why": "The Pharos lighthouse guided ships into the harbour.",
+   "lvl": "medium",
+   "img": "Lighthouse of Alexandria"
+  },
+  {
+   "q": "Which of these countries has a square national flag?",
+   "opts": [
+    "Austria",
+    "Switzerland",
+    "Denmark",
+    "Norway"
+   ],
+   "a": 1,
+   "why": "Only Switzerland and Vatican City have square flags.",
+   "lvl": "medium",
+   "img": "Flag of Switzerland"
+  },
+  {
+   "q": "The Great Barrier Reef lies off the coast of which country?",
+   "opts": [
+    "Indonesia",
+    "Australia",
+    "Philippines",
+    "Mexico"
+   ],
+   "a": 1,
+   "why": "It runs along Queensland's north-east coast.",
+   "lvl": "medium",
+   "img": "Great Barrier Reef"
+  },
+  {
+   "q": "The columns of the Giant's Causeway mostly have how many sides?",
+   "opts": [
+    "Four",
+    "Five",
+    "Six",
+    "Eight"
+   ],
+   "a": 2,
+   "why": "Cooling lava cracked into mostly six-sided columns.",
+   "lvl": "medium",
+   "img": "Giant's Causeway"
+  },
+  {
+   "q": "The Library of Celsus is in which ancient city?",
+   "opts": [
+    "Ephesus",
+    "Pergamon",
+    "Athens",
+    "Carthage"
+   ],
+   "a": 0,
+   "why": "Ephesus is near the town of Selçuk in Türkiye.",
+   "lvl": "hard",
+   "img": "Library of Celsus",
+   "bubble_ask": "Now it gets tricky!"
+  },
+  {
+   "q": "The deepest known point in the oceans lies in which trench?",
+   "opts": [
+    "Puerto Rico Trench",
+    "Mariana Trench",
+    "Japan Trench",
+    "Java Trench"
+   ],
+   "a": 1,
+   "why": "Its Challenger Deep is about 11 km down.",
+   "lvl": "hard",
+   "img": "Mariana Trench"
+  },
+  {
+   "q": "Which metal is liquid at room temperature?",
+   "opts": [
+    "Tin",
+    "Mercury",
+    "Lead",
+    "Zinc"
+   ],
+   "a": 1,
+   "why": "Mercury melts at about −39 °C.",
+   "lvl": "hard",
+   "img": "Mercury (element)"
+  },
+  {
+   "q": "Istanbul's Topkapı Palace was home to the rulers of which empire?",
+   "opts": [
+    "Byzantine",
+    "Ottoman",
+    "Persian",
+    "Roman"
+   ],
+   "a": 1,
+   "why": "Ottoman sultans lived there for about 400 years.",
+   "lvl": "hard",
+   "img": "Topkapı Palace"
+  },
+  {
+   "q": "Why do we always see the same side of the Moon?",
+   "opts": [
+    "It does not spin",
+    "Tidal locking",
+    "Earth's shadow",
+    "Sunlight angle"
+   ],
+   "a": 1,
+   "why": "The Moon spins once for every orbit around Earth.",
+   "lvl": "hard",
+   "img": "Moon",
+   "fact": "The Moon does spin: one turn takes about 27 days, the same as one orbit of Earth."
+  },
+  {
+   "q": "Which river flows through Baghdad?",
+   "opts": [
+    "Euphrates",
+    "Tigris",
+    "Jordan",
+    "Nile"
+   ],
+   "a": 1,
+   "why": "The Tigris runs through the heart of Baghdad.",
+   "lvl": "hard",
+   "img": "Tigris"
+  },
+  {
+   "q": "Which Ottoman admiral drew a famous world map in 1513?",
+   "opts": [
+    "Barbarossa",
+    "Piri Reis",
+    "Turgut Reis",
+    "Kemal Reis"
+   ],
+   "a": 1,
+   "why": "Part of his map shows the coasts of the Americas.",
+   "lvl": "expert",
+   "img": "Piri Reis map",
+   "fact": "The surviving part of the Piri Reis map was found in Topkapı Palace in 1929."
+  },
+  {
+   "q": "Which element has the chemical symbol 'W'?",
+   "opts": [
+    "Vanadium",
+    "Tungsten",
+    "Xenon",
+    "Yttrium"
+   ],
+   "a": 1,
+   "why": "W comes from its other name, 'wolfram'.",
+   "lvl": "expert",
+   "img": "Tungsten",
+   "fact": "Tungsten has the highest melting point of any metal, about 3,422 °C."
+  },
+  {
+   "q": "Which Italian composer wrote 'The Four Seasons' violin concertos?",
+   "opts": [
+    "Verdi",
+    "Vivaldi",
+    "Rossini",
+    "Puccini"
+   ],
+   "a": 1,
+   "why": "Antonio Vivaldi published them in 1725.",
+   "lvl": "expert",
+   "img": "Violin"
+  },
+  {
+   "q": "Which is the only letter that appears in no US state's name?",
+   "opts": [
+    "J",
+    "Q",
+    "X",
+    "Z"
+   ],
+   "a": 1,
+   "why": "J is in New Jersey, X in Texas, Z in Arizona.",
+   "lvl": "expert",
+   "img": "Flag of the United States",
+   "bubble_reveal": "Walking encyclopedia!"
+  }
+ ],
+ "reel_picks": [
+  4,
+  15,
+  22,
+  29
+ ],
+ "carousel_picks": [
+  0,
+  8,
+  13,
+  19,
+  25
+ ],
+ "story_pick": 7
+}

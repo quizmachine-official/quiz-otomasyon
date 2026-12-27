@@ -1,0 +1,319 @@
+{
+ "screen_title": "ALABAMA QUIZ",
+ "intro_bubble": "US States Series kicks off in Alabama!",
+ "section_bubbles": {
+  "easy": "Warm-up in the Heart of Dixie!",
+  "medium": "Rockets, rivers and records...",
+  "hard": "History buffs, step up!",
+  "expert": "Only true Alabamians!"
+ },
+ "score_labels": [
+  "Time for a road trip",
+  "Passing through",
+  "Honorary local!",
+  "Alabama expert!"
+ ],
+ "youtube_title": "Alabama Quiz: How Well Do You Know Alabama? | US States #1",
+ "youtube_intro": "Our US States Series starts with Alabama! From Huntsville's rockets to Mobile's Mardi Gras, 20 questions on the Yellowhammer State. Post your score!",
+ "tags": [
+  "quiz",
+  "alabama",
+  "alabama quiz",
+  "us states series",
+  "us states quiz",
+  "geography quiz",
+  "american history",
+  "trivia",
+  "general knowledge",
+  "huntsville"
+ ],
+ "thumb_top": "ALABAMA",
+ "thumb_badge": "ONLY LOCALS GET 20/20",
+ "thumb_img": "Saturn V U.S. Space and Rocket Center",
+ "reel_caption": "How well do you know Alabama? Drop your answer in the comments 🚀 #quiz #alabama #usstates #trivia",
+ "carousel_caption": "Swipe, answer, check the last page! 🚀 #quiz #alabama #geography #trivia",
+ "questions": [
+  {
+   "q": "What is the capital city of Alabama?",
+   "opts": [
+    "Birmingham",
+    "Montgomery",
+    "Mobile",
+    "Huntsville"
+   ],
+   "a": 1,
+   "why": "Montgomery has been the capital since 1846.",
+   "lvl": "easy",
+   "img": "Alabama State Capitol",
+   "bubble_ask": "Let's start with the basics!",
+   "bubble_reveal": "Capital answer, literally!"
+  },
+  {
+   "q": "Which Alabama city is home to the US Space & Rocket Center?",
+   "opts": [
+    "Mobile",
+    "Tuscaloosa",
+    "Huntsville",
+    "Dothan"
+   ],
+   "a": 2,
+   "why": "Huntsville is nicknamed 'Rocket City'.",
+   "lvl": "easy",
+   "img": "U.S. Space & Rocket Center"
+  },
+  {
+   "q": "Alabama is nicknamed the '___ State' after which bird?",
+   "opts": [
+    "Pelican",
+    "Yellowhammer",
+    "Cardinal",
+    "Mockingbird"
+   ],
+   "a": 1,
+   "why": "The yellowhammer, a woodpecker, is the state bird.",
+   "lvl": "easy",
+   "img": "Northern flicker"
+  },
+  {
+   "q": "The 'Crimson Tide' sports teams belong to which university?",
+   "opts": [
+    "Auburn University",
+    "University of Georgia",
+    "University of Alabama",
+    "LSU"
+   ],
+   "a": 2,
+   "why": "The University of Alabama is based in Tuscaloosa.",
+   "lvl": "easy",
+   "img": "Bryant–Denny Stadium"
+  },
+  {
+   "q": "Which state borders Alabama to the east?",
+   "opts": [
+    "Mississippi",
+    "Georgia",
+    "Tennessee",
+    "Louisiana"
+   ],
+   "a": 1,
+   "why": "Mississippi is to the west, Tennessee to the north.",
+   "lvl": "easy",
+   "img": "Georgia State Capitol"
+  },
+  {
+   "q": "Which author, who lost her sight and hearing as a toddler, was born in Alabama?",
+   "opts": [
+    "Helen Keller",
+    "Harriet Tubman",
+    "Louisa May Alcott",
+    "Emily Dickinson"
+   ],
+   "a": 0,
+   "why": "Helen Keller was born in Tuscumbia in 1880.",
+   "lvl": "easy",
+   "img": "Ivy Green"
+  },
+  {
+   "q": "What does Alabama's state flag show on a white field?",
+   "opts": [
+    "A gold star",
+    "A crimson X",
+    "A blue circle",
+    "A green eagle"
+   ],
+   "a": 1,
+   "why": "The crimson saltire, or St Andrew's cross, sits on white.",
+   "lvl": "easy",
+   "img": "Flag of Alabama"
+  },
+  {
+   "q": "Scientist George Washington Carver taught for decades at which Alabama school?",
+   "opts": [
+    "Auburn University",
+    "Tuskegee Institute",
+    "Howard University",
+    "Spelman College"
+   ],
+   "a": 1,
+   "why": "Carver joined Tuskegee in 1896 and stayed until his death.",
+   "lvl": "medium",
+   "img": "Tuskegee University"
+  },
+  {
+   "q": "Which Moon rocket was developed at Huntsville's Marshall Space Flight Center?",
+   "opts": [
+    "Atlas",
+    "Titan II",
+    "Saturn V",
+    "Delta IV"
+   ],
+   "a": 2,
+   "why": "Saturn V launched the Apollo Moon missions.",
+   "lvl": "medium",
+   "img": "Saturn V",
+   "fact": "The Saturn V stood about 111 m tall, taller than the Statue of Liberty with its pedestal."
+  },
+  {
+   "q": "Which Alabama city, built on iron and steel, is nicknamed the 'Magic City'?",
+   "opts": [
+    "Birmingham",
+    "Montgomery",
+    "Selma",
+    "Decatur"
+   ],
+   "a": 0,
+   "why": "Birmingham grew so fast after 1871 it seemed like magic.",
+   "lvl": "medium",
+   "img": "Sloss Furnaces"
+  },
+  {
+   "q": "'To Kill a Mockingbird' author Harper Lee grew up in which Alabama town?",
+   "opts": [
+    "Monroeville",
+    "Florence",
+    "Gadsden",
+    "Enterprise"
+   ],
+   "a": 0,
+   "why": "Her hometown inspired the novel's fictional Maycomb.",
+   "lvl": "medium",
+   "img": "Old Monroe County Courthouse"
+  },
+  {
+   "q": "A monument in Enterprise, Alabama, honours which insect?",
+   "opts": [
+    "Honeybee",
+    "Monarch butterfly",
+    "Boll weevil",
+    "Fire ant"
+   ],
+   "a": 2,
+   "why": "The pest pushed farmers to switch from cotton to peanuts.",
+   "lvl": "medium",
+   "img": "Boll Weevil Monument",
+   "bubble_reveal": "Yes, a statue for a pest!",
+   "fact": "The Boll Weevil Monument was unveiled in 1919 to thank the pest for changing local farming."
+  },
+  {
+   "q": "The famous FAME recording studio is in which Alabama town?",
+   "opts": [
+    "Muscle Shoals",
+    "Cullman",
+    "Opelika",
+    "Anniston"
+   ],
+   "a": 0,
+   "why": "FAME Studios helped make the 'Muscle Shoals sound'.",
+   "lvl": "medium",
+   "img": "FAME Studios"
+  },
+  {
+   "q": "Which Alabama city claims America's oldest annual Mardi Gras?",
+   "opts": [
+    "Montgomery",
+    "Mobile",
+    "Huntsville",
+    "Tuscaloosa"
+   ],
+   "a": 1,
+   "why": "Mobile's Carnival dates back to the early 1700s.",
+   "lvl": "hard",
+   "img": "Mobile Carnival Museum"
+  },
+  {
+   "q": "Which now-abandoned town was Alabama's first permanent state capital?",
+   "opts": [
+    "Cahawba",
+    "Selma",
+    "Tuscaloosa",
+    "Huntsville"
+   ],
+   "a": 0,
+   "why": "Cahawba was capital from 1820 to 1826.",
+   "lvl": "hard",
+   "img": "Old Cahawba",
+   "fact": "Old Cahawba is now a ghost town and archaeological park near Selma."
+  },
+  {
+   "q": "In which year did Montgomery become Alabama's capital?",
+   "opts": [
+    "1819",
+    "1826",
+    "1846",
+    "1865"
+   ],
+   "a": 2,
+   "why": "The capital moved from Tuscaloosa to Montgomery in 1846.",
+   "lvl": "hard",
+   "img": "Montgomery, Alabama"
+  },
+  {
+   "q": "Which rocket engineer was the first director of NASA's Marshall center?",
+   "opts": [
+    "Robert Goddard",
+    "Wernher von Braun",
+    "Gene Kranz",
+    "Sergei Korolev"
+   ],
+   "a": 1,
+   "why": "Von Braun led the centre from 1960 to 1970.",
+   "lvl": "hard",
+   "img": "Marshall Space Flight Center"
+  },
+  {
+   "q": "What is Alabama's official state mineral?",
+   "opts": [
+    "Quartz",
+    "Galena",
+    "Hematite",
+    "Mica"
+   ],
+   "a": 2,
+   "why": "Red hematite iron ore fed Birmingham's steel mills.",
+   "lvl": "expert",
+   "img": "Hematite",
+   "bubble_ask": "Expert round, dig deep!"
+  },
+  {
+   "q": "Alabama's state fossil, Basilosaurus, was what kind of animal?",
+   "opts": [
+    "A dinosaur",
+    "An early whale",
+    "A giant shark",
+    "A sea turtle"
+   ],
+   "a": 1,
+   "why": "Despite its name ('king lizard'), it was an ancient whale.",
+   "lvl": "expert",
+   "img": "Basilosaurus"
+  },
+  {
+   "q": "Which Tennessee River dam at Muscle Shoals is named after a US president?",
+   "opts": [
+    "Wilson Dam",
+    "Hoover Dam",
+    "Lincoln Dam",
+    "Grant Dam"
+   ],
+   "a": 0,
+   "why": "It is named for Woodrow Wilson and was completed in 1924.",
+   "lvl": "expert",
+   "img": "Wilson Dam",
+   "bubble_reveal": "Dam, you're good!"
+  }
+ ],
+ "reel_picks": [
+  2,
+  11,
+  14,
+  18
+ ],
+ "carousel_picks": [
+  1,
+  5,
+  8,
+  13,
+  16
+ ],
+ "story_pick": 3
+}

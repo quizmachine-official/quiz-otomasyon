@@ -1,0 +1,451 @@
+{
+ "screen_title": "FUTBOL TESTİ #1",
+ "intro_bubble": "Futbol Günü başlıyor! Süper Lig'den Avrupa'ya!",
+ "section_bubbles": {
+  "easy": "Isınma turları!",
+  "medium": "Şampiyonlar ve efsaneler...",
+  "hard": "Kupa gecelerine dönüyoruz!",
+  "expert": "Sadece gerçek futbolseverler!"
+ },
+ "score_labels": [
+  "Yedek kulübesine",
+  "Tribün müdavimi",
+  "Gerçek taraftar!",
+  "Futbol ansiklopedisi!"
+ ],
+ "youtube_title": "Futbol Testi #1: Süper Lig'i Ne Kadar Biliyorsun? ⚽ | Futbol Günü",
+ "youtube_intro": "Futbol Günü'nün ilk bölümü! Süper Lig'in şampiyonları, stadyumları ve efsaneleriyle Avrupa'nın büyük liglerinden 30 soru. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "futbol testi",
+  "futbol günü",
+  "süper lig",
+  "galatasaray",
+  "fenerbahçe",
+  "beşiktaş",
+  "trabzonspor",
+  "premier lig",
+  "bilgi yarışması"
+ ],
+ "thumb_top": "FUTBOL TESTİ #1",
+ "thumb_badge": "SÜPER LİG VE AVRUPA",
+ "thumb_img": "Fenerbahçe Lighthouse",
+ "reel_caption": "Gerçek futbolsever misin? Cevabını yorumlara yaz ⚽ #quiz #futbol #süperlig #futbolgünü",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! ⚽ #quiz #futbol #süperlig #avrupa",
+ "questions": [
+  {
+   "q": "Fenerbahçe iç saha maçlarını İstanbul'un hangi ilçesinde oynar?",
+   "opts": [
+    "Beşiktaş",
+    "Kadıköy",
+    "Sarıyer",
+    "Fatih"
+   ],
+   "a": 1,
+   "why": "Fenerbahçe'nin stadyumu Kadıköy'dedir.",
+   "lvl": "easy",
+   "img": "Şükrü Saracoğlu Stadium",
+   "bubble_ask": "Düdük çaldı, ilk soru geliyor!",
+   "bubble_reveal": "Harika bir başlangıç golü!"
+  },
+  {
+   "q": "Beşiktaş'ın simgesi olan lakabı nedir?",
+   "opts": [
+    "Kara Kartallar",
+    "Aslanlar",
+    "Kanaryalar",
+    "Timsahlar"
+   ],
+   "a": 0,
+   "why": "Beşiktaş 'Kara Kartallar' olarak anılır.",
+   "lvl": "easy",
+   "img": "Golden eagle"
+  },
+  {
+   "q": "Galatasaray'ın renkleri hangileridir?",
+   "opts": [
+    "Sarı-lacivert",
+    "Sarı-kırmızı",
+    "Bordo-mavi",
+    "Siyah-beyaz"
+   ],
+   "a": 1,
+   "why": "Sarı-lacivert Fenerbahçe'nin, bordo-mavi Trabzonspor'undur.",
+   "lvl": "easy",
+   "img": "Rams Park"
+  },
+  {
+   "q": "Süper Lig'de bir galibiyet takıma kaç puan kazandırır?",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "why": "Galibiyete 3, beraberliğe 1 puan verilir.",
+   "lvl": "easy",
+   "img": "Scoreboard"
+  },
+  {
+   "q": "Manchester United'ın iç saha stadyumu hangisidir?",
+   "opts": [
+    "Anfield",
+    "Old Trafford",
+    "Etihad",
+    "Stamford Bridge"
+   ],
+   "a": 1,
+   "why": "Old Trafford 'Rüyalar Tiyatrosu' olarak da anılır.",
+   "lvl": "easy",
+   "img": "Old Trafford"
+  },
+  {
+   "q": "İspanya'daki 'El Clásico' hangi iki takımın maçıdır?",
+   "opts": [
+    "Real Madrid - Barcelona",
+    "Atlético - Real Madrid",
+    "Barcelona - Valencia",
+    "Sevilla - Betis"
+   ],
+   "a": 0,
+   "why": "El Clásico, Real Madrid ile Barcelona arasında oynanır.",
+   "lvl": "easy",
+   "img": "Camp Nou"
+  },
+  {
+   "q": "Liverpool'un iç saha stadyumu hangisidir?",
+   "opts": [
+    "Goodison Park",
+    "Anfield",
+    "Villa Park",
+    "Highbury"
+   ],
+   "a": 1,
+   "why": "Goodison Park, şehrin diğer takımı Everton'ın eski evidir.",
+   "lvl": "easy",
+   "img": "Anfield"
+  },
+  {
+   "q": "Fenerbahçe-Galatasaray maçına neden 'Kıtalararası Derbi' denir?",
+   "opts": [
+    "Kulüpler farklı kıtalarda",
+    "Yabancı hakem yönetir",
+    "Avrupa'da oynanır",
+    "İki kıtada yayınlanır"
+   ],
+   "a": 0,
+   "why": "Fenerbahçe Asya, Galatasaray Avrupa yakasının kulübüdür.",
+   "lvl": "easy",
+   "img": "Bosphorus"
+  },
+  {
+   "q": "Şampiyonlar Ligi kupasına Türkiye'de hangi lakap verilir?",
+   "opts": [
+    "Kulaklı Kupa",
+    "Gümüş Top",
+    "Altın Kupa",
+    "Büyük Kâse"
+   ],
+   "a": 0,
+   "why": "Kupanın iki büyük kulpu kulağa benzetilir.",
+   "lvl": "easy",
+   "img": "European Champion Clubs' Cup"
+  },
+  {
+   "q": "Fenerbahçe kulübü adını aldığı semtteki hangi yapıdan alır?",
+   "opts": [
+    "Bir saat kulesi",
+    "Bir deniz feneri",
+    "Bir köprü",
+    "Bir kale"
+   ],
+   "a": 1,
+   "why": "Semte adını veren Fenerbahçe Feneri bugün de ayaktadır.",
+   "lvl": "easy",
+   "img": "Fenerbahçe Lighthouse",
+   "bubble_reveal": "Fener yolu aydınlattı!"
+  },
+  {
+   "q": "Süper Lig'i kazanan ilk Anadolu kulübü hangisidir?",
+   "opts": [
+    "Bursaspor",
+    "Trabzonspor",
+    "Eskişehirspor",
+    "Göztepe"
+   ],
+   "a": 1,
+   "why": "Trabzonspor 1975-76 sezonunda şampiyon oldu.",
+   "lvl": "medium",
+   "img": "Şenol Güneş Stadium"
+  },
+  {
+   "q": "2009-10 sezonunda Süper Lig şampiyonu olan Anadolu kulübü hangisi?",
+   "opts": [
+    "Bursaspor",
+    "Kayserispor",
+    "Sivasspor",
+    "Konyaspor"
+   ],
+   "a": 0,
+   "why": "Bursaspor, şampiyon olan ikinci Anadolu kulübü oldu.",
+   "lvl": "medium",
+   "img": "Timsah Arena"
+  },
+  {
+   "q": "2019-20 sezonunda Süper Lig şampiyonu hangi takım oldu?",
+   "opts": [
+    "Trabzonspor",
+    "Başakşehir",
+    "Beşiktaş",
+    "Galatasaray"
+   ],
+   "a": 1,
+   "why": "Başakşehir, kulüp tarihindeki ilk şampiyonluğunu kazandı.",
+   "lvl": "medium",
+   "img": "Başakşehir Fatih Terim Stadium"
+  },
+  {
+   "q": "Galatasaray Spor Kulübü'nün kurucusu kimdir?",
+   "opts": [
+    "Ali Sami Yen",
+    "Metin Oktay",
+    "Turgay Şeren",
+    "Ahmet Robenson"
+   ],
+   "a": 0,
+   "why": "Ali Sami Yen, kulübü 1905'te okul arkadaşlarıyla kurdu.",
+   "lvl": "medium",
+   "img": "Galatasaray High School"
+  },
+  {
+   "q": "Galatasaray'da forma giyen 'Karpatların Maradonası' kimdir?",
+   "opts": [
+    "Gheorghe Popescu",
+    "Gheorghe Hagi",
+    "Adrian Ilie",
+    "Dan Petrescu"
+   ],
+   "a": 1,
+   "why": "Romen yıldız Hagi bu lakapla anılır.",
+   "lvl": "medium",
+   "img": "Carpathian Mountains"
+  },
+  {
+   "q": "Türkiye 2002 Dünya Kupası üçüncülük maçında hangi takımı yendi?",
+   "opts": [
+    "Japonya",
+    "Güney Kore",
+    "Senegal",
+    "Brezilya"
+   ],
+   "a": 1,
+   "why": "Türkiye, ev sahibi Güney Kore'yi 3-2 yendi.",
+   "lvl": "medium",
+   "img": "Flag of South Korea"
+  },
+  {
+   "q": "İngiltere'de Premier Lig hangi yıl başladı?",
+   "opts": [
+    "1888",
+    "1966",
+    "1992",
+    "2000"
+   ],
+   "a": 2,
+   "why": "Premier Lig, 1992-93 sezonuyla başladı.",
+   "lvl": "medium",
+   "img": "Premier League Trophy"
+  },
+  {
+   "q": "Real Madrid'in stadyumu adını kimden alır?",
+   "opts": [
+    "Bir kulüp başkanından",
+    "Bir kraldan",
+    "Bir golcüden",
+    "Bir mimardan"
+   ],
+   "a": 0,
+   "why": "Santiago Bernabéu, kulübe uzun yıllar başkanlık etti.",
+   "lvl": "medium",
+   "img": "Santiago Bernabéu Stadium",
+   "fact": "Santiago Bernabéu, Real Madrid'e 1943'ten 1978'e kadar 35 yıl başkanlık etti."
+  },
+  {
+   "q": "Bayern Münih'in iç saha stadyumu hangisidir?",
+   "opts": [
+    "Signal Iduna Park",
+    "Allianz Arena",
+    "Olympiastadion",
+    "Veltins-Arena"
+   ],
+   "a": 1,
+   "why": "Bayern 2005'ten beri Allianz Arena'da oynuyor.",
+   "lvl": "medium",
+   "img": "Allianz Arena",
+   "fact": "Allianz Arena'nın dış cephesi, renkli aydınlatılabilen şişirilmiş panellerle kaplıdır."
+  },
+  {
+   "q": "İtalya'da 'Yaşlı Hanım' (La Vecchia Signora) lakaplı kulüp hangisi?",
+   "opts": [
+    "AC Milan",
+    "Juventus",
+    "Inter",
+    "Roma"
+   ],
+   "a": 1,
+   "why": "Torino kulübü Juventus bu lakapla tanınır.",
+   "lvl": "medium",
+   "img": "Juventus Stadium"
+  },
+  {
+   "q": "2003-04'te Premier Lig'i hiç yenilmeden kazanan takım hangisidir?",
+   "opts": [
+    "Chelsea",
+    "Arsenal",
+    "Manchester United",
+    "Liverpool"
+   ],
+   "a": 1,
+   "why": "Bu kadroya 'Yenilmezler' denir.",
+   "lvl": "hard",
+   "img": "Highbury",
+   "bubble_ask": "Kupa gecelerine hoş geldin!",
+   "fact": "Arsenal 2003-04'te 38 lig maçında 26 galibiyet, 12 beraberlik aldı ve hiç yenilmedi."
+  },
+  {
+   "q": "2015-16'da 5000'e 1 bahis oranına rağmen Premier Lig'i kazanan takım?",
+   "opts": [
+    "Leicester City",
+    "Tottenham",
+    "Everton",
+    "West Ham"
+   ],
+   "a": 0,
+   "why": "Leicester City, futbol tarihinin en büyük sürprizlerinden birini yaptı.",
+   "lvl": "hard",
+   "img": "King Power Stadium",
+   "bubble_reveal": "Masal gibi bir sezon!"
+  },
+  {
+   "q": "Türkiye EURO 2008 yarı finalinde hangi takıma elendi?",
+   "opts": [
+    "İspanya",
+    "Rusya",
+    "Almanya",
+    "Hırvatistan"
+   ],
+   "a": 2,
+   "why": "Türkiye, Basel'deki yarı finali Almanya'ya 3-2 kaybetti.",
+   "lvl": "hard",
+   "img": "Flag of Germany"
+  },
+  {
+   "q": "Türkiye ilk kez hangi yıl Dünya Kupası'na katıldı?",
+   "opts": [
+    "1930",
+    "1950",
+    "1954",
+    "1966"
+   ],
+   "a": 2,
+   "why": "Türkiye ilk Dünya Kupası'nı 1954'te İsviçre'de oynadı.",
+   "lvl": "hard",
+   "img": "Flag of Switzerland"
+  },
+  {
+   "q": "Galatasaray 2000 UEFA Süper Kupası'nda hangi takımı yendi?",
+   "opts": [
+    "Barcelona",
+    "Real Madrid",
+    "Bayern Münih",
+    "Arsenal"
+   ],
+   "a": 1,
+   "why": "Galatasaray, Monako'da Real Madrid'i altın golle 2-1 yendi.",
+   "lvl": "hard",
+   "img": "UEFA Super Cup"
+  },
+  {
+   "q": "İlk Türkiye Kupası'nı 1962-63 sezonunda hangi takım kazandı?",
+   "opts": [
+    "Fenerbahçe",
+    "Beşiktaş",
+    "Galatasaray",
+    "Göztepe"
+   ],
+   "a": 2,
+   "why": "Galatasaray, ilk finalde Fenerbahçe'yi yendi.",
+   "lvl": "hard",
+   "img": "Turkish Cup"
+  },
+  {
+   "q": "Avrupa kupalarında yarı final oynayan ilk Türk kulübü hangisidir?",
+   "opts": [
+    "Galatasaray",
+    "Fenerbahçe",
+    "Göztepe",
+    "Beşiktaş"
+   ],
+   "a": 2,
+   "why": "Göztepe, 1968-69 Fuarlar Kupası'nda yarı finale yükseldi.",
+   "lvl": "expert",
+   "img": "Gürsel Aksel Stadium",
+   "fact": "Göztepe yarı finalde Macar ekibi Újpest'e elendi."
+  },
+  {
+   "q": "Türkiye Süper Kupası uzun yıllar hangi adla oynandı?",
+   "opts": [
+    "Atatürk Kupası",
+    "Cumhurbaşkanlığı Kupası",
+    "Başbakanlık Kupası",
+    "Federasyon Kupası"
+   ],
+   "a": 1,
+   "why": "Kupa 2006'dan önce çoğunlukla bu adla düzenlendi.",
+   "lvl": "expert",
+   "img": "Turkish Super Cup"
+  },
+  {
+   "q": "İskoçya'daki ünlü 'Old Firm' derbisi hangi şehirde oynanır?",
+   "opts": [
+    "Edinburgh",
+    "Glasgow",
+    "Aberdeen",
+    "Dundee"
+   ],
+   "a": 1,
+   "why": "Old Firm, Glasgow'un Celtic ve Rangers takımlarının derbisidir.",
+   "lvl": "expert",
+   "img": "Celtic Park"
+  },
+  {
+   "q": "Barcelona'nın ünlü futbol akademisinin adı nedir?",
+   "opts": [
+    "La Masia",
+    "La Fábrica",
+    "Clairefontaine",
+    "De Toekomst"
+   ],
+   "a": 0,
+   "why": "La Fábrica Real Madrid'in, De Toekomst Ajax'ın akademisidir.",
+   "lvl": "expert",
+   "img": "La Masia",
+   "bubble_reveal": "Futbol ansiklopedisi sensin!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  14,
+  21,
+  26
+ ],
+ "carousel_picks": [
+  0,
+  9,
+  15,
+  22,
+  28
+ ],
+ "story_pick": 2
+}

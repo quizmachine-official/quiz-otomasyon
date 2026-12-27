@@ -1,0 +1,320 @@
+{
+ "screen_title": "AZİZ SANCAR TESTİ",
+ "intro_bubble": "Nobelli bilim insanımızın laboratuvarına hoş geldin!",
+ "section_bubbles": {
+  "easy": "Mikroskoplar hazır!",
+  "medium": "Mardin'den Kuzey Karolina'ya...",
+  "hard": "DNA onarımının sırları!",
+  "expert": "Sadece gerçek bilimseverler!"
+ },
+ "score_labels": [
+  "Biyoloji kitabını aç",
+  "Meraklı öğrenci",
+  "Genç bilim insanı!",
+  "Nobel adayı!"
+ ],
+ "youtube_title": "Aziz Sancar Testi: Ne Kadar Tanıyorsun? 🔬 | Bilim İnsanları Serisi",
+ "youtube_intro": "Mardin'in Savur ilçesinden Nobel'e uzanan bir bilim yolculuğu: Aziz Sancar'ın hayatı, eğitimi ve DNA onarımı çalışmaları üzerine 20 soru.",
+ "tags": [
+  "quiz",
+  "aziz sancar",
+  "nobel",
+  "bilim insanları serisi",
+  "dna onarımı",
+  "türk bilim insanları",
+  "bilim testi",
+  "kimya",
+  "mardin",
+  "bilgi yarışması"
+ ],
+ "thumb_top": "Aziz Sancar",
+ "thumb_badge": "NOBEL'E GİDEN YOL",
+ "thumb_img": "Nobel Prize medal",
+ "thumb_style": "bilim",
+ "reel_caption": "Aziz Sancar'ı ne kadar tanıyorsun? Cevabını yorumlara yaz 🔬 #quiz #azizsancar #nobel #bilim",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🔬 #quiz #azizsancar #dna #bilim",
+ "questions": [
+  {
+   "q": "Aziz Sancar hangi ilimizde doğdu?",
+   "opts": [
+    "Diyarbakır",
+    "Mardin",
+    "Şanlıurfa",
+    "Batman"
+   ],
+   "a": 1,
+   "why": "1946'da Mardin'in Savur ilçesinde doğdu.",
+   "lvl": "easy",
+   "img": "Mardin",
+   "bubble_ask": "Bilim yolculuğu başlıyor!",
+   "bubble_reveal": "Mardin'in gururu!"
+  },
+  {
+   "q": "Aziz Sancar'ın Nobel getiren çalışmaları hangi molekülün onarımıyla ilgilidir?",
+   "opts": [
+    "Hemoglobin",
+    "DNA",
+    "İnsülin",
+    "Kolesterol"
+   ],
+   "a": 1,
+   "why": "Hücrelerin hasarlı DNA'yı nasıl onardığını aydınlattı.",
+   "lvl": "easy",
+   "img": "Nucleic acid double helix"
+  },
+  {
+   "q": "Aziz Sancar Nobel Ödülü'nü hangi yıl kazandı?",
+   "opts": [
+    "2006",
+    "2010",
+    "2015",
+    "2019"
+   ],
+   "a": 2,
+   "why": "2015 Nobel Kimya Ödülü'nü aldı.",
+   "lvl": "easy",
+   "img": "Nobel Prize medal"
+  },
+  {
+   "q": "Aziz Sancar akademik kariyerinin büyük bölümünü hangi ülkede geçirdi?",
+   "opts": [
+    "Almanya",
+    "İngiltere",
+    "ABD",
+    "İsveç"
+   ],
+   "a": 2,
+   "why": "Uzun yıllar ABD'deki Kuzey Karolina Üniversitesi'nde çalıştı.",
+   "lvl": "easy",
+   "img": "Flag of the United States"
+  },
+  {
+   "q": "Aziz Sancar üniversitede ilk olarak hangi alanda eğitim aldı?",
+   "opts": [
+    "Tıp",
+    "Mühendislik",
+    "Fizik",
+    "Hukuk"
+   ],
+   "a": 0,
+   "why": "İstanbul Tıp Fakültesi'nden hekim olarak mezun oldu.",
+   "lvl": "easy",
+   "img": "Stethoscope"
+  },
+  {
+   "q": "Aziz Sancar Nobel madalyasının aslını nereye bağışladı?",
+   "opts": [
+    "Topkapı Sarayı",
+    "Anıtkabir",
+    "TBMM",
+    "İstanbul Üniversitesi"
+   ],
+   "a": 1,
+   "why": "Madalyasını ve belgesini Anıtkabir'e bağışladı.",
+   "lvl": "easy",
+   "img": "Anıtkabir",
+   "fact": "Sancar, Nobel madalyasının aslını Anıtkabir'e verdi; madalya orada sergileniyor."
+  },
+  {
+   "q": "2015 Nobel Kimya Ödülü'nü toplam kaç bilim insanı paylaştı?",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "why": "Ödül Sancar, Tomas Lindahl ve Paul Modrich arasında paylaşıldı.",
+   "lvl": "easy",
+   "img": "Nobel Prize"
+  },
+  {
+   "q": "Aziz Sancar Mardin'in hangi ilçesinde doğdu?",
+   "opts": [
+    "Midyat",
+    "Kızıltepe",
+    "Savur",
+    "Nusaybin"
+   ],
+   "a": 2,
+   "why": "Savur, Mardin'in tarihî ilçelerinden biridir.",
+   "lvl": "medium",
+   "img": "Savur"
+  },
+  {
+   "q": "Aziz Sancar tıp eğitimini hangi üniversitede tamamladı?",
+   "opts": [
+    "Ankara Üniversitesi",
+    "Hacettepe",
+    "İstanbul Üniversitesi",
+    "Ege Üniversitesi"
+   ],
+   "a": 2,
+   "why": "1969'da İstanbul Tıp Fakültesi'nden mezun oldu.",
+   "lvl": "medium",
+   "img": "Istanbul University"
+  },
+  {
+   "q": "Aziz Sancar ABD'de uzun yıllar hangi üniversitede profesörlük yaptı?",
+   "opts": [
+    "Harvard",
+    "Kuzey Karolina",
+    "Stanford",
+    "MIT"
+   ],
+   "a": 1,
+   "why": "Chapel Hill'deki Kuzey Karolina Üniversitesi'nde biyokimya profesörüdür.",
+   "lvl": "medium",
+   "img": "Old Well"
+  },
+  {
+   "q": "Aziz Sancar doktorasını ABD'de hangi üniversitede yaptı?",
+   "opts": [
+    "Teksas Üniversitesi Dallas",
+    "Yale",
+    "Columbia",
+    "Chicago Üniversitesi"
+   ],
+   "a": 0,
+   "why": "Moleküler biyoloji doktorasını 1977'de Dallas'ta tamamladı.",
+   "lvl": "medium",
+   "img": "University of Texas at Dallas"
+  },
+  {
+   "q": "Sancar'dan önce Nobel kazanan tek Türk vatandaşı kimdir?",
+   "opts": [
+    "Orhan Pamuk",
+    "Cahit Arf",
+    "Nazım Hikmet",
+    "Yaşar Kemal"
+   ],
+   "a": 0,
+   "why": "Orhan Pamuk 2006'da Nobel Edebiyat Ödülü'nü almıştı.",
+   "lvl": "medium",
+   "img": "Museum of Innocence",
+   "bubble_reveal": "İki Nobel, iki gurur!",
+   "fact": "Sancar, bilim dallarında Nobel kazanan ilk Türk vatandaşıdır."
+  },
+  {
+   "q": "Sancar'ın çalıştığı fotoliyaz enziminin onardığı hasara en çok ne yol açar?",
+   "opts": [
+    "Morötesi ışınlar",
+    "Ses dalgaları",
+    "Manyetik alan",
+    "Soğuk hava"
+   ],
+   "a": 0,
+   "why": "Güneşteki morötesi (UV) ışınlar DNA'da hasar oluşturur.",
+   "lvl": "medium",
+   "img": "Ultraviolet"
+  },
+  {
+   "q": "Işık enerjisini kullanarak UV hasarını onaran, Sancar'ın çalıştığı enzim?",
+   "opts": [
+    "Amilaz",
+    "Fotoliyaz",
+    "Pepsin",
+    "Lipaz"
+   ],
+   "a": 1,
+   "why": "Fotoliyaz, görünür ışığın enerjisiyle DNA hasarını onarır.",
+   "lvl": "hard",
+   "img": "Photolyase",
+   "bubble_ask": "Laboratuvar önlüklerini giyin!",
+   "fact": "Fotoliyaz birçok bitki ve hayvanda bulunur ama insan dahil plasentalı memelilerde yoktur."
+  },
+  {
+   "q": "Nobel'de Sancar'ın haritalamasıyla öne çıkan DNA onarım mekanizması?",
+   "opts": [
+    "Nükleotit eksizyon onarımı",
+    "Uyumsuz baz onarımı",
+    "Baz eksizyon onarımı",
+    "Telomer uzatma"
+   ],
+   "a": 0,
+   "why": "Uyumsuz baz onarımı Modrich'in, baz eksizyon onarımı Lindahl'ın alanıdır.",
+   "lvl": "hard",
+   "img": "Nucleotide excision repair"
+  },
+  {
+   "q": "Nobel'i paylaştığı Tomas Lindahl hangi ülkenin bilim insanıdır?",
+   "opts": [
+    "İsveç",
+    "Norveç",
+    "Danimarka",
+    "Finlandiya"
+   ],
+   "a": 0,
+   "why": "Lindahl İsveçli, Paul Modrich ise Amerikalıdır.",
+   "lvl": "hard",
+   "img": "Flag of Sweden"
+  },
+  {
+   "q": "Nobel Kimya Ödülü'nü hangi kurum seçer?",
+   "opts": [
+    "Nobel Barış Komitesi",
+    "İsveç Bilimler Akademisi",
+    "Karolinska Enstitüsü",
+    "İsveç Akademisi"
+   ],
+   "a": 1,
+   "why": "Karolinska Tıp ödülünü, İsveç Akademisi edebiyat ödülünü seçer.",
+   "lvl": "hard",
+   "img": "Royal Swedish Academy of Sciences"
+  },
+  {
+   "q": "Sancar'ın biyolojik saatle ilgili araştırdığı ışığa duyarlı protein?",
+   "opts": [
+    "Kriptokrom",
+    "Keratin",
+    "Kolajen",
+    "Miyozin"
+   ],
+   "a": 0,
+   "why": "Kriptokromlar, vücudun günlük ritminde rol oynar.",
+   "lvl": "expert",
+   "img": "Cryptochrome"
+  },
+  {
+   "q": "Sancar 2005'te hangi kuruma seçilen ilk Türk kökenli bilim insanı oldu?",
+   "opts": [
+    "ABD Bilimler Akademisi",
+    "Royal Society",
+    "Fransız Bilimler Akademisi",
+    "CERN Konseyi"
+   ],
+   "a": 0,
+   "why": "2005'te ABD Ulusal Bilimler Akademisi'ne üye seçildi.",
+   "lvl": "expert",
+   "img": "National Academy of Sciences Building"
+  },
+  {
+   "q": "Sancar fotoliyaz genini ilk kez hangi bakteriden klonladı?",
+   "opts": [
+    "E. coli",
+    "Salmonella",
+    "Streptokok",
+    "Stafilokok"
+   ],
+   "a": 0,
+   "why": "Doktora sonrası çalışmalarında E. coli'nin fotoliyaz genini klonladı.",
+   "lvl": "expert",
+   "img": "Escherichia coli",
+   "bubble_reveal": "Nobel komitesi seni arıyor!"
+  }
+ ],
+ "reel_picks": [
+  0,
+  5,
+  11,
+  19
+ ],
+ "carousel_picks": [
+  2,
+  7,
+  12,
+  15,
+  17
+ ],
+ "story_pick": 3
+}

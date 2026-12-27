@@ -1,0 +1,319 @@
+{
+ "screen_title": "YÖRÜKLER TESTİ",
+ "intro_bubble": "Kıl çadırdan yaylaya, Yörük kültürüne yolculuk!",
+ "section_bubbles": {
+  "easy": "Göç yolu başlıyor!",
+  "medium": "Yaylalardan kışlaklara...",
+  "hard": "Dokumalar ve gelenekler!",
+  "expert": "Sadece gerçek obalılar!"
+ },
+ "score_labels": [
+  "Yaylaya bir çık derim",
+  "Obaya misafir",
+  "Yörük kültürü dostu!",
+  "Gerçek obalı!"
+ ],
+ "youtube_title": "Yörükler Testi: Anadolu'nun Göçebe Kültürü ⛺ | Topluluklar Serisi",
+ "youtube_intro": "Kıl çadırları, yayla göçleri, kilimleri ve mutfaklarıyla Anadolu'nun göçer Yörükleri üzerine 20 soru. Topluluklar Serisi'ne hoş geldin!",
+ "tags": [
+  "quiz",
+  "yörükler",
+  "yörük kültürü",
+  "topluluklar serisi",
+  "göçebe",
+  "kıl çadır",
+  "yayla",
+  "türk kültürü",
+  "anadolu",
+  "bilgi yarışması"
+ ],
+ "thumb_top": "YÖRÜKLER",
+ "thumb_badge": "ANADOLU'NUN GÖÇERLERİ",
+ "thumb_img": "Black tent",
+ "reel_caption": "Yörük kültürünü ne kadar tanıyorsun? Cevabını yorumlara yaz ⛺ #quiz #yörükler #topluluklarserisi #türkkültürü",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! ⛺ #quiz #yörük #yayla #anadolu",
+ "questions": [
+  {
+   "q": "'Yörük' adının hangi fiilden türediği kabul edilir?",
+   "opts": [
+    "Yürümek",
+    "Yormak",
+    "Yükselmek",
+    "Yorulmak"
+   ],
+   "a": 0,
+   "why": "Yörük, 'yürüyen, göç eden' anlamına gelir.",
+   "lvl": "easy",
+   "img": "Black tent",
+   "bubble_ask": "Göç yolu başlıyor!",
+   "bubble_reveal": "Yürüyen bilir!"
+  },
+  {
+   "q": "Geleneksel Yörük çadırları neyden dokunur?",
+   "opts": [
+    "Pamuk",
+    "Keçi kılı",
+    "Kenevir",
+    "Deri"
+   ],
+   "a": 1,
+   "why": "Bu yüzden Yörük çadırına 'kıl çadır' ya da 'kara çadır' denir.",
+   "lvl": "easy",
+   "img": "Hair goat"
+  },
+  {
+   "q": "Yörüklerin yaz aylarında çıktığı serin dağ otlaklarına ne denir?",
+   "opts": [
+    "Yayla",
+    "Ova",
+    "Vadi",
+    "Kıyı"
+   ],
+   "a": 0,
+   "why": "Sürüler yazı yaylada, serin otlaklarda geçirir.",
+   "lvl": "easy",
+   "img": "Yayla",
+   "fact": "Yaylaya göç genellikle ilkbahar sonunda başlar; sonbaharda sürüler kışlağa döner."
+  },
+  {
+   "q": "Yörük kadınlarının dokuduğu, düz dokuma yaygıya ne denir?",
+   "opts": [
+    "Kilim",
+    "Seccade",
+    "Perde",
+    "Yorgan"
+   ],
+   "a": 0,
+   "why": "Kilim, havsız düz dokumadır; halıdan bu yönüyle ayrılır.",
+   "lvl": "easy",
+   "img": "Kilim"
+  },
+  {
+   "q": "Geleneksel Yörük yaşamında geçim ağırlıkla neye dayanır?",
+   "opts": [
+    "Balıkçılık",
+    "Hayvancılık",
+    "Madencilik",
+    "Ticaret gemileri"
+   ],
+   "a": 1,
+   "why": "Koyun ve keçi sürüleri Yörük ekonomisinin temelidir.",
+   "lvl": "easy",
+   "img": "Sheep"
+  },
+  {
+   "q": "Yörüklerin sütü çalkalayıp tereyağı çıkardığı kabın adı nedir?",
+   "opts": [
+    "Yayık",
+    "Güğüm",
+    "Bakraç",
+    "Testi"
+   ],
+   "a": 0,
+   "why": "Yayıkta çalkalanan sütten tereyağı ve ayran elde edilir.",
+   "lvl": "easy",
+   "img": "Butter churn"
+  },
+  {
+   "q": "Hayvan derisinden kaplarda olgunlaştırılan geleneksel peynir hangisi?",
+   "opts": [
+    "Kaşar",
+    "Tulum peyniri",
+    "Beyaz peynir",
+    "Lor"
+   ],
+   "a": 1,
+   "why": "Tulum peyniri, adını olgunlaştığı deri tulumdan alır.",
+   "lvl": "easy",
+   "img": "Tulum cheese"
+  },
+  {
+   "q": "Birlikte göç eden Yörük ailelerinin oluşturduğu küçük topluluğa ne denir?",
+   "opts": [
+    "Oba",
+    "Mahalle",
+    "Kasaba",
+    "Lonca"
+   ],
+   "a": 0,
+   "why": "Oba, birlikte konup göçen çadırlardan oluşur.",
+   "lvl": "medium",
+   "img": "Black tent"
+  },
+  {
+   "q": "Yörüklerin kışı geçirdiği, ılık ova ve kıyı yerlerine ne denir?",
+   "opts": [
+    "Yayla",
+    "Kışlak",
+    "Mezra",
+    "Konak"
+   ],
+   "a": 1,
+   "why": "Göç döngüsü yayla ile kışlak arasında sürer.",
+   "lvl": "medium",
+   "img": "Çukurova",
+   "fact": "Akdeniz Yörükleri kışı Çukurova gibi ılık ovalarda, yazı Toros yaylalarında geçirirdi."
+  },
+  {
+   "q": "Akdeniz Yörüklerinin yazın çıktığı büyük sıradağlar hangisidir?",
+   "opts": [
+    "Kaçkarlar",
+    "Toroslar",
+    "Köroğlu Dağları",
+    "Yıldız Dağları"
+   ],
+   "a": 1,
+   "why": "Toroslar, Akdeniz Yörüklerinin başlıca yayla bölgesidir.",
+   "lvl": "medium",
+   "img": "Taurus Mountains"
+  },
+  {
+   "q": "Yörük mutfağında yufka ve gözleme pişirilen dışbükey demire ne denir?",
+   "opts": [
+    "Sac",
+    "Tava",
+    "Kazan",
+    "Tencere"
+   ],
+   "a": 0,
+   "why": "Sac, ateşin üzerine kapatılan ince bir demir levhadır.",
+   "lvl": "medium",
+   "img": "Saj bread"
+  },
+  {
+   "q": "Yörük göçlerinde ağır yükleri taşıyan geleneksel hayvan hangisidir?",
+   "opts": [
+    "Öküz",
+    "Deve",
+    "Eşek",
+    "Katır"
+   ],
+   "a": 1,
+   "why": "Develer çadır ve eşyaları yayladan kışlağa taşırdı.",
+   "lvl": "medium",
+   "img": "Dromedary",
+   "bubble_reveal": "Çölün değil, Toros'un gemisi!"
+  },
+  {
+   "q": "Keçi kılı çadır yağmurda neden su geçirmez?",
+   "opts": [
+    "Kıl ıslanınca şişer",
+    "Üstü yağla boyanır",
+    "Naylonla örtülür",
+    "Kalın deriyle kaplanır"
+   ],
+   "a": 0,
+   "why": "Kıl ıslanınca şişer, dokuma sıkılaşır ve su geçirmez.",
+   "lvl": "medium",
+   "img": "Goat hair"
+  },
+  {
+   "q": "Kilimlerde ellerini beline koymuş kadını simgeleyen motif hangisidir?",
+   "opts": [
+    "Elibelinde",
+    "Koçboynuzu",
+    "Pıtrak",
+    "Kurtağzı"
+   ],
+   "a": 0,
+   "why": "Elibelinde, bereket ve anneliği simgeler.",
+   "lvl": "hard",
+   "img": "Turkish carpet",
+   "bubble_ask": "Dokuma ustaları burada mı?"
+  },
+  {
+   "q": "Burdur, Isparta ve Antalya çevresinde Yörük kültürüyle anılan yöre?",
+   "opts": [
+    "Teke yöresi",
+    "Karadeniz",
+    "Trakya",
+    "Çukurova"
+   ],
+   "a": 0,
+   "why": "Teke yöresi, Yörük müziği ve oyunlarıyla da bilinir.",
+   "lvl": "hard",
+   "img": "Lake Burdur"
+  },
+  {
+   "q": "Yazmaların kenarına iğneyle işlenen ince süslemeye ne denir?",
+   "opts": [
+    "Oya",
+    "Dantel",
+    "Nakış",
+    "Kanaviçe"
+   ],
+   "a": 0,
+   "why": "Oyaların renk ve biçimleri duygu ve anlam taşır.",
+   "lvl": "hard",
+   "img": "Needle lace"
+  },
+  {
+   "q": "Yörükler soyca Türklerin hangi büyük kolundan gelir?",
+   "opts": [
+    "Oğuzlar",
+    "Kıpçaklar",
+    "Uygurlar",
+    "Karluklar"
+   ],
+   "a": 0,
+   "why": "Anadolu'daki göçer Türkmenler Oğuz boylarındandır.",
+   "lvl": "hard",
+   "img": "Oghuz Turks"
+  },
+  {
+   "q": "Osmanlı'da Rumeli Yörüklerine 17. yüzyılın sonunda verilen ad nedir?",
+   "opts": [
+    "Evlâd-ı Fâtihân",
+    "Akıncılar",
+    "Sipahiler",
+    "Yeniçeriler"
+   ],
+   "a": 0,
+   "why": "Rumeli Yörükleri 1690'larda bu adla yeniden düzenlendi.",
+   "lvl": "expert",
+   "img": "Rhodope Mountains",
+   "fact": "'Evlâd-ı Fâtihân', 'fatihlerin çocukları' anlamına gelir."
+  },
+  {
+   "q": "Sarıkeçili Yörükleri kışı genellikle hangi ilin kıyı yörelerinde geçirir?",
+   "opts": [
+    "Mersin",
+    "Muğla",
+    "İzmir",
+    "Hatay"
+   ],
+   "a": 0,
+   "why": "Kışı Mersin yöresinde, yazı Konya'nın Beyşehir yaylalarında geçirirler.",
+   "lvl": "expert",
+   "img": "Silifke"
+  },
+  {
+   "q": "Sac ve kazanın ateşin üstünde durduğu üç ayaklı demire ne denir?",
+   "opts": [
+    "Maşa",
+    "Sacayağı",
+    "Mangal",
+    "Ocak taşı"
+   ],
+   "a": 1,
+   "why": "Sacayağı, göçerlerin taşınabilir ocağının temel parçasıdır.",
+   "lvl": "expert",
+   "img": "Trivet",
+   "bubble_reveal": "Gerçek obalı sensin!"
+  }
+ ],
+ "reel_picks": [
+  1,
+  5,
+  11,
+  18
+ ],
+ "carousel_picks": [
+  0,
+  3,
+  9,
+  13,
+  16
+ ],
+ "story_pick": 2
+}

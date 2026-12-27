@@ -1,0 +1,451 @@
+{
+ "screen_title": "YILBAŞI TESTİ",
+ "intro_bubble": "Geri sayım başladı, dünyayı geziyoruz!",
+ "section_bubbles": {
+  "easy": "Konfetiler hazır!",
+  "medium": "Dünyanın dört bir yanından gelenekler...",
+  "hard": "Takvimlerin tarihine yolculuk!",
+  "expert": "Gece yarısı soruları!"
+ },
+ "score_labels": [
+  "Yeni yılda daha çok gez!",
+  "Kutlama misafiri",
+  "Parti uzmanı!",
+  "Yılbaşı profesörü!"
+ ],
+ "youtube_title": "Yılbaşı Testi: Dünyada Yeni Yıl Nasıl Kutlanır? 🎆",
+ "youtube_intro": "İspanya'nın 12 üzümünden Danimarka'nın kırık tabaklarına, dünyanın yeni yıl gelenekleri ve takvimlerin tarihi üzerine 30 soru. Mutlu yıllar!",
+ "tags": [
+  "quiz",
+  "yılbaşı",
+  "yılbaşı testi",
+  "yeni yıl",
+  "2027",
+  "gelenekler",
+  "dünya kültürleri",
+  "genel kültür",
+  "bilgi yarışması",
+  "özel gün"
+ ],
+ "thumb_top": "YILBAŞI TESTİ",
+ "thumb_badge": "DÜNYADA YENİ YIL",
+ "thumb_img": "Oliebol",
+ "reel_caption": "Yeni yılı en önce hangi ülke kutlar? Cevabını yorumlara yaz 🎆 #quiz #yılbaşı #yeniyıl #2027",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🎆 #quiz #yılbaşı #gelenekler #2027",
+ "questions": [
+  {
+   "q": "İspanya'da yılbaşı gecesi saatin her vuruşunda ne yenir?",
+   "opts": [
+    "Fındık",
+    "Üzüm",
+    "Kestane",
+    "Zeytin"
+   ],
+   "a": 1,
+   "why": "Gece yarısı 12 vuruşta 12 üzüm yemek şans getirdiğine inanılır.",
+   "lvl": "easy",
+   "img": "Grapes",
+   "bubble_ask": "Geri sayım başladı, hazır mısın?",
+   "bubble_reveal": "12 üzüm, 12 dilek!"
+  },
+  {
+   "q": "New York'ta yılbaşında dev bir topun indirildiği meydan hangisi?",
+   "opts": [
+    "Union Meydanı",
+    "Times Meydanı",
+    "Washington Meydanı",
+    "Madison Meydanı"
+   ],
+   "a": 1,
+   "why": "Times Meydanı'ndaki top gece yarısı yere ulaşır.",
+   "lvl": "easy",
+   "img": "Times Square Ball"
+  },
+  {
+   "q": "Liman köprüsü ve opera binası üzerindeki havai fişeklerle ünlü şehir?",
+   "opts": [
+    "Sidney",
+    "Rio de Janeiro",
+    "Londra",
+    "Dubai"
+   ],
+   "a": 0,
+   "why": "Sidney, yeni yılı ilk karşılayan büyük şehirlerdendir.",
+   "lvl": "easy",
+   "img": "Sydney Harbour Bridge"
+  },
+  {
+   "q": "Türkiye'de yılbaşı sofralarının geleneksel kuş eti hangisidir?",
+   "opts": [
+    "Kaz",
+    "Hindi",
+    "Ördek",
+    "Bıldırcın"
+   ],
+   "a": 1,
+   "why": "Yılbaşı sofrasında fırında hindi yaygın bir gelenektir.",
+   "lvl": "easy",
+   "img": "Domestic turkey"
+  },
+  {
+   "q": "Baharın gelişiyle 21 Mart civarında kutlanan yeni yıl bayramı hangisi?",
+   "opts": [
+    "Hıdrellez",
+    "Nevruz",
+    "Hasat Bayramı",
+    "Kurban Bayramı"
+   ],
+   "a": 1,
+   "why": "Nevruz, İran ve Orta Asya'da yeni yılın başlangıcıdır.",
+   "lvl": "easy",
+   "img": "Haft-sin"
+  },
+  {
+   "q": "Çin burçlarında kaç hayvan vardır?",
+   "opts": [
+    "7",
+    "10",
+    "12",
+    "13"
+   ],
+   "a": 2,
+   "why": "Her yıl, 12 hayvandan birinin adıyla anılır.",
+   "lvl": "easy",
+   "img": "Chinese zodiac"
+  },
+  {
+   "q": "Brezilya'da yılbaşı gecesi plajda geleneksel olarak hangi renk giyilir?",
+   "opts": [
+    "Kırmızı",
+    "Siyah",
+    "Beyaz",
+    "Mor"
+   ],
+   "a": 2,
+   "why": "Beyaz giymek barış ve iyi şans dileğini simgeler.",
+   "lvl": "easy",
+   "img": "Copacabana Beach"
+  },
+  {
+   "q": "Barutun ve havai fişeğin ilk icat edildiği ülke hangisidir?",
+   "opts": [
+    "Hindistan",
+    "Çin",
+    "İtalya",
+    "Mısır"
+   ],
+   "a": 1,
+   "why": "Barut, Çin'de yüzyıllar önce bulundu.",
+   "lvl": "easy",
+   "img": "Fireworks"
+  },
+  {
+   "q": "Türkiye'de yılbaşında oynanan tombalada kaç sayı vardır?",
+   "opts": [
+    "50",
+    "75",
+    "90",
+    "100"
+   ],
+   "a": 2,
+   "why": "Tombala torbasında 1'den 90'a kadar pullar bulunur.",
+   "lvl": "easy",
+   "img": "Bingo (American version)"
+  },
+  {
+   "q": "Çin Yeni Yılı süslemelerinde şans getirdiğine inanılan baskın renk?",
+   "opts": [
+    "Yeşil",
+    "Kırmızı",
+    "Mavi",
+    "Beyaz"
+   ],
+   "a": 1,
+   "why": "Kırmızı fenerler ve zarflar bolluk ve şans simgesidir.",
+   "lvl": "easy",
+   "img": "Red envelope"
+  },
+  {
+   "q": "Yeni yıla ilk girenlerden olan, UTC+14 saat dilimindeki ülke hangisi?",
+   "opts": [
+    "Japonya",
+    "Yeni Zelanda",
+    "Kiribati",
+    "Fiji"
+   ],
+   "a": 2,
+   "why": "Kiribati'nin Line Adaları yeni yılı dünyada ilk karşılar.",
+   "lvl": "medium",
+   "img": "Kiritimati",
+   "fact": "Kiribati 1995'te tarih çizgisini kaydırarak tüm adalarını aynı takvim gününe topladı."
+  },
+  {
+   "q": "Danimarka'da yılbaşında dostların kapısına ne fırlatılır?",
+   "opts": [
+    "Eski tabaklar",
+    "Pirinç",
+    "Çiçekler",
+    "Ayakkabılar"
+   ],
+   "a": 0,
+   "why": "Kapı önünde ne kadar kırık tabak varsa o kadar çok dost var demektir.",
+   "lvl": "medium",
+   "img": "Plate (dishware)",
+   "bubble_reveal": "Kırık tabak çoksa dost da çok!"
+  },
+  {
+   "q": "İskoçya'da yılbaşı kutlamalarına ne ad verilir?",
+   "opts": [
+    "Hogmanay",
+    "Ceilidh",
+    "Beltane",
+    "Samhain"
+   ],
+   "a": 0,
+   "why": "Hogmanay, İskoçya'nın en büyük kış kutlamasıdır.",
+   "lvl": "medium",
+   "img": "Hogmanay"
+  },
+  {
+   "q": "Çin Yeni Yılı'nın Çin'deki diğer adı nedir?",
+   "opts": [
+    "Fener Bayramı",
+    "Bahar Bayramı",
+    "Ay Bayramı",
+    "Ejderha Bayramı"
+   ],
+   "a": 1,
+   "why": "Çin'de yeni yıla 'Bahar Bayramı' (Chunjie) denir.",
+   "lvl": "medium",
+   "img": "Firecracker"
+  },
+  {
+   "q": "Vietnam'da ay takvimine göre kutlanan yeni yılın adı nedir?",
+   "opts": [
+    "Songkran",
+    "Tết",
+    "Seollal",
+    "Losar"
+   ],
+   "a": 1,
+   "why": "Songkran Tayland'ın, Seollal Kore'nin, Losar Tibet'in yeni yılıdır.",
+   "lvl": "medium",
+   "img": "Bánh chưng"
+  },
+  {
+   "q": "Yunanistan'da yeni yıl keki 'vasilopita'nın içine ne saklanır?",
+   "opts": [
+    "Yüzük",
+    "Bozuk para",
+    "Fasulye",
+    "Not kâğıdı"
+   ],
+   "a": 1,
+   "why": "Parayı dilimde bulan kişiye yıl boyu şans dilenir.",
+   "lvl": "medium",
+   "img": "Vasilopita"
+  },
+  {
+   "q": "Kolombiya'da bazıları yılbaşında sokakta boş bavulla dolaşır. Dilek ne?",
+   "opts": [
+    "Zengin olmak",
+    "Çok seyahat etmek",
+    "Evlenmek",
+    "Taşınmamak"
+   ],
+   "a": 1,
+   "why": "Bavulla tur atmanın yeni yılı seyahatle dolduracağına inanılır.",
+   "lvl": "medium",
+   "img": "Suitcase"
+  },
+  {
+   "q": "Hollanda'da yılbaşında yenen kızarmış hamur toplarına ne denir?",
+   "opts": [
+    "Oliebollen",
+    "Stroopwafel",
+    "Poffertjes",
+    "Bitterballen"
+   ],
+   "a": 0,
+   "why": "Oliebollen, pudra şekeriyle yenen yılbaşı lokmalarıdır.",
+   "lvl": "medium",
+   "img": "Oliebol",
+   "bubble_reveal": "Hollanda usulü lokma!"
+  },
+  {
+   "q": "Çin takvimine göre 2027 hangi hayvanın yılıdır?",
+   "opts": [
+    "At",
+    "Keçi (Koyun)",
+    "Maymun",
+    "Ejderha"
+   ],
+   "a": 1,
+   "why": "2026 At yılıydı; 6 Şubat 2027'de Keçi yılı başlıyor.",
+   "lvl": "medium",
+   "img": "Domestic goat"
+  },
+  {
+   "q": "Türkiye'de miladi takvim ve uluslararası saat hangi yılın başında kabul edildi?",
+   "opts": [
+    "1923",
+    "1926",
+    "1928",
+    "1934"
+   ],
+   "a": 1,
+   "why": "1925'te çıkan yasalar 1 Ocak 1926'da yürürlüğe girdi.",
+   "lvl": "medium",
+   "img": "Calendar",
+   "fact": "1 Ocak 1926'dan önce resmî işlerde Rumi ve Hicri takvimler kullanılıyordu."
+  },
+  {
+   "q": "Times Meydanı'nda yılbaşı topu ilk kez hangi yılın son gecesi indirildi?",
+   "opts": [
+    "1880",
+    "1907",
+    "1925",
+    "1950"
+   ],
+   "a": 1,
+   "why": "İlk top 31 Aralık 1907'de indirildi.",
+   "lvl": "hard",
+   "img": "One Times Square",
+   "bubble_ask": "Tarih bilgini konuşturma zamanı!",
+   "fact": "İlk yılbaşı topu demir ve ahşaptan yapılmıştı ve 100 ampulle aydınlatılıyordu."
+  },
+  {
+   "q": "Bugün kullandığımız Gregoryen takvim ilk kez hangi yıl uygulandı?",
+   "opts": [
+    "1453",
+    "1582",
+    "1700",
+    "1789"
+   ],
+   "a": 1,
+   "why": "Takvim 1582'de yürürlüğe girdi.",
+   "lvl": "hard",
+   "img": "Gregorian calendar",
+   "fact": "1582'de 4 Ekim'in ertesi günü 15 Ekim oldu; takvimden 10 gün atlandı."
+  },
+  {
+   "q": "Japonya'da yılbaşı gecesi tapınak çanları kaç kez çalınır?",
+   "opts": [
+    "12",
+    "33",
+    "100",
+    "108"
+   ],
+   "a": 3,
+   "why": "Joya no Kane geleneğinde çanlar 108 kez çalınır.",
+   "lvl": "hard",
+   "img": "Bonshō"
+  },
+  {
+   "q": "Japonya'da yeni yılda katlı kutularda sunulan geleneksel yemekler?",
+   "opts": [
+    "Osechi",
+    "Bento",
+    "Sushi",
+    "Tempura"
+   ],
+   "a": 0,
+   "why": "Osechi'deki her yemek sağlık ya da bereket gibi bir dileği simgeler.",
+   "lvl": "hard",
+   "img": "Osechi"
+  },
+  {
+   "q": "Eski Roma takviminde yıl başlangıçta hangi ayla başlardı?",
+   "opts": [
+    "Ocak",
+    "Mart",
+    "Eylül",
+    "Aralık"
+   ],
+   "a": 1,
+   "why": "Bu yüzden 'December' adı Latince 'onuncu' anlamına gelir.",
+   "lvl": "hard",
+   "img": "Fasti Antiates Maiores"
+  },
+  {
+   "q": "Dört yılda bir artık yıl kuralını getiren takvimi kim başlattı?",
+   "opts": [
+    "Augustus",
+    "Jül Sezar",
+    "Neron",
+    "Büyük İskender"
+   ],
+   "a": 1,
+   "why": "Jülyen takvimi MÖ 45'te yürürlüğe girdi.",
+   "lvl": "hard",
+   "img": "Julian calendar"
+  },
+  {
+   "q": "Kore'de yeni yılda yaşı bir artırdığına inanılan pirinç keki çorbası?",
+   "opts": [
+    "Kimchi",
+    "Tteokguk",
+    "Bibimbap",
+    "Bulgogi"
+   ],
+   "a": 1,
+   "why": "Tteokguk, Seollal'ın vazgeçilmez yemeğidir.",
+   "lvl": "expert",
+   "img": "Tteokguk"
+  },
+  {
+   "q": "Yeni yılı en son karşılayan yerlerden olan ıssız ada hangisidir?",
+   "opts": [
+    "Baker Adası",
+    "Paskalya Adası",
+    "Madagaskar",
+    "Grönland"
+   ],
+   "a": 0,
+   "why": "ABD'ye ait Baker Adası UTC−12 saat dilimindedir.",
+   "lvl": "expert",
+   "img": "Baker Island"
+  },
+  {
+   "q": "Nevruz'daki Heft-sin sofrasında hangi harfle başlayan 7 öğe bulunur?",
+   "opts": [
+    "A",
+    "K",
+    "S",
+    "N"
+   ],
+   "a": 2,
+   "why": "Farsçada 'heft' yedi, 'sin' S harfi demektir.",
+   "lvl": "expert",
+   "img": "Samanu"
+  },
+  {
+   "q": "İskoçya'da gece yarısından sonra eve ilk giren misafir geleneği?",
+   "opts": [
+    "First-footing",
+    "Ceilidh",
+    "Haggis",
+    "Burns Night"
+   ],
+   "a": 0,
+   "why": "İlk misafirin getirdiği hediyelerin evi bereketlendirdiğine inanılır.",
+   "lvl": "expert",
+   "img": "Coal",
+   "bubble_reveal": "Mutlu yıllar, uzman!"
+  }
+ ],
+ "reel_picks": [
+  0,
+  10,
+  22,
+  27
+ ],
+ "carousel_picks": [
+  1,
+  6,
+  12,
+  18,
+  24
+ ],
+ "story_pick": 3
+}

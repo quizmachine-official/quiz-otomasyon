@@ -1,0 +1,451 @@
+{
+ "screen_title": "NEW YEAR QUIZ",
+ "intro_bubble": "The countdown is on, let's travel the world!",
+ "section_bubbles": {
+  "easy": "Confetti ready!",
+  "medium": "Traditions from every corner...",
+  "hard": "A trip through calendar history!",
+  "expert": "Midnight questions!"
+ },
+ "score_labels": [
+  "Resolution: travel more!",
+  "Party guest",
+  "Party expert!",
+  "New Year professor!"
+ ],
+ "youtube_title": "New Year's Eve Quiz: Traditions Around the World 🎆",
+ "youtube_intro": "From Spain's 12 grapes to Denmark's smashed plates, 30 questions on how the world welcomes a new year, plus a little calendar history. Happy New Year!",
+ "tags": [
+  "quiz",
+  "new year quiz",
+  "new years eve",
+  "2027",
+  "traditions",
+  "world cultures",
+  "hogmanay",
+  "trivia",
+  "general knowledge",
+  "holiday quiz"
+ ],
+ "thumb_top": "NEW YEAR QUIZ",
+ "thumb_badge": "TRADITIONS AROUND THE WORLD",
+ "thumb_img": "Vasilopita",
+ "reel_caption": "Which country greets the new year first? Answer in the comments 🎆 #quiz #newyear #2027 #trivia",
+ "carousel_caption": "Swipe, answer, check the last page! 🎆 #quiz #newyearseve #traditions #trivia",
+ "questions": [
+  {
+   "q": "In Spain, how many grapes do people eat at midnight?",
+   "opts": [
+    "7",
+    "10",
+    "12",
+    "20"
+   ],
+   "a": 2,
+   "why": "One grape for each of the 12 chimes of midnight.",
+   "lvl": "easy",
+   "img": "Grapes",
+   "bubble_ask": "Countdown time, are you ready?",
+   "bubble_reveal": "Twelve grapes, twelve wishes!"
+  },
+  {
+   "q": "What is lowered in New York's Times Square on New Year's Eve?",
+   "opts": [
+    "A giant ball",
+    "A star",
+    "A crown",
+    "A clock"
+   ],
+   "a": 0,
+   "why": "The ball reaches the bottom at the stroke of midnight.",
+   "lvl": "easy",
+   "img": "Times Square Ball"
+  },
+  {
+   "q": "Tết is the New Year festival of which country?",
+   "opts": [
+    "Thailand",
+    "Vietnam",
+    "Korea",
+    "Nepal"
+   ],
+   "a": 1,
+   "why": "Tết follows the lunar calendar.",
+   "lvl": "easy",
+   "img": "Bánh chưng"
+  },
+  {
+   "q": "What colour do Brazilians traditionally wear on New Year's Eve beaches?",
+   "opts": [
+    "Red",
+    "Black",
+    "White",
+    "Purple"
+   ],
+   "a": 2,
+   "why": "White stands for peace and good luck.",
+   "lvl": "easy",
+   "img": "Copacabana Beach"
+  },
+  {
+   "q": "Which city's harbour bridge hosts world-famous New Year fireworks?",
+   "opts": [
+    "Sydney",
+    "San Francisco",
+    "Hong Kong",
+    "Cape Town"
+   ],
+   "a": 0,
+   "why": "Sydney is one of the first big cities to see the new year.",
+   "lvl": "easy",
+   "img": "Sydney Harbour Bridge"
+  },
+  {
+   "q": "How many animals are there in the Chinese zodiac?",
+   "opts": [
+    "8",
+    "10",
+    "12",
+    "13"
+   ],
+   "a": 2,
+   "why": "Each year is named after one of 12 animals.",
+   "lvl": "easy",
+   "img": "Chinese zodiac"
+  },
+  {
+   "q": "Fireworks were first invented in which country?",
+   "opts": [
+    "India",
+    "China",
+    "Italy",
+    "Egypt"
+   ],
+   "a": 1,
+   "why": "Gunpowder was discovered in China centuries ago.",
+   "lvl": "easy",
+   "img": "Fireworks"
+  },
+  {
+   "q": "Which colour dominates Chinese New Year decorations for luck?",
+   "opts": [
+    "Green",
+    "Red",
+    "Blue",
+    "White"
+   ],
+   "a": 1,
+   "why": "Red lanterns and envelopes stand for luck and wealth.",
+   "lvl": "easy",
+   "img": "Red envelope"
+  },
+  {
+   "q": "In the Southern Hemisphere, New Year's Day falls in which season?",
+   "opts": [
+    "Winter",
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
+   "a": 2,
+   "why": "Australians often celebrate on the beach.",
+   "lvl": "easy",
+   "img": "Bondi Beach",
+   "bubble_reveal": "Fireworks on the beach, why not?"
+  },
+  {
+   "q": "January is named after which two-faced Roman god of doorways?",
+   "opts": [
+    "Jupiter",
+    "Janus",
+    "Mars",
+    "Mercury"
+   ],
+   "a": 1,
+   "why": "Janus looked back to the old year and ahead to the new.",
+   "lvl": "easy",
+   "img": "Temple of Janus (Roman Forum)"
+  },
+  {
+   "q": "Which country's Line Islands (UTC+14) are among the first to see the new year?",
+   "opts": [
+    "Japan",
+    "New Zealand",
+    "Kiribati",
+    "Fiji"
+   ],
+   "a": 2,
+   "why": "Kiribati's Line Islands greet each new year first.",
+   "lvl": "medium",
+   "img": "Kiritimati",
+   "fact": "In 1995 Kiribati moved the date line so all its islands share the same calendar day."
+  },
+  {
+   "q": "In Denmark, what do people smash against friends' doors at New Year?",
+   "opts": [
+    "Old plates",
+    "Eggs",
+    "Pumpkins",
+    "Glass bottles"
+   ],
+   "a": 0,
+   "why": "A big pile of broken plates means lots of friends.",
+   "lvl": "medium",
+   "img": "Plate (dishware)",
+   "bubble_reveal": "Lots of plates, lots of friends!"
+  },
+  {
+   "q": "'Auld Lang Syne', sung at midnight, comes from a poem by whom?",
+   "opts": [
+    "Robert Burns",
+    "Walter Scott",
+    "Lord Byron",
+    "John Keats"
+   ],
+   "a": 0,
+   "why": "Burns wrote down the Scots song in 1788.",
+   "lvl": "medium",
+   "img": "Burns Cottage"
+  },
+  {
+   "q": "What do Scots call their New Year's Eve celebrations?",
+   "opts": [
+    "Hogmanay",
+    "Beltane",
+    "Samhain",
+    "Ceilidh"
+   ],
+   "a": 0,
+   "why": "Hogmanay is Scotland's biggest winter festival.",
+   "lvl": "medium",
+   "img": "Hogmanay"
+  },
+  {
+   "q": "In Greece, what is hidden inside the New Year cake 'vasilopita'?",
+   "opts": [
+    "A ring",
+    "A coin",
+    "A bean",
+    "A note"
+   ],
+   "a": 1,
+   "why": "Whoever finds the coin is lucky all year.",
+   "lvl": "medium",
+   "img": "Vasilopita"
+  },
+  {
+   "q": "Why do some Colombians walk around the block with an empty suitcase?",
+   "opts": [
+    "To travel more",
+    "To move house",
+    "To find love",
+    "To get rich"
+   ],
+   "a": 0,
+   "why": "It is believed to bring a year full of travel.",
+   "lvl": "medium",
+   "img": "Suitcase"
+  },
+  {
+   "q": "Oliebollen, fried dough balls, are a New Year treat in which country?",
+   "opts": [
+    "Belgium",
+    "Netherlands",
+    "Denmark",
+    "Germany"
+   ],
+   "a": 1,
+   "why": "They are dusted with powdered sugar.",
+   "lvl": "medium",
+   "img": "Oliebol"
+  },
+  {
+   "q": "What do many Japanese eat on New Year's Eve, wishing for a long life?",
+   "opts": [
+    "Soba noodles",
+    "Sushi",
+    "Rice cakes",
+    "Tempura"
+   ],
+   "a": 0,
+   "why": "Long 'toshikoshi soba' noodles stand for a long life.",
+   "lvl": "medium",
+   "img": "Toshikoshi soba",
+   "fact": "The noodles snap easily, a symbol of letting go of the old year's troubles."
+  },
+  {
+   "q": "In the Chinese calendar, 2027 is the year of which animal?",
+   "opts": [
+    "Horse",
+    "Goat",
+    "Monkey",
+    "Dragon"
+   ],
+   "a": 1,
+   "why": "2026 was the Horse; the Goat year begins on 6 February 2027.",
+   "lvl": "medium",
+   "img": "Domestic goat"
+  },
+  {
+   "q": "Nowruz, the Persian New Year, begins on which seasonal event?",
+   "opts": [
+    "Winter solstice",
+    "Spring equinox",
+    "Summer solstice",
+    "First snow"
+   ],
+   "a": 1,
+   "why": "Nowruz falls around 20 or 21 March.",
+   "lvl": "medium",
+   "img": "Haft-sin"
+  },
+  {
+   "q": "In which year was the first Times Square New Year ball lowered?",
+   "opts": [
+    "1880",
+    "1907",
+    "1925",
+    "1950"
+   ],
+   "a": 1,
+   "why": "The first ball dropped on 31 December 1907.",
+   "lvl": "hard",
+   "img": "One Times Square",
+   "bubble_ask": "Time for the history buffs!",
+   "fact": "The first ball was made of iron and wood and lit by 100 light bulbs."
+  },
+  {
+   "q": "In which year did the Gregorian calendar first come into use?",
+   "opts": [
+    "1453",
+    "1582",
+    "1700",
+    "1789"
+   ],
+   "a": 1,
+   "why": "It was introduced in 1582.",
+   "lvl": "hard",
+   "img": "Gregorian calendar",
+   "fact": "In 1582, 4 October was followed by 15 October, skipping 10 days."
+  },
+  {
+   "q": "How many times are Japanese temple bells rung on New Year's Eve?",
+   "opts": [
+    "12",
+    "33",
+    "100",
+    "108"
+   ],
+   "a": 3,
+   "why": "The tradition is called Joya no Kane.",
+   "lvl": "hard",
+   "img": "Bonshō"
+  },
+  {
+   "q": "The early Roman calendar began the year in which month?",
+   "opts": [
+    "January",
+    "March",
+    "September",
+    "December"
+   ],
+   "a": 1,
+   "why": "That is why 'December' comes from the Latin for ten.",
+   "lvl": "hard",
+   "img": "Fasti Antiates Maiores"
+  },
+  {
+   "q": "In Korea, which rice cake soup is eaten at the New Year?",
+   "opts": [
+    "Kimchi stew",
+    "Tteokguk",
+    "Bibimbap",
+    "Japchae"
+   ],
+   "a": 1,
+   "why": "Tteokguk is the classic dish of Seollal.",
+   "lvl": "hard",
+   "img": "Tteokguk"
+  },
+  {
+   "q": "In which Scottish town do people swing giant fireballs at Hogmanay?",
+   "opts": [
+    "Stonehaven",
+    "Inverness",
+    "Oban",
+    "Perth"
+   ],
+   "a": 0,
+   "why": "The Stonehaven Fireballs parade is held at midnight.",
+   "lvl": "hard",
+   "img": "Stonehaven"
+  },
+  {
+   "q": "Which uninhabited US island is among the last places to see the new year?",
+   "opts": [
+    "Baker Island",
+    "Easter Island",
+    "Wake Island",
+    "Guam"
+   ],
+   "a": 0,
+   "why": "Baker Island lies in the UTC−12 time zone.",
+   "lvl": "expert",
+   "img": "Baker Island"
+  },
+  {
+   "q": "In Scottish 'first-footing', what has the first guest traditionally brought?",
+   "opts": [
+    "A lump of coal",
+    "A pair of shoes",
+    "A mirror",
+    "A key"
+   ],
+   "a": 0,
+   "why": "Coal stood for warmth in the year ahead.",
+   "lvl": "expert",
+   "img": "Coal"
+  },
+  {
+   "q": "The Nowruz 'Haft-sin' table has seven items starting with which letter?",
+   "opts": [
+    "A",
+    "K",
+    "S",
+    "N"
+   ],
+   "a": 2,
+   "why": "In Persian, 'haft' means seven and 'sin' is the letter S.",
+   "lvl": "expert",
+   "img": "Samanu"
+  },
+  {
+   "q": "Which Roman leader introduced a calendar with a leap year every four years?",
+   "opts": [
+    "Augustus",
+    "Julius Caesar",
+    "Nero",
+    "Constantine"
+   ],
+   "a": 1,
+   "why": "The Julian calendar took effect in 45 BC.",
+   "lvl": "expert",
+   "img": "Julian calendar",
+   "bubble_reveal": "Happy New Year, expert!"
+  }
+ ],
+ "reel_picks": [
+  0,
+  10,
+  21,
+  27
+ ],
+ "carousel_picks": [
+  1,
+  5,
+  11,
+  16,
+  23
+ ],
+ "story_pick": 3
+}

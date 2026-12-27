@@ -1,0 +1,451 @@
+{
+ "screen_title": "HANGİSİ DAHA PAHALI?",
+ "intro_bubble": "Cüzdanını sıkı tut, fiyatlar şaşırtacak!",
+ "section_bubbles": {
+  "easy": "Önce kuyumcu vitrini!",
+  "medium": "Tarihin en pahalı alışverişleri...",
+  "hard": "Açık artırma rekorları!",
+  "expert": "Milyon dolarlık sorular!"
+ },
+ "score_labels": [
+  "İndirim avcısı",
+  "Akıllı alışverişçi",
+  "Fiyat dedektifi!",
+  "Açık artırma uzmanı!"
+ ],
+ "youtube_title": "Hangisi Daha Pahalı? Şaşırtan Fiyat Karşılaştırmaları 💰",
+ "youtube_intro": "Safrandan havyara, Alaska'nın satışından rekor kıran orkinosa! Tarihteki şaşırtıcı fiyatlar ve değerli şeyler üzerine 30 soru.",
+ "tags": [
+  "quiz",
+  "hangisi daha pahalı",
+  "fiyat testi",
+  "en pahalı",
+  "açık artırma",
+  "altın",
+  "genel kültür",
+  "ilginç bilgiler",
+  "bilgi yarışması",
+  "tarih"
+ ],
+ "thumb_top": "HANGİSİ PAHALI?",
+ "thumb_badge": "FİYATLAR ŞAŞIRTACAK",
+ "thumb_img": "Fabergé egg",
+ "reel_caption": "Sence hangisi daha pahalı? Cevabını yorumlara yaz 💰 #quiz #hangisidahapahalı #ilginçbilgiler #genelkültür",
+ "carousel_caption": "Kaydır, tahmin et, son sayfada kontrol et! 💰 #quiz #fiyat #enpahalı #genelkültür",
+ "questions": [
+  {
+   "q": "Gramı en pahalı olan metal hangisidir?",
+   "opts": [
+    "Gümüş",
+    "Bakır",
+    "Altın",
+    "Demir"
+   ],
+   "a": 2,
+   "why": "Altının gramı, gümüşün gramından onlarca kat pahalıdır.",
+   "lvl": "easy",
+   "img": "Gold bar",
+   "bubble_ask": "Isınma turu kuyumcuda!",
+   "bubble_reveal": "Altın her zaman altın!"
+  },
+  {
+   "q": "Saf altın kaç ayar olarak ifade edilir?",
+   "opts": [
+    "14",
+    "18",
+    "22",
+    "24"
+   ],
+   "a": 3,
+   "why": "24 ayar saf altındır; 22 ayarda 24 parçadan 22'si altındır.",
+   "lvl": "easy",
+   "img": "Gold nugget"
+  },
+  {
+   "q": "Dünyanın en pahalı baharatı olarak bilinen hangisidir?",
+   "opts": [
+    "Karabiber",
+    "Tarçın",
+    "Safran",
+    "Kimyon"
+   ],
+   "a": 2,
+   "why": "Safran, çiçeklerin tepeciklerinin elle toplanmasıyla elde edilir.",
+   "lvl": "easy",
+   "img": "Saffron"
+  },
+  {
+   "q": "Mersin balığı yumurtasından yapılan pahalı lezzetin adı nedir?",
+   "opts": [
+    "Havyar",
+    "Lakerda",
+    "Çiroz",
+    "Tarama"
+   ],
+   "a": 0,
+   "why": "Havyar, en pahalı deniz ürünlerinden biridir.",
+   "lvl": "easy",
+   "img": "Caviar"
+  },
+  {
+   "q": "Elmas hangi elementin kristal yapısından oluşur?",
+   "opts": [
+    "Silisyum",
+    "Karbon",
+    "Kalsiyum",
+    "Demir"
+   ],
+   "a": 1,
+   "why": "Elmas da grafit de saf karbondur; fark atomların dizilişindedir.",
+   "lvl": "easy",
+   "img": "Diamond"
+  },
+  {
+   "q": "Kuyumcuda satılan 'çeyrek', 'yarım' ve 'tam' nedir?",
+   "opts": [
+    "Gümüş bilezik",
+    "Altın para",
+    "Pırlanta yüzük",
+    "İnci kolye"
+   ],
+   "a": 1,
+   "why": "Bunlar Cumhuriyet altını türleridir.",
+   "lvl": "easy",
+   "img": "Gold coin"
+  },
+  {
+   "q": "Yer altından çıkarılan ve 'kara altın' denen kaynak hangisidir?",
+   "opts": [
+    "Kömür",
+    "Petrol",
+    "Bor",
+    "Demir"
+   ],
+   "a": 1,
+   "why": "Petrole değerinden ve renginden dolayı kara altın denir.",
+   "lvl": "easy",
+   "img": "Pumpjack"
+  },
+  {
+   "q": "2010'da 10.000 bitcoin karşılığında ne satın alındı?",
+   "opts": [
+    "Bir araba",
+    "İki pizza",
+    "Bir ev",
+    "Bir telefon"
+   ],
+   "a": 1,
+   "why": "22 Mayıs 2010'daki bu alışveriş 'Bitcoin Pizza Günü' olarak anılır.",
+   "lvl": "easy",
+   "img": "Pizza",
+   "bubble_reveal": "Tarihin en pahalı pizzası olabilir!"
+  },
+  {
+   "q": "Hangisi bir değerli taş değildir?",
+   "opts": [
+    "Yakut",
+    "Zümrüt",
+    "Safir",
+    "Granit"
+   ],
+   "a": 3,
+   "why": "Granit, yapılarda kullanılan sıradan bir kayaçtır.",
+   "lvl": "easy",
+   "img": "Granite"
+  },
+  {
+   "q": "Smithsonian'da sergilenen ünlü Hope Elması hangi renktedir?",
+   "opts": [
+    "Kırmızı",
+    "Mavi",
+    "Yeşil",
+    "Sarı"
+   ],
+   "a": 1,
+   "why": "Hope Elması koyu mavi rengiyle ünlüdür.",
+   "lvl": "easy",
+   "img": "Hope Diamond"
+  },
+  {
+   "q": "Safrandan sonra en pahalı baharat olarak bilinen hangisidir?",
+   "opts": [
+    "Vanilya",
+    "Zencefil",
+    "Kekik",
+    "Pul biber"
+   ],
+   "a": 0,
+   "why": "Vanilya orkidesi elle tozlaştırılır, bu da fiyatını artırır.",
+   "lvl": "medium",
+   "img": "Vanilla planifolia"
+  },
+  {
+   "q": "17. yüzyıl Hollanda'sında soğanları ev fiyatına satılan çiçek hangisi?",
+   "opts": [
+    "Gül",
+    "Lale",
+    "Orkide",
+    "Sümbül"
+   ],
+   "a": 1,
+   "why": "Bu döneme 'Lale Çılgınlığı' denir.",
+   "lvl": "medium",
+   "img": "Tulip mania",
+   "fact": "Lale Hollanda'ya Osmanlı'dan ulaştı; Avrupa dillerindeki 'tulip' adı Türkçe 'tülbent'ten gelir.",
+   "bubble_reveal": "Bir çiçek bir eve bedel!"
+  },
+  {
+   "q": "Ünlü mücevherli Fabergé yumurtaları hangi ülkenin çarları için yapıldı?",
+   "opts": [
+    "Rusya",
+    "Fransa",
+    "Avusturya",
+    "İngiltere"
+   ],
+   "a": 0,
+   "why": "Yumurtalar Rus çarlarının Paskalya hediyeleriydi.",
+   "lvl": "medium",
+   "img": "Fabergé egg"
+  },
+  {
+   "q": "ABD, 1867'de Alaska'yı Rusya'dan kaç dolara satın aldı?",
+   "opts": [
+    "7,2 milyon",
+    "72 milyon",
+    "720 milyon",
+    "7,2 milyar"
+   ],
+   "a": 0,
+   "why": "Alaska 7,2 milyon dolara satıldı.",
+   "lvl": "medium",
+   "img": "Alaska Purchase",
+   "fact": "Bu fiyatla Alaska'nın kilometrekaresi yaklaşık 5 dolara satılmış oldu."
+  },
+  {
+   "q": "Misk kedisinin sindiriminden geçen çekirdeklerle yapılan pahalı kahve?",
+   "opts": [
+    "Espresso",
+    "Kopi luwak",
+    "Mokka",
+    "Türk kahvesi"
+   ],
+   "a": 1,
+   "why": "Kopi luwak, dünyanın en pahalı kahvelerinden sayılır.",
+   "lvl": "medium",
+   "img": "Asian palm civet"
+  },
+  {
+   "q": "İtalya'nın Alba bölgesiyle ünlü, kilosu servet değerindeki mantar?",
+   "opts": [
+    "Beyaz trüf",
+    "İstiridye mantarı",
+    "Kuzu göbeği",
+    "Kültür mantarı"
+   ],
+   "a": 0,
+   "why": "Beyaz trüf neredeyse hiç yetiştirilemez; toprak altından köpeklerle bulunur.",
+   "lvl": "medium",
+   "img": "Tuber magnatum"
+  },
+  {
+   "q": "Baltık kıyılarında bolca bulunan ve 'Baltık altını' denen fosil reçine?",
+   "opts": [
+    "Kehribar",
+    "Akik",
+    "Firuze",
+    "Mercan"
+   ],
+   "a": 0,
+   "why": "Kehribar, milyonlarca yıllık ağaç reçinesinin taşlaşmasıdır.",
+   "lvl": "medium",
+   "img": "Baltic amber"
+  },
+  {
+   "q": "Değerli taşlarda kullanılan 1 karat kaç grama eşittir?",
+   "opts": [
+    "0,2 gram",
+    "1 gram",
+    "2 gram",
+    "5 gram"
+   ],
+   "a": 0,
+   "why": "1 karat 200 miligramdır.",
+   "lvl": "medium",
+   "img": "Brilliant (diamond cut)"
+  },
+  {
+   "q": "Antik çağda çok pahalı olan 'Tyros moru' boyası hangi canlıdan elde edilirdi?",
+   "opts": [
+    "Deniz salyangozu",
+    "Ahtapot",
+    "Böcek",
+    "Mürekkep balığı"
+   ],
+   "a": 0,
+   "why": "Binlerce deniz salyangozundan çok az boya çıkardı.",
+   "lvl": "medium",
+   "img": "Bolinus brandaris"
+  },
+  {
+   "q": "ABD, 1803'te Louisiana'yı Fransa'dan kaç dolara satın aldı?",
+   "opts": [
+    "1,5 milyon",
+    "15 milyon",
+    "150 milyon",
+    "1,5 milyar"
+   ],
+   "a": 1,
+   "why": "Louisiana Satın Alımı ile ABD'nin yüzölçümü neredeyse iki katına çıktı.",
+   "lvl": "medium",
+   "img": "Louisiana Purchase"
+  },
+  {
+   "q": "19. yüzyılın ortalarında altından bile pahalı olan metal hangisidir?",
+   "opts": [
+    "Bakır",
+    "Alüminyum",
+    "Kurşun",
+    "Çinko"
+   ],
+   "a": 1,
+   "why": "Alüminyumu cevherden ayırmak o dönemde çok zordu.",
+   "lvl": "hard",
+   "img": "Aluminium",
+   "bubble_ask": "Bu soru şaşırtacak!",
+   "fact": "III. Napolyon'un en önemli konuklarına alüminyum çatal bıçak sunduğu anlatılır."
+  },
+  {
+   "q": "Hangisinin bir kilogramı genellikle en pahalıdır?",
+   "opts": [
+    "Safran",
+    "Altın",
+    "Vanilya",
+    "Havyar"
+   ],
+   "a": 1,
+   "why": "Safran pahalıdır ama bir kilo altın çok daha fazla eder.",
+   "lvl": "hard",
+   "img": "Bullion"
+  },
+  {
+   "q": "Ocak 2019'da Tokyo'da 333 milyon yene satılan balık hangisidir?",
+   "opts": [
+    "Somon",
+    "Mavi yüzgeçli orkinos",
+    "Kılıç balığı",
+    "Yılan balığı"
+   ],
+   "a": 1,
+   "why": "278 kiloluk orkinos, yılın ilk mezatında rekor fiyata satıldı.",
+   "lvl": "hard",
+   "img": "Pacific bluefin tuna"
+  },
+  {
+   "q": "2019'da bir çifti 5 milyon yene satılan ünlü Japon meyvesi?",
+   "opts": [
+    "Yubari kavunu",
+    "Fuji elması",
+    "Densuke karpuzu",
+    "Ruby Roman üzümü"
+   ],
+   "a": 0,
+   "why": "Yubari kavunlarının ilk hasadı her yıl açık artırmaya çıkar.",
+   "lvl": "hard",
+   "img": "Yubari King"
+  },
+  {
+   "q": "1997'de 8,4 milyon dolara satılan ünlü T. rex fosilinin adı nedir?",
+   "opts": [
+    "Sue",
+    "Stan",
+    "Lucy",
+    "Rex"
+   ],
+   "a": 0,
+   "why": "Sue'yu açık artırmada Chicago'daki Field Müzesi aldı.",
+   "lvl": "hard",
+   "img": "Sue (dinosaur)"
+  },
+  {
+   "q": "Klasik Monopoly'nin İngiliz sürümünde en pahalı arsa hangisidir?",
+   "opts": [
+    "Park Lane",
+    "Mayfair",
+    "Oxford Street",
+    "Piccadilly"
+   ],
+   "a": 1,
+   "why": "Mayfair en pahalısı, Park Lane ikincisidir.",
+   "lvl": "hard",
+   "img": "Mayfair"
+  },
+  {
+   "q": "2021'de 8,3 milyon dolara satılan tek bir pul hangi ülkenindir?",
+   "opts": [
+    "İngiliz Guyanası",
+    "Mauritius",
+    "İsveç",
+    "Hawaii"
+   ],
+   "a": 0,
+   "why": "1856 tarihli '1 sent macenta' dünyanın en ünlü pullarındandır.",
+   "lvl": "expert",
+   "img": "British Guiana 1c magenta",
+   "fact": "Bu pul 1856'da basıldı ve günümüze ulaşan bilinen tek örneğidir."
+  },
+  {
+   "q": "Eşek sütünden yapılan ve en pahalı peynirlerden sayılan 'Pule' hangi ülkenin?",
+   "opts": [
+    "Sırbistan",
+    "İtalya",
+    "Fransa",
+    "Yunanistan"
+   ],
+   "a": 0,
+   "why": "Pule, Sırbistan'daki Zasavica doğa koruma alanında üretilir.",
+   "lvl": "expert",
+   "img": "Pule cheese"
+  },
+  {
+   "q": "Lale Çılgınlığı'nın en ünlü ve en pahalı lale çeşidi hangisidir?",
+   "opts": [
+    "Semper Augustus",
+    "Kara Lale",
+    "Papağan Lale",
+    "Darwin Melezi"
+   ],
+   "a": 0,
+   "why": "Kırmızı-beyaz alevli desenli bu çeşit servet değerindeydi.",
+   "lvl": "expert",
+   "img": "Semper Augustus"
+  },
+  {
+   "q": "Bill Gates'in 1994'te 30,8 milyon dolara aldığı Leonardo defteri?",
+   "opts": [
+    "Codex Leicester",
+    "Codex Atlanticus",
+    "Codex Arundel",
+    "Codex Madrid"
+   ],
+   "a": 0,
+   "why": "Codex Leicester, Leonardo'nun su ve astronomi notlarını içerir.",
+   "lvl": "expert",
+   "img": "Codex Leicester",
+   "bubble_reveal": "Milyon dolarlık soruyu bildin!"
+  }
+ ],
+ "reel_picks": [
+  7,
+  13,
+  20,
+  22
+ ],
+ "carousel_picks": [
+  2,
+  9,
+  14,
+  21,
+  25
+ ],
+ "story_pick": 0
+}

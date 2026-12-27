@@ -1,0 +1,319 @@
+{
+ "screen_title": "AFGANİSTAN TESTİ",
+ "intro_bubble": "Ülkeler Serisi başlıyor: Hindukuş'a gidiyoruz!",
+ "section_bubbles": {
+  "easy": "Önce temel bilgiler!",
+  "medium": "İpek Yolu'nda yolculuk...",
+  "hard": "Hanedanlar ve anıtlar!",
+  "expert": "Sadece gerçek gezginler!"
+ },
+ "score_labels": [
+  "Haritayı bir aç derim",
+  "Yolcu",
+  "Kervan başı!",
+  "Afganistan uzmanı!"
+ ],
+ "youtube_title": "Afganistan Testi: Hindukuş'un Ülkesi 🏔️ | Ülkeler Serisi #1",
+ "youtube_intro": "Ülkeler Serisi Afganistan ile başlıyor! Coğrafyası, tarihi, mutfağı ve kültürüyle 20 soru. Skorunu yorumlara yaz!",
+ "tags": [
+  "quiz",
+  "afganistan",
+  "afganistan testi",
+  "ülkeler serisi",
+  "coğrafya testi",
+  "hindukuş",
+  "ipek yolu",
+  "genel kültür",
+  "bilgi yarışması",
+  "dünya ülkeleri"
+ ],
+ "thumb_top": "AFGANİSTAN",
+ "thumb_badge": "KAÇINI BİLİRSİN?",
+ "thumb_img": "Band-e Amir National Park",
+ "reel_caption": "Afganistan'ı ne kadar tanıyorsun? Cevabını yorumlara yaz 🏔️ #quiz #afganistan #ülkelerserisi #coğrafya",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🏔️ #quiz #afganistan #coğrafya #dünya",
+ "questions": [
+  {
+   "q": "Afganistan'ın başkenti hangi şehirdir?",
+   "opts": [
+    "Kandahar",
+    "Herat",
+    "Kabil",
+    "Mezar-ı Şerif"
+   ],
+   "a": 2,
+   "why": "Kabil, ülkenin en kalabalık şehri ve başkentidir.",
+   "lvl": "easy",
+   "img": "Darul Aman Palace",
+   "bubble_ask": "İlk soru başkentten!",
+   "bubble_reveal": "Yolculuk Kabil'den başladı!"
+  },
+  {
+   "q": "Kandahar şehri hangi meyvesiyle ünlüdür?",
+   "opts": [
+    "Ananas",
+    "Nar",
+    "Muz",
+    "Kivi"
+   ],
+   "a": 1,
+   "why": "Kandahar narları iri ve sulu olmalarıyla tanınır.",
+   "lvl": "easy",
+   "img": "Pomegranate"
+  },
+  {
+   "q": "Afganistan'ın ortasından geçen büyük sıradağlar hangisidir?",
+   "opts": [
+    "Alpler",
+    "Kafkaslar",
+    "Hindukuş",
+    "And Dağları"
+   ],
+   "a": 2,
+   "why": "Hindukuş, ülkeyi kuzeydoğudan güneybatıya doğru keser.",
+   "lvl": "easy",
+   "img": "Hindu Kush",
+   "fact": "Afganistan'ın en yüksek dağı Noşak (yaklaşık 7.492 m) Hindukuş üzerindedir."
+  },
+  {
+   "q": "Afganistan'ın para birimi hangisidir?",
+   "opts": [
+    "Rupi",
+    "Afgani",
+    "Tenge",
+    "Riyal"
+   ],
+   "a": 1,
+   "why": "Ülkenin para birimi afganidir.",
+   "lvl": "easy",
+   "img": "Afghan afghani"
+  },
+  {
+   "q": "Uzun ve ipeksi tüyleriyle bilinen 'Afgan tazısı' ne tür bir hayvandır?",
+   "opts": [
+    "Kedi",
+    "At",
+    "Köpek",
+    "Keçi"
+   ],
+   "a": 2,
+   "why": "Afgan tazısı, dağlarda avcılık için yetiştirilmiş bir köpek ırkıdır.",
+   "lvl": "easy",
+   "img": "Afghan Hound"
+  },
+  {
+   "q": "Havuç ve kuru üzümle yapılan Afgan ulusal yemeği hangisidir?",
+   "opts": [
+    "Paella",
+    "Kabili pilavı",
+    "Risotto",
+    "Biryani"
+   ],
+   "a": 1,
+   "why": "Kabili pilavı, ülkenin ulusal yemeği sayılır.",
+   "lvl": "easy",
+   "img": "Kabuli palaw",
+   "bubble_reveal": "Afiyet olsun!"
+  },
+  {
+   "q": "Hangisi Afganistan'ın komşularından biri değildir?",
+   "opts": [
+    "İran",
+    "Pakistan",
+    "Özbekistan",
+    "Kazakistan"
+   ],
+   "a": 3,
+   "why": "Kazakistan ile Afganistan arasında Özbekistan ve Türkmenistan vardır.",
+   "lvl": "easy",
+   "img": "Flag of Kazakhstan"
+  },
+  {
+   "q": "Türk edebiyatının büyük şairi Ali Şir Nevâî hangi şehirde doğdu?",
+   "opts": [
+    "Semerkant",
+    "Buhara",
+    "Herat",
+    "Taşkent"
+   ],
+   "a": 2,
+   "why": "Nevâî 1441'de Herat'ta doğdu ve hayatını orada geçirdi.",
+   "lvl": "medium",
+   "img": "Herat Citadel"
+  },
+  {
+   "q": "Afganistan'ın ilk milli parkı olan, turkuaz gölleriyle ünlü yer?",
+   "opts": [
+    "Bend-i Emir",
+    "Vahan",
+    "Salang",
+    "Pamir"
+   ],
+   "a": 0,
+   "why": "Bamyan'daki Bend-i Emir 2009'da milli park ilan edildi.",
+   "lvl": "medium",
+   "img": "Band-e Amir National Park",
+   "fact": "Bend-i Emir'in altı gölü, doğal traverten setlerle birbirinden ayrılır."
+  },
+  {
+   "q": "Babür İmparatorluğu'nun kurucusu Babür Şah'ın mezarı hangi şehirdedir?",
+   "opts": [
+    "Delhi",
+    "Agra",
+    "Kabil",
+    "Semerkant"
+   ],
+   "a": 2,
+   "why": "Önce Agra'ya gömüldü, sonra vasiyeti üzerine Kabil'e taşındı.",
+   "lvl": "medium",
+   "img": "Gardens of Babur"
+  },
+  {
+   "q": "Afganistan'ın kuzey sınırının bir bölümünü oluşturan büyük nehir?",
+   "opts": [
+    "İndus",
+    "Amu Derya (Ceyhun)",
+    "Dicle",
+    "Volga"
+   ],
+   "a": 1,
+   "why": "Amu Derya, Afganistan ile Tacikistan, Özbekistan arasında sınır çizer.",
+   "lvl": "medium",
+   "img": "Amu Darya"
+  },
+  {
+   "q": "Türk hükümdarı Sultan Mahmud'un (998-1030) başkenti olan Afgan şehri?",
+   "opts": [
+    "Gazne",
+    "Merv",
+    "Nişabur",
+    "Belh"
+   ],
+   "a": 0,
+   "why": "Gazneli Devleti'nin başkenti bugünkü Afganistan'daki Gazne'ydi.",
+   "lvl": "medium",
+   "img": "Minarets of Ghazni"
+  },
+  {
+   "q": "Afgan mutfağındaki 'mantu' nasıl bir yemektir?",
+   "opts": [
+    "Bir çorba",
+    "Mantıya benzer hamur işi",
+    "Bir tatlı",
+    "Bir ekmek türü"
+   ],
+   "a": 1,
+   "why": "Mantu, kıymalı ve buharda pişen iri bir mantıdır.",
+   "lvl": "medium",
+   "img": "Manti (food)"
+  },
+  {
+   "q": "Ücra bir vadideki 65 metrelik Cam Minaresi'ni hangi hanedan yaptırdı?",
+   "opts": [
+    "Gurlular",
+    "Timurlular",
+    "Babürlüler",
+    "Safeviler"
+   ],
+   "a": 0,
+   "why": "Minare 12. yüzyılda Gurlular döneminde yapıldı.",
+   "lvl": "hard",
+   "img": "Minaret of Jam",
+   "bubble_ask": "Zorluk tırmanıyor, tıpkı minare gibi!"
+  },
+  {
+   "q": "Tarihî Hayber Geçidi Afganistan'ı hangi ülkeye bağlar?",
+   "opts": [
+    "İran",
+    "Pakistan",
+    "Tacikistan",
+    "Çin"
+   ],
+   "a": 1,
+   "why": "Hayber Geçidi, Kabil ile Peşaver arasındaki yolun üzerindedir.",
+   "lvl": "hard",
+   "img": "Khyber Pass"
+  },
+  {
+   "q": "Modern Afganistan'ın temelini 1747'de atan hükümdar kimdir?",
+   "opts": [
+    "Nadir Şah",
+    "Babür Şah",
+    "Ahmed Şah Dürrani",
+    "Timur"
+   ],
+   "a": 2,
+   "why": "Ahmed Şah Dürrani, Kandahar merkezli Dürrani Devleti'ni kurdu.",
+   "lvl": "hard",
+   "img": "Mausoleum of Ahmad Shah Durrani"
+  },
+  {
+   "q": "Afganistan'ın Badahşan bölgesi binlerce yıldır hangi mavi taşla ünlüdür?",
+   "opts": [
+    "Yeşim",
+    "Lapis lazuli",
+    "Kehribar",
+    "Opal"
+   ],
+   "a": 1,
+   "why": "Badahşan'daki lapis madenleri dünyanın en eskilerindendir.",
+   "lvl": "hard",
+   "img": "Lapis lazuli",
+   "fact": "Badahşan lapisi antik çağda Mısır'a ve Mezopotamya'ya kadar taşındı."
+  },
+  {
+   "q": "Herat'taki Musalla Külliyesi minareleri hangi hanedan dönemindendir?",
+   "opts": [
+    "Selçuklular",
+    "Timurlular",
+    "Osmanlılar",
+    "Gazneliler"
+   ],
+   "a": 1,
+   "why": "Külliye, 15. yüzyılda Timurlu kraliçesi Gevher Şad döneminde yapıldı.",
+   "lvl": "expert",
+   "img": "Musalla Complex"
+  },
+  {
+   "q": "Afganistan'ın ulusal çalgısı sayılan telli çalgı hangisidir?",
+   "opts": [
+    "Bağlama",
+    "Sitar",
+    "Rübab",
+    "Ud"
+   ],
+   "a": 2,
+   "why": "Rübab, 'çalgıların aslanı' olarak da anılır.",
+   "lvl": "expert",
+   "img": "Rubab (instrument)"
+  },
+  {
+   "q": "Afganistan'ın dar Vahan Koridoru onu hangi ülkeyle sınır yapar?",
+   "opts": [
+    "Hindistan",
+    "Çin",
+    "Kırgızistan",
+    "Rusya"
+   ],
+   "a": 1,
+   "why": "Vahan Koridoru'nun doğu ucu Çin sınırına ulaşır.",
+   "lvl": "expert",
+   "img": "Wakhan Corridor",
+   "bubble_reveal": "Haritanın en ince köşesini bildin!"
+  }
+ ],
+ "reel_picks": [
+  1,
+  5,
+  13,
+  19
+ ],
+ "carousel_picks": [
+  0,
+  4,
+  8,
+  14,
+  17
+ ],
+ "story_pick": 2
+}

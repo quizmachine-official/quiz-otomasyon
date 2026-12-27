@@ -1,0 +1,319 @@
+{
+ "screen_title": "AFGHANISTAN QUIZ",
+ "intro_bubble": "Countries Series begins: welcome to the Hindu Kush!",
+ "section_bubbles": {
+  "easy": "Base camp: the basics!",
+  "medium": "Along the Silk Road...",
+  "hard": "Empires and monuments!",
+  "expert": "Only true explorers!"
+ },
+ "score_labels": [
+  "Grab an atlas",
+  "Traveller",
+  "Caravan leader!",
+  "Afghanistan expert!"
+ ],
+ "youtube_title": "Afghanistan Quiz: Land of the Hindu Kush 🏔️ | Countries Series #1",
+ "youtube_intro": "Our Countries Series starts with Afghanistan! 20 questions on its geography, history, food and culture. How many can you get?",
+ "tags": [
+  "quiz",
+  "afghanistan",
+  "afghanistan quiz",
+  "countries series",
+  "geography quiz",
+  "hindu kush",
+  "silk road",
+  "trivia",
+  "general knowledge",
+  "world countries"
+ ],
+ "thumb_top": "AFGHANISTAN",
+ "thumb_badge": "HOW MANY CAN YOU GET?",
+ "thumb_img": "Minaret of Jam",
+ "reel_caption": "How well do you know Afghanistan? Answer in the comments 🏔️ #quiz #afghanistan #geography #trivia",
+ "carousel_caption": "Swipe, answer, check the last page! 🏔️ #quiz #afghanistan #countries #trivia",
+ "questions": [
+  {
+   "q": "What is the capital of Afghanistan?",
+   "opts": [
+    "Kandahar",
+    "Kabul",
+    "Herat",
+    "Mazar-i-Sharif"
+   ],
+   "a": 1,
+   "why": "Kabul is the capital and largest city.",
+   "lvl": "easy",
+   "img": "Darul Aman Palace",
+   "bubble_ask": "Our first country, first question!",
+   "bubble_reveal": "Off to a flying start!"
+  },
+  {
+   "q": "The Afghan Hound dog breed is best known for what?",
+   "opts": [
+    "Short spotted fur",
+    "A long silky coat",
+    "Webbed feet",
+    "A curled tail only"
+   ],
+   "a": 1,
+   "why": "It was bred for hunting in cold mountains.",
+   "lvl": "easy",
+   "img": "Afghan Hound"
+  },
+  {
+   "q": "Which of these countries borders Afghanistan?",
+   "opts": [
+    "Turkey",
+    "Iran",
+    "Kazakhstan",
+    "Mongolia"
+   ],
+   "a": 1,
+   "why": "Iran lies along Afghanistan's western border.",
+   "lvl": "easy",
+   "img": "Flag of Iran"
+  },
+  {
+   "q": "Which mountain range dominates central Afghanistan?",
+   "opts": [
+    "Himalayas",
+    "Alps",
+    "Hindu Kush",
+    "Urals"
+   ],
+   "a": 2,
+   "why": "The Hindu Kush runs across the middle of the country.",
+   "lvl": "easy",
+   "img": "Hindu Kush"
+  },
+  {
+   "q": "The city of Kandahar is famous for which fruit?",
+   "opts": [
+    "Pomegranates",
+    "Pineapples",
+    "Bananas",
+    "Coconuts"
+   ],
+   "a": 0,
+   "why": "Kandahar pomegranates are prized for their size and juice.",
+   "lvl": "easy",
+   "img": "Pomegranate"
+  },
+  {
+   "q": "What is the currency of Afghanistan?",
+   "opts": [
+    "Rupee",
+    "Afghani",
+    "Dinar",
+    "Som"
+   ],
+   "a": 1,
+   "why": "The afghani is the national currency.",
+   "lvl": "easy",
+   "img": "Afghan afghani"
+  },
+  {
+   "q": "Kabuli palaw, the national dish, is mainly based on what?",
+   "opts": [
+    "Noodles",
+    "Rice",
+    "Potatoes",
+    "Bread"
+   ],
+   "a": 1,
+   "why": "It is rice with lamb, carrots and raisins.",
+   "lvl": "easy",
+   "img": "Kabuli palaw",
+   "bubble_reveal": "Rice to meet you!"
+  },
+  {
+   "q": "Which deep-blue stone has been mined in Badakhshan for thousands of years?",
+   "opts": [
+    "Sapphire",
+    "Lapis lazuli",
+    "Turquoise",
+    "Opal"
+   ],
+   "a": 1,
+   "why": "Badakhshan's lapis mines are among the oldest on Earth.",
+   "lvl": "medium",
+   "img": "Lapis lazuli",
+   "fact": "Lapis from Badakhshan reached ancient Egypt and Mesopotamia thousands of years ago."
+  },
+  {
+   "q": "The historic Khyber Pass links Afghanistan with which country?",
+   "opts": [
+    "Iran",
+    "Pakistan",
+    "Tajikistan",
+    "China"
+   ],
+   "a": 1,
+   "why": "The pass lies on the road from Kabul to Peshawar.",
+   "lvl": "medium",
+   "img": "Khyber Pass"
+  },
+  {
+   "q": "Babur, buried in Kabul's Bagh-e Babur, founded which empire?",
+   "opts": [
+    "Ottoman",
+    "Safavid",
+    "Mughal",
+    "Seljuk"
+   ],
+   "a": 2,
+   "why": "Babur founded the Mughal Empire in India in 1526.",
+   "lvl": "medium",
+   "img": "Gardens of Babur"
+  },
+  {
+   "q": "Band-e Amir, famous for turquoise lakes, became what in 2009?",
+   "opts": [
+    "A UNESCO city",
+    "The first national park",
+    "A ski resort",
+    "A capital city"
+   ],
+   "a": 1,
+   "why": "It became Afghanistan's first national park.",
+   "lvl": "medium",
+   "img": "Band-e Amir National Park"
+  },
+  {
+   "q": "Ancient Greeks knew the Amu Darya river by which name?",
+   "opts": [
+    "Oxus",
+    "Indus",
+    "Jaxartes",
+    "Tigris"
+   ],
+   "a": 0,
+   "why": "The Jaxartes was the Greek name for the Syr Darya.",
+   "lvl": "medium",
+   "img": "Amu Darya"
+  },
+  {
+   "q": "In Afghan cuisine, what are 'mantu'?",
+   "opts": [
+    "Steamed dumplings",
+    "Fried fish",
+    "Sweet pastries",
+    "Flatbreads"
+   ],
+   "a": 0,
+   "why": "Mantu are meat-filled dumplings topped with yogurt.",
+   "lvl": "medium",
+   "img": "Manti (food)"
+  },
+  {
+   "q": "Which dynasty built the 65-metre Minaret of Jam?",
+   "opts": [
+    "Ghurid",
+    "Timurid",
+    "Mughal",
+    "Abbasid"
+   ],
+   "a": 0,
+   "why": "It was built in the 12th century under the Ghurids.",
+   "lvl": "hard",
+   "img": "Minaret of Jam",
+   "bubble_ask": "Climbing higher, like the minaret!"
+  },
+  {
+   "q": "In 1747, who founded the empire seen as the start of modern Afghanistan?",
+   "opts": [
+    "Nader Shah",
+    "Ahmad Shah Durrani",
+    "Babur",
+    "Tamerlane"
+   ],
+   "a": 1,
+   "why": "He founded the Durrani Empire, centred on Kandahar.",
+   "lvl": "hard",
+   "img": "Mausoleum of Ahmad Shah Durrani"
+  },
+  {
+   "q": "Which great poet and patron of the Timurid era was born in Herat in 1441?",
+   "opts": [
+    "Rumi",
+    "Hafez",
+    "Ali-Shir Nava'i",
+    "Omar Khayyam"
+   ],
+   "a": 2,
+   "why": "Nava'i wrote mainly in Chagatai Turkic and lived in Herat.",
+   "lvl": "hard",
+   "img": "Herat Citadel"
+  },
+  {
+   "q": "Which Afghan city was the capital of Sultan Mahmud's empire around 1000 AD?",
+   "opts": [
+    "Ghazni",
+    "Balkh",
+    "Merv",
+    "Bukhara"
+   ],
+   "a": 0,
+   "why": "Ghazni was the capital of the Ghaznavid Empire.",
+   "lvl": "hard",
+   "img": "Minarets of Ghazni",
+   "fact": "Under Mahmud of Ghazni (998–1030), Ghazni became a major centre of art and learning."
+  },
+  {
+   "q": "Which lute-like instrument is seen as Afghanistan's national instrument?",
+   "opts": [
+    "Sitar",
+    "Rubab",
+    "Oud",
+    "Balalaika"
+   ],
+   "a": 1,
+   "why": "The rubab is called the 'lion of instruments'.",
+   "lvl": "expert",
+   "img": "Rubab (instrument)"
+  },
+  {
+   "q": "The narrow Wakhan Corridor gives Afghanistan a border with which country?",
+   "opts": [
+    "India",
+    "Kyrgyzstan",
+    "China",
+    "Russia"
+   ],
+   "a": 2,
+   "why": "Its eastern tip touches China.",
+   "lvl": "expert",
+   "img": "Wakhan Corridor",
+   "fact": "The Wakhan Corridor is only about 13 km wide at its narrowest point."
+  },
+  {
+   "q": "What is the highest mountain in Afghanistan?",
+   "opts": [
+    "Noshaq",
+    "Tirich Mir",
+    "Nanga Parbat",
+    "Ismoil Somoni Peak"
+   ],
+   "a": 0,
+   "why": "Noshaq, about 7,492 m, sits on the border with Pakistan.",
+   "lvl": "expert",
+   "img": "Noshaq",
+   "bubble_reveal": "Summit reached!"
+  }
+ ],
+ "reel_picks": [
+  4,
+  9,
+  13,
+  18
+ ],
+ "carousel_picks": [
+  0,
+  3,
+  7,
+  11,
+  16
+ ],
+ "story_pick": 2
+}

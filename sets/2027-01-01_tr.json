@@ -1,0 +1,451 @@
+{
+ "screen_title": "YENİ YIL ZEKA TESTİ",
+ "intro_bubble": "Mutlu yıllar! Yeni yıla beyin jimnastiğiyle giriyoruz!",
+ "section_bubbles": {
+  "easy": "Beyin ısınıyor!",
+  "medium": "Biraz düşünmek gerekecek...",
+  "hard": "Tuzaklara dikkat!",
+  "expert": "Dahiler sahneye!"
+ },
+ "score_labels": [
+  "Kahve iç, tekrar dene",
+  "Uyanık zihin",
+  "Mantık ustası!",
+  "Yılın dahisi!"
+ ],
+ "youtube_title": "Yeni Yıla Zeka Testi: 30 Mantık Sorusu 🧩",
+ "youtube_intro": "2027'ye zihnini açarak gir! Takvim bilmeceleri, saat soruları ve klasik mantık tuzaklarıyla 30 soru. Kaçını doğru bildin?",
+ "tags": [
+  "quiz",
+  "zeka testi",
+  "mantık soruları",
+  "bilmece",
+  "yeni yıl",
+  "2027",
+  "beyin jimnastiği",
+  "matematik",
+  "bulmaca",
+  "bilgi yarışması"
+ ],
+ "thumb_top": "ZEKA TESTİ",
+ "thumb_badge": "30 MANTIK SORUSU",
+ "thumb_img": "Rubik's Cube",
+ "reel_caption": "Bu mantık sorusunu kaç saniyede çözersin? Cevabını yorumlara yaz 🧩 #quiz #zekatesti #mantık #bilmece",
+ "carousel_caption": "Kaydır, düşün, son sayfada kontrol et! 🧩 #quiz #mantıksoruları #bulmaca #2027",
+ "questions": [
+  {
+   "q": "1 Ocak 2027 Cuma'dır. Bir hafta sonra, 8 Ocak hangi gün olur?",
+   "opts": [
+    "Perşembe",
+    "Cuma",
+    "Cumartesi",
+    "Pazar"
+   ],
+   "a": 1,
+   "why": "7 gün sonra haftanın aynı günü gelir.",
+   "lvl": "easy",
+   "img": "Calendar",
+   "bubble_ask": "Yeni yılın ilk sorusu!",
+   "bubble_reveal": "Harika bir başlangıç!"
+  },
+  {
+   "q": "Standart bir oyun zarında karşılıklı yüzlerin toplamı kaçtır?",
+   "opts": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "a": 1,
+   "why": "1-6, 2-5 ve 3-4 karşılıklıdır; her çiftin toplamı 7'dir.",
+   "lvl": "easy",
+   "img": "Dice"
+  },
+  {
+   "q": "Diziyi tamamla: 3, 6, 12, 24, ?",
+   "opts": [
+    "30",
+    "36",
+    "48",
+    "52"
+   ],
+   "a": 2,
+   "why": "Her sayı bir öncekinin iki katıdır.",
+   "lvl": "easy",
+   "img": "Abacus"
+  },
+  {
+   "q": "Saat tam 3'te akrep ile yelkovan arasındaki açı kaç derecedir?",
+   "opts": [
+    "30",
+    "60",
+    "90",
+    "120"
+   ],
+   "a": 2,
+   "why": "Saatte her saat aralığı 30 derecedir; 3 aralık 90 eder.",
+   "lvl": "easy",
+   "img": "Clock face"
+  },
+  {
+   "q": "Ali Ayşe'den uzun, Ayşe Can'dan uzun. En kısa olan kimdir?",
+   "opts": [
+    "Ali",
+    "Ayşe",
+    "Can",
+    "Bilinemez"
+   ],
+   "a": 2,
+   "why": "Sıralama: Ali > Ayşe > Can.",
+   "lvl": "easy",
+   "img": "Tape measure"
+  },
+  {
+   "q": "Hangisi diğerlerinden farklıdır?",
+   "opts": [
+    "Kare",
+    "Üçgen",
+    "Daire",
+    "Küp"
+   ],
+   "a": 3,
+   "why": "Küp üç boyutlu bir cisimdir; diğerleri düz şekillerdir.",
+   "lvl": "easy",
+   "img": "Cube"
+  },
+  {
+   "q": "Bir düzine yumurtanın yarısının yarısı kaç yumurtadır?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "a": 1,
+   "why": "12'nin yarısı 6, 6'nın yarısı 3'tür.",
+   "lvl": "easy",
+   "img": "Egg carton"
+  },
+  {
+   "q": "Bir yılda kaç ay en az 28 gün çeker?",
+   "opts": [
+    "1",
+    "6",
+    "11",
+    "12"
+   ],
+   "a": 3,
+   "why": "Bütün aylar en az 28 gün sürer.",
+   "lvl": "easy",
+   "img": "Gregorian calendar",
+   "bubble_reveal": "Şubat'a haksızlık etmedin!"
+  },
+  {
+   "q": "Satranç tahtasında kaç küçük kare vardır?",
+   "opts": [
+    "36",
+    "48",
+    "64",
+    "81"
+   ],
+   "a": 2,
+   "why": "Tahta 8 × 8 = 64 karedir.",
+   "lvl": "easy",
+   "img": "Chessboard"
+  },
+  {
+   "q": "Eksik sayıyı bul: 1, 4, 9, 16, ?, 36",
+   "opts": [
+    "20",
+    "24",
+    "25",
+    "30"
+   ],
+   "a": 2,
+   "why": "Sayılar 1, 2, 3, 4, 5, 6'nın kareleridir.",
+   "lvl": "easy",
+   "img": "Square number"
+  },
+  {
+   "q": "Terazide 3 elma ile 1 kavun dengede. 2 kavun kaç elmaya denktir?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "9"
+   ],
+   "a": 2,
+   "why": "1 kavun 3 elma ederse, 2 kavun 6 elma eder.",
+   "lvl": "medium",
+   "img": "Balance scale"
+  },
+  {
+   "q": "Bir koşuda ikinci sıradaki kişiyi geçersen kaçıncı olursun?",
+   "opts": [
+    "Birinci",
+    "İkinci",
+    "Üçüncü",
+    "Sonuncu"
+   ],
+   "a": 1,
+   "why": "İkinciyi geçince onun yerine, yani ikinciliğe geçersin.",
+   "lvl": "medium",
+   "img": "Running track",
+   "bubble_reveal": "Birinci olduğunu sanan çok!"
+  },
+  {
+   "q": "Bir ipi 5 parçaya ayırmak için kaç kez kesmek gerekir?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "10"
+   ],
+   "a": 0,
+   "why": "Her kesik parça sayısını bir artırır: 4 kesik, 5 parça.",
+   "lvl": "medium",
+   "img": "Rope"
+  },
+  {
+   "q": "Bir annenin 3 kızı var; her kızın 1 erkek kardeşi var. Annenin kaç çocuğu var?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "a": 0,
+   "why": "Erkek kardeş hepsi için aynı kişidir: 3 kız + 1 oğul.",
+   "lvl": "medium",
+   "img": "Family tree"
+  },
+  {
+   "q": "3 kırmızı, 3 mavi çorap var. Aynı renk bir çift için en az kaç çorap çekilmeli?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "a": 1,
+   "why": "3 çorabın en az ikisi aynı renkte olmak zorundadır.",
+   "lvl": "medium",
+   "img": "Sock"
+  },
+  {
+   "q": "Dünden önceki gün Cuma ise, yarından sonraki gün hangisidir?",
+   "opts": [
+    "Pazartesi",
+    "Salı",
+    "Çarşamba",
+    "Perşembe"
+   ],
+   "a": 1,
+   "why": "Bugün Pazar'dır; yarından sonraki gün Salı'dır.",
+   "lvl": "medium",
+   "img": "Perpetual calendar"
+  },
+  {
+   "q": "Kare bir bahçenin her kenarında köşeler dahil 4 ağaç var. Toplam kaç ağaç?",
+   "opts": [
+    "12",
+    "14",
+    "16",
+    "8"
+   ],
+   "a": 0,
+   "why": "4 × 4 = 16, ama 4 köşe ağacı iki kez sayılır: 16 − 4 = 12.",
+   "lvl": "medium",
+   "img": "Orchard"
+  },
+  {
+   "q": "2027 yılı Romen rakamlarıyla nasıl yazılır?",
+   "opts": [
+    "MMXXVII",
+    "MMXXIIV",
+    "MMXVII",
+    "MCMXXVII"
+   ],
+   "a": 0,
+   "why": "MM = 2000, XX = 20, VII = 7.",
+   "lvl": "medium",
+   "img": "Roman numerals",
+   "fact": "Romen rakamlarında sıfır yoktur; sayılar harflerin toplanıp çıkarılmasıyla yazılır."
+  },
+  {
+   "q": "1. kattan 3. kata 40 basamak var. 1. kattan 6. kata kaç basamak çıkılır?",
+   "opts": [
+    "80",
+    "100",
+    "120",
+    "240"
+   ],
+   "a": 1,
+   "why": "1'den 3'e iki kat çıkılır (kat başı 20); 1'den 6'ya 5 kat: 100.",
+   "lvl": "medium",
+   "img": "Staircase"
+  },
+  {
+   "q": "Saat 12:00'den 14:00'e kadar yelkovan kaç derece döner?",
+   "opts": [
+    "60",
+    "360",
+    "720",
+    "1440"
+   ],
+   "a": 2,
+   "why": "Yelkovan saatte bir tam tur (360°) atar; 2 saatte 720°.",
+   "lvl": "medium",
+   "img": "Pocket watch"
+  },
+  {
+   "q": "10 m'lik kuyuda salyangoz gündüz 3 m çıkıp gece 2 m kayıyor. Kaçıncı gün çıkar?",
+   "opts": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "a": 1,
+   "why": "7 günde 7 m'ye ulaşır; 8. gün 3 m çıkıp kuyudan kurtulur.",
+   "lvl": "hard",
+   "img": "Snail",
+   "bubble_ask": "Acele etme, tuzak var!"
+  },
+  {
+   "q": "Hangisi hem 3'e hem 4'e tam bölünür?",
+   "opts": [
+    "18",
+    "20",
+    "24",
+    "30"
+   ],
+   "a": 2,
+   "why": "24 = 3 × 8 = 4 × 6; diğerleri ikisinden birine bölünmez.",
+   "lvl": "hard",
+   "img": "Divisibility rule"
+  },
+  {
+   "q": "Akrep ile yelkovan 24 saatte kaç kez üst üste gelir?",
+   "opts": [
+    "12",
+    "22",
+    "24",
+    "48"
+   ],
+   "a": 1,
+   "why": "12 saatte 11 kez çakışırlar; 24 saatte 22 kez.",
+   "lvl": "hard",
+   "img": "Grandfather clock"
+  },
+  {
+   "q": "Şubat 2028 kaç gün çeker?",
+   "opts": [
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "a": 1,
+   "why": "2028, 4'e bölünen bir artık yıldır.",
+   "lvl": "hard",
+   "img": "Leap year"
+  },
+  {
+   "q": "Kitap ve kalem 110 TL. Kitap kalemden 100 TL pahalı. Kalem kaç TL?",
+   "opts": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "a": 0,
+   "why": "Kalem 5, kitap 105 TL: toplam 110, fark 100.",
+   "lvl": "hard",
+   "img": "Pencil",
+   "fact": "Bu soruda çoğu kişi hızlıca 10 der; ama o zaman kitap 110 olur ve toplam 120'yi bulur."
+  },
+  {
+   "q": "5 makine 5 dakikada 5 ürün yapıyor. 100 makine 100 ürünü kaç dakikada yapar?",
+   "opts": [
+    "1",
+    "5",
+    "20",
+    "100"
+   ],
+   "a": 1,
+   "why": "Her makine bir ürünü 5 dakikada yapar.",
+   "lvl": "hard",
+   "img": "Assembly line"
+  },
+  {
+   "q": "Satranç tahtasında her boyuttan toplam kaç kare vardır?",
+   "opts": [
+    "64",
+    "128",
+    "204",
+    "256"
+   ],
+   "a": 2,
+   "why": "1'den 8'e kadar sayıların kareleri toplamı: 204.",
+   "lvl": "expert",
+   "img": "Chessboard"
+  },
+  {
+   "q": "Nilüferler her gün ikiye katlanıp gölü 48 günde dolduruyor. Yarısı kaçıncı gün?",
+   "opts": [
+    "24",
+    "36",
+    "46",
+    "47"
+   ],
+   "a": 3,
+   "why": "Bir gün sonra iki katına çıkacağı için yarısı 47. gündedir.",
+   "lvl": "expert",
+   "img": "Nymphaea",
+   "fact": "İkiye katlanan büyümede son gün, önceki bütün günlerin toplamı kadar büyüme olur."
+  },
+  {
+   "q": "1'den 100'e kadar sayılar yazılırken kaç tane 9 rakamı kullanılır?",
+   "opts": [
+    "10",
+    "11",
+    "19",
+    "20"
+   ],
+   "a": 3,
+   "why": "Birler basamağında 10, onlar basamağında 10 tane 9 vardır.",
+   "lvl": "expert",
+   "img": "Seven-segment display"
+  },
+  {
+   "q": "2027 Cuma günü başlıyor ve artık yıl değil. 2027'de kaç Cuma var?",
+   "opts": [
+    "51",
+    "52",
+    "53",
+    "54"
+   ],
+   "a": 2,
+   "why": "365 gün = 52 hafta + 1 gün; fazla gün de Cuma'dır.",
+   "lvl": "expert",
+   "img": "Calendar",
+   "bubble_reveal": "Yılın dahisi sensin!",
+   "fact": "Artık olmayan bir yıl hangi günle başlarsa, o günden yıl içinde 53 tane olur."
+  }
+ ],
+ "reel_picks": [
+  3,
+  11,
+  20,
+  24
+ ],
+ "carousel_picks": [
+  1,
+  9,
+  14,
+  18,
+  27
+ ],
+ "story_pick": 0
+}

@@ -1,0 +1,451 @@
+{
+ "screen_title": "GENEL KÜLTÜR TESTİ",
+ "intro_bubble": "Yeni yılın ilk cumartesisi: 30 karışık soru!",
+ "section_bubbles": {
+  "easy": "Herkesin bilmesi gerekenler!",
+  "medium": "Biraz tarih, biraz bilim...",
+  "hard": "Kütüphaneye giriyoruz!",
+  "expert": "Ansiklopedi gibi olanlar buraya!"
+ },
+ "score_labels": [
+  "Kitaplara dönüş zamanı",
+  "Meraklı okur",
+  "Genel kültür ustası!",
+  "Yürüyen ansiklopedi!"
+ ],
+ "youtube_title": "Genel Kültür Testi: 30 Karışık Soru, Kaçını Bilirsin? 🧠",
+ "youtube_intro": "Tarih, coğrafya, bilim ve sanattan 30 karışık genel kültür sorusu. Kolaydan uzmana ilerleyen soruların kaçını bileceksin?",
+ "tags": [
+  "quiz",
+  "genel kültür",
+  "genel kültür testi",
+  "karışık sorular",
+  "bilgi yarışması",
+  "tarih",
+  "coğrafya",
+  "bilim",
+  "sanat",
+  "test"
+ ],
+ "thumb_top": "GENEL KÜLTÜR",
+ "thumb_badge": "30 KARIŞIK SORU",
+ "thumb_img": "Lighthouse of Alexandria",
+ "reel_caption": "Genel kültürüne güveniyor musun? Cevabını yorumlara yaz 🧠 #quiz #genelkültür #bilgiyarışması #test",
+ "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🧠 #quiz #genelkültür #tarih #bilim",
+ "questions": [
+  {
+   "q": "Türk bayrağındaki ay ve yıldız hangi renktedir?",
+   "opts": [
+    "Sarı",
+    "Beyaz",
+    "Kırmızı",
+    "Altın"
+   ],
+   "a": 1,
+   "why": "Kırmızı zemin üzerinde beyaz ay ve yıldız bulunur.",
+   "lvl": "easy",
+   "img": "Flag of Turkey",
+   "bubble_ask": "Yeni yılın ilk genel kültür turu!",
+   "bubble_reveal": "Al bayrağımız!"
+  },
+  {
+   "q": "Arılar balı hangi yapının içinde depolar?",
+   "opts": [
+    "Kovan kapağı",
+    "Petek",
+    "Polen kesesi",
+    "Kraliçe hücresi"
+   ],
+   "a": 1,
+   "why": "Altıgen hücrelerden oluşan petekler balmumundan yapılır.",
+   "lvl": "easy",
+   "img": "Honeycomb"
+  },
+  {
+   "q": "Pusulanın ibresi hangi yönü gösterir?",
+   "opts": [
+    "Güney",
+    "Doğu",
+    "Kuzey",
+    "Batı"
+   ],
+   "a": 2,
+   "why": "Mıknatıslı ibre Dünya'nın manyetik alanına göre kuzeyi gösterir.",
+   "lvl": "easy",
+   "img": "Compass"
+  },
+  {
+   "q": "Standart bir piyanoda kaç tuş vardır?",
+   "opts": [
+    "66",
+    "76",
+    "88",
+    "96"
+   ],
+   "a": 2,
+   "why": "52 beyaz ve 36 siyah tuş vardır.",
+   "lvl": "easy",
+   "img": "Piano keyboard"
+  },
+  {
+   "q": "Ünlü eğik kule Pisa hangi ülkededir?",
+   "opts": [
+    "İspanya",
+    "İtalya",
+    "Fransa",
+    "Yunanistan"
+   ],
+   "a": 1,
+   "why": "Pisa Kulesi, İtalya'nın Toskana bölgesindedir.",
+   "lvl": "easy",
+   "img": "Leaning Tower of Pisa"
+  },
+  {
+   "q": "Karagöz ile Hacivat hangi geleneksel sanatın karakterleridir?",
+   "opts": [
+    "Kukla tiyatrosu",
+    "Gölge oyunu",
+    "Meddah",
+    "Orta oyunu"
+   ],
+   "a": 1,
+   "why": "Karagöz, perdeye yansıtılan figürlerle oynanan bir gölge oyunudur.",
+   "lvl": "easy",
+   "img": "Karagöz and Hacivat"
+  },
+  {
+   "q": "Hangi kıtada kalıcı olarak yaşayan bir nüfus yoktur?",
+   "opts": [
+    "Avustralya",
+    "Antarktika",
+    "Güney Amerika",
+    "Afrika"
+   ],
+   "a": 1,
+   "why": "Antarktika'da yalnızca araştırma istasyonlarında geçici olarak kalınır.",
+   "lvl": "easy",
+   "img": "Antarctica"
+  },
+  {
+   "q": "Mimar Sinan'ın 'ustalık eserim' dediği cami hangisidir?",
+   "opts": [
+    "Süleymaniye",
+    "Şehzade",
+    "Selimiye",
+    "Mihrimah Sultan"
+   ],
+   "a": 2,
+   "why": "Edirne'deki Selimiye'yi 80 yaşlarındayken tamamladı.",
+   "lvl": "easy",
+   "img": "Selimiye Mosque",
+   "fact": "Sinan, Şehzade için 'çıraklık', Süleymaniye için 'kalfalık', Selimiye için 'ustalık eserim' der."
+  },
+  {
+   "q": "Hangisi bir memeli değildir?",
+   "opts": [
+    "Yunus",
+    "Balina",
+    "Köpekbalığı",
+    "Fok"
+   ],
+   "a": 2,
+   "why": "Köpekbalığı bir balıktır; diğerleri yavrularını sütle besler.",
+   "lvl": "easy",
+   "img": "Great white shark",
+   "bubble_reveal": "Dişleri korkutucu ama memeli değil!"
+  },
+  {
+   "q": "Kâğıt ilk kez hangi ülkede icat edildi?",
+   "opts": [
+    "Mısır",
+    "Çin",
+    "Hindistan",
+    "Yunanistan"
+   ],
+   "a": 1,
+   "why": "Kâğıt yapımı Çin'de yaygınlaştı ve İpek Yolu ile batıya yayıldı.",
+   "lvl": "easy",
+   "img": "Papermaking"
+  },
+  {
+   "q": "Periyodik tabloda 'Fe' simgesiyle gösterilen element hangisidir?",
+   "opts": [
+    "Flor",
+    "Demir",
+    "Fosfor",
+    "Fermiyum"
+   ],
+   "a": 1,
+   "why": "Fe, demirin Latince adı 'ferrum'dan gelir.",
+   "lvl": "medium",
+   "img": "Iron ore"
+  },
+  {
+   "q": "İstanbul'daki Topkapı Sarayı'nı yaptıran padişah kimdir?",
+   "opts": [
+    "Kanuni Sultan Süleyman",
+    "Fatih Sultan Mehmet",
+    "II. Bayezid",
+    "I. Ahmed"
+   ],
+   "a": 1,
+   "why": "Saray, İstanbul'un fethinden sonra Fatih döneminde yapıldı.",
+   "lvl": "medium",
+   "img": "Topkapı Palace"
+  },
+  {
+   "q": "Do, re, mi, fa, sol... Sol notasından sonra hangi nota gelir?",
+   "opts": [
+    "Si",
+    "La",
+    "Do",
+    "Fa"
+   ],
+   "a": 1,
+   "why": "Sıra: do, re, mi, fa, sol, la, si.",
+   "lvl": "medium",
+   "img": "Sheet music"
+  },
+  {
+   "q": "Ses hangi ortamda yayılamaz?",
+   "opts": [
+    "Suda",
+    "Havada",
+    "Boşlukta",
+    "Demirde"
+   ],
+   "a": 2,
+   "why": "Ses titreşimlerinin yayılması için madde gerekir.",
+   "lvl": "medium",
+   "img": "Bell jar"
+  },
+  {
+   "q": "Klasik bir sudoku tablosu toplam kaç kareden oluşur?",
+   "opts": [
+    "64",
+    "72",
+    "81",
+    "100"
+   ],
+   "a": 2,
+   "why": "9 satır × 9 sütun = 81 kare.",
+   "lvl": "medium",
+   "img": "Sudoku"
+  },
+  {
+   "q": "Tuz Gölü hangi coğrafi bölgemizdedir?",
+   "opts": [
+    "Ege",
+    "İç Anadolu",
+    "Doğu Anadolu",
+    "Akdeniz"
+   ],
+   "a": 1,
+   "why": "Tuz Gölü, Ankara, Konya ve Aksaray sınırlarındadır.",
+   "lvl": "medium",
+   "img": "Lake Tuz"
+  },
+  {
+   "q": "Hangisinin bayrağı dikdörtgen değil, kare biçimlidir?",
+   "opts": [
+    "Avusturya",
+    "İsviçre",
+    "Danimarka",
+    "Norveç"
+   ],
+   "a": 1,
+   "why": "Kare bayrağı olan iki ülke İsviçre ve Vatikan'dır.",
+   "lvl": "medium",
+   "img": "Flag of Switzerland",
+   "bubble_reveal": "Kare bayrak, kare cevap!"
+  },
+  {
+   "q": "Kanuni Sultan Süleyman'ın türbesi hangi caminin bahçesindedir?",
+   "opts": [
+    "Sultanahmet",
+    "Süleymaniye",
+    "Fatih",
+    "Eyüp Sultan"
+   ],
+   "a": 1,
+   "why": "Türbe, Mimar Sinan'ın yaptığı Süleymaniye külliyesindedir.",
+   "lvl": "medium",
+   "img": "Süleymaniye Mosque"
+  },
+  {
+   "q": "And Dağları'ndaki İnka kenti Machu Picchu hangi ülkededir?",
+   "opts": [
+    "Bolivya",
+    "Şili",
+    "Peru",
+    "Ekvador"
+   ],
+   "a": 2,
+   "why": "Machu Picchu, Peru'nun Cusco bölgesindedir.",
+   "lvl": "medium",
+   "img": "Machu Picchu"
+  },
+  {
+   "q": "Dünyanın en büyük mercan resifi sistemi hangi ülkenin kıyısındadır?",
+   "opts": [
+    "Endonezya",
+    "Avustralya",
+    "Filipinler",
+    "Meksika"
+   ],
+   "a": 1,
+   "why": "Büyük Set Resifi, Avustralya'nın kuzeydoğu kıyısındadır.",
+   "lvl": "medium",
+   "img": "Great Barrier Reef"
+  },
+  {
+   "q": "Mısır hiyerogliflerinin çözülmesini sağlayan taş hangisidir?",
+   "opts": [
+    "Rosetta Taşı",
+    "Kadeş Taşı",
+    "Hammurabi Steli",
+    "Mesha Steli"
+   ],
+   "a": 0,
+   "why": "Aynı metin hiyeroglif, demotik ve Yunanca yazılmıştı.",
+   "lvl": "hard",
+   "img": "Rosetta Stone",
+   "bubble_ask": "Zor sorular başlıyor!",
+   "fact": "Rosetta Taşı'ndaki hiyeroglifleri 1822'de Fransız Jean-François Champollion çözdü."
+  },
+  {
+   "q": "Efes Antik Kenti'ndeki ünlü kütüphane hangisidir?",
+   "opts": [
+    "Celsus",
+    "İskenderiye",
+    "Bergama",
+    "Nineve"
+   ],
+   "a": 0,
+   "why": "Celsus Kütüphanesi MS 2. yüzyılda yapıldı.",
+   "lvl": "hard",
+   "img": "Library of Celsus"
+  },
+  {
+   "q": "Hangi gezegende bir gün, bir yıldan daha uzundur?",
+   "opts": [
+    "Merkür",
+    "Venüs",
+    "Mars",
+    "Neptün"
+   ],
+   "a": 1,
+   "why": "Venüs kendi çevresini 243 günde, Güneş'in çevresini 225 günde döner.",
+   "lvl": "hard",
+   "img": "Venus"
+  },
+  {
+   "q": "Okyanusların bilinen en derin noktası hangi çukurdadır?",
+   "opts": [
+    "Porto Riko Çukuru",
+    "Mariana Çukuru",
+    "Japon Çukuru",
+    "Java Çukuru"
+   ],
+   "a": 1,
+   "why": "Mariana Çukuru'ndaki Challenger Derinliği yaklaşık 11 km'dir.",
+   "lvl": "hard",
+   "img": "Mariana Trench"
+  },
+  {
+   "q": "Orhun Yazıtları'nda kullanılan alfabe hangisidir?",
+   "opts": [
+    "Uygur alfabesi",
+    "Göktürk alfabesi",
+    "Arap alfabesi",
+    "Kiril alfabesi"
+   ],
+   "a": 1,
+   "why": "Yazıtlar 8. yüzyılda Göktürk alfabesiyle yazıldı.",
+   "lvl": "hard",
+   "img": "Orkhon inscriptions"
+  },
+  {
+   "q": "Dünyanın yedi harikasından İskenderiye'deki yapı nedir?",
+   "opts": [
+    "Bir fener",
+    "Bir tapınak",
+    "Bir heykel",
+    "Bir mezar"
+   ],
+   "a": 0,
+   "why": "Faros Feneri, Antik Çağ'ın en yüksek yapılarındandı.",
+   "lvl": "hard",
+   "img": "Lighthouse of Alexandria",
+   "fact": "Faros Feneri'nin 100 metreden yüksek olduğu tahmin edilir; depremlerle yıkıldı."
+  },
+  {
+   "q": "Piri Reis'in denizcilik bilgilerini topladığı ünlü eseri hangisidir?",
+   "opts": [
+    "Kitab-ı Bahriye",
+    "Seyahatname",
+    "Cihannüma",
+    "Muhitü'l-Muhit"
+   ],
+   "a": 0,
+   "why": "Eser, Akdeniz kıyılarını ayrıntılı haritalarla anlatır.",
+   "lvl": "expert",
+   "img": "Kitab-ı Bahriye"
+  },
+  {
+   "q": "Besteci Wolfgang Amadeus Mozart hangi şehirde doğdu?",
+   "opts": [
+    "Viyana",
+    "Salzburg",
+    "Prag",
+    "Münih"
+   ],
+   "a": 1,
+   "why": "Mozart 1756'da Salzburg'da doğdu.",
+   "lvl": "expert",
+   "img": "Mozart's birthplace"
+  },
+  {
+   "q": "Osman Hamdi Bey'in 'Kaplumbağa Terbiyecisi' tablosu hangi müzededir?",
+   "opts": [
+    "Pera Müzesi",
+    "Topkapı Sarayı",
+    "İstanbul Modern",
+    "Resim ve Heykel Müzesi"
+   ],
+   "a": 0,
+   "why": "Tablo, İstanbul Beyoğlu'ndaki Pera Müzesi koleksiyonundadır.",
+   "lvl": "expert",
+   "img": "Pera Museum",
+   "fact": "Osman Hamdi Bey tablonun iki versiyonunu yaptı; Pera'daki 1906 tarihlidir."
+  },
+  {
+   "q": "Kuşlarla sürüngenler arasında geçiş fosili sayılan ünlü canlı hangisidir?",
+   "opts": [
+    "Archaeopteryx",
+    "Triceratops",
+    "Mamut",
+    "Trilobit"
+   ],
+   "a": 0,
+   "why": "Tüyleri ve dişleri olan bu canlının fosili 1861'de Almanya'da bulundu.",
+   "lvl": "expert",
+   "img": "Archaeopteryx",
+   "bubble_reveal": "Yürüyen ansiklopedi sensin!"
+  }
+ ],
+ "reel_picks": [
+  3,
+  16,
+  22,
+  28
+ ],
+ "carousel_picks": [
+  0,
+  7,
+  13,
+  20,
+  25
+ ],
+ "story_pick": 6
+}

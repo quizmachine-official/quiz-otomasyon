@@ -1,0 +1,452 @@
+{
+ "screen_title": "FOOTBALL QUIZ #1",
+ "intro_bubble": "Football Sunday kicks off! Premier League and beyond!",
+ "section_bubbles": {
+  "easy": "Warm-up laps!",
+  "medium": "Champions and legends...",
+  "hard": "Back to the big cup nights!",
+  "expert": "True football historians only!"
+ },
+ "score_labels": [
+  "Back to the bench",
+  "Season ticket holder",
+  "True fan!",
+  "Football encyclopedia!"
+ ],
+ "youtube_title": "Football Quiz #1: Premier League & Europe ⚽ | Football Sunday",
+ "youtube_intro": "The first Football Sunday! 30 questions on Premier League grounds, champions and legends, plus Europe's top leagues. Post your score!",
+ "tags": [
+  "quiz",
+  "football quiz",
+  "football sunday",
+  "premier league",
+  "soccer quiz",
+  "champions league",
+  "arsenal",
+  "manchester united",
+  "liverpool",
+  "trivia"
+ ],
+ "thumb_top": "FOOTBALL QUIZ #1",
+ "thumb_badge": "PREMIER LEAGUE & EUROPE",
+ "thumb_img": "Deepdale",
+ "reel_caption": "Real football fan? Drop your answer in the comments ⚽ #quiz #football #premierleague #footballsunday",
+ "carousel_caption": "Swipe, answer, check the last page! ⚽ #quiz #football #soccer #premierleague",
+ "questions": [
+  {
+   "q": "Which club plays its home games at Old Trafford?",
+   "opts": [
+    "Manchester City",
+    "Manchester United",
+    "Liverpool",
+    "Everton"
+   ],
+   "a": 1,
+   "why": "Old Trafford is called the 'Theatre of Dreams'.",
+   "lvl": "easy",
+   "img": "Old Trafford",
+   "bubble_ask": "Kick-off! First question!",
+   "bubble_reveal": "Early goal!"
+  },
+  {
+   "q": "Liverpool play their home matches at which stadium?",
+   "opts": [
+    "Goodison Park",
+    "Anfield",
+    "Villa Park",
+    "Elland Road"
+   ],
+   "a": 1,
+   "why": "Liverpool have played at Anfield since 1892.",
+   "lvl": "easy",
+   "img": "Anfield"
+  },
+  {
+   "q": "What is Arsenal's famous nickname?",
+   "opts": [
+    "The Gunners",
+    "The Blues",
+    "The Toffees",
+    "The Saints"
+   ],
+   "a": 0,
+   "why": "The club began at the Royal Arsenal in Woolwich.",
+   "lvl": "easy",
+   "img": "Emirates Stadium"
+  },
+  {
+   "q": "Which London club plays at Stamford Bridge?",
+   "opts": [
+    "Fulham",
+    "Chelsea",
+    "Tottenham",
+    "West Ham"
+   ],
+   "a": 1,
+   "why": "Chelsea have played there since 1905.",
+   "lvl": "easy",
+   "img": "Stamford Bridge (stadium)"
+  },
+  {
+   "q": "How many points does a team get for a league win?",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "why": "A win earns 3 points and a draw 1.",
+   "lvl": "easy",
+   "img": "Scoreboard"
+  },
+  {
+   "q": "'El Clásico' is played between Real Madrid and which club?",
+   "opts": [
+    "Atlético Madrid",
+    "Barcelona",
+    "Sevilla",
+    "Valencia"
+   ],
+   "a": 1,
+   "why": "It is Spain's most famous rivalry.",
+   "lvl": "easy",
+   "img": "Camp Nou"
+  },
+  {
+   "q": "Which German club plays at the Allianz Arena?",
+   "opts": [
+    "Borussia Dortmund",
+    "Bayern Munich",
+    "Schalke 04",
+    "Hamburg"
+   ],
+   "a": 1,
+   "why": "Bayern moved there in 2005.",
+   "lvl": "easy",
+   "img": "Allianz Arena"
+  },
+  {
+   "q": "Which club plays its home games at the Etihad Stadium?",
+   "opts": [
+    "Manchester City",
+    "Newcastle United",
+    "Aston Villa",
+    "Leeds United"
+   ],
+   "a": 0,
+   "why": "City moved to the Etihad in 2003.",
+   "lvl": "easy",
+   "img": "City of Manchester Stadium"
+  },
+  {
+   "q": "Tottenham Hotspur are commonly known by which short nickname?",
+   "opts": [
+    "Spurs",
+    "Hammers",
+    "Magpies",
+    "Foxes"
+   ],
+   "a": 0,
+   "why": "'Spurs' comes from the club's name, Hotspur.",
+   "lvl": "easy",
+   "img": "Tottenham Hotspur Stadium"
+  },
+  {
+   "q": "The Champions League trophy is nicknamed 'Big ___'?",
+   "opts": [
+    "Ears",
+    "Cup",
+    "Silver",
+    "Mouth"
+   ],
+   "a": 0,
+   "why": "Its two huge handles look like ears.",
+   "lvl": "easy",
+   "img": "European Champion Clubs' Cup"
+  },
+  {
+   "q": "In which year did the Premier League begin?",
+   "opts": [
+    "1888",
+    "1966",
+    "1992",
+    "2000"
+   ],
+   "a": 2,
+   "why": "The first season was 1992–93.",
+   "lvl": "medium",
+   "img": "Premier League Trophy"
+  },
+  {
+   "q": "Which club won the Premier League in 2015–16 at odds of 5000-1?",
+   "opts": [
+    "Leicester City",
+    "Tottenham",
+    "Everton",
+    "Southampton"
+   ],
+   "a": 0,
+   "why": "It is one of the biggest shocks in sport.",
+   "lvl": "medium",
+   "img": "King Power Stadium",
+   "bubble_reveal": "A true fairy tale!",
+   "bubble_ask": "Who saw this coming?"
+  },
+  {
+   "q": "Which team went the whole 2003–04 Premier League season unbeaten?",
+   "opts": [
+    "Chelsea",
+    "Arsenal",
+    "Manchester United",
+    "Liverpool"
+   ],
+   "a": 1,
+   "why": "That side is known as 'The Invincibles'.",
+   "lvl": "medium",
+   "img": "Highbury",
+   "fact": "Arsenal won 26 and drew 12 of their 38 league games in 2003–04."
+  },
+  {
+   "q": "Which Italian club is nicknamed 'the Old Lady'?",
+   "opts": [
+    "AC Milan",
+    "Juventus",
+    "Inter",
+    "Napoli"
+   ],
+   "a": 1,
+   "why": "The Turin club is called 'La Vecchia Signora'.",
+   "lvl": "medium",
+   "img": "Juventus Stadium"
+  },
+  {
+   "q": "AC Milan's city rivals in the 'Derby della Madonnina' are who?",
+   "opts": [
+    "Juventus",
+    "Inter",
+    "Torino",
+    "Atalanta"
+   ],
+   "a": 1,
+   "why": "Both clubs share the San Siro stadium.",
+   "lvl": "medium",
+   "img": "San Siro"
+  },
+  {
+   "q": "Real Madrid's stadium is named after which kind of figure?",
+   "opts": [
+    "A club president",
+    "A king",
+    "A striker",
+    "An architect"
+   ],
+   "a": 0,
+   "why": "Santiago Bernabéu led the club for 35 years.",
+   "lvl": "medium",
+   "img": "Santiago Bernabéu Stadium"
+  },
+  {
+   "q": "Germany's 'Der Klassiker' is Bayern Munich against which club?",
+   "opts": [
+    "Schalke 04",
+    "Borussia Dortmund",
+    "Bayer Leverkusen",
+    "Werder Bremen"
+   ],
+   "a": 1,
+   "why": "It is the biggest match in modern German football.",
+   "lvl": "medium",
+   "img": "Westfalenstadion"
+  },
+  {
+   "q": "La Masia is the famous youth academy of which club?",
+   "opts": [
+    "Real Madrid",
+    "Barcelona",
+    "Ajax",
+    "Benfica"
+   ],
+   "a": 1,
+   "why": "Many Barcelona stars came through La Masia.",
+   "lvl": "medium",
+   "img": "La Masia",
+   "bubble_reveal": "Future stars are made here!"
+  },
+  {
+   "q": "Which English club is nicknamed 'the Toffees'?",
+   "opts": [
+    "Everton",
+    "Burnley",
+    "Stoke City",
+    "Wolves"
+   ],
+   "a": 0,
+   "why": "The name is linked to a local toffee shop near the old ground.",
+   "lvl": "medium",
+   "img": "Goodison Park"
+  },
+  {
+   "q": "Glasgow's 'Old Firm' derby is Celtic against which club?",
+   "opts": [
+    "Hearts",
+    "Rangers",
+    "Aberdeen",
+    "Hibernian"
+   ],
+   "a": 1,
+   "why": "It is one of the oldest rivalries in football.",
+   "lvl": "medium",
+   "img": "Ibrox Stadium"
+  },
+  {
+   "q": "Which club won the first Premier League title in 1992–93?",
+   "opts": [
+    "Arsenal",
+    "Blackburn Rovers",
+    "Manchester United",
+    "Leeds United"
+   ],
+   "a": 2,
+   "why": "It was United's first league title since 1967.",
+   "lvl": "hard",
+   "img": "Old Trafford",
+   "bubble_ask": "Cup-night history time!"
+  },
+  {
+   "q": "Blackburn Rovers won the Premier League in which season?",
+   "opts": [
+    "1992–93",
+    "1994–95",
+    "1997–98",
+    "1999–2000"
+   ],
+   "a": 1,
+   "why": "Blackburn pipped Manchester United on the last day.",
+   "lvl": "hard",
+   "img": "Ewood Park"
+  },
+  {
+   "q": "How many times did Nottingham Forest win the European Cup?",
+   "opts": [
+    "Once",
+    "Twice",
+    "Three times",
+    "Never"
+   ],
+   "a": 1,
+   "why": "Forest won it in 1979 and 1980.",
+   "lvl": "hard",
+   "img": "City Ground"
+  },
+  {
+   "q": "Which was the first British club to win the European Cup, in 1967?",
+   "opts": [
+    "Manchester United",
+    "Liverpool",
+    "Celtic",
+    "Rangers"
+   ],
+   "a": 2,
+   "why": "Celtic's 'Lisbon Lions' beat Inter in the final.",
+   "lvl": "hard",
+   "img": "Celtic Park",
+   "fact": "Every player in Celtic's 1967 winning team was born within about 30 miles of Celtic Park."
+  },
+  {
+   "q": "The FA Cup, the oldest national football competition, began in which season?",
+   "opts": [
+    "1863–64",
+    "1871–72",
+    "1888–89",
+    "1901–02"
+   ],
+   "a": 1,
+   "why": "Wanderers won the first final in 1872.",
+   "lvl": "hard",
+   "img": "FA Cup"
+  },
+  {
+   "q": "Which German club is nicknamed 'Die Werkself' (the factory team)?",
+   "opts": [
+    "Wolfsburg",
+    "Bayer Leverkusen",
+    "RB Leipzig",
+    "Hoffenheim"
+   ],
+   "a": 1,
+   "why": "The club was founded by workers of the Bayer company.",
+   "lvl": "hard",
+   "img": "BayArena"
+  },
+  {
+   "q": "Which club went unbeaten in the first Football League season, 1888–89?",
+   "opts": [
+    "Aston Villa",
+    "Preston North End",
+    "Everton",
+    "Blackburn Rovers"
+   ],
+   "a": 1,
+   "why": "Preston were the original 'Invincibles'.",
+   "lvl": "expert",
+   "img": "Deepdale",
+   "fact": "Preston also won the 1889 FA Cup without conceding a goal, completing the first Double."
+  },
+  {
+   "q": "Which club first won three English league titles in a row, in the 1920s?",
+   "opts": [
+    "Huddersfield Town",
+    "Sunderland",
+    "Newcastle United",
+    "Sheffield Wednesday"
+   ],
+   "a": 0,
+   "why": "Huddersfield won in 1924, 1925 and 1926.",
+   "lvl": "expert",
+   "img": "Kirklees Stadium"
+  },
+  {
+   "q": "Which club won the first five European Cups, from 1956 to 1960?",
+   "opts": [
+    "Benfica",
+    "AC Milan",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   "a": 2,
+   "why": "Real Madrid dominated the early years of the competition.",
+   "lvl": "expert",
+   "img": "Santiago Bernabéu Stadium"
+  },
+  {
+   "q": "Roughly how tall is the famous arch over Wembley Stadium?",
+   "opts": [
+    "53 m",
+    "93 m",
+    "133 m",
+    "213 m"
+   ],
+   "a": 2,
+   "why": "The 133 m arch is visible across much of London.",
+   "lvl": "expert",
+   "img": "Wembley Stadium",
+   "bubble_reveal": "Football encyclopedia!",
+   "fact": "The arch helps support the roof, so no pillars block the fans' view."
+  }
+ ],
+ "reel_picks": [
+  2,
+  11,
+  21,
+  28
+ ],
+ "carousel_picks": [
+  0,
+  9,
+  14,
+  23,
+  27
+ ],
+ "story_pick": 4
+}
