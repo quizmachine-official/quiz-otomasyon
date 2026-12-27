@@ -9,7 +9,7 @@ INK = T.INK; WHITE = (255, 255, 255, 255)
 
 ORN = [  # (dosya adı, görsel araması, renk, üst satır, kanca başlık 2 satır, soru sayısı)
     ("hangisi_buyuk", "1915 Çanakkale Bridge", "#2F6BFF", "HANGİSİ BÜYÜK?", ["HARİTA SENİ", "KANDIRIYOR!"], 30),
-    ("zihinden_hesapla", "Soroban", "#FF6B1A", "ZİHİNDEN HESAPLA", ["HESAP MAKİNESİ", "YASAK!"], 30),
+    ("zihinden_hesapla", "Wooden abacus beads", "#FF6B1A", "ZİHİNDEN HESAPLA", ["HESAP MAKİNESİ", "YASAK!"], 30),
     ("dunya_mutfaklari", "Mole poblano", "#16C46B", "DÜNYA MUTFAKLARI", ["BU YEMEK", "NEREDEN?"], 30),
 ]
 
