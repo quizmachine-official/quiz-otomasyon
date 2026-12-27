@@ -83,6 +83,6 @@ def vs(a, b):
 
 
 m = foto("Mole poblano", ("mole",)); buyutec(m).convert("RGB").save(f"{OUT}/m_buyutec.jpg", quality=94)
-pb = foto("Ursus maritimus", ("ursus maritimus", "polar bear", "eisbär")); premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
+pb = foto("Polar Bear - Alaska (cropped)", ("polar bear - alaska",)); premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
 e = foto("Eiffel Tower", ("eiffel",)); s = foto("Saint Basil's Cathedral", ("basil",)); vs(e, s).convert("RGB").save(f"{OUT}/m_vs.jpg", quality=94)
 print("tamam")
