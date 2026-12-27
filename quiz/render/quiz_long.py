@@ -685,7 +685,7 @@ def chip_v3(d, S, lvl):
     f = font(F_DISP, 30); t1 = S["levels"][lvl]; t2 = f"+{POINTS.get(lvl, 10)}"
     w1, w2 = d.textlength(t1, font=f), d.textlength(t2, font=f); x1 = W - 60; x0 = x1 - (w1 + w2 + 84)
     d.rounded_rectangle((x0, 38, x1, 96), radius=29, fill=with_alpha(LV_COL.get(lvl, ORANGE), 255))
-    d.text((x0 + 26, 45), t1, font=f, fill=WHITE); d.text((x0 + 26 + w1 + 18, 45), t2, font=f, fill=(255, 214, 0))
+    d.text((x0 + 26, 45), t1, font=f, fill=WHITE); d.text((x0 + 26 + w1 + 18, 45), t2, font=f, fill=NAVY if lvl == "medium" else (255, 214, 0))
 
 def top_bar_v3(img, d, S, qi=None, lvl=None):
     paste_mascot(img, 66, 88, 66); brand(d, 140, 44, 38, S)
