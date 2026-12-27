@@ -42,9 +42,9 @@ def rr(im, box, r, fill, outline=None, width=0, shadow=0):
     im.alpha_composite(t.resize((w, h), Image.LANCZOS), (box[0], box[1]))
 
 
-def kart(ph, p, out):
+def kart(ph, p, out, ust="DÜNYA MUTFAKLARI", l1="BU SOSUN", l2="SIRRI NE?", etiket="SORU 25 · ZOR", q1="Mole poblano sosundaki", q2="şaşırtıcı malzeme hangisi?", opts=("Çikolata", "Bal", "Yoğurt", "Zeytin"), mirror=True):
     P = PAL[p]; dark_card = P.get("dark")
-    im = grade(cover(ImageOps.mirror(ph), W, H, 0.5, 0.45)).convert("RGBA")
+    im = grade(cover(ImageOps.mirror(ph) if mirror else ph, W, H, 0.5, 0.45)).convert("RGBA")
     lay = Image.new("RGBA", (W, H), (*P["shade"], 255)); lay.putalpha(mask_lr(380, 820, 238, 0)); im.alpha_composite(lay)
     vg = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(vg).rectangle((0, 0, W, H), fill=(0, 0, 0, 0))
     bot = Image.new("RGBA", (W, H), (*P["shade"], 255)); m = Image.new("L", (W, H)); md = ImageDraw.Draw(m)
@@ -52,22 +52,23 @@ def kart(ph, p, out):
     bot.putalpha(m); im.alpha_composite(bot)
     T.brand(im, "tr")
     d = ImageDraw.Draw(im); acc = P["acc"]
-    d.rectangle((60, 148, 94, 152), fill=acc + (255,)); d.text((108, 150), "DÜNYA MUTFAKLARI", font=T.mont(24, 800), fill=acc + (255,), anchor="lm")
+    d.rectangle((60, 148, 94, 152), fill=acc + (255,)); d.text((108, 150), ust, font=T.mont(24, 800), fill=acc + (255,), anchor="lm")
     f = T.anton(152)
-    T.white_text(im, (54, 186), "BU SOSUN", f)
-    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).text((57, 186 + 164 + 6), "SIRRI NE?", font=f, fill=(0, 0, 0, 200))
-    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8))); ImageDraw.Draw(im).text((54, 186 + 164), "SIRRI NE?", font=f, fill=acc + (255,))
+    while max(ImageDraw.Draw(im).textlength(x, font=f) for x in (l1, l2)) > 620: f = T.anton(f.size - 4)
+    T.white_text(im, (54, 186), l1, f)
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).text((57, 186 + int(f.size * 1.08) + 6), l2, font=f, fill=(0, 0, 0, 200))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8))); ImageDraw.Draw(im).text((54, 186 + int(f.size * 1.08)), l2, font=f, fill=acc + (255,))
     g0 = T.GOLD; T.GOLD = "#%02X%02X%02X" % P["edge"][:3]; T.chip(im, 60, 590, "30 SORU", fill=True, size=30); T.GOLD = g0
     # soru kartı
     box = (700, 330, 1236, 672)
     rr(im, box, 30, P["card"], P["edge"], 3, shadow=170)
     d = ImageDraw.Draw(im); ink = (20, 14, 10, 255) if dark_card else (255, 255, 255, 255)
     rr(im, (box[0] + 28, box[1] - 22, box[0] + 210, box[1] + 22), 22, P["edge"])
-    ImageDraw.Draw(im).text((box[0] + 119, box[1]), "SORU 25 · ZOR", font=T.mont(20, 900), fill=(255, 255, 255, 255) if p != "gece" else (10, 14, 30, 255), anchor="mm")
+    ImageDraw.Draw(im).text((box[0] + 119, box[1]), etiket, font=T.mont(20, 900), fill=(255, 255, 255, 255) if p != "gece" else (10, 14, 30, 255), anchor="mm")
     d = ImageDraw.Draw(im)
-    d.text((box[0] + 32, box[1] + 44), "Mole poblano sosundaki", font=T.mont(31, 800), fill=ink)
-    d.text((box[0] + 32, box[1] + 84), "şaşırtıcı malzeme hangisi?", font=T.mont(31, 800), fill=ink)
-    for i, o in enumerate(["Çikolata", "Bal", "Yoğurt", "Zeytin"]):
+    d.text((box[0] + 32, box[1] + 44), q1, font=T.mont(31, 800), fill=ink)
+    d.text((box[0] + 32, box[1] + 84), q2, font=T.mont(31, 800), fill=ink)
+    for i, o in enumerate(opts):
         cx = box[0] + 30 + (i % 2) * 246; cy = box[1] + 148 + (i // 2) * 88
         rr(im, (cx, cy, cx + 230, cy + 72), 36, P["opt"], P["optedge"], 2)
         d = ImageDraw.Draw(im)
@@ -87,4 +88,10 @@ for q in ("Mole poblano",):
     if info and "mole" in info["title"].lower() and "snake" not in info["title"].lower() and ("poblano" in info["title"].lower() or "chick" in info["title"].lower()): ph = Image.open(info["path"]).convert("RGB"); print(q, "→", info["title"], ph.size); break
 assert ph is not None, "doğru mole poblano fotoğrafı bulunamadı"
 for p in PAL: kart(ph, p, f"{OUT}/kart_{p}.jpg")
+info = images.fetch("Gold bullion bars", "/tmp/ornek_img"); print("altın →", info and info["title"])
+if info and "gold" in info["title"].lower():
+    g = Image.open(info["path"]).convert("RGB")
+    for p in ("gece", "sicak"):
+        kart(g, p, f"{OUT}/kart2_{p}.jpg", ust="HANGİSİ PAHALI?", l1="ALTINDAN", l2="BİLE PAHALIYDI!", etiket="SORU 21 · ZOR",
+             q1="19. yüzyılda altından bile", q2="pahalı olan metal hangisi?", opts=("Bakır", "Alüminyum", "Kurşun", "Çinko"), mirror=False)
 print("tamam")
