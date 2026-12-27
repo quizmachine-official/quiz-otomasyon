@@ -35,10 +35,10 @@ THINK = {"easy": 3.0, "medium": 4.0, "hard": 5.0, "expert": 5.0, "impossible": 5
 POINTS = {"easy": 1, "medium": 2, "hard": 3, "expert": 4, "impossible": 5}
 LV_COL = {"easy": (34, 197, 94), "medium": (255, 170, 30), "hard": (255, 107, 26), "expert": (168, 85, 247), "impossible": (239, 68, 68)}
 V2TXT = {"tr": {"hook_top": "VİDEONUN SONUNDA", "hook_sub": "Cevabı en sonda!", "pts": "PUAN", "total": "Toplam {p} puan",
-                "imp": "Sadece 1 soru, 5 puan!", "rule": "Bildiğin her sorunun puanını topla!", "cum": "Şu ana kadar en fazla {p} puan",
+                "imp": "Sadece 1 soru, 5 puan!", "rule": "Puanları topla, seviyeni gör!", "cum": "Şu ana kadar en fazla {p} puan",
                 "wait": "İMKANSIZ soru seni bekliyor…", "next": "SIRADAKİ VİDEO", "noimg": "?"},
          "en": {"hook_top": "AT THE END OF THIS VIDEO", "hook_sub": "Answer at the very end!", "pts": "PTS", "total": "{p} points total",
-                "imp": "Just 1 question, 5 points!", "rule": "Add up the points of every question you get right!", "cum": "Up to {p} points so far",
+                "imp": "Just 1 question, 5 points!", "rule": "Collect the points, find your level!", "cum": "Up to {p} points so far",
                 "wait": "The IMPOSSIBLE question is waiting…", "next": "NEXT VIDEO", "noimg": "?"}}
 THINK["impossible"] = 7.0
 MUSIC_LV = {"easy": 0.85, "medium": 0.95, "hard": 1.05, "expert": 1.15, "impossible": 0.55}
