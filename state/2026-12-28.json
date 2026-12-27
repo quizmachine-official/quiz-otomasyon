@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-28",
+ "done": {
+  "youtube:tr:video:2026-12-28T20:00:00+03:00": {
+   "id": "xlZ8Kf0mtSs",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-27T22:14:11.458951+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-28T21:30:00+03:00": {
+   "id": "ELJ2KaaoCMM",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-27T22:14:14.374901+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-29T10:00:00+03:00": {
+   "id": "uyMXlWgFybE",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-27T22:14:16.757800+03:00",
+   "playlisted": true
+  },
+  "youtube:en:video:2026-12-29T01:00:00+03:00": {
+   "id": "xt50K-PGsJ4",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-27T22:14:23.363859+03:00"
+  },
+  "youtube:en:short:2026-12-29T12:00:00+03:00": {
+   "id": "-O-mWaYHmSo",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-27T22:14:26.169519+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-29T14:00:00+03:00": {
+   "id": "Hq1yNSwIs88",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-27T22:14:28.397525+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-29T17:00:00+03:00": {
+   "id": "5a9ieyNxMhs",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-27T22:14:31.212976+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-29T20:00:00+03:00": {
+   "id": "WPvg6UsqY24",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-27T22:14:33.467987+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:video:2026-12-28T12:00:00+03:00": {
+   "id": "3E_B9OXydOg",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-27T22:14:39.510810+03:00"
+  }
+ },
+ "errors": [
+  "youtube:tr:short:2026-12-28T14:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
+  "youtube:tr:short:2026-12-28T16:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+ ],
+ "cancelled": false
+}
