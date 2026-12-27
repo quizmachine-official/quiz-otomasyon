@@ -60,7 +60,7 @@ def premium(ph):
     d = ImageDraw.Draw(im); d.rectangle((60, 436, 124, 442), fill=T.hexc(T.GOLD))
     d.text((142, 427), "KIŞ TESTİ  ·  30 SORU", font=T.mont(24, 800), fill=T.hexc(T.GOLD))
     f = T.anton(96); d.text((60, 470), "KUTUPLARI NE KADAR", font=f, fill=WHITE); d.text((60, 570), "TANIYORSUN?", font=f, fill=T.hexc(T.GOLD))
-    mini(im, (805, 486, 1236, 692), "SORU 1 · KOLAY", "Kutup ayıları doğal olarak", "hangi bölgede yaşar?", ["Kuzey Kutbu", "Antarktika", "Amazon", "Sahra"])
+    mini(im, (805, 486, 1236, 692), "SORU 7 · KOLAY", "Kutup bölgelerinde görülen", "renkli ışıklara ne denir?", ["Aurora", "Gökkuşağı", "Serap", "Hale"])
     return im
 
 
@@ -83,10 +83,7 @@ def vs(a, b):
 
 
 m = foto("Mole poblano", ("mole",)); buyutec(m).convert("RGB").save(f"{OUT}/m_buyutec.jpg", quality=94)
-pb = None
-for q in ("Polar bear Svalbard", "Polar bear walking on ice", "Polar bear Churchill Manitoba", "Ursus maritimus Svalbard", "Polar bear"):
-    try: pb = foto(q, ("polar bear", "ursus maritimus", "isbjørn"), ban=("plunge", "swim", "people", "festival", "tyrannus", "danger", "sign", "skull", "zoo", "statue")); break
-    except AssertionError as e: print(e)
+pb = foto("Aurora borealis", ("aurora",))
 premium(pb).convert("RGB").save(f"{OUT}/m_premium.jpg", quality=94)
 e = foto("Eiffel Tower", ("eiffel",)); s = foto("Saint Basil's Cathedral", ("basil",)); vs(e, s).convert("RGB").save(f"{OUT}/m_vs.jpg", quality=94)
 print("tamam")
