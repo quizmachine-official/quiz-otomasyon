@@ -51,15 +51,15 @@ if __name__ == "__main__":
     e = foto("Eiffel Tower", ("eiffel",)); sb = foto("Saint Basil's Cathedral", ("basil",))
 
     im = punch(buyutec(mole))
-    sticker(im, 1130, 70, "ŞAŞIRACAKSIN!", rot=8); arrow(im, (640, 650), (735, 610)); bang(im, 560, 150, 12, 120)
+    sticker(im, 1130, 70, "ŞAŞIRACAKSIN!", rot=8); arrow(im, (650, 470), (752, 512)); bang(im, 560, 150, 12, 120)
     im.convert("RGB").save(f"{OUT}/cb_buyutec.jpg", quality=94)
 
     im = punch(premium(au))
-    sticker(im, 760, 360, "KOLAY MI SANDIN?", rot=-6); arrow(im, (760, 410), (815, 520), 16)
+    sticker(im, 760, 360, "KOLAY MI SANDIN?", rot=-6); arrow(im, (700, 400), (800, 470), 16)
     im.convert("RGB").save(f"{OUT}/cb_premium.jpg", quality=94)
 
     im = punch(vs(e, sb))
-    sticker(im, 640, 52, "EN ZOR SORU!", rot=-4, size=36); ring(im, (408, 562, 872, 676), 7); bang(im, 1150, 420, -10, 120); bang(im, 40, 420, 10, 120)
+    sticker(im, 640, 52, "EN ZOR SORU!", rot=-4, size=36); bang(im, 1150, 420, -10, 120); bang(im, 40, 420, 10, 120)
     im.convert("RGB").save(f"{OUT}/cb_vs.jpg", quality=94)
 
     p = f"{OUT}/_k.jpg"; kart(mole, "gece", p); im = punch(Image.open(p).convert("RGBA")); os.remove(p)
