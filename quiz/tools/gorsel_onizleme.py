@@ -28,7 +28,7 @@ try:
     sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "render"))
     import thumb_pro
     KEYS = ("youtube_title", "thumb_top", "thumb_badge", "thumb_img", "thumb_style", "thumb_hook", "thumb_q", "thumb_vs", "thumb_img2",
-            "thumb_sticker", "thumb_kart", "thumb_img_onay")
+            "thumb_sticker", "thumb_kart", "thumb_img_onay", "thumb_kicker", "thumb_dosya")
     S2 = dict(S); S2["meta"] = {k: S.get(k, (S.get("meta") or {}).get(k)) for k in KEYS}; S2.setdefault("lang", "en" if "_en" in sys.argv[1] else "tr")
     kp = sys.argv[2].replace(".jpg", "_kapak.jpg"); thumb_pro.make(S2, kp, S2["lang"])
     info = S2.get("_thumb_info") or {}
