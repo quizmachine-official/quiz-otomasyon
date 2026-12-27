@@ -281,6 +281,10 @@ def attach(S, out_dir, log=print):
         S["_thumb_img"] = tinfo["path"]; S["_thumb_credit"] = credit_of(tinfo)
     elif tq:
         log(f"[görsel] kapak görseli bulunamadı: \"{tq}\"")
+    tq2 = (S.get("meta") or {}).get("thumb_img2") or S.get("thumb_img2")
+    t2 = fetch(tq2, out_dir) if tq2 else None
+    if t2: S["_thumb_img2"] = t2["path"]; S["_thumb_credit2"] = credit_of(t2)
+    elif tq2: log(f"[görsel] VS ikinci kapak görseli bulunamadı: \"{tq2}\"")
     fallback_used = []
     for i, q in enumerate(S["questions"]):
         if q.get("emoji"):
@@ -323,7 +327,7 @@ def attach(S, out_dir, log=print):
 def credit_block(S, idx=None, lang="tr"):
     """Açıklamaya eklenecek atıf metni (idx verilirse sadece o sorular)."""
     qs = S["questions"] if idx is None else [S["questions"][i] for i in idx if 0 <= i < len(S["questions"])]
-    cs = list(dict.fromkeys(([S["_thumb_credit"]] if idx is None and S.get("_thumb_credit") else [])
+    cs = list(dict.fromkeys(([c for c in (S.get("_thumb_credit"), S.get("_thumb_credit2")) if c] if idx is None else [])
                             + [q["_credit"] for q in qs if q.get("_credit")]))
     if not cs: return ""
     head = "Görseller (Wikimedia Commons):" if lang == "tr" else "Images (Wikimedia Commons):"

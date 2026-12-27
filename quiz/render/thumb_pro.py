@@ -71,7 +71,7 @@ def brand(im, lang, x=56, y=40):
     im.alpha_composite(m, (x, y))
     d = ImageDraw.Draw(im); f = mont(22, 800)
     d.text((x + 58, y + 23), "QUIZ ", font=f, fill=(255, 255, 255), anchor="lm")
-    d.text((x + 58 + d.textlength("QUIZ ", font=f), y + 23), "MACHINE" if lang == "en" else "MAKİNESİ", font=f, fill=hexc(GOLD), anchor="lm")
+    d.text((x + 58 + d.textlength("QUIZ ", font=f), y + 23), "MACHINE" if lang == "en" else "MAKİNESİ", font=f, fill=(255, 122, 26, 255), anchor="lm")
 
 
 def kicker(im, x, y, text):
@@ -414,6 +414,12 @@ def make(S, out, lang=None):
                              "sports legends series", "legends series", "music legends series", "great minds series",
                              "history makers series", "great writers series")):
         return make_celeb(S, out, lang)
+    if os.environ.get("THUMB_V2") != "1":
+        try:
+            import thumb_v3
+            return thumb_v3.make(S, out, lang)
+        except Exception as e:
+            print(f"[kapak] v3 kapak çizilemedi, eski tasarıma dönülüyor: {e!r}")
     raw = (m.get("thumb_top") or S.get("title") or "").strip()
     top = raw.replace("i", "İ").upper() if lang == "tr" else raw.upper()
     badge = (m.get("thumb_badge") or "").strip()

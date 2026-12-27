@@ -73,6 +73,7 @@ def assemble(G, lang, series, theme):
         "reel_music": "neseli" if music_for(series, theme) != "neseli" else "yarisma",
         "bg_motif": motif_for(theme), "questions": G["questions"],
         "meta": {k: G.get(k) for k in ("youtube_title", "youtube_intro", "tags", "thumb_top", "thumb_badge", "thumb_img", "thumb_style",
+                                       "thumb_hook", "thumb_q", "thumb_vs", "thumb_img2", "thumb_sticker", "thumb_kart",
                                        "reel_caption", "carousel_caption", "reel_picks", "carousel_picks", "story_pick")},
     }
     return S
