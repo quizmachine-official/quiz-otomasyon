@@ -73,7 +73,9 @@ def kart(ph, p, out, ust="DÜNYA MUTFAKLARI", l1="BU SOSUN", l2="SIRRI NE?", eti
         rr(im, (cx, cy, cx + 230, cy + 72), 36, P["opt"], P["optedge"], 2)
         d = ImageDraw.Draw(im)
         d.ellipse((cx + 12, cy + 14, cx + 56, cy + 58), fill=P["dot"] + (255,)); d.text((cx + 34, cy + 36), "ABCD"[i], font=T.mont(24, 900), fill=P["dotink"] + (255,), anchor="mm")
-        d.text((cx + 72, cy + 36), o, font=T.mont(29, 700), fill=ink, anchor="lm")
+        fo = T.mont(29, 700)
+        while d.textlength(o, font=fo) > 146: fo = T.mont(fo.size - 1, 700)
+        d.text((cx + 72, cy + 36), o, font=fo, fill=ink, anchor="lm")
     # köşede maskot: "?" yerine marka karakteri
     mm = Image.open(os.path.join(os.path.dirname(__file__), "..", "assets", "mascot.png")).convert("RGBA"); mm = mm.crop(mm.getbbox()).resize((118, 118), Image.LANCZOS)
     pad = 8; st = Image.new("RGBA", (134, 134), (0, 0, 0, 0)); o = Image.new("RGBA", st.size, (255, 255, 255, 255))
@@ -88,8 +90,8 @@ for q in ("Mole poblano",):
     if info and "mole" in info["title"].lower() and "snake" not in info["title"].lower() and ("poblano" in info["title"].lower() or "chick" in info["title"].lower()): ph = Image.open(info["path"]).convert("RGB"); print(q, "→", info["title"], ph.size); break
 assert ph is not None, "doğru mole poblano fotoğrafı bulunamadı"
 for p in PAL: kart(ph, p, f"{OUT}/kart_{p}.jpg")
-info = images.fetch("Gold bullion bars", "/tmp/ornek_img"); print("altın →", info and info["title"])
-if info and "gold" in info["title"].lower():
+info = images.fetch("Gold nugget", "/tmp/ornek_img"); print("altın →", info and info["title"])
+if info and ("gold" in info["title"].lower() or "nugget" in info["title"].lower()):
     g = Image.open(info["path"]).convert("RGB")
     for p in ("gece", "sicak"):
         kart(g, p, f"{OUT}/kart2_{p}.jpg", ust="HANGİSİ PAHALI?", l1="ALTINDAN", l2="BİLE PAHALIYDI!", etiket="SORU 21 · ZOR",
