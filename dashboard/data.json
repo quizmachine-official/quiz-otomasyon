@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:18:43.990760+03:00",
+ "updated": "2026-12-27T23:00:54.990343+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,19 +9,97 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 15133,
-    "videos": 87,
+    "views": 15162,
+    "videos": 89,
     "verified": true,
     "list": [
+     {
+      "id": "3E_B9OXydOg",
+      "title": "2026'nın Özeti: Bu Yıl Neler Oldu? Kaçını Hatırlıyorsun? 📅",
+      "published": "2026-12-27T19:14:34Z",
+      "publish_at": "2026-12-28T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 497,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=3E_B9OXydOg"
+     },
+     {
+      "id": "uyMXlWgFybE",
+      "title": "Kemal Sunal | Zor Seviye Turu #shorts",
+      "published": "2026-12-27T19:14:15Z",
+      "publish_at": "2026-12-29T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=uyMXlWgFybE"
+     },
+     {
+      "id": "ELJ2KaaoCMM",
+      "title": "Kemal Sunal | Orta Seviye Turu #shorts",
+      "published": "2026-12-27T19:14:12Z",
+      "publish_at": "2026-12-28T18:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 34,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=ELJ2KaaoCMM"
+     },
+     {
+      "id": "xlZ8Kf0mtSs",
+      "title": "Kemal Sunal Testi: Sadece Gerçek Hayranlar 20/20 Yapar 🎬 | Oyuncular Serisi",
+      "published": "2026-12-27T19:14:05Z",
+      "publish_at": "2026-12-28T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 326,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=xlZ8Kf0mtSs"
+     },
+     {
+      "id": "bF7sMSG68B4",
+      "title": "FUTBOL TARİHİ | Orta Seviye Turu #shorts",
+      "published": "2026-12-27T18:30:38Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=bF7sMSG68B4"
+     },
+     {
+      "id": "hEBokGfTMqk",
+      "title": "Futbol Tarihi Testi: Gerçek Taraftar Bunları Bilir ⚽",
+      "published": "2026-12-27T17:00:38Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "duration": 880,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=hEBokGfTMqk"
+     },
      {
       "id": "o_E1LuxQ09M",
       "title": "SPOR TESTİ | Zor Seviye Turu #shorts",
       "published": "2026-12-27T13:00:13Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 42,
       "short": true,
       "url": "https://www.youtube.com/watch?v=o_E1LuxQ09M"
@@ -32,9 +110,9 @@
       "published": "2026-12-27T11:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 36,
       "short": true,
       "url": "https://www.youtube.com/watch?v=RrOdlHErrK4"
@@ -45,7 +123,7 @@
       "published": "2026-12-27T09:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 860,
@@ -77,32 +155,6 @@
       "duration": 39,
       "short": true,
       "url": "https://www.youtube.com/watch?v=PW8lr3JqdJU"
-     },
-     {
-      "id": "bF7sMSG68B4",
-      "title": "FUTBOL TARİHİ | Orta Seviye Turu #shorts",
-      "published": "2026-12-26T19:41:18Z",
-      "publish_at": "2026-12-27T18:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=bF7sMSG68B4"
-     },
-     {
-      "id": "hEBokGfTMqk",
-      "title": "Futbol Tarihi Testi: Gerçek Taraftar Bunları Bilir ⚽",
-      "published": "2026-12-26T19:41:10Z",
-      "publish_at": "2026-12-27T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 880,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=hEBokGfTMqk"
      },
      {
       "id": "avYAhIHqTww",
@@ -266,7 +318,7 @@
       "published": "2026-12-24T07:00:40Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 22,
+      "views": 24,
       "likes": 0,
       "comments": 2,
       "duration": 37,
@@ -305,7 +357,7 @@
       "published": "2026-12-23T13:00:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 40,
+      "views": 41,
       "likes": 0,
       "comments": 2,
       "duration": 39,
@@ -500,7 +552,7 @@
       "published": "2026-12-20T15:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 14,
+      "views": 19,
       "likes": 1,
       "comments": 1,
       "duration": 822,
@@ -552,7 +604,7 @@
       "published": "2026-12-19T16:30:12Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1003,
+      "views": 1005,
       "likes": 5,
       "comments": 3,
       "duration": 82,
@@ -1189,8 +1241,35 @@
     "username": "quizmakinesi",
     "followers": 8,
     "following": 0,
-    "posts": 43,
+    "posts": 46,
     "list": [
+     {
+      "id": "18200541832392912",
+      "type": "REELS",
+      "caption": "SPOR GÜNÜ #1 · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\nGör",
+      "time": "2026-12-27T19:32:59+0000",
+      "likes": 1,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dhdr5ZwKemN/"
+     },
+     {
+      "id": "18036303347722053",
+      "type": "REELS",
+      "caption": "Gerçek taraftar bunları bilir! 4 soruda kendini dene, son cevabı yorumlara yaz ⚽ #quiz #ge",
+      "time": "2026-12-27T19:31:08+0000",
+      "likes": 1,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dhdrr63q5Tx/"
+     },
+     {
+      "id": "17913462741333377",
+      "type": "REELS",
+      "caption": "SPOR GÜNÜ #1 · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\nGö",
+      "time": "2026-12-27T13:40:52+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhdDm2FvngO/"
+     },
      {
       "id": "17999300016115953",
       "type": "REELS",
@@ -1582,9 +1661,9 @@
    },
    "ypp": {
     "as_of": "2026-12-25",
-    "long_watch_hours_365": 5.0,
-    "long_views_365": 208,
-    "shorts_views_90": 3769,
+    "long_watch_hours_365": 6.0,
+    "long_views_365": 219,
+    "shorts_views_90": 3774,
     "shorts_metric": "engagedViews",
     "videos": {
      "OzRhra-lzZo": {
@@ -1597,7 +1676,7 @@
      },
      "TKE8xnMwqy4": {
       "avd": 36,
-      "avp": 45.0
+      "avp": 44.8
      },
      "QEwy0Fe_98U": {
       "avd": 28,
@@ -2590,809 +2669,7 @@
       0.069
      ]
     ],
-    "0Y6vS5ltt5Y": [
-     [
-      0.01,
-      0.667
-     ],
-     [
-      0.02,
-      0.417
-     ],
-     [
-      0.03,
-      0.333
-     ],
-     [
-      0.04,
-      0.333
-     ],
-     [
-      0.05,
-      0.167
-     ],
-     [
-      0.06,
-      0.25
-     ],
-     [
-      0.07,
-      0.333
-     ],
-     [
-      0.08,
-      0.167
-     ],
-     [
-      0.09,
-      0.167
-     ],
-     [
-      0.1,
-      0.25
-     ],
-     [
-      0.11,
-      0.167
-     ],
-     [
-      0.12,
-      0.167
-     ],
-     [
-      0.13,
-      0.083
-     ],
-     [
-      0.14,
-      0.167
-     ],
-     [
-      0.15,
-      0.167
-     ],
-     [
-      0.16,
-      0.167
-     ],
-     [
-      0.17,
-      0.167
-     ],
-     [
-      0.18,
-      0.167
-     ],
-     [
-      0.19,
-      0.167
-     ],
-     [
-      0.2,
-      0.167
-     ],
-     [
-      0.21,
-      0.167
-     ],
-     [
-      0.22,
-      0.167
-     ],
-     [
-      0.23,
-      0.167
-     ],
-     [
-      0.24,
-      0.417
-     ],
-     [
-      0.25,
-      0.5
-     ],
-     [
-      0.26,
-      0.25
-     ],
-     [
-      0.27,
-      0.167
-     ],
-     [
-      0.28,
-      0.167
-     ],
-     [
-      0.29,
-      0.167
-     ],
-     [
-      0.3,
-      0.167
-     ],
-     [
-      0.31,
-      0.167
-     ],
-     [
-      0.32,
-      0.167
-     ],
-     [
-      0.33,
-      0.167
-     ],
-     [
-      0.34,
-      0.167
-     ],
-     [
-      0.35,
-      0.167
-     ],
-     [
-      0.36,
-      0.167
-     ],
-     [
-      0.37,
-      0.167
-     ],
-     [
-      0.38,
-      0.167
-     ],
-     [
-      0.39,
-      0.167
-     ],
-     [
-      0.4,
-      0.167
-     ],
-     [
-      0.41,
-      0.167
-     ],
-     [
-      0.42,
-      0.167
-     ],
-     [
-      0.43,
-      0.167
-     ],
-     [
-      0.44,
-      0.167
-     ],
-     [
-      0.45,
-      0.167
-     ],
-     [
-      0.46,
-      0.167
-     ],
-     [
-      0.47,
-      0.167
-     ],
-     [
-      0.48,
-      0.167
-     ],
-     [
-      0.49,
-      0.167
-     ],
-     [
-      0.5,
-      0.167
-     ],
-     [
-      0.51,
-      0.167
-     ],
-     [
-      0.52,
-      0.167
-     ],
-     [
-      0.53,
-      0.167
-     ],
-     [
-      0.54,
-      0.167
-     ],
-     [
-      0.55,
-      0.167
-     ],
-     [
-      0.56,
-      0.167
-     ],
-     [
-      0.57,
-      0.167
-     ],
-     [
-      0.58,
-      0.167
-     ],
-     [
-      0.59,
-      0.167
-     ],
-     [
-      0.6,
-      0.167
-     ],
-     [
-      0.61,
-      0.167
-     ],
-     [
-      0.62,
-      0.167
-     ],
-     [
-      0.63,
-      0.167
-     ],
-     [
-      0.64,
-      0.167
-     ],
-     [
-      0.65,
-      0.167
-     ],
-     [
-      0.66,
-      0.167
-     ],
-     [
-      0.67,
-      0.167
-     ],
-     [
-      0.68,
-      0.167
-     ],
-     [
-      0.69,
-      0.167
-     ],
-     [
-      0.7,
-      0.167
-     ],
-     [
-      0.71,
-      0.167
-     ],
-     [
-      0.72,
-      0.167
-     ],
-     [
-      0.73,
-      0.167
-     ],
-     [
-      0.74,
-      0.167
-     ],
-     [
-      0.75,
-      0.167
-     ],
-     [
-      0.76,
-      0.167
-     ],
-     [
-      0.77,
-      0.167
-     ],
-     [
-      0.78,
-      0.167
-     ],
-     [
-      0.79,
-      0.167
-     ],
-     [
-      0.8,
-      0.167
-     ],
-     [
-      0.81,
-      0.167
-     ],
-     [
-      0.82,
-      0.167
-     ],
-     [
-      0.83,
-      0.167
-     ],
-     [
-      0.84,
-      0.167
-     ],
-     [
-      0.85,
-      0.167
-     ],
-     [
-      0.86,
-      0.25
-     ],
-     [
-      0.87,
-      0.167
-     ],
-     [
-      0.88,
-      0.167
-     ],
-     [
-      0.89,
-      0.25
-     ],
-     [
-      0.9,
-      0.167
-     ],
-     [
-      0.91,
-      0.167
-     ],
-     [
-      0.92,
-      0.167
-     ],
-     [
-      0.93,
-      0.167
-     ],
-     [
-      0.94,
-      0.167
-     ],
-     [
-      0.95,
-      0.167
-     ],
-     [
-      0.96,
-      0.167
-     ],
-     [
-      0.97,
-      0.167
-     ],
-     [
-      0.98,
-      0.167
-     ],
-     [
-      0.99,
-      0.25
-     ],
-     [
-      1,
-      0.25
-     ]
-    ],
     "_all": [
-     [
-      0.01,
-      0.667
-     ],
-     [
-      0.02,
-      0.417
-     ],
-     [
-      0.03,
-      0.333
-     ],
-     [
-      0.04,
-      0.333
-     ],
-     [
-      0.05,
-      0.167
-     ],
-     [
-      0.06,
-      0.25
-     ],
-     [
-      0.07,
-      0.333
-     ],
-     [
-      0.08,
-      0.167
-     ],
-     [
-      0.09,
-      0.167
-     ],
-     [
-      0.1,
-      0.25
-     ],
-     [
-      0.11,
-      0.167
-     ],
-     [
-      0.12,
-      0.167
-     ],
-     [
-      0.13,
-      0.083
-     ],
-     [
-      0.14,
-      0.167
-     ],
-     [
-      0.15,
-      0.167
-     ],
-     [
-      0.16,
-      0.167
-     ],
-     [
-      0.17,
-      0.167
-     ],
-     [
-      0.18,
-      0.167
-     ],
-     [
-      0.19,
-      0.167
-     ],
-     [
-      0.2,
-      0.167
-     ],
-     [
-      0.21,
-      0.167
-     ],
-     [
-      0.22,
-      0.167
-     ],
-     [
-      0.23,
-      0.167
-     ],
-     [
-      0.24,
-      0.417
-     ],
-     [
-      0.25,
-      0.5
-     ],
-     [
-      0.26,
-      0.25
-     ],
-     [
-      0.27,
-      0.167
-     ],
-     [
-      0.28,
-      0.167
-     ],
-     [
-      0.29,
-      0.167
-     ],
-     [
-      0.3,
-      0.167
-     ],
-     [
-      0.31,
-      0.167
-     ],
-     [
-      0.32,
-      0.167
-     ],
-     [
-      0.33,
-      0.167
-     ],
-     [
-      0.34,
-      0.167
-     ],
-     [
-      0.35,
-      0.167
-     ],
-     [
-      0.36,
-      0.167
-     ],
-     [
-      0.37,
-      0.167
-     ],
-     [
-      0.38,
-      0.167
-     ],
-     [
-      0.39,
-      0.167
-     ],
-     [
-      0.4,
-      0.167
-     ],
-     [
-      0.41,
-      0.167
-     ],
-     [
-      0.42,
-      0.167
-     ],
-     [
-      0.43,
-      0.167
-     ],
-     [
-      0.44,
-      0.167
-     ],
-     [
-      0.45,
-      0.167
-     ],
-     [
-      0.46,
-      0.167
-     ],
-     [
-      0.47,
-      0.167
-     ],
-     [
-      0.48,
-      0.167
-     ],
-     [
-      0.49,
-      0.167
-     ],
-     [
-      0.5,
-      0.167
-     ],
-     [
-      0.51,
-      0.167
-     ],
-     [
-      0.52,
-      0.167
-     ],
-     [
-      0.53,
-      0.167
-     ],
-     [
-      0.54,
-      0.167
-     ],
-     [
-      0.55,
-      0.167
-     ],
-     [
-      0.56,
-      0.167
-     ],
-     [
-      0.57,
-      0.167
-     ],
-     [
-      0.58,
-      0.167
-     ],
-     [
-      0.59,
-      0.167
-     ],
-     [
-      0.6,
-      0.167
-     ],
-     [
-      0.61,
-      0.167
-     ],
-     [
-      0.62,
-      0.167
-     ],
-     [
-      0.63,
-      0.167
-     ],
-     [
-      0.64,
-      0.167
-     ],
-     [
-      0.65,
-      0.167
-     ],
-     [
-      0.66,
-      0.167
-     ],
-     [
-      0.67,
-      0.167
-     ],
-     [
-      0.68,
-      0.167
-     ],
-     [
-      0.69,
-      0.167
-     ],
-     [
-      0.7,
-      0.167
-     ],
-     [
-      0.71,
-      0.167
-     ],
-     [
-      0.72,
-      0.167
-     ],
-     [
-      0.73,
-      0.167
-     ],
-     [
-      0.74,
-      0.167
-     ],
-     [
-      0.75,
-      0.167
-     ],
-     [
-      0.76,
-      0.167
-     ],
-     [
-      0.77,
-      0.167
-     ],
-     [
-      0.78,
-      0.167
-     ],
-     [
-      0.79,
-      0.167
-     ],
-     [
-      0.8,
-      0.167
-     ],
-     [
-      0.81,
-      0.167
-     ],
-     [
-      0.82,
-      0.167
-     ],
-     [
-      0.83,
-      0.167
-     ],
-     [
-      0.84,
-      0.167
-     ],
-     [
-      0.85,
-      0.167
-     ],
-     [
-      0.86,
-      0.25
-     ],
-     [
-      0.87,
-      0.167
-     ],
-     [
-      0.88,
-      0.167
-     ],
-     [
-      0.89,
-      0.25
-     ],
-     [
-      0.9,
-      0.167
-     ],
-     [
-      0.91,
-      0.167
-     ],
-     [
-      0.92,
-      0.167
-     ],
-     [
-      0.93,
-      0.167
-     ],
-     [
-      0.94,
-      0.167
-     ],
-     [
-      0.95,
-      0.167
-     ],
-     [
-      0.96,
-      0.167
-     ],
-     [
-      0.97,
-      0.167
-     ],
-     [
-      0.98,
-      0.167
-     ],
-     [
-      0.99,
-      0.25
-     ],
-     [
-      1,
-      0.25
-     ],
      [
       0.01,
       0.6
@@ -4204,19 +3481,110 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1316,
-    "videos": 85,
+    "views": 1335,
+    "videos": 87,
     "verified": true,
     "list": [
+     {
+      "id": "WPvg6UsqY24",
+      "title": "Charlie Chaplin | Expert Level Round #shorts",
+      "published": "2026-12-27T19:14:31Z",
+      "publish_at": "2026-12-29T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=WPvg6UsqY24"
+     },
+     {
+      "id": "5a9ieyNxMhs",
+      "title": "Charlie Chaplin | Hard Level Round #shorts",
+      "published": "2026-12-27T19:14:29Z",
+      "publish_at": "2026-12-29T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 43,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=5a9ieyNxMhs"
+     },
+     {
+      "id": "Hq1yNSwIs88",
+      "title": "Charlie Chaplin | Medium Level Round #shorts",
+      "published": "2026-12-27T19:14:27Z",
+      "publish_at": "2026-12-29T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Hq1yNSwIs88"
+     },
+     {
+      "id": "-O-mWaYHmSo",
+      "title": "Charlie Chaplin | Easy Level Round #shorts",
+      "published": "2026-12-27T19:14:24Z",
+      "publish_at": "2026-12-29T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=-O-mWaYHmSo"
+     },
+     {
+      "id": "xt50K-PGsJ4",
+      "title": "Charlie Chaplin Quiz: Only True Fans Get 20/20 🎬 | Movie Stars Series",
+      "published": "2026-12-27T19:14:17Z",
+      "publish_at": "2026-12-28T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 667,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=xt50K-PGsJ4"
+     },
+     {
+      "id": "-9-aZI6kLgY",
+      "title": "MENTAL MATH | Expert Level Round #shorts",
+      "published": "2026-12-27T17:00:56Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 1,
+      "duration": 35,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=-9-aZI6kLgY"
+     },
+     {
+      "id": "RqREHEm4T7Q",
+      "title": "MENTAL MATH | Hard Level Round #shorts",
+      "published": "2026-12-27T14:00:11Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 16,
+      "likes": 0,
+      "comments": 1,
+      "duration": 33,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=RqREHEm4T7Q"
+     },
      {
       "id": "9C21JRfM58s",
       "title": "MENTAL MATH | Medium Level Round #shorts",
       "published": "2026-12-27T11:00:20Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 7,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 35,
       "short": true,
       "url": "https://www.youtube.com/watch?v=9C21JRfM58s"
@@ -4227,7 +3595,7 @@
       "published": "2026-12-27T09:00:21Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "duration": 33,
@@ -4313,38 +3681,12 @@
       "url": "https://www.youtube.com/watch?v=KJJYy7I2psM"
      },
      {
-      "id": "-9-aZI6kLgY",
-      "title": "MENTAL MATH | Expert Level Round #shorts",
-      "published": "2026-12-26T18:40:12Z",
-      "publish_at": "2026-12-27T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 35,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=-9-aZI6kLgY"
-     },
-     {
-      "id": "RqREHEm4T7Q",
-      "title": "MENTAL MATH | Hard Level Round #shorts",
-      "published": "2026-12-26T18:40:10Z",
-      "publish_at": "2026-12-27T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 33,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=RqREHEm4T7Q"
-     },
-     {
       "id": "oIS72Vlc7QQ",
       "title": "CHRISTMAS QUIZ | Expert Level Round #shorts",
       "published": "2026-12-26T17:00:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 39,
+      "views": 38,
       "likes": 1,
       "comments": 1,
       "duration": 41,
@@ -4357,7 +3699,7 @@
       "published": "2026-12-26T14:00:25Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 99,
+      "views": 100,
       "likes": 3,
       "comments": 1,
       "duration": 41,
@@ -4383,7 +3725,7 @@
       "published": "2026-12-26T09:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 31,
+      "views": 30,
       "likes": 1,
       "comments": 1,
       "duration": 40,
@@ -4409,7 +3751,7 @@
       "published": "2026-12-25T17:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "duration": 41,
@@ -5410,8 +4752,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 22,
+    "posts": 23,
     "list": [
+     {
+      "id": "17920481037472590",
+      "type": "REELS",
+      "caption": "MENTAL MATH · Medium level round! How many did you get? 👇\nFull quiz on YouTube: Quiz Machi",
+      "time": "2026-12-27T16:23:25+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhdWMZKhs1G/"
+     },
      {
       "id": "18085197764749142",
       "type": "REELS",
@@ -5615,8 +4966,8 @@
    "ypp": {
     "as_of": "2026-12-25",
     "long_watch_hours_365": 0.1,
-    "long_views_365": 15,
-    "shorts_views_90": 332,
+    "long_views_365": 16,
+    "shorts_views_90": 336,
     "shorts_metric": "engagedViews",
     "videos": {
      "pAo_N0FvlQU": {
@@ -5635,13 +4986,13 @@
       "avd": 15,
       "avp": 41.5
      },
+     "AmjPaqkuBKY": {
+      "avd": 36,
+      "avp": 93.4
+     },
      "7S07JcWPzWU": {
       "avd": 8,
       "avp": 22.4
-     },
-     "AmjPaqkuBKY": {
-      "avd": 35,
-      "avp": 92.1
      },
      "Nxt_OCKkjwQ": {
       "avd": 16,
@@ -5659,17 +5010,17 @@
       "avd": 10,
       "avp": 27.6
      },
-     "7M74Ke6Ub-8": {
-      "avd": 69,
-      "avp": 71.3
-     },
      "FSJ-QI80Hg0": {
-      "avd": 16,
-      "avp": 44.0
+      "avd": 18,
+      "avp": 49.9
      },
      "XIsa7twm-3E": {
       "avd": 16,
       "avp": 42.1
+     },
+     "7M74Ke6Ub-8": {
+      "avd": 69,
+      "avp": 71.3
      },
      "dV01RU47bkE": {
       "avd": 43,
@@ -5699,13 +5050,13 @@
       "avd": 45,
       "avp": 47.4
      },
+     "DU-6sZ3nGm8": {
+      "avd": 50,
+      "avp": 55.0
+     },
      "UaVeuFySSdU": {
       "avd": 33,
       "avp": 36.5
-     },
-     "DU-6sZ3nGm8": {
-      "avd": 54,
-      "avp": 59.8
      },
      "-etZ_6qIi64": {
       "avd": 78,
@@ -5738,6 +5089,10 @@
      "xFDJVn2OUG4": {
       "avd": 39,
       "avp": 42.5
+     },
+     "HZeisWamu2E": {
+      "avd": 19,
+      "avp": 51.6
      },
      "L9vgImp_ayQ": {
       "avd": 32,
@@ -5775,10 +5130,6 @@
       "avd": 17,
       "avp": 47.2
      },
-     "HZeisWamu2E": {
-      "avd": 19,
-      "avp": 51.6
-     },
      "6nFUCmspWWw": {
       "avd": 54,
       "avp": 53.4
@@ -5811,13 +5162,13 @@
       "avd": 6,
       "avp": 18.5
      },
-     "907D8dW-P4I": {
+     "TNZVTm1FmCw": {
       "avd": 0,
       "avp": 0
      },
-     "NCKFWpTMBY4": {
-      "avd": 40,
-      "avp": 108.4
+     "907D8dW-P4I": {
+      "avd": 0,
+      "avp": 0
      }
     }
    },
@@ -6123,19 +5474,19 @@
   {
    "date": "2026-12-27",
    "tr_yt_subs": 17,
-   "tr_yt_views": 15133,
-   "tr_yt_short_views": 14939,
-   "tr_yt_long_views": 230,
-   "tr_watch_hours": 5.0,
-   "tr_shorts_90": 3769,
+   "tr_yt_views": 15162,
+   "tr_yt_short_views": 14947,
+   "tr_yt_long_views": 238,
+   "tr_watch_hours": 6.0,
+   "tr_shorts_90": 3774,
    "tr_ig_followers": 8,
-   "tr_ig_likes": 65,
+   "tr_ig_likes": 67,
    "en_yt_subs": 3,
-   "en_yt_views": 1316,
-   "en_yt_short_views": 1322,
+   "en_yt_views": 1335,
+   "en_yt_short_views": 1353,
    "en_yt_long_views": 16,
    "en_watch_hours": 0.1,
-   "en_shorts_90": 332,
+   "en_shorts_90": 336,
    "en_ig_followers": 0,
    "en_ig_likes": 0
   }
@@ -6263,8 +5614,8 @@
      "sub": "soru 1/3",
      "theme": "Sports: Football History",
      "at": "2026-12-27T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18143490832633394",
      "error": null
     },
     {
@@ -6274,8 +5625,8 @@
      "sub": "soru 2/3",
      "theme": "Sports: Football History",
      "at": "2026-12-27T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17877721374640378",
      "error": null
     },
     {
@@ -6285,8 +5636,8 @@
      "sub": "soru 3/3",
      "theme": "Sports: Football History",
      "at": "2026-12-27T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18508113406099656",
      "error": null
     },
     {
@@ -6296,7 +5647,7 @@
      "sub": "Zor",
      "theme": "Mental Math Challenge",
      "at": "2026-12-27T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "RqREHEm4T7Q",
      "error": null
     },
@@ -6307,7 +5658,7 @@
      "sub": "Uzman",
      "theme": "Mental Math Challenge",
      "at": "2026-12-27T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "-9-aZI6kLgY",
      "error": null
     },
@@ -6318,7 +5669,7 @@
      "sub": null,
      "theme": "Spor: Futbol Tarihi",
      "at": "2026-12-27T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "hEBokGfTMqk",
      "error": null
     },
@@ -6329,8 +5680,8 @@
      "sub": "yeni video",
      "theme": "Spor: Futbol Tarihi",
      "at": "2026-12-27T20:15:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17904212886398141",
      "error": null
     },
     {
@@ -6340,8 +5691,8 @@
      "sub": null,
      "theme": "Spor: Futbol Tarihi",
      "at": "2026-12-27T21:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18036303347722053",
      "error": null
     },
     {
@@ -6351,7 +5702,7 @@
      "sub": "Orta",
      "theme": "Spor: Futbol Tarihi",
      "at": "2026-12-27T21:30:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "bF7sMSG68B4",
      "error": null
     },
@@ -6362,8 +5713,8 @@
      "sub": "cevaplar",
      "theme": "Sports: Football History",
      "at": "2026-12-27T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18161273668537630",
      "error": null
     }
    ]
@@ -6545,8 +5896,8 @@
      "sub": null,
      "theme": "Oyuncular Serisi: Kemal Sunal",
      "at": "2026-12-28T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "xlZ8Kf0mtSs",
      "error": null
     },
     {
@@ -6578,8 +5929,8 @@
      "sub": "Orta",
      "theme": "Oyuncular Serisi: Kemal Sunal",
      "at": "2026-12-28T21:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "ELJ2KaaoCMM",
      "error": null
     },
     {
@@ -7360,48 +6711,50 @@
  "system": {
   "sets_ready_until": "2027-01-03",
   "sets_ahead_days": 7,
-  "questions_used": 1350,
+  "questions_used": 1420,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-26T18:23:10Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/51989278384"
+    "at": "2026-12-27T18:23:51Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52151944250"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-27T11:27:16Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52101563517"
+    "at": "2026-12-27T19:29:43Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52159932176"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-27T13:17:45Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52114362372"
+    "at": "2026-12-27T19:59:28Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52163448532"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2179,
+   "used": 2377,
    "limit": 2000,
-   "used_usd": 11.67,
+   "used_usd": 12.63,
    "limit_usd": 12.0,
-   "per_day_usd": 1.003,
-   "projected_usd": 16.13,
-   "per_month_usd": 31.09,
-   "per_day": 201,
-   "projected": 3071,
-   "per_month_at_pace": 6218,
+   "per_day_usd": 1.089,
+   "projected_usd": 17.16,
+   "per_month_usd": 33.77,
+   "per_day": 220,
+   "projected": 3293,
+   "per_month_at_pace": 6816,
    "by_workflow": {
-    "Günlük üretim": 851,
-    "Instagram paylaşımları": 452,
+    "Günlük üretim": 903,
+    "Instagram paylaşımları": 466,
     "Simülasyon deneme": 206,
-    "İstatistik": 176,
+    "İstatistik": 178,
     "Videoyu yeniden üret": 173,
-    "Görsel önizleme": 83,
+    "Görsel önizleme": 94,
     "Format örneği": 80,
+    "Uzun video v2 örneği": 76,
     "Seslendirmeli video testi": 55,
+    "Kapak örnekleri": 39,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
     "Listemetre video": 17,
@@ -7410,27 +6763,29 @@
     "Listemetre örnek video": 6,
     "YouTube bağlantı kontrolü": 4,
     "Kanal açıklaması güncelle": 4,
+    "Kapak raporu": 3,
     "Kanal banner güncelle": 1,
     "Bildirim testi": 1,
     "Instagram bağlantı kontrolü": 1,
     "Videoyu acil kaldır": 1,
-    "Instagram yorum yanıtı": 1
+    "Instagram yorum yanıtı": 1,
+    "Görsel adayları": 1
    },
    "resets": "2027-01-01",
    "billing_url": "https://github.com/settings/billing/usage"
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 8.07,
+   "gemini_usd": 8.39,
    "cap_usd": 20.0,
-   "gemini_min": 531.9,
-   "chirp_chars": 6063,
+   "gemini_min": 553.1,
+   "chirp_chars": 6366,
    "chirp_free": 1000000,
-   "fallbacks": 126,
-   "engine": "chirp",
+   "fallbacks": 133,
+   "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 291.93
+   "trial_credit_left_est": 291.61
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
