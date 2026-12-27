@@ -70,6 +70,9 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
      * VS için: `thumb_vs` (iki ad, ör. ["Fransa", "Rusya"]) ve `thumb_img2` (ikincinin fotoğrafı; iki görsel de o ülkenin/şeyin
        tanınır bir yapısı ya da nesnesi — bayrak/harita/kişi YASAK) ve `thumb_q` o karşılaştırma sorusu.
      * `thumb_kart: false` yalnız küçük soru kartı istenmiyorsa (premium'da çok sade bir kapak için).
+     SEÇİM ÖLÇÜTÜ (kullanıcı, 27 Ara): kapak fotoğrafı ve kapak sorusu, setin EN İLGİ ÇEKİCİ ikilisi olmalı — telefonda bile
+     çarpıcı ve net bir fotoğraf + şaşırtıcı bir soru. Setteki en ilginç soru buysa onun görselini kapak yap (`thumb_img` = o
+     sorunun `img`'si, `thumb_q` = o soru). Fotoğraf ile soru MUTLAKA doğrudan ilişkili; alakasız/mantıksız görsel ASLA.
      Kapak görselleri her gün soru görselleriyle birlikte elle onaylanır (`thumb_img_onay: true`); onaysız kapak görseli tam ekran
      kullanılmaz, sistem onaylı soru fotoğrafına döner. Sistem kartta ok/halkayla ASLA şıkları göstermez.
 5. Her seti yazdıktan sonra her cevabı ayrıca kontrol et (gerekirse web araması). Emin olmadığın soruyu değiştir.
