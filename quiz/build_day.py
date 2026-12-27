@@ -133,18 +133,30 @@ def cover_ms(path):
         except Exception: pass
     return None
 
-def ig_safe(path, log=log, max_mb=90):
+def ig_safe(path, log=log, max_mb=90, cover=None):
     """Instagram Reel kurallarına uygun yeniden kodlama: 30 fps sabit, kapalı GOP (2 sn), en çok ~5 Mbps,
-    AAC 128 kbps 48 kHz, moov başta, 90 sn üstü kırpılmaz ama boyut 90 MB altında tutulur."""
+    AAC 128 kbps 48 kHz, moov başta, 90 sn üstü kırpılmaz ama boyut 90 MB altında tutulur.
+    cover: kapak görseli (1080x1920). Instagram API özel kapağı yalnız herkese açık adresten alıyor (depo gizli);
+    bu yüzden kapak videonun EN SONUNA 0,2 sn eklenir ve thumb_offset o kareyi gösterir (döngüde fark edilmez)."""
     import subprocess, json as _j
     dur = float(_j.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", path],
                                         capture_output=True, text=True).stdout)["format"]["duration"])
     kbps = int(min(5000, max(1500, (max_mb * 8000) / max(dur, 1) - 160)))
     tmp = path + ".ig.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high",
+    if cover and os.path.exists(cover):
+        inp = ["-i", path, "-loop", "1", "-framerate", "30", "-t", "0.2", "-i", cover, "-f", "lavfi", "-t", "0.2", "-i", "anullsrc=r=48000:cl=stereo"]
+        fc = ("[0:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v0];[1:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v1];"
+              "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[a0];[2:a]aformat=sample_rates=48000:channel_layouts=stereo[a1];"
+              "[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]")
+        mp = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]"]
+    else:
+        inp, mp = ["-i", path], []
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inp, *mp, "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high",
                     "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-flags", "+cgop",
                     "-b:v", f"{kbps}k", "-maxrate", f"{kbps}k", "-bufsize", f"{kbps * 2}k",
                     "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", tmp], check=True)
+    if cover and os.path.exists(cover):
+        with open(path + ".kapak_ms", "w") as f: f.write(str(int((dur + 0.1) * 1000)))
     os.replace(tmp, path)
     log(f"[ig] reel Instagram'a uygun hale getirildi: {dur:.0f} sn, {os.path.getsize(path) / 1e6:.1f} MB")
 
@@ -234,7 +246,13 @@ def render_all(S, day, outdir, row, log=log):
         from quiz.narrate import narrate_short as voice
     if not (reuse and os.path.exists(p("reel.mp4"))):
         reel.render_reel(S, m["reel_picks"], p("reel.mp4"), voice=voice)
-        ig_safe(p("reel.mp4"), log)
+        rk = None
+        try:  # Instagram kapağı: Reel'in ilk sorusu, Shorts kapağıyla aynı tasarım
+            import short_cover
+            q0 = m["reel_picks"][0]; rk = short_cover.make(S, q0, S["questions"][q0].get("lvl", "easy"), p("reel_kapak.jpg"), lang)
+        except Exception as e:
+            log(f"[{lang}] reel kapağı üretilemedi: {e!s:.120}")
+        ig_safe(p("reel.mp4"), log, cover=rk)
     files["reel"] = p("reel.mp4")
     av = list(m.get("reel_picks") or ())
     if lang in (CFG.get("long_v2") or {}).get("langs", []):  # İMKANSIZ soru Shorts/Reels'te cevaplanıp uzun videonun kancasını bozmasın
@@ -262,7 +280,7 @@ def render_all(S, day, outdir, row, log=log):
                 log(f"[{lang}] ek reel ({lv}) üretilemedi: {e!s:.120}"); continue
         try:  # aynı Shorts videosu Instagram'a uygun kodlanır; 46 sn'yi aşarsa atlanır
             import shutil, subprocess
-            dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log)
+            dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log, cover=files.get(f"short_{lv}_kapak"))
             d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],
                                      capture_output=True, text=True).stdout or 0)
             if d > 46:
