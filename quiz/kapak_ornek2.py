@@ -105,11 +105,12 @@ def premium(ph):
     return im
 
 
-a, b = foto("Eiffel Tower"), foto("Saint Basil's Cathedral")
-if a and b: vs(a, b).convert("RGB").save(f"{OUT}/k1_vs.jpg", quality=93)
-m = foto("Mole poblano")
-if m: buyutec(m).convert("RGB").save(f"{OUT}/k2_buyutec.jpg", quality=93)
-skor().convert("RGB").save(f"{OUT}/k3_skor.jpg", quality=93)
-au = foto("Aurora borealis")
-if au: premium(au).convert("RGB").save(f"{OUT}/k4_premium.jpg", quality=93)
-print("tamam")
+if __name__ == "__main__":
+    a, b = foto("Eiffel Tower"), foto("Saint Basil's Cathedral")
+    if a and b: vs(a, b).convert("RGB").save(f"{OUT}/k1_vs.jpg", quality=93)
+    m = foto("Mole poblano")
+    if m: buyutec(m).convert("RGB").save(f"{OUT}/k2_buyutec.jpg", quality=93)
+    skor().convert("RGB").save(f"{OUT}/k3_skor.jpg", quality=93)
+    au = foto("Aurora borealis")
+    if au: premium(au).convert("RGB").save(f"{OUT}/k4_premium.jpg", quality=93)
+    print("tamam")

@@ -84,16 +84,17 @@ def kart(ph, p, out, ust="DÜNYA MUTFAKLARI", l1="BU SOSUN", l2="SIRRI NE?", eti
     im.convert("RGB").save(out, quality=94)
 
 
-ph = None
-for q in ("Mole poblano",):
-    info = images.fetch(q, "/tmp/ornek_img")
-    if info and "mole" in info["title"].lower() and "snake" not in info["title"].lower() and ("poblano" in info["title"].lower() or "chick" in info["title"].lower()): ph = Image.open(info["path"]).convert("RGB"); print(q, "→", info["title"], ph.size); break
-assert ph is not None, "doğru mole poblano fotoğrafı bulunamadı"
-for p in PAL: kart(ph, p, f"{OUT}/kart_{p}.jpg")
-info = images.fetch("Gold nugget", "/tmp/ornek_img"); print("altın →", info and info["title"])
-if info and ("gold" in info["title"].lower() or "nugget" in info["title"].lower()):
-    g = Image.open(info["path"]).convert("RGB")
-    for p in ("gece", "sicak"):
-        kart(g, p, f"{OUT}/kart2_{p}.jpg", ust="HANGİSİ PAHALI?", l1="ALTINDAN", l2="BİLE PAHALIYDI!", etiket="SORU 21 · ZOR",
-             q1="19. yüzyılda altından bile", q2="pahalı olan metal hangisi?", opts=("Bakır", "Alüminyum", "Kurşun", "Çinko"), mirror=False)
-print("tamam")
+if __name__ == "__main__":
+    ph = None
+    for q in ("Mole poblano",):
+        info = images.fetch(q, "/tmp/ornek_img")
+        if info and "mole" in info["title"].lower() and "snake" not in info["title"].lower() and ("poblano" in info["title"].lower() or "chick" in info["title"].lower()): ph = Image.open(info["path"]).convert("RGB"); print(q, "→", info["title"], ph.size); break
+    assert ph is not None, "doğru mole poblano fotoğrafı bulunamadı"
+    for p in PAL: kart(ph, p, f"{OUT}/kart_{p}.jpg")
+    info = images.fetch("Gold nugget", "/tmp/ornek_img"); print("altın →", info and info["title"])
+    if info and ("gold" in info["title"].lower() or "nugget" in info["title"].lower()):
+        g = Image.open(info["path"]).convert("RGB")
+        for p in ("gece", "sicak"):
+            kart(g, p, f"{OUT}/kart2_{p}.jpg", ust="HANGİSİ PAHALI?", l1="ALTINDAN", l2="BİLE PAHALIYDI!", etiket="SORU 21 · ZOR",
+                 q1="19. yüzyılda altından bile", q2="pahalı olan metal hangisi?", opts=("Bakır", "Alüminyum", "Kurşun", "Çinko"), mirror=False)
+    print("tamam")
