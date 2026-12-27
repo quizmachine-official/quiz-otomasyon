@@ -1,0 +1,2278 @@
+{
+ "tr": {
+  "ch": "tr",
+  "by_video": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "video",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "subscribersGained",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "OzRhra-lzZo",
+     1010,
+     41.4,
+     34,
+     1
+    ],
+    [
+     "exrRA4HJuxc",
+     1006,
+     31.620000000000005,
+     29,
+     0
+    ],
+    [
+     "TKE8xnMwqy4",
+     1001,
+     44.96,
+     36,
+     1
+    ],
+    [
+     "QEwy0Fe_98U",
+     942,
+     34.43,
+     28,
+     0
+    ],
+    [
+     "tXunxP_wP-4",
+     784,
+     46.45,
+     38,
+     0
+    ],
+    [
+     "umLLKMP8zwM",
+     737,
+     46.08,
+     40,
+     1
+    ],
+    [
+     "75cR-lHyDE4",
+     678,
+     49.78,
+     41,
+     2
+    ],
+    [
+     "xNSUYZzIInY",
+     646,
+     36.34,
+     30,
+     1
+    ],
+    [
+     "qQij8lsqsLI",
+     482,
+     30.510000000000005,
+     25,
+     0
+    ],
+    [
+     "MG-M8N9YnpY",
+     479,
+     34.19,
+     29,
+     1
+    ],
+    [
+     "tPzh-lRK_B8",
+     442,
+     53.790000000000006,
+     19,
+     1
+    ],
+    [
+     "Je_1lia9jRU",
+     441,
+     55.25,
+     19,
+     0
+    ],
+    [
+     "vgjl3jEk9fo",
+     432,
+     33.06,
+     29,
+     1
+    ],
+    [
+     "l2f16BcbxoI",
+     417,
+     36.42,
+     32,
+     1
+    ],
+    [
+     "zfTOvFTYFJo",
+     416,
+     42.75,
+     35,
+     0
+    ],
+    [
+     "DogOuo1pCPs",
+     415,
+     44.05,
+     36,
+     2
+    ],
+    [
+     "mr5XZotd-Hc",
+     394,
+     43.24,
+     37,
+     1
+    ],
+    [
+     "d754SenkeeM",
+     343,
+     62.5,
+     22,
+     0
+    ],
+    [
+     "B_QS7-MsQFE",
+     318,
+     32.26,
+     27,
+     0
+    ],
+    [
+     "uuXX3m26eXI",
+     252,
+     36.75,
+     35,
+     0
+    ],
+    [
+     "JolWrL_Ei6Q",
+     249,
+     32.9,
+     30,
+     0
+    ],
+    [
+     "W9BQu8WlWU0",
+     244,
+     29.34,
+     26,
+     0
+    ],
+    [
+     "L9irLUAZRJA",
+     242,
+     24.5,
+     21,
+     0
+    ],
+    [
+     "N67haICd5aI",
+     237,
+     51.92,
+     19,
+     0
+    ],
+    [
+     "YRcCdgL2UOk",
+     193,
+     27.18,
+     23,
+     0
+    ],
+    [
+     "xw_P4knIsJ8",
+     185,
+     39.21,
+     34,
+     0
+    ],
+    [
+     "ywNjFrcgRBY",
+     178,
+     23.33,
+     22,
+     0
+    ],
+    [
+     "s1-sJ1xEQiI",
+     153,
+     35.35,
+     30,
+     0
+    ],
+    [
+     "318EE4nvMyg",
+     150,
+     33,
+     29,
+     0
+    ],
+    [
+     "umF7xVJO6V0",
+     138,
+     34.87,
+     28,
+     0
+    ],
+    [
+     "inawpUz-rBU",
+     135,
+     28.77,
+     26,
+     0
+    ],
+    [
+     "qVM6VhgIbcs",
+     126,
+     204.02,
+     171,
+     0
+    ],
+    [
+     "2Oc6kwPCFMY",
+     107,
+     39.13,
+     14,
+     0
+    ],
+    [
+     "o-6xqo2T98s",
+     105,
+     66.66,
+     24,
+     0
+    ],
+    [
+     "r4y81HdEJNc",
+     88,
+     45.45,
+     16,
+     0
+    ],
+    [
+     "32wixQGqKdk",
+     80,
+     31.240000000000002,
+     11,
+     0
+    ],
+    [
+     "ltydHM6Rz3U",
+     75,
+     38.69,
+     14,
+     0
+    ],
+    [
+     "U3OXvAjtf7g",
+     73,
+     57.43000000000001,
+     21,
+     0
+    ],
+    [
+     "eCy_cuna68k",
+     69,
+     44.91,
+     16,
+     0
+    ],
+    [
+     "j0aazNxN6cA",
+     69,
+     66.86,
+     24,
+     0
+    ],
+    [
+     "dTLOt8Y3OJo",
+     61,
+     34.86,
+     12,
+     0
+    ],
+    [
+     "UBYoc90VVUk",
+     59,
+     40.24,
+     14,
+     0
+    ],
+    [
+     "mweTj0vCtp0",
+     58,
+     9.47,
+     78,
+     0
+    ],
+    [
+     "6E_6alb7Qhs",
+     46,
+     45.5,
+     16,
+     0
+    ],
+    [
+     "AJwuzV2I9E8",
+     40,
+     63.35000000000001,
+     24,
+     0
+    ],
+    [
+     "UAuUZVnpCwQ",
+     40,
+     84.25,
+     31,
+     0
+    ],
+    [
+     "wpxwOYlqr4Q",
+     38,
+     29.65,
+     10,
+     0
+    ],
+    [
+     "n5n_Qfya6Jo",
+     36,
+     61.47,
+     22,
+     0
+    ],
+    [
+     "LBe14I4zAPA",
+     35,
+     9.93,
+     83,
+     0
+    ],
+    [
+     "0Y6vS5ltt5Y",
+     24,
+     15.629999999999999,
+     135,
+     1
+    ],
+    [
+     "ib7eoLAnhm8",
+     22,
+     36.77,
+     13,
+     0
+    ],
+    [
+     "KQtlRl3oi_s",
+     14,
+     26.150000000000002,
+     8,
+     0
+    ],
+    [
+     "kJuYrqXRPIM",
+     12,
+     27.810000000000002,
+     221,
+     1
+    ],
+    [
+     "Q44hTQUcN24",
+     11,
+     3.3099999999999996,
+     12,
+     0
+    ],
+    [
+     "9hrBow4svIk",
+     8,
+     2.39,
+     19,
+     0
+    ],
+    [
+     "lAZbBYSyqYU",
+     8,
+     2.87,
+     24,
+     0
+    ],
+    [
+     "tLorMEtasQw",
+     7,
+     10.83,
+     42,
+     0
+    ],
+    [
+     "JFDUnOfH5Rk",
+     6,
+     11.61,
+     45,
+     0
+    ],
+    [
+     "MYbvnLWjNhk",
+     6,
+     51.42,
+     420,
+     0
+    ],
+    [
+     "EVIjRZaqePE",
+     5,
+     103.62,
+     38,
+     0
+    ],
+    [
+     "OZw1YUM_QuQ",
+     5,
+     0,
+     0,
+     0
+    ],
+    [
+     "aB9I0myMq-g",
+     4,
+     34.93,
+     135,
+     0
+    ],
+    [
+     "8_EHY0gb_1w",
+     3,
+     24.86,
+     9,
+     0
+    ],
+    [
+     "Ss9qDC_qyng",
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     "nOrnANe6vBU",
+     3,
+     14.82,
+     57,
+     0
+    ],
+    [
+     "33QZwIkFyik",
+     2,
+     3.71,
+     31,
+     0
+    ],
+    [
+     "IFv41smt5nY",
+     2,
+     52.25,
+     455,
+     0
+    ],
+    [
+     "MbMPvPC6ec0",
+     2,
+     0.75,
+     6,
+     0
+    ],
+    [
+     "kvVTqt_V4QE",
+     2,
+     2.7,
+     1,
+     0
+    ],
+    [
+     "m8QUNDunIR0",
+     2,
+     17.95,
+     69,
+     0
+    ],
+    [
+     "s1fsY4S9x-A",
+     2,
+     26.76,
+     9,
+     0
+    ],
+    [
+     "v0y0W-WrgcA",
+     2,
+     75.86,
+     28,
+     0
+    ],
+    [
+     "1tA3xpwfk0c",
+     1,
+     0.09,
+     0,
+     0
+    ],
+    [
+     "VhVTCx14ID0",
+     1,
+     5.14,
+     1,
+     0
+    ],
+    [
+     "Y-o4ZlsWbW8",
+     1,
+     1.13,
+     9,
+     0
+    ],
+    [
+     "Z_FMCUhFa8I",
+     1,
+     12.82,
+     5,
+     0
+    ]
+   ]
+  },
+  "imp_total": {
+   "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-27&metrics=videoThumbnailImpressions%2CvideoThumbnailImpressionsClickRate&alt=json returned \"The query is not supported. Check the documentation at https://dev"
+  },
+  "imp_day": {
+   "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-27&metrics=videoThumbnailImpressions%2CvideoThumbnailImpressionsClickRate&dimensions=day&alt=json returned \"The query is not supported. Check the documentation"
+  },
+  "by_type": {
+   "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-27&metrics=views%2CvideoThumbnailImpressions%2CvideoThumbnailImpressionsClickRate&dimensions=creatorContentType&alt=json returned \"The query is not supported. "
+  },
+  "traffic": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "SHORTS",
+     14242,
+     2231
+    ],
+    [
+     "YT_SEARCH",
+     412,
+     123
+    ],
+    [
+     "YT_CHANNEL",
+     359,
+     133
+    ],
+    [
+     "SUBSCRIBER",
+     101,
+     106
+    ],
+    [
+     "YT_OTHER_PAGE",
+     19,
+     3
+    ],
+    [
+     "RELATED_VIDEO",
+     15,
+     48
+    ],
+    [
+     "NO_LINK_OTHER",
+     3,
+     0
+    ],
+    [
+     "PLAYLIST",
+     2,
+     0
+    ]
+   ]
+  },
+  "traffic_long": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "YT_CHANNEL",
+     90
+    ],
+    [
+     "SUBSCRIBER",
+     84
+    ],
+    [
+     "YT_SEARCH",
+     17
+    ],
+    [
+     "RELATED_VIDEO",
+     13
+    ],
+    [
+     "NO_LINK_OTHER",
+     2
+    ],
+    [
+     "YT_OTHER_PAGE",
+     1
+    ]
+   ]
+  },
+  "meta": {
+   "o_E1LuxQ09M": {
+    "title": "SPOR TESTİ | Zor Seviye Turu #shorts",
+    "pub": "2026-12-27T13:00:13Z",
+    "dur": "PT42S"
+   },
+   "RrOdlHErrK4": {
+    "title": "SPOR TESTİ | Orta Seviye Turu #shorts",
+    "pub": "2026-12-27T11:00:38Z",
+    "dur": "PT36S"
+   },
+   "qPMb3HaRLDY": {
+    "title": "Spor Testi #1: Futbol Dışında Her Şey! 🏐 | Spor Günü",
+    "pub": "2026-12-27T09:00:32Z",
+    "dur": "PT14M20S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "hloXoxkqWVE": {
+    "title": "ZİHİNDEN HESAPLA | Zor Seviye Turu #shorts",
+    "pub": "2026-12-27T07:00:01Z",
+    "dur": "PT35S"
+   },
+   "PW8lr3JqdJU": {
+    "title": "FUTBOL TARİHİ | Zor Seviye Turu #shorts",
+    "pub": "2026-12-26T19:41:21Z",
+    "dur": "PT39S"
+   },
+   "bF7sMSG68B4": {
+    "title": "FUTBOL TARİHİ | Orta Seviye Turu #shorts",
+    "pub": "2026-12-26T19:41:18Z",
+    "dur": "PT37S"
+   },
+   "hEBokGfTMqk": {
+    "title": "Futbol Tarihi Testi: Gerçek Taraftar Bunları Bilir ⚽",
+    "pub": "2026-12-26T19:41:10Z",
+    "dur": "PT14M40S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "avYAhIHqTww": {
+    "title": "ZİHİNDEN HESAPLA | Orta Seviye Turu #shorts",
+    "pub": "2026-12-26T18:30:17Z",
+    "dur": "PT36S"
+   },
+   "H8j4FWpmmLA": {
+    "title": "Zihinden Hesapla: Hesap Makinesiz Kaçını Çözersin? 🧮",
+    "pub": "2026-12-26T17:00:32Z",
+    "dur": "PT14M22S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "PDgUG9CObAs": {
+    "title": "HANGİSİ ÖNCE? | Zor Seviye Turu #shorts",
+    "pub": "2026-12-26T13:00:10Z",
+    "dur": "PT35S"
+   },
+   "zyO5All4gDk": {
+    "title": "HANGİSİ ÖNCE? | Orta Seviye Turu #shorts",
+    "pub": "2026-12-26T11:00:04Z",
+    "dur": "PT40S"
+   },
+   "CrpNx56YTDA": {
+    "title": "Hangisi Önce Oldu? Dünya Tarihi Zaman Çizelgesi Testi 🕰️",
+    "pub": "2026-12-26T09:00:38Z",
+    "dur": "PT15M6S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "9raxzahyJnk": {
+    "title": "Kış Testi: Kutuplar ve Soğuk Ülkeler ❄️",
+    "pub": "2026-12-25T17:00:08Z",
+    "dur": "PT14M6S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "0LHw7ZcMisk": {
+    "title": "TÜRK EDEBİYATI | Zor Seviye Turu #shorts",
+    "pub": "2026-12-25T07:00:21Z",
+    "dur": "PT36S"
+   },
+   "Y-o4ZlsWbW8": {
+    "title": "Türk Edebiyatı Testi: Bu Eser Kimin? 📚",
+    "pub": "2026-12-24T18:45:54Z",
+    "dur": "PT14M31S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "VhVTCx14ID0": {
+    "title": "TÜRK EDEBİYATI | Orta Seviye Turu #shorts",
+    "pub": "2026-12-24T18:45:48Z",
+    "dur": "PT37S"
+   },
+   "Z_FMCUhFa8I": {
+    "title": "TÜRK MİTOLOJİSİ | Zor Seviye Turu #shorts",
+    "pub": "2026-12-24T13:00:09Z",
+    "dur": "PT39S"
+   },
+   "Ss9qDC_qyng": {
+    "title": "TÜRK MİTOLOJİSİ | Orta Seviye Turu #shorts",
+    "pub": "2026-12-24T11:00:32Z",
+    "dur": "PT36S"
+   },
+   "33QZwIkFyik": {
+    "title": "Türk Mitolojisi Testi: Tanrılar, Destanlar, Yaratıklar 🐺",
+    "pub": "2026-12-24T10:51:47Z",
+    "dur": "PT14M13S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "ib7eoLAnhm8": {
+    "title": "HANGİSİ ÖNCE? | Zor Seviye Turu #shorts",
+    "pub": "2026-12-24T07:00:40Z",
+    "dur": "PT37S"
+   },
+   "MbMPvPC6ec0": {
+    "title": "Hangisi Önce İcat Edildi? Şaşırtan Zaman Çizelgesi ⏳",
+    "pub": "2026-12-23T21:20:56Z",
+    "dur": "PT14M9S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "r4y81HdEJNc": {
+    "title": "HANGİSİ ÖNCE? | Orta Seviye Turu #shorts",
+    "pub": "2026-12-23T21:20:49Z",
+    "dur": "PT36S"
+   },
+   "AJwuzV2I9E8": {
+    "title": "HANGİSİ BÜYÜK? | Zor Seviye Turu #shorts",
+    "pub": "2026-12-23T13:00:28Z",
+    "dur": "PT39S"
+   },
+   "Je_1lia9jRU": {
+    "title": "HANGİSİ BÜYÜK? | Orta Seviye Turu #shorts",
+    "pub": "2026-12-23T11:00:34Z",
+    "dur": "PT35S"
+   },
+   "LBe14I4zAPA": {
+    "title": "Hangisi Daha Büyük? Türkiye ve Dünya Karşılaştırmaları 📏",
+    "pub": "2026-12-23T09:00:18Z",
+    "dur": "PT14M4S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "N67haICd5aI": {
+    "title": "DÜNYA MUTFAKLARI | Zor Seviye Turu #shorts",
+    "pub": "2026-12-23T07:00:29Z",
+    "dur": "PT38S"
+   },
+   "d754SenkeeM": {
+    "title": "DÜNYA MUTFAKLARI | Orta Seviye Turu #shorts",
+    "pub": "2026-12-22T18:30:17Z",
+    "dur": "PT36S"
+   },
+   "mweTj0vCtp0": {
+    "title": "Dünya Mutfakları Testi: Bu Yemek Nereden? 🍜",
+    "pub": "2026-12-22T17:00:22Z",
+    "dur": "PT13M53S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "vgjl3jEk9fo": {
+    "title": "UZAY TESTİ | Uzman Seviye Turu #shorts",
+    "pub": "2026-12-22T12:00:14Z",
+    "dur": "PT1M29S"
+   },
+   "uuXX3m26eXI": {
+    "title": "UZAY TESTİ | Zor Seviye Turu #shorts",
+    "pub": "2026-12-22T09:00:19Z",
+    "dur": "PT1M36S"
+   },
+   "JolWrL_Ei6Q": {
+    "title": "UZAY TESTİ | Orta Seviye Turu #shorts",
+    "pub": "2026-12-22T06:00:14Z",
+    "dur": "PT1M32S"
+   },
+   "umLLKMP8zwM": {
+    "title": "UZAY TESTİ | Kolay Seviye Turu #shorts",
+    "pub": "2026-12-21T16:30:28Z",
+    "dur": "PT1M27S"
+   },
+   "0Y6vS5ltt5Y": {
+    "title": "Yılın En Uzun Gecesi Özel: Uzay Testi 🌌",
+    "pub": "2026-12-21T15:00:05Z",
+    "dur": "PT14M24S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "l2f16BcbxoI": {
+    "title": "MİTOLOJİ | Uzman Seviye Turu #shorts",
+    "pub": "2026-12-21T12:00:18Z",
+    "dur": "PT1M28S"
+   },
+   "YRcCdgL2UOk": {
+    "title": "MİTOLOJİ | Zor Seviye Turu #shorts",
+    "pub": "2026-12-21T09:00:23Z",
+    "dur": "PT1M26S"
+   },
+   "s1-sJ1xEQiI": {
+    "title": "MİTOLOJİ | Orta Seviye Turu #shorts",
+    "pub": "2026-12-21T06:00:23Z",
+    "dur": "PT1M27S"
+   },
+   "zfTOvFTYFJo": {
+    "title": "MİTOLOJİ | Kolay Seviye Turu #shorts",
+    "pub": "2026-12-20T16:30:15Z",
+    "dur": "PT1M22S"
+   },
+   "9hrBow4svIk": {
+    "title": "Mitoloji Testi: Yunan'dan Türk Mitolojisine ⚡",
+    "pub": "2026-12-20T15:00:03Z",
+    "dur": "PT13M42S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "mr5XZotd-Hc": {
+    "title": "ATASÖZÜNÜ TAMAMLA | Uzman Seviye Turu #shorts",
+    "pub": "2026-12-20T12:00:39Z",
+    "dur": "PT1M26S"
+   },
+   "tXunxP_wP-4": {
+    "title": "ATASÖZÜNÜ TAMAMLA | Zor Seviye Turu #shorts",
+    "pub": "2026-12-20T09:00:36Z",
+    "dur": "PT1M22S"
+   },
+   "75cR-lHyDE4": {
+    "title": "ATASÖZÜNÜ TAMAMLA | Orta Seviye Turu #shorts",
+    "pub": "2026-12-20T06:00:31Z",
+    "dur": "PT1M24S"
+   },
+   "TKE8xnMwqy4": {
+    "title": "ATASÖZÜNÜ TAMAMLA | Kolay Seviye Turu #shorts",
+    "pub": "2026-12-19T16:30:12Z",
+    "dur": "PT1M22S"
+   },
+   "MYbvnLWjNhk": {
+    "title": "Atasözünü Tamamla: 30 Atasözü, Kaçını Biliyorsun? 📜",
+    "pub": "2026-12-19T15:00:23Z",
+    "dur": "PT13M37S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "W9BQu8WlWU0": {
+    "title": "SANAT | Uzman Seviye Turu #shorts",
+    "pub": "2026-12-19T12:00:40Z",
+    "dur": "PT1M32S"
+   },
+   "L9irLUAZRJA": {
+    "title": "SANAT | Zor Seviye Turu #shorts",
+    "pub": "2026-12-19T09:00:18Z",
+    "dur": "PT1M29S"
+   },
+   "318EE4nvMyg": {
+    "title": "SANAT | Orta Seviye Turu #shorts",
+    "pub": "2026-12-19T06:00:36Z",
+    "dur": "PT1M29S"
+   },
+   "B_QS7-MsQFE": {
+    "title": "SANAT | Kolay Seviye Turu #shorts",
+    "pub": "2026-12-18T16:30:39Z",
+    "dur": "PT1M26S"
+   },
+   "1tA3xpwfk0c": {
+    "title": "Sanat Testi: Bu Tabloyu Kim Yaptı? 🎨",
+    "pub": "2026-12-18T15:00:34Z",
+    "dur": "PT14M15S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "inawpUz-rBU": {
+    "title": "MEVLÂNA | Uzman Seviye Turu #shorts",
+    "pub": "2026-12-18T12:00:18Z",
+    "dur": "PT1M31S"
+   },
+   "ywNjFrcgRBY": {
+    "title": "MEVLÂNA | Zor Seviye Turu #shorts",
+    "pub": "2026-12-18T09:00:34Z",
+    "dur": "PT1M35S"
+   },
+   "xw_P4knIsJ8": {
+    "title": "MEVLÂNA | Orta Seviye Turu #shorts",
+    "pub": "2026-12-18T06:00:02Z",
+    "dur": "PT1M29S"
+   },
+   "MG-M8N9YnpY": {
+    "title": "MEVLÂNA | Kolay Seviye Turu #shorts",
+    "pub": "2026-12-17T16:30:22Z",
+    "dur": "PT1M27S"
+   },
+   "IFv41smt5nY": {
+    "title": "Mevlâna Testi: Şeb-i Arus Özel 🌙",
+    "pub": "2026-12-17T15:00:11Z",
+    "dur": "PT14M31S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "exrRA4HJuxc": {
+    "title": "HANGİSİ DAHA BÜYÜK? | Uzman Seviye Turu #shorts",
+    "pub": "2026-12-17T12:00:03Z",
+    "dur": "PT1M34S"
+   },
+   "xNSUYZzIInY": {
+    "title": "HANGİSİ DAHA BÜYÜK? | Zor Seviye Turu #shorts",
+    "pub": "2026-12-17T09:00:35Z",
+    "dur": "PT1M25S"
+   },
+   "qQij8lsqsLI": {
+    "title": "HANGİSİ DAHA BÜYÜK? | Orta Seviye Turu #shorts",
+    "pub": "2026-12-17T06:00:39Z",
+    "dur": "PT1M22S"
+   },
+   "DogOuo1pCPs": {
+    "title": "HANGİSİ DAHA BÜYÜK? | Kolay Seviye Turu #shorts",
+    "pub": "2026-12-16T16:30:32Z",
+    "dur": "PT1M22S"
+   },
+   "lAZbBYSyqYU": {
+    "title": "Hangisi Daha Büyük? Ülkeler Karşılaştırma Testi ⚖️",
+    "pub": "2026-12-16T15:00:03Z",
+    "dur": "PT13M59S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "QEwy0Fe_98U": {
+    "title": "TÜRKİYE'NİN ŞEHİRLERİ | Uzman Seviye Turu #shorts",
+    "pub": "2026-12-16T12:00:09Z",
+    "dur": "PT1M24S"
+   },
+   "umF7xVJO6V0": {
+    "title": "TÜRKİYE'NİN ŞEHİRLERİ | Zor Seviye Turu #shorts",
+    "pub": "2026-12-16T09:00:32Z",
+    "dur": "PT1M21S"
+   },
+   "qVM6VhgIbcs": {
+    "title": "TÜRKİYE'NİN ŞEHİRLERİ | Orta Seviye Turu #shorts",
+    "pub": "2026-12-16T06:00:10Z",
+    "dur": "PT1M24S"
+   },
+   "OzRhra-lzZo": {
+    "title": "TÜRKİYE'NİN ŞEHİRLERİ | Kolay Seviye Turu #shorts",
+    "pub": "2026-12-15T16:30:14Z",
+    "dur": "PT1M23S"
+   },
+   "kJuYrqXRPIM": {
+    "title": "Türkiye'nin Şehirleri Testi: 81 İli Ne Kadar Biliyorsun? 🇹🇷",
+    "pub": "2026-12-15T15:00:16Z",
+    "dur": "PT13M16S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "dTLOt8Y3OJo": {
+    "title": "İNSAN VÜCUDU | Uzman Turu #shorts",
+    "pub": "2026-12-15T12:00:10Z",
+    "dur": "PT37S"
+   },
+   "ltydHM6Rz3U": {
+    "title": "İNSAN VÜCUDU | Zor Turu #shorts",
+    "pub": "2026-12-15T09:00:06Z",
+    "dur": "PT37S"
+   },
+   "o-6xqo2T98s": {
+    "title": "İNSAN VÜCUDU | Orta Turu #shorts",
+    "pub": "2026-12-15T06:00:36Z",
+    "dur": "PT37S"
+   },
+   "j0aazNxN6cA": {
+    "title": "İNSAN VÜCUDU | Kolay Turu #shorts",
+    "pub": "2026-12-14T16:30:27Z",
+    "dur": "PT37S"
+   },
+   "JFDUnOfH5Rk": {
+    "title": "İnsan Vücudu Testi: Kendini Ne Kadar Tanıyorsun? 🫀",
+    "pub": "2026-12-14T15:00:09Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "U3OXvAjtf7g": {
+    "title": "HAYVANLAR | Uzman Turu #shorts",
+    "pub": "2026-12-14T12:00:39Z",
+    "dur": "PT37S"
+   },
+   "UAuUZVnpCwQ": {
+    "title": "HAYVANLAR | Zor Turu #shorts",
+    "pub": "2026-12-14T09:00:29Z",
+    "dur": "PT37S"
+   },
+   "tPzh-lRK_B8": {
+    "title": "HAYVANLAR | Orta Turu #shorts",
+    "pub": "2026-12-14T06:00:16Z",
+    "dur": "PT37S"
+   },
+   "n5n_Qfya6Jo": {
+    "title": "HAYVANLAR | Kolay Turu #shorts",
+    "pub": "2026-12-13T16:30:31Z",
+    "dur": "PT37S"
+   },
+   "tLorMEtasQw": {
+    "title": "Hayvanlar Alemi Testi: Şaşırtıcı Canlılar 🐾",
+    "pub": "2026-12-13T15:00:35Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "6E_6alb7Qhs": {
+    "title": "OLİMPİYATLAR | Uzman Turu #shorts",
+    "pub": "2026-12-13T12:00:14Z",
+    "dur": "PT37S"
+   },
+   "UBYoc90VVUk": {
+    "title": "OLİMPİYATLAR | Zor Turu #shorts",
+    "pub": "2026-12-13T09:00:36Z",
+    "dur": "PT37S"
+   },
+   "kvVTqt_V4QE": {
+    "title": "OLİMPİYATLAR | Orta Turu #shorts",
+    "pub": "2026-12-13T06:00:36Z",
+    "dur": "PT37S"
+   },
+   "8_EHY0gb_1w": {
+    "title": "OLİMPİYATLAR | Kolay Turu #shorts",
+    "pub": "2026-12-12T16:30:20Z",
+    "dur": "PT37S"
+   },
+   "m8QUNDunIR0": {
+    "title": "Olimpiyat Testi: Antik Yunan'dan Bugüne 🥇",
+    "pub": "2026-12-12T15:00:17Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "EVIjRZaqePE": {
+    "title": "DAĞLAR | Uzman Turu #shorts",
+    "pub": "2026-12-12T12:00:31Z",
+    "dur": "PT37S"
+   },
+   "s1fsY4S9x-A": {
+    "title": "DAĞLAR | Zor Turu #shorts",
+    "pub": "2026-12-12T09:00:33Z",
+    "dur": "PT37S"
+   },
+   "eCy_cuna68k": {
+    "title": "DAĞLAR | Orta Turu #shorts",
+    "pub": "2026-12-12T06:00:10Z",
+    "dur": "PT37S"
+   },
+   "v0y0W-WrgcA": {
+    "title": "DAĞLAR | Kolay Turu #shorts",
+    "pub": "2026-12-11T16:30:26Z",
+    "dur": "PT37S"
+   },
+   "nOrnANe6vBU": {
+    "title": "Dünya Dağ Günü Özel: Dağlar ve Zirveler Testi ⛰️",
+    "pub": "2026-12-11T15:00:07Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "2Oc6kwPCFMY": {
+    "title": "NOBEL ÖDÜLLERİ | Uzman Turu #shorts",
+    "pub": "2026-12-11T12:00:04Z",
+    "dur": "PT37S"
+   },
+   "32wixQGqKdk": {
+    "title": "NOBEL ÖDÜLLERİ | Zor Turu #shorts",
+    "pub": "2026-12-11T09:00:35Z",
+    "dur": "PT37S"
+   },
+   "wpxwOYlqr4Q": {
+    "title": "NOBEL ÖDÜLLERİ | Orta Turu #shorts",
+    "pub": "2026-12-11T06:00:34Z",
+    "dur": "PT37S"
+   },
+   "OZw1YUM_QuQ": {
+    "title": "NOBEL ÖDÜLLERİ | Kolay Turu #shorts",
+    "pub": "2026-12-10T16:30:04Z",
+    "dur": "PT37S"
+   },
+   "aB9I0myMq-g": {
+    "title": "Nobel Ödülleri Testi: Kaç Kazananı Tanıyorsun? 🏅",
+    "pub": "2026-12-10T15:00:29Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "Q44hTQUcN24": {
+    "title": "Kelimeler & Sayılar Testi: 30 Soruda Dil ve Matematik 🔢",
+    "pub": "2026-12-09T17:00:30Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "KQtlRl3oi_s": {
+    "title": "Kelimeler & Sayılar Testi: 30 Soruda Dil ve Matematik 🔢 #shorts",
+    "pub": "2026-12-09T12:41:56Z",
+    "dur": "PT34S"
+   }
+  }
+ },
+ "en": {
+  "ch": "en",
+  "by_video": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "video",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "averageViewPercentage",
+     "columnType": "METRIC",
+     "dataType": "FLOAT"
+    },
+    {
+     "name": "averageViewDuration",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "subscribersGained",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "pAo_N0FvlQU",
+     72,
+     54.120000000000005,
+     20,
+     1
+    ],
+    [
+     "E_SIqx6d09w",
+     64,
+     42.14,
+     38,
+     0
+    ],
+    [
+     "F4H5s3zspbw",
+     57,
+     55.93,
+     53,
+     1
+    ],
+    [
+     "akxETLMtPcE",
+     55,
+     41.48,
+     15,
+     0
+    ],
+    [
+     "7S07JcWPzWU",
+     43,
+     22.42,
+     8,
+     0
+    ],
+    [
+     "AmjPaqkuBKY",
+     43,
+     92.1,
+     35,
+     0
+    ],
+    [
+     "Nxt_OCKkjwQ",
+     43,
+     43.25,
+     16,
+     0
+    ],
+    [
+     "pT_mWkUYrxw",
+     35,
+     52.400000000000006,
+     52,
+     0
+    ],
+    [
+     "Ptg6zquicEs",
+     30,
+     72.88,
+     26,
+     0
+    ],
+    [
+     "hKlVIMvmyZ4",
+     30,
+     27.65,
+     10,
+     0
+    ],
+    [
+     "7M74Ke6Ub-8",
+     25,
+     71.27,
+     69,
+     0
+    ],
+    [
+     "FSJ-QI80Hg0",
+     25,
+     43.96,
+     16,
+     0
+    ],
+    [
+     "XIsa7twm-3E",
+     25,
+     42.11,
+     16,
+     0
+    ],
+    [
+     "dV01RU47bkE",
+     25,
+     47.9,
+     43,
+     0
+    ],
+    [
+     "4ihnucfJYms",
+     24,
+     84.18,
+     82,
+     0
+    ],
+    [
+     "uKVFfh6k1tg",
+     24,
+     49.04,
+     18,
+     0
+    ],
+    [
+     "QWwgj9HsuwE",
+     22,
+     0,
+     0,
+     0
+    ],
+    [
+     "yRv4IQTrzjI",
+     22,
+     60.92999999999999,
+     57,
+     0
+    ],
+    [
+     "MVtC4SDr-6Y",
+     20,
+     34.69,
+     32,
+     0
+    ],
+    [
+     "w6X5dhsdnPo",
+     20,
+     47.4,
+     45,
+     0
+    ],
+    [
+     "UaVeuFySSdU",
+     19,
+     36.49,
+     33,
+     0
+    ],
+    [
+     "DU-6sZ3nGm8",
+     18,
+     59.78,
+     54,
+     0
+    ],
+    [
+     "-etZ_6qIi64",
+     16,
+     86.51,
+     78,
+     0
+    ],
+    [
+     "44OqXVNH_cI",
+     16,
+     58.95,
+     57,
+     0
+    ],
+    [
+     "uP72FAtbIkI",
+     16,
+     28.809999999999995,
+     31,
+     0
+    ],
+    [
+     "DLHXLRlxoTQ",
+     15,
+     81,
+     29,
+     0
+    ],
+    [
+     "Ie0H3_LRuPo",
+     15,
+     29.299999999999997,
+     29,
+     0
+    ],
+    [
+     "RfGjInAyh1g",
+     15,
+     59.89,
+     56,
+     0
+    ],
+    [
+     "FpISPR9XBG4",
+     14,
+     65.47,
+     24,
+     0
+    ],
+    [
+     "xFDJVn2OUG4",
+     13,
+     42.55,
+     39,
+     0
+    ],
+    [
+     "L9vgImp_ayQ",
+     12,
+     33.84,
+     32,
+     0
+    ],
+    [
+     "TS_yD88h4OE",
+     12,
+     11.49,
+     4,
+     0
+    ],
+    [
+     "Y8i7OR1-Ndo",
+     12,
+     34.95,
+     33,
+     0
+    ],
+    [
+     "Yk7yUzURo0U",
+     12,
+     33.14,
+     32,
+     0
+    ],
+    [
+     "sRih0PPj0uM",
+     12,
+     5.05,
+     1,
+     1
+    ],
+    [
+     "toHHOmVgfKw",
+     12,
+     31.78,
+     36,
+     0
+    ],
+    [
+     "VIHnR1uy-3s",
+     11,
+     68,
+     25,
+     0
+    ],
+    [
+     "gZ1qnBxeAkE",
+     11,
+     114.32,
+     42,
+     0
+    ],
+    [
+     "T_UTYVnirm4",
+     10,
+     47.18,
+     17,
+     0
+    ],
+    [
+     "HZeisWamu2E",
+     9,
+     51.65,
+     19,
+     0
+    ],
+    [
+     "6nFUCmspWWw",
+     8,
+     53.42,
+     54,
+     0
+    ],
+    [
+     "TSTNv0RSU9c",
+     8,
+     48.54,
+     50,
+     0
+    ],
+    [
+     "X4wBBJZ5iow",
+     8,
+     96.53,
+     87,
+     0
+    ],
+    [
+     "oECDqxdnW2c",
+     8,
+     59.54999999999999,
+     61,
+     0
+    ],
+    [
+     "Ubw1lCEViuE",
+     7,
+     34.26,
+     12,
+     0
+    ],
+    [
+     "FU8D0RqD2OM",
+     6,
+     47.84,
+     17,
+     0
+    ],
+    [
+     "tsu96x49xD4",
+     6,
+     43.24,
+     16,
+     0
+    ],
+    [
+     "w22cJB8DhTU",
+     5,
+     18.51,
+     6,
+     0
+    ],
+    [
+     "907D8dW-P4I",
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     "NCKFWpTMBY4",
+     3,
+     108.37999999999998,
+     40,
+     0
+    ],
+    [
+     "fllbODA_M54",
+     3,
+     41.32,
+     15,
+     0
+    ],
+    [
+     "s2oWvQcRSLM",
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     "3Aakt2LItGk",
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     "EeK-0vuZAsI",
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     "FJhQjz2k5ag",
+     2,
+     1.7500000000000002,
+     6,
+     0
+    ],
+    [
+     "QETPnhqP13M",
+     2,
+     60.91,
+     57,
+     0
+    ],
+    [
+     "XMDSj60IP8E",
+     2,
+     97.22,
+     97,
+     0
+    ],
+    [
+     "h7-esOxJmts",
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     "IbO8SzD9Hwc",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "UzKfN3YCS1E",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "_UONnCCsm7Q",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "bSLWrCwzPM4",
+     1,
+     54.86,
+     516,
+     0
+    ],
+    [
+     "dngbm1eU1zg",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "lbwyZ9EyBAo",
+     1,
+     3.52,
+     31,
+     0
+    ],
+    [
+     "wJIJm8U1Z90",
+     1,
+     6.21,
+     2,
+     0
+    ],
+    [
+     "B9R3E4p8q1w",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "ED1CUkwY_u4",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Lteryvu63Nc",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "WJRGsZYXSyc",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "drwwN8ssnIs",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "gjueiuM3blA",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "l5GKEucM68M",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "vn687t_CFo0",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "imp_total": {
+   "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-27&metrics=videoThumbnailImpressions%2CvideoThumbnailImpressionsClickRate&alt=json returned \"The query is not supported. Check the documentation at https://dev"
+  },
+  "imp_day": {
+   "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-27&metrics=videoThumbnailImpressions%2CvideoThumbnailImpressionsClickRate&dimensions=day&alt=json returned \"The query is not supported. Check the documentation"
+  },
+  "by_type": {
+   "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-27&metrics=views%2CvideoThumbnailImpressions%2CvideoThumbnailImpressionsClickRate&dimensions=creatorContentType&alt=json returned \"The query is not supported. "
+  },
+  "traffic": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "SHORTS",
+     942,
+     228
+    ],
+    [
+     "YT_SEARCH",
+     79,
+     11
+    ],
+    [
+     "SUBSCRIBER",
+     14,
+     9
+    ],
+    [
+     "YT_CHANNEL",
+     13,
+     0
+    ],
+    [
+     "YT_OTHER_PAGE",
+     10,
+     2
+    ],
+    [
+     "EXT_URL",
+     3,
+     2
+    ],
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ]
+   ]
+  },
+  "traffic_long": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "SUBSCRIBER",
+     13
+    ],
+    [
+     "YT_SEARCH",
+     2
+    ],
+    [
+     "NO_LINK_OTHER",
+     0
+    ]
+   ]
+  },
+  "meta": {
+   "9C21JRfM58s": {
+    "title": "MENTAL MATH | Medium Level Round #shorts",
+    "pub": "2026-12-27T11:00:20Z",
+    "dur": "PT35S"
+   },
+   "RXX57ihw8uQ": {
+    "title": "MENTAL MATH | Easy Level Round #shorts",
+    "pub": "2026-12-27T09:00:21Z",
+    "dur": "PT33S"
+   },
+   "lDTVKOS_YWI": {
+    "title": "Mental Math Challenge: No Calculator! 🧮",
+    "pub": "2026-12-26T22:00:26Z",
+    "dur": "PT16M12S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "llb_LcWW7b4": {
+    "title": "FOOTBALL HISTORY | Expert Level Round #shorts",
+    "pub": "2026-12-26T19:41:43Z",
+    "dur": "PT40S"
+   },
+   "Q6dmSHvLvAM": {
+    "title": "FOOTBALL HISTORY | Hard Level Round #shorts",
+    "pub": "2026-12-26T19:41:40Z",
+    "dur": "PT42S"
+   },
+   "PNF-URMgV2c": {
+    "title": "FOOTBALL HISTORY | Medium Level Round #shorts",
+    "pub": "2026-12-26T19:41:37Z",
+    "dur": "PT43S"
+   },
+   "gYuchChJJME": {
+    "title": "FOOTBALL HISTORY | Easy Level Round #shorts",
+    "pub": "2026-12-26T19:41:34Z",
+    "dur": "PT37S"
+   },
+   "KJJYy7I2psM": {
+    "title": "Football History Quiz: Only True Fans Know ⚽",
+    "pub": "2026-12-26T19:41:25Z",
+    "dur": "PT15M52S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "-9-aZI6kLgY": {
+    "title": "MENTAL MATH | Expert Level Round #shorts",
+    "pub": "2026-12-26T18:40:12Z",
+    "dur": "PT35S"
+   },
+   "RqREHEm4T7Q": {
+    "title": "MENTAL MATH | Hard Level Round #shorts",
+    "pub": "2026-12-26T18:40:10Z",
+    "dur": "PT33S"
+   },
+   "oIS72Vlc7QQ": {
+    "title": "CHRISTMAS QUIZ | Expert Level Round #shorts",
+    "pub": "2026-12-26T17:00:28Z",
+    "dur": "PT41S"
+   },
+   "soHp70VM7mg": {
+    "title": "CHRISTMAS QUIZ | Hard Level Round #shorts",
+    "pub": "2026-12-26T14:00:25Z",
+    "dur": "PT41S"
+   },
+   "1FqamAjvomI": {
+    "title": "CHRISTMAS QUIZ | Medium Level Round #shorts",
+    "pub": "2026-12-26T11:00:20Z",
+    "dur": "PT42S"
+   },
+   "yzoJXbevDHM": {
+    "title": "CHRISTMAS QUIZ | Easy Level Round #shorts",
+    "pub": "2026-12-26T09:00:03Z",
+    "dur": "PT40S"
+   },
+   "s2qHFumFtrk": {
+    "title": "Christmas Around the World Quiz 🎄",
+    "pub": "2026-12-25T22:00:08Z",
+    "dur": "PT15M52S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "KhqmnwNnS5c": {
+    "title": "CLASSIC LITERATURE | Expert Level Round #shorts",
+    "pub": "2026-12-25T17:00:23Z",
+    "dur": "PT41S"
+   },
+   "zXGs8YCXZF0": {
+    "title": "CLASSIC LITERATURE | Hard Level Round #shorts",
+    "pub": "2026-12-25T14:00:00Z",
+    "dur": "PT38S"
+   },
+   "TNZVTm1FmCw": {
+    "title": "CLASSIC LITERATURE | Medium Level Round #shorts",
+    "pub": "2026-12-25T11:00:33Z",
+    "dur": "PT37S"
+   },
+   "KFqQoyko9UM": {
+    "title": "CLASSIC LITERATURE | Easy Level Round #shorts",
+    "pub": "2026-12-25T09:00:35Z",
+    "dur": "PT37S"
+   },
+   "IbO8SzD9Hwc": {
+    "title": "Classic Literature Quiz: Who Wrote It? 📚",
+    "pub": "2026-12-24T22:00:14Z",
+    "dur": "PT15M41S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "XIsa7twm-3E": {
+    "title": "WHICH CAME FIRST? | Expert Level Round #shorts",
+    "pub": "2026-12-24T17:00:19Z",
+    "dur": "PT38S"
+   },
+   "VIHnR1uy-3s": {
+    "title": "WHICH CAME FIRST? | Hard Level Round #shorts",
+    "pub": "2026-12-24T14:00:22Z",
+    "dur": "PT37S"
+   },
+   "FSJ-QI80Hg0": {
+    "title": "WHICH CAME FIRST? | Medium Level Round #shorts",
+    "pub": "2026-12-24T11:00:35Z",
+    "dur": "PT37S"
+   },
+   "HZeisWamu2E": {
+    "title": "WHICH CAME FIRST? | Easy Level Round #shorts",
+    "pub": "2026-12-24T09:00:18Z",
+    "dur": "PT37S"
+   },
+   "_UONnCCsm7Q": {
+    "title": "Which Came First? Inventions Timeline Quiz ⏳",
+    "pub": "2026-12-23T22:00:00Z",
+    "dur": "PT15M24S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "AmjPaqkuBKY": {
+    "title": "WORLD FOOD QUIZ | Expert Level Round #shorts",
+    "pub": "2026-12-23T17:00:37Z",
+    "dur": "PT39S"
+   },
+   "Nxt_OCKkjwQ": {
+    "title": "WORLD FOOD QUIZ | Hard Level Round #shorts",
+    "pub": "2026-12-23T14:00:09Z",
+    "dur": "PT39S"
+   },
+   "T_UTYVnirm4": {
+    "title": "WORLD FOOD QUIZ | Medium Level Round #shorts",
+    "pub": "2026-12-23T11:00:36Z",
+    "dur": "PT38S"
+   },
+   "tsu96x49xD4": {
+    "title": "WORLD FOOD QUIZ | Easy Level Round #shorts",
+    "pub": "2026-12-23T09:00:31Z",
+    "dur": "PT37S"
+   },
+   "lbwyZ9EyBAo": {
+    "title": "World Food Quiz: Where Is This Dish From? 🍜",
+    "pub": "2026-12-22T22:00:15Z",
+    "dur": "PT15M5S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "Ie0H3_LRuPo": {
+    "title": "SPACE QUIZ | Expert Level Round #shorts",
+    "pub": "2026-12-22T18:00:21Z",
+    "dur": "PT1M39S"
+   },
+   "7M74Ke6Ub-8": {
+    "title": "SPACE QUIZ | Hard Level Round #shorts",
+    "pub": "2026-12-22T16:00:33Z",
+    "dur": "PT1M38S"
+   },
+   "gjueiuM3blA": {
+    "title": "SPACE QUIZ | Medium Level Round #shorts",
+    "pub": "2026-12-22T14:00:00Z",
+    "dur": "PT1M40S"
+   },
+   "w6X5dhsdnPo": {
+    "title": "SPACE QUIZ | Easy Level Round #shorts",
+    "pub": "2026-12-22T11:00:05Z",
+    "dur": "PT1M35S"
+   },
+   "s2oWvQcRSLM": {
+    "title": "Longest Night of the Year: Space Quiz 🌌",
+    "pub": "2026-12-21T21:00:06Z",
+    "dur": "PT15M22S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "XMDSj60IP8E": {
+    "title": "MYTHOLOGY | Expert Level Round #shorts",
+    "pub": "2026-12-21T18:00:08Z",
+    "dur": "PT1M40S"
+   },
+   "L9vgImp_ayQ": {
+    "title": "MYTHOLOGY | Hard Level Round #shorts",
+    "pub": "2026-12-21T16:00:19Z",
+    "dur": "PT1M37S"
+   },
+   "xFDJVn2OUG4": {
+    "title": "MYTHOLOGY | Medium Level Round #shorts",
+    "pub": "2026-12-21T14:00:21Z",
+    "dur": "PT1M32S"
+   },
+   "-etZ_6qIi64": {
+    "title": "MYTHOLOGY | Easy Level Round #shorts",
+    "pub": "2026-12-21T11:00:08Z",
+    "dur": "PT1M31S"
+   },
+   "drwwN8ssnIs": {
+    "title": "Mythology Quiz: Gods & Heroes ⚡",
+    "pub": "2026-12-20T21:00:04Z",
+    "dur": "PT15M7S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "MVtC4SDr-6Y": {
+    "title": "FINISH THE IDIOM | Expert Level Round #shorts",
+    "pub": "2026-12-20T18:00:31Z",
+    "dur": "PT1M35S"
+   },
+   "yRv4IQTrzjI": {
+    "title": "FINISH THE IDIOM | Hard Level Round #shorts",
+    "pub": "2026-12-20T16:00:26Z",
+    "dur": "PT1M34S"
+   },
+   "dV01RU47bkE": {
+    "title": "FINISH THE IDIOM | Medium Level Round #shorts",
+    "pub": "2026-12-20T14:00:18Z",
+    "dur": "PT1M31S"
+   },
+   "DU-6sZ3nGm8": {
+    "title": "FINISH THE IDIOM | Easy Level Round #shorts",
+    "pub": "2026-12-20T11:00:35Z",
+    "dur": "PT1M31S"
+   },
+   "WJRGsZYXSyc": {
+    "title": "Finish the Idiom: 30 English Idioms 📜",
+    "pub": "2026-12-19T21:00:07Z",
+    "dur": "PT14M44S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "TSTNv0RSU9c": {
+    "title": "ART | Expert Level Round #shorts",
+    "pub": "2026-12-19T18:00:28Z",
+    "dur": "PT1M44S"
+   },
+   "6nFUCmspWWw": {
+    "title": "ART | Hard Level Round #shorts",
+    "pub": "2026-12-19T16:00:33Z",
+    "dur": "PT1M42S"
+   },
+   "QETPnhqP13M": {
+    "title": "ART | Medium Level Round #shorts",
+    "pub": "2026-12-19T14:00:18Z",
+    "dur": "PT1M34S"
+   },
+   "RfGjInAyh1g": {
+    "title": "ART | Easy Level Round #shorts",
+    "pub": "2026-12-19T11:00:34Z",
+    "dur": "PT1M34S"
+   },
+   "bSLWrCwzPM4": {
+    "title": "Art Quiz: Who Painted It? 🎨",
+    "pub": "2026-12-18T21:00:36Z",
+    "dur": "PT15M41S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "toHHOmVgfKw": {
+    "title": "AVIATION | Expert Level Round #shorts",
+    "pub": "2026-12-18T18:00:01Z",
+    "dur": "PT1M55S"
+   },
+   "uP72FAtbIkI": {
+    "title": "AVIATION | Hard Level Round #shorts",
+    "pub": "2026-12-18T16:00:31Z",
+    "dur": "PT1M50S"
+   },
+   "oECDqxdnW2c": {
+    "title": "AVIATION | Medium Level Round #shorts",
+    "pub": "2026-12-18T14:00:37Z",
+    "dur": "PT1M43S"
+   },
+   "Yk7yUzURo0U": {
+    "title": "AVIATION | Easy Level Round #shorts",
+    "pub": "2026-12-18T11:00:36Z",
+    "dur": "PT1M37S"
+   },
+   "B9R3E4p8q1w": {
+    "title": "First Flight Day: Aviation & Inventions Quiz ✈️",
+    "pub": "2026-12-17T21:00:19Z",
+    "dur": "PT16M36S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "44OqXVNH_cI": {
+    "title": "WHICH IS BIGGER? | Expert Level Round #shorts",
+    "pub": "2026-12-17T18:00:02Z",
+    "dur": "PT1M37S"
+   },
+   "pT_mWkUYrxw": {
+    "title": "WHICH IS BIGGER? | Hard Level Round #shorts",
+    "pub": "2026-12-17T16:00:38Z",
+    "dur": "PT1M40S"
+   },
+   "Y8i7OR1-Ndo": {
+    "title": "WHICH IS BIGGER? | Medium Level Round #shorts",
+    "pub": "2026-12-17T14:00:07Z",
+    "dur": "PT1M37S"
+   },
+   "X4wBBJZ5iow": {
+    "title": "WHICH IS BIGGER? | Easy Level Round #shorts",
+    "pub": "2026-12-17T11:00:19Z",
+    "dur": "PT1M31S"
+   },
+   "l5GKEucM68M": {
+    "title": "Which Is Bigger? Country Comparison Quiz ⚖️",
+    "pub": "2026-12-16T21:00:39Z",
+    "dur": "PT15M19S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "4ihnucfJYms": {
+    "title": "EUROPEAN CITIES | Expert Level Round #shorts",
+    "pub": "2026-12-16T18:00:33Z",
+    "dur": "PT1M38S"
+   },
+   "F4H5s3zspbw": {
+    "title": "EUROPEAN CITIES | Hard Level Round #shorts",
+    "pub": "2026-12-16T16:00:40Z",
+    "dur": "PT1M36S"
+   },
+   "UaVeuFySSdU": {
+    "title": "EUROPEAN CITIES | Medium Level Round #shorts",
+    "pub": "2026-12-16T14:00:33Z",
+    "dur": "PT1M33S"
+   },
+   "E_SIqx6d09w": {
+    "title": "EUROPEAN CITIES | Easy Level Round #shorts",
+    "pub": "2026-12-16T11:00:01Z",
+    "dur": "PT1M31S"
+   },
+   "vn687t_CFo0": {
+    "title": "European Cities Quiz: Guess the City 🇪🇺",
+    "pub": "2026-12-15T21:00:33Z",
+    "dur": "PT15M",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "uKVFfh6k1tg": {
+    "title": "HUMAN BODY | Expert Round #shorts",
+    "pub": "2026-12-15T18:00:30Z",
+    "dur": "PT37S"
+   },
+   "FpISPR9XBG4": {
+    "title": "HUMAN BODY | Hard Round #shorts",
+    "pub": "2026-12-15T16:00:18Z",
+    "dur": "PT37S"
+   },
+   "QWwgj9HsuwE": {
+    "title": "HUMAN BODY | Medium Round #shorts",
+    "pub": "2026-12-15T14:00:01Z",
+    "dur": "PT37S"
+   },
+   "wJIJm8U1Z90": {
+    "title": "HUMAN BODY | Easy Round #shorts",
+    "pub": "2026-12-15T11:00:15Z",
+    "dur": "PT37S"
+   },
+   "EeK-0vuZAsI": {
+    "title": "Human Body Quiz: How Well Do You Know Yourself? 🫀",
+    "pub": "2026-12-14T21:00:22Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "Ptg6zquicEs": {
+    "title": "ANIMALS | Expert Round #shorts",
+    "pub": "2026-12-14T18:00:38Z",
+    "dur": "PT37S"
+   },
+   "DLHXLRlxoTQ": {
+    "title": "ANIMALS | Hard Round #shorts",
+    "pub": "2026-12-14T16:00:13Z",
+    "dur": "PT37S"
+   },
+   "gZ1qnBxeAkE": {
+    "title": "ANIMALS | Medium Round #shorts",
+    "pub": "2026-12-14T14:00:26Z",
+    "dur": "PT37S"
+   },
+   "pAo_N0FvlQU": {
+    "title": "ANIMALS | Easy Round #shorts",
+    "pub": "2026-12-14T11:00:33Z",
+    "dur": "PT37S"
+   },
+   "Lteryvu63Nc": {
+    "title": "Animal Kingdom Quiz: Amazing Creatures 🐾",
+    "pub": "2026-12-13T21:00:20Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "hKlVIMvmyZ4": {
+    "title": "THE OLYMPICS | Expert Round #shorts",
+    "pub": "2026-12-13T18:00:08Z",
+    "dur": "PT37S"
+   },
+   "dngbm1eU1zg": {
+    "title": "THE OLYMPICS | Hard Round #shorts",
+    "pub": "2026-12-13T16:00:40Z",
+    "dur": "PT37S"
+   },
+   "NCKFWpTMBY4": {
+    "title": "THE OLYMPICS | Medium Round #shorts",
+    "pub": "2026-12-13T14:00:15Z",
+    "dur": "PT37S"
+   },
+   "fllbODA_M54": {
+    "title": "THE OLYMPICS | Easy Round #shorts",
+    "pub": "2026-12-13T11:00:27Z",
+    "dur": "PT37S"
+   },
+   "UzKfN3YCS1E": {
+    "title": "Olympics Quiz: From Ancient Greece to Today 🥇",
+    "pub": "2026-12-12T21:00:29Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "TS_yD88h4OE": {
+    "title": "MOUNTAINS | Expert Round #shorts",
+    "pub": "2026-12-12T18:00:28Z",
+    "dur": "PT37S"
+   },
+   "7S07JcWPzWU": {
+    "title": "MOUNTAINS | Hard Round #shorts",
+    "pub": "2026-12-12T16:00:34Z",
+    "dur": "PT37S"
+   },
+   "3Aakt2LItGk": {
+    "title": "MOUNTAINS | Medium Round #shorts",
+    "pub": "2026-12-12T14:00:19Z",
+    "dur": "PT37S"
+   },
+   "w22cJB8DhTU": {
+    "title": "MOUNTAINS | Easy Round #shorts",
+    "pub": "2026-12-12T11:00:20Z",
+    "dur": "PT37S"
+   },
+   "ED1CUkwY_u4": {
+    "title": "International Mountain Day: Mountains Quiz ⛰️",
+    "pub": "2026-12-11T21:00:18Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "FU8D0RqD2OM": {
+    "title": "THE NOBEL PRIZE | Expert Round #shorts",
+    "pub": "2026-12-11T18:00:21Z",
+    "dur": "PT37S"
+   },
+   "Ubw1lCEViuE": {
+    "title": "THE NOBEL PRIZE | Hard Round #shorts",
+    "pub": "2026-12-11T16:00:12Z",
+    "dur": "PT37S"
+   },
+   "h7-esOxJmts": {
+    "title": "THE NOBEL PRIZE | Medium Round #shorts",
+    "pub": "2026-12-11T14:00:02Z",
+    "dur": "PT37S"
+   },
+   "akxETLMtPcE": {
+    "title": "THE NOBEL PRIZE | Easy Round #shorts",
+    "pub": "2026-12-11T11:00:24Z",
+    "dur": "PT37S"
+   },
+   "FJhQjz2k5ag": {
+    "title": "Nobel Prize Quiz: How Many Winners Do You Know? 🏅",
+    "pub": "2026-12-10T21:00:32Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "907D8dW-P4I": {
+    "title": "Words & Numbers Quiz: 30 Questions on Language and Math 🔢",
+    "pub": "2026-12-09T23:00:37Z",
+    "dur": "PT6M29S",
+    "imp_err": "uery is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.', 'domain': 'global', 'reason': 'badRequest'}]\">"
+   },
+   "sRih0PPj0uM": {
+    "title": "Words & Numbers Quiz: 30 Questions on Language and Math 🔢 #shorts",
+    "pub": "2026-12-09T18:00:17Z",
+    "dur": "PT34S"
+   }
+  }
+ }
+}
