@@ -26,7 +26,7 @@ def _low(s, lang):
     s = s.lower().replace("’", "'")
     s = re.sub(r"'[a-zçğıöşü]+", "", s)          # kesme işaretli ekler: Listemetre'de → listemetre
     s = re.sub(r"[^\w\s]", " ", s).replace("virgül beş", "buçuk")
-    if lang == "tr": s = s.replace("ch", "ç").replace("sh", "ş").replace("w", "v").replace("x", "ks")   # Whisper yabancı yazım → Türkçe
+    if lang == "tr": s = re.sub(r"\bkm\b", "kilometre", s); s = s.replace("ch", "ç").replace("sh", "ş").replace("w", "v").replace("x", "ks")   # Whisper yabancı yazım → Türkçe
     return s.split()
 
 
@@ -42,7 +42,9 @@ def words(text, lang):
 
 
 def _sim(a, b):
-    return difflib.SequenceMatcher(None, a, b).ratio()
+    # Whisper kısa seslerde ı/i ve c/ç'yi karıştırıyor; bunlar okuma hatası sayılmaz
+    f = lambda x: x.replace("ı", "i").replace("ç", "c").replace("ğ", "g")
+    return difflib.SequenceMatcher(None, f(a), f(b)).ratio()
 
 
 def check(audio, sr, refs, lang):
@@ -68,7 +70,13 @@ def check(audio, sr, refs, lang):
             # konumuna yakın pencerede en iyi eşleşme (Whisper birleşik/ayrık yazabilir: bitişik çiftleri de dene)
             lo, hi = max(0, i - 4), min(len(hyp), i + 5)
             cand = hyp[lo:hi] + [a + b for a, b in zip(hyp[lo:hi], hyp[lo + 1:hi + 1])]
-            if not cand or max(_sim(w, c) for c in cand) < (0.8 if len(w) >= 5 else 0.67): bad.append(w)
+            thr = 0.75 if len(w) >= 5 else 0.67
+            if cand and max(_sim(w, c) for c in cand) >= thr: continue
+            # bitişik/ayrık yazım farkı: "kaya kartalı" ↔ "kayakartalı"
+            pair = [rw[i - 1] + w] if i else []
+            pair += [w + rw[i + 1]] if i + 1 < len(rw) else []
+            if cand and pair and max(_sim(p_, c) for p_ in pair for c in cand) >= 0.8: continue
+            bad.append(w)
         long_ = [w for w in rw if len(w) >= 3]
         score = 1 - len(bad) / max(1, len(long_))
         if best is None or score > best[0]: best = (score, bad, rw)
