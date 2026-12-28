@@ -138,7 +138,9 @@
    "lvl": "easy",
    "img": "Bayterek Tower",
    "img_ara": [
-    "Baiterek Astana"
+    "Baiterek Astana",
+    "Bayterek monument Nur-Sultan",
+    "Astana skyline"
    ]
   },
   {
@@ -306,7 +308,10 @@
    "a": 1,
    "why": "Külliye, 15. yüzyılda Timurlu kraliçesi Gevher Şad döneminde yapıldı.",
    "lvl": "expert",
-   "img": "Musalla Complex"
+   "img": "Musalla Complex",
+   "img_onay": true,
+   "img_dosya": "Overview of the Musalla Complex, with the Gawhar Shad Mausoleum in the center.jpg",
+   "img_acik": true
   },
   {
    "q": "Afganistan'ın ulusal çalgısı sayılan telli çalgı hangisidir?",
