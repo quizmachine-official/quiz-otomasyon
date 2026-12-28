@@ -1,0 +1,4 @@
+stil: buyutec  kapak sorusu: 14
+kapak görseli (thumb_img): ov:175c021a-5d97-40bd-8df2-21472f02e153 — AhmadElhan (CC BY-SA 4.0) https://commons.wikimedia.org/w/index.php?curid=110896896
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/1b77a68b25df.jpg
