@@ -60,9 +60,19 @@ def check(audio, sr, refs, lang):
         t = np.arange(int(len(x) * 16000 / sr)) / 16000
         x = np.interp(t, np.arange(len(x)) / sr, x).astype(np.float32)
     with _LOCK:
-        segs, _ = m.transcribe(x, language=lang[:2], beam_size=5, vad_filter=False,
-                               condition_on_previous_text=False, without_timestamps=True)
-        hyp = words(" ".join(s.text for s in segs), lang)
+        # Whisper kısa seslerde bazen ilk cümleden sonra durur: son kelimeden sonra hâlâ konuşma varsa kalan kısım ayrıca yazıya dökülür
+        txt, off = [], 0
+        for _ in range(3):
+            segs, _ = m.transcribe(x[off:], language=lang[:2], beam_size=5, vad_filter=False,
+                                   condition_on_previous_text=False, word_timestamps=True)
+            segs = list(segs); ws = [w for sg in segs for w in (sg.words or [])]
+            txt.append(" ".join(sg.text for sg in segs))
+            if not ws: break
+            end = off + int((ws[-1].end + 0.15) * 16000)
+            rest = x[end:]
+            if len(rest) < 8000 or float(np.sqrt(np.mean(rest ** 2))) < 0.01: break
+            off = end
+        hyp = words(" ".join(txt), lang)
     best = None
     for ref in refs:
         rw = words(ref, lang)
