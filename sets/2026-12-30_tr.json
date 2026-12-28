@@ -46,7 +46,9 @@
    "lvl": "easy",
    "img": "Darul Aman Palace",
    "bubble_ask": "İlk soru başkentten!",
-   "bubble_reveal": "Yolculuk Kabil'den başladı!"
+   "bubble_reveal": "Yolculuk Kabil'den başladı!",
+   "img_onay": true,
+   "img_dosya": "Darulaman palace.jpg"
   },
   {
    "q": "Kandahar şehri hangi meyvesiyle ünlüdür?",
@@ -59,7 +61,9 @@
    "a": 1,
    "why": "Kandahar narları iri ve sulu olmalarıyla tanınır.",
    "lvl": "easy",
-   "img": "Pomegranate"
+   "img": "Pomegranate",
+   "img_onay": true,
+   "img_dosya": "Pomegranate Juice (2019).jpg"
   },
   {
    "q": "Afganistan'ın ortasından geçen büyük sıradağlar hangisidir?",
@@ -73,7 +77,9 @@
    "why": "Hindukuş, ülkeyi kuzeydoğudan güneybatıya doğru keser.",
    "lvl": "easy",
    "img": "Hindu Kush",
-   "fact": "Afganistan'ın en yüksek dağı Noşak (yaklaşık 7.492 m) Hindukuş üzerindedir."
+   "fact": "Afganistan'ın en yüksek dağı Noşak (yaklaşık 7.492 m) Hindukuş üzerindedir.",
+   "img_onay": true,
+   "img_dosya": "Hindu Kush mountains (30357238428).jpg"
   },
   {
    "q": "Afganistan'ın para birimi hangisidir?",
@@ -86,7 +92,7 @@
    "a": 1,
    "why": "Ülkenin para birimi afganidir.",
    "lvl": "easy",
-   "img": "Afghan afghani"
+   "konu_yok": true
   },
   {
    "q": "Uzun ve ipeksi tüyleriyle bilinen 'Afgan tazısı' ne tür bir hayvandır?",
@@ -99,7 +105,9 @@
    "a": 2,
    "why": "Afgan tazısı, dağlarda avcılık için yetiştirilmiş bir köpek ırkıdır.",
    "lvl": "easy",
-   "img": "Afghan Hound"
+   "img": "Afghan Hound",
+   "img_onay": true,
+   "img_dosya": "AKC Helena Fall Dog Show 2011.jpg"
   },
   {
    "q": "Havuç ve kuru üzümle yapılan Afgan ulusal yemeği hangisidir?",
@@ -113,7 +121,9 @@
    "why": "Kabili pilavı, ülkenin ulusal yemeği sayılır.",
    "lvl": "easy",
    "img": "Kabuli palaw",
-   "bubble_reveal": "Afiyet olsun!"
+   "bubble_reveal": "Afiyet olsun!",
+   "img_onay": true,
+   "img_dosya": "Urazmat-Plov.jpg"
   },
   {
    "q": "Hangisi Afganistan'ın komşularından biri değildir?",
@@ -142,7 +152,9 @@
    "a": 2,
    "why": "Nevâî 1441'de Herat'ta doğdu ve hayatını orada geçirdi.",
    "lvl": "medium",
-   "img": "Herat Citadel"
+   "img": "Herat Citadel",
+   "img_onay": true,
+   "img_dosya": "View of Herat Citadel from atop the premises.jpg"
   },
   {
    "q": "Afganistan'ın ilk milli parkı olan, turkuaz gölleriyle ünlü yer?",
@@ -156,7 +168,9 @@
    "why": "Bamyan'daki Bend-i Emir 2009'da milli park ilan edildi.",
    "lvl": "medium",
    "img": "Band-e Amir National Park",
-   "fact": "Bend-i Emir'in altı gölü, doğal traverten setlerle birbirinden ayrılır."
+   "fact": "Bend-i Emir'in altı gölü, doğal traverten setlerle birbirinden ayrılır.",
+   "img_onay": true,
+   "img_dosya": "Afghanistan's Grand Canyon.jpg"
   },
   {
    "q": "Babür İmparatorluğu'nun kurucusu Babür Şah'ın mezarı hangi şehirdedir?",
@@ -169,7 +183,10 @@
    "a": 2,
    "why": "Önce Agra'ya gömüldü, sonra vasiyeti üzerine Kabil'e taşındı.",
    "lvl": "medium",
-   "img": "Gardens of Babur"
+   "img": "Gardens of Babur",
+   "img_onay": true,
+   "img_dosya": "Garden of Babur By Dani.jpg",
+   "img_acik": true
   },
   {
    "q": "Afganistan'ın kuzey sınırının bir bölümünü oluşturan büyük nehir?",
@@ -182,7 +199,9 @@
    "a": 1,
    "why": "Amu Derya, Afganistan ile Tacikistan, Özbekistan arasında sınır çizer.",
    "lvl": "medium",
-   "img": "Amu Darya"
+   "img": "Amu Darya",
+   "img_onay": true,
+   "img_dosya": "Amudarya by Nukus, Uzbekistan (Амударья рядом города Нукус).jpg"
   },
   {
    "q": "Türk hükümdarı Sultan Mahmud'un (998-1030) başkenti olan Afgan şehri?",
@@ -195,7 +214,9 @@
    "a": 0,
    "why": "Gazneli Devleti'nin başkenti bugünkü Afganistan'daki Gazne'ydi.",
    "lvl": "medium",
-   "img": "Minarets of Ghazni"
+   "img": "Minarets of Ghazni",
+   "img_onay": true,
+   "img_dosya": "Citadel of Ghazni, seen from Tapa Sardar.jpg"
   },
   {
    "q": "Afgan mutfağındaki 'mantu' nasıl bir yemektir?",
@@ -208,7 +229,9 @@
    "a": 1,
    "why": "Mantu, kıymalı ve buharda pişen iri bir mantıdır.",
    "lvl": "medium",
-   "img": "Manti (food)"
+   "img": "Manti (food)",
+   "img_onay": true,
+   "img_dosya": "Mantu (4415169109).jpg"
   },
   {
    "q": "Ücra bir vadideki 65 metrelik Cam Minaresi'ni hangi hanedan yaptırdı?",
@@ -222,7 +245,10 @@
    "why": "Minare 12. yüzyılda Gurlular döneminde yapıldı.",
    "lvl": "hard",
    "img": "Minaret of Jam",
-   "bubble_ask": "Zorluk tırmanıyor, tıpkı minare gibi!"
+   "bubble_ask": "Zorluk tırmanıyor, tıpkı minare gibi!",
+   "img_onay": true,
+   "img_dosya": "ov:2a44bb83-1e57-4087-b48b-adb209fb24b7",
+   "img_acik": true
   },
   {
    "q": "Tarihî Hayber Geçidi Afganistan'ı hangi ülkeye bağlar?",
@@ -235,7 +261,10 @@
    "a": 1,
    "why": "Hayber Geçidi, Kabil ile Peşaver arasındaki yolun üzerindedir.",
    "lvl": "hard",
-   "img": "Khyber Pass"
+   "img": "Khyber Pass",
+   "img_onay": true,
+   "img_dosya": "KhyberPassPakistan.jpg",
+   "img_acik": true
   },
   {
    "q": "Modern Afganistan'ın temelini 1747'de atan hükümdar kimdir?",
@@ -248,7 +277,7 @@
    "a": 2,
    "why": "Ahmed Şah Dürrani, Kandahar merkezli Dürrani Devleti'ni kurdu.",
    "lvl": "hard",
-   "img": "Mausoleum of Ahmad Shah Durrani"
+   "konu_yok": true
   },
   {
    "q": "Afganistan'ın Badahşan bölgesi binlerce yıldır hangi mavi taşla ünlüdür?",
@@ -262,7 +291,9 @@
    "why": "Badahşan'daki lapis madenleri dünyanın en eskilerindendir.",
    "lvl": "hard",
    "img": "Lapis lazuli",
-   "fact": "Badahşan lapisi antik çağda Mısır'a ve Mezopotamya'ya kadar taşındı."
+   "fact": "Badahşan lapisi antik çağda Mısır'a ve Mezopotamya'ya kadar taşındı.",
+   "img_onay": true,
+   "img_dosya": "Lapis-lazuli hg.jpg"
   },
   {
    "q": "Herat'taki Musalla Külliyesi minareleri hangi hanedan dönemindendir?",
@@ -288,7 +319,7 @@
    "a": 2,
    "why": "Rübab, 'çalgıların aslanı' olarak da anılır.",
    "lvl": "expert",
-   "img": "Rubab (instrument)"
+   "konu_yok": true
   },
   {
    "q": "Afganistan'ın dar Vahan Koridoru onu hangi ülkeyle sınır yapar?",
@@ -302,7 +333,10 @@
    "why": "Vahan Koridoru'nun doğu ucu Çin sınırına ulaşır.",
    "lvl": "expert",
    "img": "Wakhan Corridor",
-   "bubble_reveal": "Haritanın en ince köşesini bildin!"
+   "bubble_reveal": "Haritanın en ince köşesini bildin!",
+   "img_onay": true,
+   "img_dosya": "Wakhan Langar.jpg",
+   "img_acik": true
   }
  ],
  "reel_picks": [
