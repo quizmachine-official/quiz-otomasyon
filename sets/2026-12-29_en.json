@@ -129,7 +129,8 @@
    ],
    "a": 1,
    "why": "The crimson saltire, or St Andrew's cross, sits on white.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_yok": true
   },
   {
    "q": "Scientist George Washington Carver taught for decades at which Alabama school?",
@@ -214,7 +215,12 @@
    ],
    "a": 0,
    "why": "FAME Studios helped make the 'Muscle Shoals sound'.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_img": "Recording studio mixing console",
+   "konu_alt": [
+    "Analog mixing desk studio",
+    "Studio microphone vintage"
+   ]
   },
   {
    "q": "Which Alabama city claims America's oldest annual Mardi Gras?",
@@ -228,7 +234,11 @@
    "why": "Mobile's Carnival dates back to the early 1700s.",
    "lvl": "hard",
    "img": "Mobile Carnival Museum",
-   "img_onay": true
+   "img_onay": true,
+   "img_ara": [
+    "Mobile Carnival Museum",
+    "Mardi Gras Mobile Alabama float"
+   ]
   },
   {
    "q": "Which now-abandoned town was Alabama's first permanent state capital?",
@@ -241,7 +251,12 @@
    "a": 0,
    "why": "Cahawba was capital from 1820 to 1826.",
    "lvl": "hard",
-   "fact": "Old Cahawba is now a ghost town and archaeological park near Selma."
+   "fact": "Old Cahawba is now a ghost town and archaeological park near Selma.",
+   "img": "Old Cahawba",
+   "img_ara": [
+    "Old Cahawba Archaeological Park",
+    "Cahaba Alabama ruins"
+   ]
   },
   {
    "q": "In which year did Montgomery become Alabama's capital?",
@@ -267,7 +282,12 @@
    ],
    "a": 1,
    "why": "Von Braun led the centre from 1960 to 1970.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "konu_img": "F-1 rocket engine",
+   "konu_alt": [
+    "Saturn V F-1 engine museum",
+    "Marshall Space Flight Center"
+   ]
   },
   {
    "q": "What is Alabama's official state mineral?",
@@ -296,7 +316,11 @@
    "why": "Despite its name ('king lizard'), it was an ancient whale.",
    "lvl": "expert",
    "img": "Basilosaurus",
-   "img_onay": true
+   "img_onay": true,
+   "img_ara": [
+    "Basilosaurus skeleton",
+    "Basilosaurus cetoides skeleton museum"
+   ]
   },
   {
    "q": "Which Tennessee River dam at Muscle Shoals is named after a US president?",
