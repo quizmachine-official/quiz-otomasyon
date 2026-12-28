@@ -17,6 +17,8 @@ S["_v3"] = os.environ.get("V3") == "1"
 S["_next"] = B.next_video(__import__("datetime").date.fromisoformat(day[:10]), "b" if day.endswith("_b") else "", "tr")
 print("sıradaki:", S["_next"])
 print("İMKANSIZ:", S["questions"][-1]["q"], "| görsel:", S["questions"][-1].get("_img"))
+if os.environ.get("ILK"):   # yalnız açılış: kanca + ilk bölüm + ilk 2 soru (hızlı önizleme)
+    S["_n_total"] = len(S["questions"]); S["questions"] = S["questions"][:2] + S["questions"][-1:]
 vo, vod = narrate(S, log=print)
 if vod: S["_vod"] = vod
 quiz_long.init(S.get("bg_motif"), S.get("_v3"))

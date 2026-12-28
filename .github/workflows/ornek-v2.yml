@@ -4,6 +4,7 @@ on:
     inputs:
       gun: {description: "set tarihi", required: true, default: "2026-12-22"}
       imkansiz: {description: "İMKANSIZ soru no", required: true, default: "25"}
+      ilk: {description: "1 = yalnız açılış (ilk ~25 sn)", required: false, default: ""}
 permissions:
   contents: write
 jobs:
@@ -21,10 +22,12 @@ jobs:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           V3: "1"
+          ILK: ${{ inputs.ilk }}
       - name: Sonucu ornek-v2 dalına koy
         run: |
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
           F=/tmp/o/ornek_v2.mp4
+          if [ -n "${{ inputs.ilk }}" ]; then ffmpeg -y -loglevel error -i $F -t 26 -c copy /tmp/kisa.mp4 && F=/tmp/kisa.mp4; fi
           if [ $(stat -c%s $F) -gt 90000000 ]; then ffmpeg -y -loglevel error -i $F -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 25 -c:a copy /tmp/k.mp4 && F=/tmp/k.mp4; fi
           mkdir -p /tmp/p && cp $F /tmp/p/ornek_v2.mp4 && cp /tmp/o/timeline.json /tmp/p/
           git stash -q -u || true; git checkout -q --orphan ornek-v2 && git rm -rqf --cached . && git clean -fdq
