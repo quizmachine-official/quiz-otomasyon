@@ -34,7 +34,7 @@ def konu(S, lang):
     return _up(t, lang)
 
 
-def make(S, qi, level, out, lang=None, n=3):
+def make(S, qi, level, out, lang=None, n=3, badge=None):
     lang = lang or S.get("lang", "tr"); q = S["questions"][qi]; c = SC.LVC.get(level, STRIP)
     path = q.get("_img") if q.get("_img") and os.path.exists(q["_img"]) and not q.get("_ph") else None
     if path:
@@ -63,7 +63,8 @@ def make(S, qi, level, out, lang=None, n=3):
     f = SC.D(fs); lh = int(fs * 1.04); pill_h = 88
     y = 1640 - pill_h - 30 - lh * len(lines)
     for l in lines: d.text((W / 2, y), l, font=f, fill=WHITE, anchor="ma"); y += lh
-    pt = f'{SC.TX[lang]["lv"].get(level, "")} · {TX[lang]["n"].format(n=n)}'; fp = SC.D(48); tw = d.textlength(pt, font=fp)
+    pt = f'{badge or SC.TX[lang]["lv"].get(level, "")} · {TX[lang]["n"].format(n=n)}'; fp = SC.D(48); tw = d.textlength(pt, font=fp)
+    if badge: c = STRIP
     y += 30; d.rounded_rectangle((W / 2 - tw / 2 - 40, y, W / 2 + tw / 2 + 40, y + pill_h), radius=pill_h // 2, fill=c)
     d.text((W / 2, y + pill_h / 2), pt, font=fp, fill=WHITE, anchor="mm")
     img.convert("RGB").save(out, quality=92); return out

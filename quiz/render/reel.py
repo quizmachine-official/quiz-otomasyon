@@ -10,18 +10,22 @@ from quiz_long import font, ease, pop, wrap, with_alpha, F_BOLD, F_REG, ORANGE, 
 
 W, H, FPS = 1080, 1920, 30
 LEVEL_COLORS = {"easy": (46, 204, 113), "medium": (255, 140, 26), "hard": (231, 76, 60), "expert": (155, 89, 182)}
-MODE = {"level": None}  # seviye Shorts'u üretilirken {"level": "easy"} vb.
+MODE = {"level": None, "ladder": False}  # seviye Shorts'u üretilirken {"level": "easy"} vb.
 T_HOOK, T_ASK, T_REV, T_END = 2.2, 3.0, 2.6, 3.8   # Shorts düşünme süresi 3 sn (28 Ara)
 IG_MAX_SEC = 46  # Instagram API Reel yüklemesi (Aralık 2026 testi): 45 sn geçiyor, 55 sn reddediliyor
 TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
            "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",
            "lv_big": "{lv} SEVİYE", "lv_sub": "{n} soru · kaçını bilirsin?", "lv_end1": "{total} sorunun tamamı kanalda!",
-           "lv_end2": "Skorunu yorumlara yaz!", "open1": "CEVABI UZUN VİDEODA!", "open2": "Tahminini yorumlara yaz"},
+           "lv_end2": "Skorunu yorumlara yaz!", "open1": "CEVABI UZUN VİDEODA!", "open2": "Tahminini yorumlara yaz",
+           "lad_big": "KOLAYDAN UZMANA", "lad_sub": "{n} basamak · kaçıncıda eleneceksin?", "lad_end1": "Kaçıncı soruda elendin?",
+           "lad_end2": "Yorumlara yaz! Tam test kanalda"},
     "en": {"hook_big": "{n} QUESTIONS", "hook_sub": "Can you get them all?", "q": "QUESTION", "end1": "Drop your answer below!",
            "end2": "Full quiz on YouTube", "bubble": "The last one is tough!",
            "lv_big": "{lv} LEVEL", "lv_sub": "{n} questions · how many can you get?", "lv_end1": "All {total} questions on the channel!",
-           "lv_end2": "Drop your score below!", "open1": "ANSWER IN THE FULL VIDEO!", "open2": "Drop your guess below"},
+           "lv_end2": "Drop your score below!", "open1": "ANSWER IN THE FULL VIDEO!", "open2": "Drop your guess below",
+           "lad_big": "EASY TO EXPERT", "lad_sub": "{n} steps · where will you fall?", "lad_end1": "Which step did you fall on?",
+           "lad_end2": "Tell us below! Full quiz on the channel"},
 }
 
 def make_bg():
@@ -167,11 +171,11 @@ def scenes(S, picks, vod=None):
     n = len(picks); out = [("hook", max(T_HOOK, v.get("h", 0) + 0.8), {})]
     lvl = MODE["level"]
     for j, qi in enumerate(picks):
-        final = (j == n - 1) and (not lvl or MODE.get("open_last"))   # seviye Shorts'unda son soru açık uçlu: cevap uzun videoda
+        final = (j == n - 1) and (not lvl or MODE.get("open_last") or MODE.get("ladder"))   # seviye Shorts'unda son soru açık uçlu: cevap uzun videoda
         R = v[f"q{j}"] + 0.5 if f"q{j}" in v else 0.0
         tail = max(T_END if final else T_REV, v.get(f"a{j}", 0) + 0.8)
         out.append(("q", R + T_ASK + tail, {"qi": qi, "idx": j, "final": final, "R": R}))
-    if lvl: out.append(("end", max(3.5, v.get("end", 0) + 0.8), {}))
+    if lvl or MODE.get("ladder"): out.append(("end", max(3.5, v.get("end", 0) + 0.8), {}))
     return out
 
 def static_window(kind, dur, kw):
@@ -185,7 +189,8 @@ def draw(kind, t, S, T, kw, n):
         import reel_v3 as V
         if kind == "hook": return V.frame_hook(t, S, T, n, MODE["level"])
         if kind == "end": return V.frame_end(t, S, T, len(S["questions"]), MODE["level"])
-        return V.frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, kw["final"], kw.get("R", 0.0), MODE["level"], T_ASK)
+        return V.frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, kw["final"], kw.get("R", 0.0),
+                         MODE["level"] or (S["questions"][kw["qi"]].get("lvl") if MODE.get("ladder") else None), T_ASK)
     if kind == "hook": return frame_hook(t, S, T, n)
     if kind == "end": return frame_end(t, S, T)
     R = kw.get("R", 0.0)
@@ -265,6 +270,24 @@ def best_picks(S, level, n=3, avoid=()):
     pick = sorted(free, key=lambda i: (-img_score(S["questions"][i]), i))[:n]
     if len(pick) < n: pick += [i for i in idx if i not in pick][:n - len(pick)]
     return pick
+
+
+def render_ladder(S, picks, out, frames=False, voice=None):
+    """Merdiven Reels'i (28 Ara): her seviyeden 1 soru, kolaydan uzmana; son basamak açık uçlu (cevabı uzun videoda)."""
+    MODE["ladder"] = True; S["_ladder"] = True
+    try:
+        return render_reel(S, picks, out, frames=frames, voice=voice)
+    finally:
+        MODE["ladder"] = False; S.pop("_ladder", None)
+
+
+def ladder_picks(S, avoid=()):
+    """Her seviyeden en etkili görselli 1 soru (seviye Shorts'larında kullanılanlar hariç), kolaydan uzmana sırayla."""
+    out = []
+    for lv in ("easy", "medium", "hard", "expert"):
+        c = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv and i not in avoid]
+        if c: out.append(sorted(c, key=lambda i: (-img_score(S["questions"][i]), i))[0])
+    return out
 
 
 def render_level_short(S, level, out, n=3, avoid=(), frames=False, voice=None):

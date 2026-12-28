@@ -279,12 +279,28 @@ def render_all(S, day, outdir, row, log=log):
     voice = None
     if CFG.get("voiceover", {}).get("enabled"):
         from quiz.narrate import narrate_short as voice
+    ladder = bool(S.get("_v3"))
+    if ladder:   # Merdiven (28 Ara): önce seviye Shorts'larının soruları ayrılır, merdiven kalanlardan; ikisi çakışmaz
+        base = set()
+        try:
+            import quiz_long
+            b = quiz_long.pick_bonus(S); base |= ({b} if b is not None else set())
+            base.add(quiz_long.pick_impossible(dict(S, questions=[dict(q, lvl="_x") if k == b else q for k, q in enumerate(S["questions"])])))
+        except Exception: pass
+        lvp = {sh["level"]: reel.best_picks(S, sh["level"], 3, base) for sh in ch["youtube"].get("shorts", [])}
+        used = set(base).union(*lvp.values()) if lvp else set(base)
+        lp = reel.ladder_picks(S, used)
+        if len(lp) >= 3:
+            m["reel_picks"] = lp; S["_short_picks"] = lvp; S["_lad_lv"] = [S["questions"][i]["lvl"] for i in lp]
+        else: ladder = False
     if not (reuse and os.path.exists(p("reel.mp4"))):
-        reel.render_reel(S, m["reel_picks"], p("reel.mp4"), voice=voice)
+        (reel.render_ladder if ladder else reel.render_reel)(S, m["reel_picks"], p("reel.mp4"), voice=voice)
         rk = None
-        try:  # Instagram kapağı: Reel'in ilk sorusu, Shorts kapağıyla aynı tasarım
+        try:  # Instagram kapağı: Reel'in ilk sorusu (merdivende rozet "KOLAYDAN UZMANA")
             import ig_cover
-            q0 = m["reel_picks"][0]; rk = ig_cover.make(S, q0, S["questions"][q0].get("lvl", "easy"), p("reel_kapak.jpg"), lang, n=len(m["reel_picks"]))
+            q0 = (max(m["reel_picks"], key=lambda i: reel.img_score(S["questions"][i])) if ladder else m["reel_picks"][0])
+            rk = ig_cover.make(S, q0, S["questions"][q0].get("lvl", "easy"), p("reel_kapak.jpg"), lang, n=len(m["reel_picks"]),
+                               badge=__import__("reel_v3").lad_title(S, None) if ladder else None)
         except Exception as e:
             log(f"[{lang}] reel kapağı üretilemedi: {e!s:.120}")
         ig_safe(p("reel.mp4"), log, cover=rk)

@@ -52,20 +52,26 @@ def particles(d, t, col, n=22):
         yy = (y - v * t) % (H + 40) - 20; a = 40 + 60 * (0.5 + 0.5 * math.sin(t * 1.3 + x))
         d.ellipse((x - r, yy - r, x + r, yy + r), fill=with_alpha(col, a))
 
+def lad_title(S, T):
+    last = (S.get("_lad_lv") or ["expert"])[-1]
+    if S.get("lang", "tr") == "tr": return "KOLAYDAN " + {"expert": "UZMANA", "hard": "ZORA", "medium": "ORTAYA"}.get(last, "UZMANA")
+    return "EASY TO " + {"expert": "EXPERT", "hard": "HARD", "medium": "MEDIUM"}.get(last, "EXPERT")
+
 def frame_hook(t, S, T, n, lvl):
     img = bg(lvl).copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     particles(d, t, LV.get(lvl, ORANGE) if lvl else ORANGE)
     header(img, d, S)
     k = pop(t / 0.5); Q.paste_mascot(img, 340, W / 2, 640, scale=max(0.01, k))
     a = ease((t - 0.25) / 0.4)
-    hb = (S["levels"][lvl] if lvl else T["hook_big"].format(n=n)); fb = font(Q.F_DISP, 190)
+    lad = S.get("_ladder")
+    hb = lad_title(S, T) if lad else (S["levels"][lvl] if lvl else T["hook_big"].format(n=n)); fb = font(Q.F_DISP, 190)
     while d.textlength(hb, font=fb) > W - 100 and fb.size > 70: fb = font(Q.F_DISP, fb.size - 8)
     ct(d, W / 2, 900 + (1 - a) * 30, hb, fb, with_alpha(WHITE, 255 * a))
     a2 = ease((t - 0.55) / 0.4)
     ft = font(F_BOLD, 62)
     while d.textlength(S["title"], font=ft) > W - 100 and ft.size > 34: ft = font(F_BOLD, ft.size - 2)
     ct(d, W / 2, 1150, S["title"], ft, with_alpha(LV.get(lvl, ORANGE) if lvl else ORANGE, 255 * a2))
-    sub = T["lv_sub"].format(n=n) if lvl else T["hook_sub"]
+    sub = T["lad_sub"].format(n=n) if lad else (T["lv_sub"].format(n=n) if lvl else T["hook_sub"])
     ct(d, W / 2, 1245, sub, font(F_BOLD, 48), with_alpha(YEL, 255 * a2))
     img.alpha_composite(ov); return img
 
@@ -74,9 +80,10 @@ def frame_end(t, S, T, total, lvl):
     particles(d, t, ORANGE); header(img, d, S)
     k = pop(t / 0.5); Q.paste_mascot(img, 300, W / 2, 700, scale=max(0.01, k))
     a = ease((t - 0.3) / 0.4)
-    f = font(Q.F_DISP, 84); ls = wrap(d, T["lv_end1"].format(total=total).upper(), f, 960); y = 940
+    e1, e2 = (T["lad_end1"], T["lad_end2"]) if S.get("_ladder") else (T["lv_end1"].format(total=total), T["lv_end2"])
+    f = font(Q.F_DISP, 84); ls = wrap(d, e1.upper(), f, 960); y = 940
     for ln in ls: ct(d, W / 2, y + (1 - a) * 25, ln, f, with_alpha(WHITE, 255 * a)); y += 104
-    ct(d, W / 2, y + 30, T["lv_end2"], font(F_BOLD, 54), with_alpha(YEL, 255 * ease((t - 0.6) / 0.4)))
+    ct(d, W / 2, y + 30, e2, font(F_BOLD, 54), with_alpha(YEL, 255 * ease((t - 0.6) / 0.4)))
     b = pop((t - 0.9) / 0.4)
     if b > 0:
         bb = b * (1 + 0.06 * math.exp(-((t % 1.2)) * 5)) if t > 1.4 else b
@@ -105,7 +112,8 @@ def frame_q(t, S, T, q, idx, n, final, R, lvl, TA):
     d.text((W - 70, 266), f"{idx + 1} / {n}", font=font(Q.F_DISP, 48), fill=with_alpha(WHITE, 240), anchor="rm")
     seg = (W - 120) / n
     for j in range(n):
-        d.rectangle((60 + j * seg + 3, 322, 60 + (j + 1) * seg - 3, 330), fill=with_alpha(LV.get(lvl, ORANGE) if lvl else ORANGE, 255 if j <= idx else 50))
+        cj = LV.get(S["_lad_lv"][j], ORANGE) if S.get("_ladder") and S.get("_lad_lv") and j < len(S["_lad_lv"]) else (LV.get(lvl, ORANGE) if lvl else ORANGE)
+        d.rectangle((60 + j * seg + 3, 322, 60 + (j + 1) * seg - 3, 330), fill=with_alpha(cj, 255 if j <= idx else 50))
     k = ease(t_anim / 0.35); dx = (1 - k) * 80
     if not has:
         gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(gl).ellipse((W / 2 - 300, 380, W / 2 + 300, 960), fill=with_alpha(LV.get(lvl, ORANGE) if lvl else ORANGE, 110))

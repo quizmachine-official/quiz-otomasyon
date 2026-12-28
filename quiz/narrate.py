@@ -9,10 +9,14 @@ L = "ABCD"
 SHORT = {
     "tr": dict(hook_lv="{lv} seviye turu! {n} soru geliyor.", hook="{n} soru geliyor! Sonuncusu çok zor, hazır mısın?",
                ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı uzun videoda! Tahminini yorumlara yaz.",
-               end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!"),
+               end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!",
+               lad_hook="Kolaydan uzmana {n} basamak! Bakalım kaçıncı soruda eleneceksin?",
+               lad_end="Kaçıncı soruda elendin? Yorumlara yaz! Testin tamamı kanalda."),
     "en": dict(hook_lv="{lv} level round! {n} questions coming up.", hook="{n} questions coming up! The last one is tough, ready?",
                ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!", open="The answer is in the full video! Drop your guess in the comments.",
-               end="All {total} questions are on the channel! Drop your score in the comments!"),
+               end="All {total} questions are on the channel! Drop your score in the comments!",
+               lad_hook="{n} steps from easy to expert! Let's see where you fall!",
+               lad_end="Which step did you fall on? Tell us in the comments! The full quiz is on the channel."),
 }
 
 TXT = {
@@ -111,17 +115,19 @@ def short_script(S, picks, level=None):
     """Dikey video (Shorts/Reel) için kısa ve hızlı metin. Anahtarlar reel.py ile uyumlu: h, q{j}, a{j}, end."""
     lang = S["lang"]; T = SHORT[lang]; n = len(picks); out = []
     lv = (S.get("levels") or {}).get(level, level or "") if level else ""
-    out.append(("h", "co", T["hook_lv"].format(lv=lv.capitalize(), n=n) if level else T["hook"].format(n=n)))
+    lad = S.get("_ladder")
+    out.append(("h", "co", T["lad_hook"].format(n=n) if lad else T["hook_lv"].format(lv=lv.capitalize(), n=n) if level else T["hook"].format(n=n)))
     for j, qi in enumerate(picks):
         q = S["questions"][qi]
         # Shorts ve Reel kısa ve hızlı olsun: şıklar ekranda, sadece soru okunur
         out.append((f"q{j}", "host", q["q"]))
         final = (j == n - 1)
-        if final and level: txt = T["open"]          # seviye Shorts'u: son soru açık uçlu, cevap uzun videoda
+        if final and (level or lad): txt = T["open"]          # seviye Shorts'u: son soru açık uçlu, cevap uzun videoda
         elif final: txt = T["fin"]
         else: txt = T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])
         out.append((f"a{j}", "co", txt))
-    if level:
+    if lad: out.append(("end", "co", T["lad_end"]))
+    elif level:
         out.append(("end", "co", T["end"].format(total=len(S["questions"]))))
     return out
 
