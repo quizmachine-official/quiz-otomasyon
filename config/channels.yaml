@@ -30,11 +30,13 @@ channels:
       # YouTube API (Kasım/Aralık 2026 kuralı): videos.insert için ayrı kota, günde 100 yükleme; diğer işlemler
       # 10.000 puan. Kullanıcı kararı (21 Ara): günde 2 video + 4 Shorts (her videodan 2).
       # Shorts uzun videodan SONRA çıkar (açıklamadaki tam video bağlantısı çalışsın).
-      shorts:                     # 28 Ara: hacim azaltıldı (özgün olmayan içerik riskine karşı) -> video başına 1 Shorts
+      shorts:                     # 28 Ara kullanıcı: günde 4 Shorts devam (duruma göre azaltılır)
         - {level: medium, time: "21:30"}
+        - {level: hard, time: "+1 10:00"}
       video_time_b: "12:00"       # öğle arası
       shorts_b:
         - {level: medium, time: "14:00"}
+        - {level: hard, time: "16:00"}
       category_id: "27"           # Eğitim
       default_language: tr
     instagram:
