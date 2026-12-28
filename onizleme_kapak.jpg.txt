@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 14
+kapak görseli (thumb_img): Hacıkırı Varda Demiryolu Köprüsü.jpg — The original uploader was MUSTAFA TOR at Turkish Wikipedia. (CC BY-SA 2.5)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/999eed99b820.jpg
