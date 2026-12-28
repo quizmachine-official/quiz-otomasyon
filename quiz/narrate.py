@@ -111,13 +111,18 @@ def narrate(S, workers=4, log=print):
         log("[ses] anahtar yok, seslendirmesiz devam")
         return None, None
     items = script(S)
-    try:
-        with ThreadPoolExecutor(workers) as ex:
-            res = list(ex.map(lambda it: _speak_memo(it[2], S["lang"], it[1]), items))
-    except Exception as e:
-        log(f"[ses] seslendirme başarısız, seslendirmesiz devam: {e!s:.200}")
-        return None, None
-    vo = {k: x for (k, _, _), x in zip(items, res)}
+    if os.environ.get("QUIZ_TEK_SES") == "1":   # 29 Ara: deneme — iki sunucu tek seferde (yayında kapalı)
+        try: vo = tts.speak_take(items, S["lang"], log=log)
+        except Exception as e:
+            log(f"[ses] tek seferde seslendirme başarısız: {e!s:.200}"); return None, None
+    else:
+        try:
+            with ThreadPoolExecutor(workers) as ex:
+                res = list(ex.map(lambda it: _speak_memo(it[2], S["lang"], it[1]), items))
+        except Exception as e:
+            log(f"[ses] seslendirme başarısız, seslendirmesiz devam: {e!s:.200}")
+            return None, None
+        vo = {k: x for (k, _, _), x in zip(items, res)}
     vod = {k: round(len(x) / tts.SR, 3) for k, x in vo.items()}
     log(f"[ses] {len(vo)} parça, toplam {sum(vod.values()) / 60:.1f} dk")
     return vo, vod

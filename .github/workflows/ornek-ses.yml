@@ -1,0 +1,31 @@
+name: Seslendirme karşılaştırma örneği
+on:
+  workflow_dispatch:
+    inputs:
+      gun: {description: "set tarihi", required: true, default: "2026-12-29"}
+      imkansiz: {description: "İMKANSIZ soru no", required: true, default: "20"}
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - name: Şu anki yöntem
+        run: python -m quiz.ornek_v2 ${{ inputs.gun }} ${{ inputs.imkansiz }} /tmp/o1
+        env: { GEMINI_TTS_KEY: "${{ secrets.GEMINI_TTS_KEY }}", GOOGLE_TTS_KEY: "${{ secrets.GOOGLE_TTS_KEY }}", ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}", V3: "1", ILK: "1" }
+      - name: Yeni yöntem (iki sunucu tek seferde)
+        run: python -m quiz.ornek_v2 ${{ inputs.gun }} ${{ inputs.imkansiz }} /tmp/o2
+        env: { GEMINI_TTS_KEY: "${{ secrets.GEMINI_TTS_KEY }}", GOOGLE_TTS_KEY: "${{ secrets.GOOGLE_TTS_KEY }}", ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}", V3: "1", ILK: "1", QUIZ_TEK_SES: "1" }
+      - name: Sonucu ornek-ses dalına koy
+        run: |
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          mkdir -p /tmp/p
+          ffmpeg -y -loglevel error -i /tmp/o1/ornek_v2.mp4 -t 75 -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 23 -c:a copy /tmp/p/quiz_ses_simdiki.mp4
+          ffmpeg -y -loglevel error -i /tmp/o2/ornek_v2.mp4 -t 75 -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 23 -c:a copy /tmp/p/quiz_ses_yeni.mp4
+          git stash -q -u || true; git checkout -q --orphan ornek-ses && git rm -rqf --cached . && git clean -fdq
+          cp /tmp/p/* . && git add *.mp4 && git commit -qm "ses karşılaştırma" && git push -qf origin ornek-ses

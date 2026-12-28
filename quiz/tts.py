@@ -212,3 +212,70 @@ def summary():
             "chirp_free": CHIRP_FREE_CHARS, "fallbacks": m.get("fallbacks", 0), "engine": m.get("engine", "—"),
             "trial_end": TRIAL_END, "trial_active": today < TRIAL_END,
             "trial_credit_left_est": round(TRIAL_CREDIT_USD - total_usd, 2)}
+
+
+def _gemini_multi(pairs, lang):
+    """29 Ara (deneme): iki sunucu tek çağrıda — Gemini çok konuşmacılı seslendirme. pairs: [(rol, metin)]."""
+    import requests
+    names = {"host": "Kerem", "co": "Elif"}
+    dialog = "\n".join(f"{names[r]}: {t}" for r, t in pairs)
+    spk = [{"speaker": names[r], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICES[lang][r][0]}}} for r in ("host", "co")]
+    body = {"contents": [{"role": "user", "parts": [{"text": f"{STYLE[lang]}\n{dialog}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": spk}}}}
+    if not _NO_LANG[0]: body["generationConfig"]["speechConfig"]["languageCode"] = {"tr": "tr-TR", "en": "en-US"}[lang]
+    r = requests.post("https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash-tts:generateContent",
+                      params={"key": os.environ["GEMINI_TTS_KEY"]}, json=body, timeout=240)
+    r.raise_for_status()
+    part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+    sr = int(part.get("mimeType", "rate=24000").split("rate=")[-1].split(";")[0] or 24000)
+    x = np.frombuffer(base64.b64decode(part["data"]), np.int16).astype(np.float32) / 32768
+    sec = len(x) / sr
+    _record("gemini", gemini_sec=sec, gemini_usd=sec * TOKENS_PER_SEC * PRICE_AUDIO_PER_M / 1e6)
+    return _resample(x, sr)
+
+
+def speak_take(items, lang, log=print):
+    """items: [(anahtar, rol, metin)] → {anahtar: ses}. Satırlar ~600 karakterlik gruplar hâlinde, iki sunucu tek çağrıda
+    okunur ve Whisper kelime zamanlarıyla bölünür. Bir grup bölünemezse o grup satır satır seslendirilir."""
+    import difflib
+    from quiz import asr
+    out = {}
+    groups, cur, n = [], [], 0
+    for it in items:
+        if cur and n + len(it[2]) > 600: groups.append(cur); cur, n = [], 0
+        cur.append(it); n += len(it[2])
+    if cur: groups.append(cur)
+    for g in groups:
+        texts = [_fonetik(t, lang) for _, _, t in g]
+        if lang == "tr": texts = [rakamlari_oku(t) for t in texts]
+        ok = False
+        for attempt in range(3):
+            try:
+                full = _gemini_multi([(r, t) for (_, r, _), t in zip(g, texts)], lang).astype(np.float32)
+                ws = asr.transcribe(full, SR, lang)
+                hyp, idx = [], []
+                for k, (a0, a1, w) in enumerate(ws):
+                    for t in asr.words(w, lang): hyp.append(t); idx.append(k)
+                ref, owner = [], []
+                for li, (_, _, t) in enumerate(g):
+                    for w in asr.words(t, lang): ref.append(w); owner.append(li)
+                sm = difflib.SequenceMatcher(None, ref, hyp, autojunk=False); last = {}; hit = 0
+                for blk in sm.get_matching_blocks():
+                    hit += blk.size
+                    for j in range(blk.size): last[owner[blk.a + j]] = idx[blk.b + j]
+                if hit < 0.8 * len(ref) or len(hyp) > 1.3 * len(ref) + 3: raise RuntimeError(f"okuma eksik/fazla ({hit}/{len(ref)})")
+                if len(last) < len(g) or any(last[i] >= last[i + 1] for i in range(len(g) - 1)): raise RuntimeError("hizalanamadı")
+                cuts = [0]
+                for li in range(len(g) - 1):
+                    e = ws[last[li]][1]; nx = ws[min(len(ws) - 1, last[li] + 1)][0]
+                    cuts.append(int(((e + nx) / 2 if nx > e else e + 0.05) * SR))
+                cuts.append(len(full))
+                for li, (k, _, _) in enumerate(g):
+                    x = full[cuts[li]:cuts[li + 1]]; nz = np.where(np.abs(x) > 0.01)[0]
+                    out[k] = x[max(0, nz[0] - int(0.05 * SR)):nz[-1] + int(0.12 * SR)] if len(nz) else x
+                ok = True; break
+            except Exception as e:
+                log(f"[tek ses] grup denemesi {attempt + 1}: {e!s:.120}")
+        if not ok:
+            for k, r, t in g: out[k] = speak(t, lang, r)
+    return out
