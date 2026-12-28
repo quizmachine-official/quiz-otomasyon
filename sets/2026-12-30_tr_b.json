@@ -46,7 +46,11 @@
    "lvl": "easy",
    "img": "Gold bar",
    "bubble_ask": "Isınma turu kuyumcuda!",
-   "bubble_reveal": "Altın her zaman altın!"
+   "bubble_reveal": "Altın her zaman altın!",
+   "img_ara": [
+    "Gold bars stack",
+    "Gold ingots"
+   ]
   },
   {
    "q": "Saf altın kaç ayar olarak ifade edilir?",
@@ -59,7 +63,10 @@
    "a": 3,
    "why": "24 ayar saf altındır; 22 ayarda 24 parçadan 22'si altındır.",
    "lvl": "easy",
-   "img": "Gold nugget"
+   "img": "Gold nugget",
+   "img_onay": true,
+   "img_dosya": "The \"Welcome Nugget\" Replica.jpg",
+   "img_acik": true
   },
   {
    "q": "Dünyanın en pahalı baharatı olarak bilinen hangisidir?",
@@ -72,7 +79,9 @@
    "a": 2,
    "why": "Safran, çiçeklerin tepeciklerinin elle toplanmasıyla elde edilir.",
    "lvl": "easy",
-   "img": "Saffron"
+   "img": "Saffron",
+   "img_onay": true,
+   "img_dosya": "Safran-Weinviertel Niederreiter 2 Gramm 8285.jpg"
   },
   {
    "q": "Mersin balığı yumurtasından yapılan pahalı lezzetin adı nedir?",
@@ -85,7 +94,9 @@
    "a": 0,
    "why": "Havyar, en pahalı deniz ürünlerinden biridir.",
    "lvl": "easy",
-   "img": "Caviar"
+   "img": "Caviar",
+   "img_onay": true,
+   "img_dosya": "Caviar spoons.jpg"
   },
   {
    "q": "Elmas hangi elementin kristal yapısından oluşur?",
@@ -98,7 +109,11 @@
    "a": 1,
    "why": "Elmas da grafit de saf karbondur; fark atomların dizilişindedir.",
    "lvl": "easy",
-   "img": "Diamond"
+   "img": "Diamond",
+   "img_ara": [
+    "Rough diamond crystal",
+    "Cut diamond gemstone"
+   ]
   },
   {
    "q": "Kuyumcuda satılan 'çeyrek', 'yarım' ve 'tam' nedir?",
@@ -111,7 +126,9 @@
    "a": 1,
    "why": "Bunlar Cumhuriyet altını türleridir.",
    "lvl": "easy",
-   "img": "Gold coin"
+   "img": "Gold coin",
+   "img_onay": true,
+   "img_dosya": "Dubai gold coins.jpg"
   },
   {
    "q": "Yer altından çıkarılan ve 'kara altın' denen kaynak hangisidir?",
@@ -124,7 +141,11 @@
    "a": 1,
    "why": "Petrole değerinden ve renginden dolayı kara altın denir.",
    "lvl": "easy",
-   "img": "Pumpjack"
+   "img": "Pumpjack",
+   "img_ara": [
+    "Oil pumpjack",
+    "Pump jack oil field"
+   ]
   },
   {
    "q": "2010'da 10.000 bitcoin karşılığında ne satın alındı?",
@@ -138,7 +159,9 @@
    "why": "22 Mayıs 2010'daki bu alışveriş 'Bitcoin Pizza Günü' olarak anılır.",
    "lvl": "easy",
    "img": "Pizza",
-   "bubble_reveal": "Tarihin en pahalı pizzası olabilir!"
+   "bubble_reveal": "Tarihin en pahalı pizzası olabilir!",
+   "img_onay": true,
+   "img_dosya": "Pizza-3007395.jpg"
   },
   {
    "q": "Hangisi bir değerli taş değildir?",
@@ -151,7 +174,9 @@
    "a": 3,
    "why": "Granit, yapılarda kullanılan sıradan bir kayaçtır.",
    "lvl": "easy",
-   "img": "Granite"
+   "img": "Granite",
+   "img_onay": true,
+   "img_dosya": "Bianco Sardo Granit mit polierter Oberfläche.jpg"
   },
   {
    "q": "Smithsonian'da sergilenen ünlü Hope Elması hangi renktedir?",
@@ -164,7 +189,9 @@
    "a": 1,
    "why": "Hope Elması koyu mavi rengiyle ünlüdür.",
    "lvl": "easy",
-   "img": "Hope Diamond"
+   "img": "Hope Diamond",
+   "img_onay": true,
+   "img_dosya": "Hope Diamond.jpg"
   },
   {
    "q": "Safrandan sonra en pahalı baharat olarak bilinen hangisidir?",
@@ -177,7 +204,9 @@
    "a": 0,
    "why": "Vanilya orkidesi elle tozlaştırılır, bu da fiyatını artırır.",
    "lvl": "medium",
-   "img": "Vanilla planifolia"
+   "img": "Vanilla planifolia",
+   "img_onay": true,
+   "img_dosya": "Vanilla planifolia (6998639597).jpg"
   },
   {
    "q": "17. yüzyıl Hollanda'sında soğanları ev fiyatına satılan çiçek hangisi?",
@@ -193,9 +222,8 @@
    "img": "Tulip field Netherlands",
    "fact": "Lale Hollanda'ya Osmanlı'dan ulaştı; Avrupa dillerindeki 'tulip' adı Türkçe 'tülbent'ten gelir.",
    "bubble_reveal": "Bir çiçek bir eve bedel!",
-   "img_ara": [
-    "Tulips Keukenhof"
-   ]
+   "img_onay": true,
+   "img_dosya": "צבעונים.JPG"
   },
   {
    "q": "Ünlü mücevherli Fabergé yumurtaları hangi ülkenin çarları için yapıldı?",
@@ -208,7 +236,11 @@
    "a": 0,
    "why": "Yumurtalar Rus çarlarının Paskalya hediyeleriydi.",
    "lvl": "medium",
-   "img": "Fabergé egg"
+   "img": "Fabergé egg",
+   "img_ara": [
+    "Fabergé egg museum",
+    "Imperial Easter egg Fabergé"
+   ]
   },
   {
    "q": "ABD, 1867'de Alaska'yı Rusya'dan kaç dolara satın aldı?",
@@ -223,9 +255,9 @@
    "lvl": "medium",
    "img": "Denali",
    "fact": "Bu fiyatla Alaska'nın kilometrekaresi yaklaşık 5 dolara satılmış oldu.",
-   "img_ara": [
-    "Alaska mountains landscape"
-   ]
+   "img_onay": true,
+   "img_dosya": "Wonder Lake and Denali.jpg",
+   "img_acik": true
   },
   {
    "q": "Misk kedisinin sindiriminden geçen çekirdeklerle yapılan pahalı kahve?",
@@ -238,7 +270,9 @@
    "a": 1,
    "why": "Kopi luwak, dünyanın en pahalı kahvelerinden sayılır.",
    "lvl": "medium",
-   "img": "Asian palm civet"
+   "img": "Asian palm civet",
+   "img_onay": true,
+   "img_dosya": "Common Palm Civet (Paradoxurus hermaphroditus) (7781509830).jpg"
   },
   {
    "q": "İtalya'nın Alba bölgesiyle ünlü, kilosu servet değerindeki mantar?",
@@ -251,7 +285,9 @@
    "a": 0,
    "why": "Beyaz trüf neredeyse hiç yetiştirilemez; toprak altından köpeklerle bulunur.",
    "lvl": "medium",
-   "img": "Tuber magnatum"
+   "img": "Tuber magnatum",
+   "img_onay": true,
+   "img_dosya": "Tuber gibbosum 85547.jpg"
   },
   {
    "q": "Baltık kıyılarında bolca bulunan ve 'Baltık altını' denen fosil reçine?",
@@ -264,7 +300,9 @@
    "a": 0,
    "why": "Kehribar, milyonlarca yıllık ağaç reçinesinin taşlaşmasıdır.",
    "lvl": "medium",
-   "img": "Baltic amber"
+   "img": "Baltic amber",
+   "img_onay": true,
+   "img_dosya": "Bryłki Bursztynu Bałtyckiego (sukcynitu).jpg"
   },
   {
    "q": "Değerli taşlarda kullanılan 1 karat kaç grama eşittir?",
@@ -277,7 +315,10 @@
    "a": 0,
    "why": "1 karat 200 miligramdır.",
    "lvl": "medium",
-   "img": "Brilliant (diamond cut)"
+   "img": "Brilliant (diamond cut)",
+   "img_onay": true,
+   "img_dosya": "Örhängen med briljanter, 1700-tal - Hallwylska museet - 110487.tif",
+   "img_acik": true
   },
   {
    "q": "Antik çağda çok pahalı olan 'Tyros moru' boyası hangi canlıdan elde edilirdi?",
@@ -290,7 +331,9 @@
    "a": 0,
    "why": "Binlerce deniz salyangozundan çok az boya çıkardı.",
    "lvl": "medium",
-   "img": "Bolinus brandaris"
+   "img": "Bolinus brandaris",
+   "img_onay": true,
+   "img_dosya": "Brandhorn Bolinus brandaris.jpg"
   },
   {
    "q": "ABD, 1803'te Louisiana'yı Fransa'dan kaç dolara satın aldı?",
@@ -304,9 +347,9 @@
    "why": "Louisiana Satın Alımı ile ABD'nin yüzölçümü neredeyse iki katına çıktı.",
    "lvl": "medium",
    "img": "Mississippi River New Orleans",
-   "img_ara": [
-    "New Orleans French Quarter"
-   ]
+   "img_onay": true,
+   "img_dosya": "Efmo View from Fire Point.jpg",
+   "img_acik": true
   },
   {
    "q": "19. yüzyılın ortalarında altından bile pahalı olan metal hangisidir?",
@@ -321,7 +364,11 @@
    "lvl": "hard",
    "img": "Aluminium",
    "bubble_ask": "Bu soru şaşırtacak!",
-   "fact": "III. Napolyon'un en önemli konuklarına alüminyum çatal bıçak sunduğu anlatılır."
+   "fact": "III. Napolyon'un en önemli konuklarına alüminyum çatal bıçak sunduğu anlatılır.",
+   "img_ara": [
+    "Aluminium metal sample",
+    "Aluminium ingot"
+   ]
   },
   {
    "q": "Hangisinin bir kilogramı genellikle en pahalıdır?",
@@ -334,7 +381,9 @@
    "a": 1,
    "why": "Safran pahalıdır ama bir kilo altın çok daha fazla eder.",
    "lvl": "hard",
-   "img": "Bullion"
+   "img": "Bullion",
+   "img_onay": true,
+   "img_dosya": "China - 5732266939 Gold - Münzen - Barren.jpg"
   },
   {
    "q": "Ocak 2019'da Tokyo'da 333 milyon yene satılan balık hangisidir?",
@@ -347,7 +396,9 @@
    "a": 1,
    "why": "278 kiloluk orkinos, yılın ilk mezatında rekor fiyata satıldı.",
    "lvl": "hard",
-   "img": "Pacific bluefin tuna"
+   "img": "Pacific bluefin tuna",
+   "img_onay": true,
+   "img_dosya": "Pacific bluefin tuna.jpg"
   },
   {
    "q": "2019'da bir çifti 5 milyon yene satılan ünlü Japon meyvesi?",
@@ -360,7 +411,9 @@
    "a": 0,
    "why": "Yubari kavunlarının ilk hasadı her yıl açık artırmaya çıkar.",
    "lvl": "hard",
-   "img": "Yubari King"
+   "img": "Yubari King",
+   "img_onay": true,
+   "img_dosya": "Half cut of Yubari melon.JPG"
   },
   {
    "q": "1997'de 8,4 milyon dolara satılan ünlü T. rex fosilinin adı nedir?",
@@ -373,7 +426,9 @@
    "a": 0,
    "why": "Sue'yu açık artırmada Chicago'daki Field Müzesi aldı.",
    "lvl": "hard",
-   "img": "Sue (dinosaur)"
+   "img": "Sue (dinosaur)",
+   "img_onay": true,
+   "img_dosya": "FMNH SUE Trex.jpg"
   },
   {
    "q": "Klasik Monopoly'nin İngiliz sürümünde en pahalı arsa hangisidir?",
@@ -386,7 +441,11 @@
    "a": 1,
    "why": "Mayfair en pahalısı, Park Lane ikincisidir.",
    "lvl": "hard",
-   "img": "Mayfair"
+   "img": "Mayfair",
+   "img_ara": [
+    "Mayfair London street",
+    "Mayfair Mount Street"
+   ]
   },
   {
    "q": "2021'de 8,3 milyon dolara satılan tek bir pul hangi ülkenindir?",
@@ -400,7 +459,9 @@
    "why": "1856 tarihli '1 sent macenta' dünyanın en ünlü pullarındandır.",
    "lvl": "expert",
    "img": "British Guiana 1c magenta",
-   "fact": "Bu pul 1856'da basıldı ve günümüze ulaşan bilinen tek örneğidir."
+   "fact": "Bu pul 1856'da basıldı ve günümüze ulaşan bilinen tek örneğidir.",
+   "img_onay": true,
+   "img_dosya": "British Guiana 1856 1c magenta stamp.jpg"
   },
   {
    "q": "Eşek sütünden yapılan ve en pahalı peynirlerden sayılan 'Pule' hangi ülkenin?",
@@ -413,7 +474,10 @@
    "a": 0,
    "why": "Pule, Sırbistan'daki Zasavica doğa koruma alanında üretilir.",
    "lvl": "expert",
-   "img": "Pule cheese"
+   "img": "Pule cheese",
+   "img_onay": true,
+   "img_dosya": "MountainDonkey.jpg",
+   "img_acik": true
   },
   {
    "q": "Lale Çılgınlığı'nın en ünlü ve en pahalı lale çeşidi hangisidir?",
@@ -429,7 +493,7 @@
    "img": "Rembrandt tulip",
    "img_ara": [
     "Flamed tulip",
-    "Broken tulip"
+    "Broken tulip striped"
    ]
   },
   {
@@ -443,8 +507,8 @@
    "a": 0,
    "why": "Codex Leicester, Leonardo'nun su ve astronomi notlarını içerir.",
    "lvl": "expert",
-   "img": "Codex Leicester",
-   "bubble_reveal": "Milyon dolarlık soruyu bildin!"
+   "bubble_reveal": "Milyon dolarlık soruyu bildin!",
+   "konu_yok": true
   }
  ],
  "reel_picks": [
