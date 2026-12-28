@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 25
+kapak görseli (thumb_img): FMNH SUE Trex.jpg — Evolutionnumber9 (CC BY-SA 4.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/2711731607e8.jpg
