@@ -1,0 +1,19 @@
+name: Instagram süre testi (yayınsız)
+on:
+  workflow_dispatch:
+    inputs:
+      sureler: {description: "saniyeler", required: true, default: "48,60,75,90"}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - run: git fetch -q origin ornek-reel && git show origin/ornek-reel:3_seviye_youtube_shorts_medium.mp4 > /tmp/src.mp4
+      - run: python -m quiz.tools.ig_sure_test /tmp/src.mp4 ${{ inputs.sureler }}
+        env:
+          IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
+          IG_USER_ID_TR: ${{ secrets.IG_USER_ID_TR }}
