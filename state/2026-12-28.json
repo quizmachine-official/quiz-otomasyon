@@ -45,12 +45,11 @@
    "commented": "2026-12-28T12:55:45.286822+03:00"
   },
   "youtube:tr:video:2026-12-28T20:00:00+03:00": {
-   "id": "yLWbemjwE5I",
+   "id": "YzjNBd3AUV8",
    "channel": "tr",
    "slot": "",
-   "at": "2026-12-28T05:01:55.568936+03:00",
-   "playlisted": true,
-   "commented": "2026-12-28T20:34:54.984824+03:00"
+   "at": "2026-12-28T21:29:57.849221+03:00",
+   "playlisted": true
   },
   "youtube:tr:short:2026-12-28T21:30:00+03:00": {
    "id": "7rKsuiNl5Lc",
@@ -149,7 +148,7 @@
  "cancelled": false,
  "replaced": {
   "youtube:tr:video:2026-12-28T12:00:00+03:00": "3E_B9OXydOg",
-  "youtube:tr:video:2026-12-28T20:00:00+03:00": "xlZ8Kf0mtSs",
+  "youtube:tr:video:2026-12-28T20:00:00+03:00": "yLWbemjwE5I",
   "youtube:tr:short:2026-12-28T21:30:00+03:00": "ELJ2KaaoCMM",
   "youtube:tr:short:2026-12-29T10:00:00+03:00": "uyMXlWgFybE",
   "youtube:tr:short:2026-12-28T14:00:00+03:00": "3zaKwkgBckE",
