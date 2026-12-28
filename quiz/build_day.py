@@ -107,9 +107,8 @@ def story_picks(S, ch):
     m = S["meta"]; n = int(ch["instagram"].get("story_questions", 1)); qs = S["questions"]
     used = set(m.get("reel_picks") or []) | set(m.get("carousel_picks") or [])
     for sh in ch["youtube"].get("shorts", []):  # reel.render_level_short ile aynı seçim
-        idx = [i for i, q in enumerate(qs) if q.get("lvl") == sh["level"]]
-        pick = [i for i in idx if i not in (m.get("reel_picks") or ())][:4]
-        used |= set(pick)
+        import reel
+        used |= set((S.get("_short_picks") or {}).get(sh["level"]) or reel.best_picks(S, sh["level"], 3, m.get("reel_picks") or ()))
     levels = [l for l in LV_ORDER if any(q.get("lvl") == l for q in qs)]
     want = (levels[:n] if n <= len(levels) else levels + levels[:n - len(levels)])
     out = []
@@ -292,9 +291,8 @@ def render_all(S, day, outdir, row, log=log):
         files[f"short_{lv}"] = p(f"short_{lv}.mp4")
         try:  # Shorts kapağı (dikey, soru + şıklar): Shorts'un ilk sorusu
             import short_cover
-            idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv]
-            pk = [i for i in idx if i not in av][:2] or idx[:1]
-            S.setdefault("_short_picks", {})[lv] = [i for i in idx if i not in av][:3]
+            pk = reel.best_picks(S, lv, 3, av)   # Shorts'taki sorularla birebir aynı (en etkili görselliler)
+            S.setdefault("_short_picks", {})[lv] = pk
             if pk: files[f"short_{lv}_kapak"] = short_cover.make(S, pk[0], lv, p(f"short_{lv}_kapak.jpg"), lang)
         except Exception as e:
             log(f"[{lang}] shorts kapağı ({lv}) üretilemedi: {e!s:.120}")

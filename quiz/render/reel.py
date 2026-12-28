@@ -244,11 +244,32 @@ def main():
     S = json.load(open(src, encoding="utf-8"))
     render_reel(S, picks, out, frames="--frames" in sys.argv)
 
-def render_level_short(S, level, out, n=3, avoid=(), frames=False, voice=None):
-    """Uzun videonun bir zorluk bölümünden dikey Shorts: '<SEVİYE> TUR', n soru (hepsi cevaplı), sonda 'tamamı kanalda' kartı."""
+def img_score(q):
+    """Görselin Shorts/Reels'teki etkisi (kullanıcı 28 Ara: en etkili görselli sorular seçilsin): gerçek fotoğraf şart;
+    net kullanılabilen (cevabı ele vermeyen) > onaylı > yüksek çözünürlük; küçük fotoğraf ve maskot geride."""
+    p = q.get("_img")
+    if not p or q.get("_ph") or not os.path.exists(p): return -1.0
+    try:
+        from PIL import Image
+        w, h = Image.open(p).size
+    except Exception: return -1.0
+    net = q.get("img_acik") is True or bool(q.get("_konu"))
+    onay = bool(q.get("img_onay") or q.get("konu_onay"))
+    return (2 if net else 0) + (3 if onay else 0) + (1.5 if not q.get("_konu") else 0) + min(2.0, w * h / 2.0e6) - (3 if min(w, h) < 700 else 0)
+
+
+def best_picks(S, level, n=3, avoid=()):
+    """Seviyenin en etkili görselli n sorusu (en iyisi başta: Shorts/Reels kapağı ilk sorudan); eşitlikte soru sırası."""
     idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == level]
-    pick = [i for i in idx if i not in avoid][:n]
+    free = [i for i in idx if i not in avoid]
+    pick = sorted(free, key=lambda i: (-img_score(S["questions"][i]), i))[:n]
     if len(pick) < n: pick += [i for i in idx if i not in pick][:n - len(pick)]
+    return pick
+
+
+def render_level_short(S, level, out, n=3, avoid=(), frames=False, voice=None):
+    """Uzun videonun bir zorluk bölümünden dikey Shorts: '<SEVİYE> TUR', n soru, son soru açık uçlu (cevabı uzun videoda)."""
+    pick = best_picks(S, level, n, avoid)
     MODE["level"] = level; MODE["open_last"] = True
     try:
         return render_reel(S, pick, out, frames=frames, voice=voice)
