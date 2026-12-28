@@ -397,7 +397,9 @@ def manifest_entries(S, files, day, row):
             ecap = (f'{S["title"]} · {lvn.capitalize() if lang == "en" else lvn.title()} '
                     + ("seviye turu! Kaç tane bildin? 👇" if lang == "tr" else "level round! How many did you get? 👇")
                     + "\n" + s["reel_tail"])
-            if cr: ecap += "\n\n" + ("Görsel kaynakları ve lisansları YouTube'daki ana videonun açıklamasında." if lang == "tr" else "Image sources and licences are in the main YouTube video's description.")
+            rc2 = images.credit_block(S, (S.get("_short_picks") or {}).get(lv) or [], lang)   # CC BY atfı doğrudan açıklamada
+            if rc2: ecap = (ecap + "\n\n" + rc2)[:2150]
+            elif cr: ecap += "\n\n" + ("Görsel kaynakları ve lisansları YouTube'daki ana videonun açıklamasında." if lang == "tr" else "Image sources and licences are in the main YouTube video's description.")
             E.append(dict(platform="instagram", channel=lang, kind="reel", sub=lv, file=files[f"reel_{lv}"],
                           caption=ecap, publish_at=at(day, er["time"]),
                           **({"thumb_offset": cover_ms(files[f"reel_{lv}"])} if cover_ms(files[f"reel_{lv}"]) else {})))
