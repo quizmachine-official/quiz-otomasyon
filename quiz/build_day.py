@@ -126,6 +126,16 @@ def story_slots(ig, n):
     slots = [(f"soru {k + 1}/{n}", f"{q}:{k:02d}") for k in range(n)]
     return slots + [("cevaplar", ig["story_answer_time"]), ("yeni video", ig["story_new_video_time"])]
 
+def ig_kapak(S, lv, files, p, lang, log=log):
+    """Seviye Reels'i için Instagram kapağı (ig_cover, I tasarımı); Shorts'un ilk sorusunun fotoğrafı kullanılır."""
+    try:
+        import ig_cover
+        qi = (S.get("_short_first") or {}).get(lv)
+        if qi is None: qi = next(i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv)
+        return ig_cover.make(S, qi, lv, p(f"reel_{lv}_kapak.jpg"), lang)
+    except Exception as e:
+        log(f"[{lang}] {lv} reel kapağı üretilemedi: {e!s:.120}"); return files.get(f"short_{lv}_kapak")
+
 def cover_ms(path):
     """reel.py'nin yazdığı Instagram kapak anı (ms); reel_<lv>.mp4 kopyası için kaynak short_<lv>.mp4'ün değeri."""
     for c in (path, os.path.join(os.path.dirname(path), os.path.basename(path).replace("reel_", "short_", 1))):
@@ -248,8 +258,8 @@ def render_all(S, day, outdir, row, log=log):
         reel.render_reel(S, m["reel_picks"], p("reel.mp4"), voice=voice)
         rk = None
         try:  # Instagram kapağı: Reel'in ilk sorusu, Shorts kapağıyla aynı tasarım
-            import short_cover
-            q0 = m["reel_picks"][0]; rk = short_cover.make(S, q0, S["questions"][q0].get("lvl", "easy"), p("reel_kapak.jpg"), lang)
+            import ig_cover
+            q0 = m["reel_picks"][0]; rk = ig_cover.make(S, q0, S["questions"][q0].get("lvl", "easy"), p("reel_kapak.jpg"), lang, n=len(m["reel_picks"]))
         except Exception as e:
             log(f"[{lang}] reel kapağı üretilemedi: {e!s:.120}")
         ig_safe(p("reel.mp4"), log, cover=rk)
@@ -267,6 +277,7 @@ def render_all(S, day, outdir, row, log=log):
             import short_cover
             idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv]
             pk = [i for i in idx if i not in av][:2] or idx[:1]
+            if pk: S.setdefault("_short_first", {})[lv] = pk[0]
             if pk: files[f"short_{lv}_kapak"] = short_cover.make(S, pk[0], lv, p(f"short_{lv}_kapak.jpg"), lang)
         except Exception as e:
             log(f"[{lang}] shorts kapağı ({lv}) üretilemedi: {e!s:.120}")
@@ -280,7 +291,7 @@ def render_all(S, day, outdir, row, log=log):
                 log(f"[{lang}] ek reel ({lv}) üretilemedi: {e!s:.120}"); continue
         try:  # aynı Shorts videosu Instagram'a uygun kodlanır; 46 sn'yi aşarsa atlanır
             import shutil, subprocess
-            dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log, cover=files.get(f"short_{lv}_kapak"))
+            dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log, cover=ig_kapak(S, lv, files, p, lang, log))
             d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],
                                      capture_output=True, text=True).stdout or 0)
             if d > 46:
