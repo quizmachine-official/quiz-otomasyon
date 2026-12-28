@@ -19,13 +19,15 @@ TXT = {
            "lv_big": "{lv} SEVİYE", "lv_sub": "{n} soru · kaçını bilirsin?", "lv_end1": "{total} sorunun tamamı kanalda!",
            "lv_end2": "Skorunu yorumlara yaz!", "open1": "CEVABI YOUTUBE'DA!", "open2": "Tam test Quiz Makinesi kanalında",
            "lad_big": "KOLAYDAN UZMANA", "lad_sub": "{n} basamak · {n}'te kaç yapacaksın?", "lad_end1": "{n}'te kaç yaptın?",
-           "lad_end2": "Yorumlara yaz! Tam test YouTube'da"},
+           "lad_end2": "Yorumlara yaz! Tam test YouTube'da",
+           "ig_end1": "{n}'TE KAÇ YAPTIN?", "ig_end2": "Skorunu yorumlara yaz · Her gün yeni test için takip et"},
     "en": {"hook_big": "{n} QUESTIONS", "hook_sub": "Can you get them all?", "q": "QUESTION", "end1": "Drop your answer below!",
            "end2": "Full quiz on YouTube", "bubble": "The last one is tough!",
            "lv_big": "{lv} LEVEL", "lv_sub": "{n} questions · how many can you get?", "lv_end1": "All {total} questions on the channel!",
            "lv_end2": "Drop your score below!", "open1": "ANSWER ON YOUTUBE!", "open2": "Full quiz on the Quiz Machine channel",
            "lad_big": "EASY TO EXPERT", "lad_sub": "{n} steps · how many will you get?", "lad_end1": "How many out of {n}?",
-           "lad_end2": "Tell us below! Full quiz on YouTube"},
+           "lad_end2": "Tell us below! Full quiz on YouTube",
+           "ig_end1": "HOW MANY OUT OF {n}?", "ig_end2": "Drop your score below · Follow for a new quiz every day"},
 }
 
 def make_bg():
@@ -171,11 +173,12 @@ def scenes(S, picks, vod=None):
     n = len(picks); out = [("hook", max(T_HOOK, v.get("h", 0) + 0.8), {})]
     lvl = MODE["level"]
     for j, qi in enumerate(picks):
-        final = (j == n - 1) and (not lvl or MODE.get("open_last") or MODE.get("ladder"))   # seviye Shorts'unda son soru açık uçlu: cevap uzun videoda
+        ig = S.get("_ig")   # Instagram sürümü (28 Ara): kendi içinde tamamlanır; son soru da cevaplanır, YouTube'a yönlendirme yok
+        final = (j == n - 1) and not ig and (not (lvl or MODE.get("ladder")) or MODE.get("open_last") or MODE.get("ladder"))   # seviye Shorts'unda son soru açık uçlu: cevap uzun videoda
         R = v[f"q{j}"] + 0.5 if f"q{j}" in v else 0.0
         tail = max(T_END if final else T_REV, v.get(f"a{j}", 0) + 0.8)
         out.append(("q", R + T_ASK + tail, {"qi": qi, "idx": j, "final": final, "R": R}))
-    if lvl or MODE.get("ladder"): out.append(("end", max(3.5, v.get("end", 0) + 0.8), {}))
+    if lvl or MODE.get("ladder") or S.get("_ig"): out.append(("end", max(3.5, v.get("end", 0) + 0.8), {}))
     return out
 
 def static_window(kind, dur, kw):
@@ -274,11 +277,20 @@ def best_picks(S, level, n=3, avoid=()):
 
 def render_ladder(S, picks, out, frames=False, voice=None):
     """Merdiven Reels'i (28 Ara): her seviyeden 1 soru, kolaydan uzmana; son basamak açık uçlu (cevabı uzun videoda)."""
-    MODE["ladder"] = True; S["_ladder"] = True
+    MODE["ladder"] = True; S["_ladder"] = True; S["_ig"] = True   # merdiven yalnız Instagram'da
     try:
         return render_reel(S, picks, out, frames=frames, voice=voice)
     finally:
-        MODE["ladder"] = False; S.pop("_ladder", None)
+        MODE["ladder"] = False; S.pop("_ladder", None); S.pop("_ig", None)
+
+
+def render_level_ig(S, level, out, n=3, avoid=(), voice=None):
+    """Seviye Reels'inin Instagram sürümü: aynı sorular, hepsi cevaplı, sonda skor/takip çağrısı (YouTube'a yönlendirme yok)."""
+    S["_ig"] = True
+    try:
+        return render_level_short(S, level, out, n=n, avoid=avoid, voice=voice)
+    finally:
+        S.pop("_ig", None)
 
 
 def ladder_picks(S, avoid=()):
@@ -302,14 +314,18 @@ def render_level_short(S, level, out, n=3, avoid=(), frames=False, voice=None):
 def render_reel(S, picks, out, frames=False, voice=None):
     """voice: (S, picks, level) -> (vo, vod) veren fonksiyon; hata ya da None olursa seslendirmesiz üretilir."""
     T = TXT[S.get("lang", "tr")]
-    orig_picks = list(picks)
+    orig_picks = list(picks); S["_n_pick"] = len(picks)
     vo = vod = None
     if voice and not frames:
-        if not MODE["level"] and len(picks) > 2:
+        if not MODE["level"] and not MODE.get("ladder") and len(picks) > 2:
             picks = [picks[0], picks[-1]]  # Instagram Reel yüklemesi ~50 sn üstünü reddediyor: sesli Reel'de 2 soru
         try:
             vo, vod = voice(S, picks, MODE["level"])
-            if not MODE["level"] and sum(d for _, d, _ in scenes(S, picks, vod)) > IG_MAX_SEC:
+            while MODE.get("ladder") and len(picks) > 3 and sum(d for _, d, _ in scenes(S, picks, vod)) > IG_MAX_SEC:
+                picks = [p_ for p_ in picks if S["questions"][p_].get("lvl") != "medium"] if any(S["questions"][p_].get("lvl") == "medium" for p_ in picks) else picks[:-1]
+                S["_lad_lv"] = [S["questions"][p_]["lvl"] for p_ in picks]; S["_n_pick"] = len(picks); vo, vod = voice(S, picks, MODE["level"])
+                print(f"[reel] merdiven uzun, {len(picks)} basamağa indirildi")
+            if not MODE["level"] and not MODE.get("ladder") and sum(d for _, d, _ in scenes(S, picks, vod)) > IG_MAX_SEC:
                 print("[reel] sesli Reel çok uzun, seslendirmesiz 4 soruyla üretiliyor"); vo = vod = None; picks = orig_picks
         except Exception as e:
             print(f"[reel] seslendirme yok: {e!s:.150}"); vo = vod = None; picks = orig_picks

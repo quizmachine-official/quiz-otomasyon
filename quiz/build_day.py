@@ -319,14 +319,14 @@ def render_all(S, day, outdir, row, log=log):
         except Exception as e:
             log(f"[{lang}] shorts kapağı ({lv}) üretilemedi: {e!s:.120}")
     for er in ch["instagram"].get("extra_reels", []) if ch["instagram"].get("enabled") else []:
-        lv = er["level"]; src = files.get(f"short_{lv}")
-        if not src:  # YouTube'a gitmeyen seviye: sadece Instagram için üret
-            try:
-                reel.render_level_short(S, lv, p(f"short_{lv}.mp4"), avoid=av, voice=voice)
-                src = p(f"short_{lv}.mp4")
-            except Exception as e:
-                log(f"[{lang}] ek reel ({lv}) üretilemedi: {e!s:.120}"); continue
-        try:  # aynı Shorts videosu Instagram'a uygun kodlanır; 46 sn'yi aşarsa atlanır
+        lv = er["level"]; src = None
+        try:  # Instagram sürümü ayrı üretilir (28 Ara): aynı sorular, son soru da cevaplı, YouTube'a yönlendirme yok
+            ig_av = sorted(set(av) - set((S.get("_short_picks") or {}).get(lv) or []))
+            reel.render_level_ig(S, lv, p(f"igreel_{lv}.mp4"), avoid=ig_av, voice=voice); src = p(f"igreel_{lv}.mp4")
+        except Exception as e:
+            log(f"[{lang}] Instagram seviye reel'i ({lv}) üretilemedi: {e!s:.120}"); src = files.get(f"short_{lv}")
+            if not src: continue
+        try:  # Instagram'a uygun kodlanır; 46 sn'yi aşarsa atlanır
             import shutil, subprocess
             dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log, cover=ig_kapak(S, lv, files, p, lang, log))
             d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],

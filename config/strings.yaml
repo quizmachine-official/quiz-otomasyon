@@ -15,7 +15,7 @@ tr:
   thumb_badge_default: "KOLAYDAN ZORA"
   hashtags: ["#genelkültür", "#quiz", "#bilgiyarışması"]
   description_tail: "Kaç tanesini bildin? Skorunu yorumlara yaz 👇\nYeni testler için abone olmayı unutma!"
-  reel_tail: "Son sorunun cevabı ve testin tamamı YouTube'da: Quiz Makinesi kanalı (link profilde)"
+  reel_tail: "Skorunu yorumlara yaz! Her gün yeni test için takip et."
   short_round: "{lv} Seviye Turu"
   short_desc: "Bu testin {n} sorusunun tamamı burada 👇"
 en:
@@ -34,6 +34,6 @@ en:
   thumb_badge_default: "EASY TO HARD"
   hashtags: ["#trivia", "#quiz", "#generalknowledge"]
   description_tail: "How many did you get right? Drop your score in the comments 👇\nSubscribe so you never miss a new quiz!"
-  reel_tail: "The last answer and the full quiz are on YouTube: Quiz Machine channel (link in bio)"
+  reel_tail: "Drop your score in the comments! Follow for a new quiz every day."
   short_round: "{lv} Level Round"
   short_desc: "All {n} questions of this quiz are here 👇"

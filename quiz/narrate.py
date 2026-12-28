@@ -11,12 +11,14 @@ SHORT = {
                ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı YouTube'daki tam testte! Tahminini yorumlara yaz.",
                end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!",
                lad_hook="Kolaydan zora {n} basamak! Bakalım {w} kaç yapacaksın?",
-               lad_end="{w} kaç yaptın? Yorumlara yaz! Testin tamamı YouTube kanalımızda."),
+               lad_end="{w} kaç yaptın? Yorumlara yaz! Testin tamamı YouTube kanalımızda.",
+               ig_end="{w} kaç yaptın? Skorunu yorumlara yaz, her gün yeni test için takip et!"),
     "en": dict(hook_lv="{lv} level round! {n} questions coming up.", hook="{n} questions coming up! The last one is tough, ready?",
                ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!", open="The answer is in the full quiz on YouTube! Drop your guess in the comments.",
                end="All {total} questions are on the channel! Drop your score in the comments!",
                lad_hook="{n} steps from easy to expert! How many will you get?",
-               lad_end="How many out of {n}? Tell us in the comments! The full quiz is on our YouTube channel."),
+               lad_end="How many out of {n}? Tell us in the comments! The full quiz is on our YouTube channel.",
+               ig_end="How many out of {n}? Drop your score in the comments, and follow for a new quiz every day!"),
 }
 
 TXT = {
@@ -101,7 +103,7 @@ def narrate(S, workers=4, log=print):
     items = script(S)
     try:
         with ThreadPoolExecutor(workers) as ex:
-            res = list(ex.map(lambda it: tts.speak(it[2], S["lang"], it[1]), items))
+            res = list(ex.map(lambda it: _speak_memo(it[2], S["lang"], it[1]), items))
     except Exception as e:
         log(f"[ses] seslendirme başarısız, seslendirmesiz devam: {e!s:.200}")
         return None, None
@@ -123,14 +125,25 @@ def short_script(S, picks, level=None):
         # Shorts ve Reel kısa ve hızlı olsun: şıklar ekranda, sadece soru okunur
         out.append((f"q{j}", "host", q["q"]))
         final = (j == n - 1)
-        if final and (level or lad): txt = T["open"]          # seviye Shorts'u: son soru açık uçlu, cevap uzun videoda
+        ig = S.get("_ig")
+        if final and ig: txt = T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])
+        elif final and (level or lad): txt = T["open"]          # seviye Shorts'u: son soru açık uçlu, cevap uzun videoda
         elif final: txt = T["fin"]
         else: txt = T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])
         out.append((f"a{j}", "co", txt))
-    if lad: out.append(("end", "co", T["lad_end"].format(n=n, w=w[:1].upper() + w[1:])))
+    if S.get("_ig"): out.append(("end", "co", T["ig_end"].format(n=n, w=w[:1].upper() + w[1:])))
+    elif lad: out.append(("end", "co", T["lad_end"].format(n=n, w=w[:1].upper() + w[1:])))
     elif level:
         out.append(("end", "co", T["end"].format(total=len(S["questions"]))))
     return out
+
+
+_MEMO = {}
+def _speak_memo(text, lang, role):
+    """Aynı cümle (ör. YouTube ve Instagram sürümlerindeki ortak sorular) bir kez seslendirilir: ses kotası korunur."""
+    k = (text, lang, role)
+    if k not in _MEMO: _MEMO[k] = tts.speak(text, lang, role)
+    return _MEMO[k]
 
 
 def narrate_short(S, picks, level=None, workers=4):

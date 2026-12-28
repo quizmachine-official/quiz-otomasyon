@@ -80,14 +80,18 @@ def frame_end(t, S, T, total, lvl):
     particles(d, t, ORANGE); header(img, d, S)
     k = pop(t / 0.5); Q.paste_mascot(img, 300, W / 2, 700, scale=max(0.01, k))
     a = ease((t - 0.3) / 0.4)
-    e1, e2 = (T["lad_end1"].format(n=len(S.get("_lad_lv") or [0] * 4)), T["lad_end2"]) if S.get("_ladder") else (T["lv_end1"].format(total=total), T["lv_end2"])
+    if S.get("_ig"): e1, e2 = T["ig_end1"].format(n=S.get("_n_pick", 4)), T["ig_end2"]
+    elif S.get("_ladder"): e1, e2 = T["lad_end1"].format(n=len(S.get("_lad_lv") or [0] * 4)), T["lad_end2"]
+    else: e1, e2 = T["lv_end1"].format(total=total), T["lv_end2"]
     f = font(Q.F_DISP, 84); ls = wrap(d, e1.upper(), f, 960); y = 940
     for ln in ls: ct(d, W / 2, y + (1 - a) * 25, ln, f, with_alpha(WHITE, 255 * a)); y += 104
-    ct(d, W / 2, y + 30, e2, font(F_BOLD, 54), with_alpha(YEL, 255 * ease((t - 0.6) / 0.4)))
+    fe = font(F_BOLD, 54); a2_ = ease((t - 0.6) / 0.4)
+    for ln in wrap(d, e2, fe, 960): ct(d, W / 2, y + 30, ln, fe, with_alpha(YEL, 255 * a2_)); y += 66
+    y -= 66
     b = pop((t - 0.9) / 0.4)
     if b > 0:
         bb = b * (1 + 0.06 * math.exp(-((t % 1.2)) * 5)) if t > 1.4 else b
-        tx = "Abone ol" if S.get("lang", "tr") == "tr" else "Subscribe"; fs = font(F_BOLD, 56); tw = d.textlength(tx, font=fs)
+        tx = ("Takip et" if S.get("_ig") else "Abone ol") if S.get("lang", "tr") == "tr" else ("Follow" if S.get("_ig") else "Subscribe"); fs = font(F_BOLD, 56); tw = d.textlength(tx, font=fs)
         w2, h2 = (tw + 120) * bb, 104 * bb; cy = y + 190
         d.rounded_rectangle((W / 2 - w2 / 2, cy - h2 / 2, W / 2 + w2 / 2, cy + h2 / 2), radius=int(52 * bb), fill=RED)
         if b > 0.8: d.text((W / 2, cy), tx, font=fs, fill=WHITE, anchor="mm")
