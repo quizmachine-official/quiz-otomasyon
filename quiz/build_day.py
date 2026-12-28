@@ -86,7 +86,7 @@ def assemble(G, lang, series, theme):
         "reel_music": "neseli" if music_for(series, theme) != "neseli" else "yarisma",
         "bg_motif": motif_for(theme), "questions": G["questions"],
         "meta": {k: G.get(k) for k in ("youtube_title", "youtube_intro", "tags", "thumb_top", "thumb_badge", "thumb_img", "thumb_style",
-                                       "thumb_hook", "thumb_q", "thumb_vs", "thumb_img2", "thumb_sticker", "thumb_kart", "thumb_img_onay", "thumb_dosya", "thumb_kicker", "imkansiz_q",
+                                       "thumb_hook", "thumb_q", "thumb_vs", "thumb_img2", "thumb_sticker", "thumb_kart", "thumb_img_onay", "thumb_dosya", "thumb_kicker", "imkansiz_q", "bonus_q",
                                        "reel_caption", "carousel_caption", "reel_picks", "carousel_picks", "story_pick")},
     }
     return S
@@ -105,7 +105,7 @@ LV_ORDER = ("easy", "medium", "hard", "expert")
 def story_picks(S, ch):
     """Seri story soruları: kolaydan zora birer soru; Reel, carousel ve Shorts'ta kullanılmayanlardan."""
     m = S["meta"]; n = int(ch["instagram"].get("story_questions", 1)); qs = S["questions"]
-    used = set(m.get("reel_picks") or []) | set(m.get("carousel_picks") or [])
+    used = set(m.get("reel_picks") or []) | set(m.get("carousel_picks") or []) | short_avoid(S)
     for sh in ch["youtube"].get("shorts", []):  # reel.render_level_short ile aynı seçim
         import reel
         used |= set((S.get("_short_picks") or {}).get(sh["level"]) or reel.best_picks(S, sh["level"], 3, m.get("reel_picks") or ()))
@@ -200,15 +200,24 @@ def slot_cfg(lang, slot=""):
     return ch
 
 
+def short_avoid(S):
+    """Shorts/Reels/story'ye girmeyecek sorular: ana Reels'tekiler, İMKANSIZ (uzun videonun kancası) ve BONUS
+    (cevabı videoda yok, 2 gün sonra yorumda açıklanır)."""
+    av = set((S.get("meta") or {}).get("reel_picks") or ())
+    try:
+        import quiz_long
+        b = quiz_long.pick_bonus(S)
+        if b is not None: av.add(b)
+        if S["lang"] in (CFG.get("long_v2") or {}).get("langs", []):
+            av.add(quiz_long.pick_impossible(dict(S, questions=[dict(q, lvl="_x") if k == b else q for k, q in enumerate(S["questions"])])))
+    except Exception: pass
+    return av
+
 def mix_levels(ch, S, day):
     """Shorts/ek Reels seviyeleri karışık (28 Ara, kullanıcı isteği): kolay/orta/zor/uzman günden güne ve videodan videoya
     rastgele; aynı videonun Shorts'ları farklı seviyede. Tohum gün+yuva+dil: yeniden üretimde aynı seçim çıkar."""
     import random, zlib
-    av = set(S["meta"].get("reel_picks") or ())
-    if S["lang"] in (CFG.get("long_v2") or {}).get("langs", []):
-        try:
-            import quiz_long; av.add(quiz_long.pick_impossible(S))
-        except Exception: pass
+    av = short_avoid(S)
     have = [l for l in LV_ORDER if sum(q.get("lvl") == l and i not in av for i, q in enumerate(S["questions"])) >= 3]  # Shorts 3 soru
     sh = ch["youtube"].get("shorts", [])
     if len(have) < 2 or not sh: return ch
@@ -280,10 +289,7 @@ def render_all(S, day, outdir, row, log=log):
             log(f"[{lang}] reel kapağı üretilemedi: {e!s:.120}")
         ig_safe(p("reel.mp4"), log, cover=rk)
     files["reel"] = p("reel.mp4")
-    av = list(m.get("reel_picks") or ())
-    if lang in (CFG.get("long_v2") or {}).get("langs", []):  # İMKANSIZ soru Shorts/Reels'te cevaplanıp uzun videonun kancasını bozmasın
-        try: av.append(quiz_long.pick_impossible(S))
-        except Exception: pass
+    av = sorted(short_avoid(S))
     for sh in ch["youtube"].get("shorts", []):
         lv = sh["level"]; log(f"[{lang}] shorts: {lv}")
         if not (reuse and os.path.exists(p(f"short_{lv}.mp4"))):
@@ -356,7 +362,7 @@ def manifest_entries(S, files, day, row):
         for t0, kind, lvl, a, b in S["_chapters"]:
             if kind == "section":
                 nm = s["levels"].get(lvl, lvl)
-                label = ("İmkansız soru" if lang == "tr" else "Impossible question") if lvl == "impossible" else (f"{nm.title()} sorular ({a}–{b})" if lang == "tr" else f"{nm.capitalize()} questions ({a}–{b})")
+                label = ("Bonus soru" if lang == "tr" else "Bonus question") if lvl == "bonus" else ("İmkansız soru" if lang == "tr" else "Impossible question") if lvl == "impossible" else (f"{nm.title()} sorular ({a}–{b})" if lang == "tr" else f"{nm.capitalize()} questions ({a}–{b})")
             else:
                 label = L[kind]
             if lines and t0 - lines[-1][0] < 10:  # 10 sn'den kısa bölüm olmaz: öncekinin yerine geçer
@@ -366,6 +372,20 @@ def manifest_entries(S, files, day, row):
             chap = ("Bölümler:" if lang == "tr" else "Chapters:") + "\n" + "\n".join(f"{ts(t0)} {lb}" for t0, lb in lines)
     desc = f'{m.get("youtube_intro", "")}\n\n{s["description_tail"]}\n\n{" ".join(s["hashtags"])}'.strip()
     if chap: desc = desc + "\n\n" + chap
+    bcev = None
+    try:
+        import quiz_long
+        bi = quiz_long.pick_bonus(S)
+        if bi is not None and lang in (CFG.get("long_v2") or {}).get("langs", []):
+            bq = S["questions"][bi]; opt = f'{"ABCD"[bq["a"]]}) {bq["opts"][bq["a"]]}'
+            bcev = (f'BONUS sorunun cevabı: {opt}\nBilen herkesi tebrik ederiz, puanını {2 * quiz_long.POINTS.get(bq.get("lvl"), 10)} artır! '
+                    f'Yeni videolarda yeni BONUS sorular seni bekliyor.' if lang == "tr" else
+                    f'The BONUS answer: {opt}\nCongrats if you got it, add {2 * quiz_long.POINTS.get(bq.get("lvl"), 10)} points! More BONUS questions in the next videos.')
+            if bq.get("fact"): bcev += "\n\n" + bq["fact"]
+            desc = (("BONUS sorunun cevabı 2 gün sonra yorumlarda! Tahminini şimdiden yorumlara yaz." if lang == "tr" else
+                     "The BONUS answer will be revealed in the comments in 2 days! Drop your guess now.") + "\n\n" + desc)
+    except Exception as e:
+        log(f"[{lang}] bonus cevabı hazırlanamadı: {e!s:.100}")
     if cr: desc = (desc + "\n\n" + cr)[:4900]
     tags = (m.get("tags") or [])[:15]
     E = []
@@ -373,7 +393,7 @@ def manifest_entries(S, files, day, row):
     if yt.get("enabled"):
         E.append(dict(platform="youtube", channel=lang, kind="video", file=files["video"], thumbnail=files["thumbnail"],
                       title=title[:100], description=desc, tags=tags, category_id=yt["category_id"],
-                      language=yt["default_language"], publish_at=at(day, yt["video_time"])))
+                      language=yt["default_language"], publish_at=at(day, yt["video_time"]), **({"bonus_cevap": bcev, "bonus_gun": 2} if bcev else {})))
         base_t = (m.get("thumb_top") or S["title"]).strip()
         for sh in yt.get("shorts", []):
             lv = sh["level"]

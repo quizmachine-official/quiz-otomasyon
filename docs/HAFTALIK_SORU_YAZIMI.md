@@ -31,10 +31,20 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
    - Siyaset, din tartışması, saldırgan içerik yok. Türk kanalında milli ve dini konulara saygılı dil.
    - Uzunluk: soru ≤ 80 karakter, şık ≤ 26, açıklama (why) ≤ 85, bilgi kartı (fact) ≤ 105.
    - Az bilinen ad kuralı (26 Ara 2026, izleyici yorumu üzerine): Türk izleyicinin okulda farklı adla öğrendiği ya da yeni kabul edilen adlar şıkta tek başına kullanılmaz. Şıkta Türkiye'de en bilinen adı kullan (≤26 karaktere sığıyorsa diğerini parantezle ekle), diğer adı `why` açıklamasında ver. Örnek: şık "Antarktika Okyanusu", why "Güney Okyanusu olarak da bilinir; 2021'de 5. okyanus kabul edildi." Diğer örnekler: Myanmar (Burma), Eswatini (Svaziland), Çekya (Çek Cumhuriyeti), Türkiye'nin eski/yeni il-ilçe adları, yeni gezegen/cüce gezegen sınıflamaları. İngilizce setlerde de aynı mantık (ör. "Southern (Antarctic) Ocean").
-   - Soru sayısı (kullanıcı isteği, video süresini kısaltmak için): **81 İl, Ülkeler, Topluluklar ve
-     ünlü serileri (Oyuncular, Sporcular, Şarkıcılar, Bilim İnsanları, Tarihî Şahsiyetler, Yazarlar ve Şairler) 20 soru** (7 kolay, 6 orta, 4 zor, 3 uzman; ~9-10 dk video). Diğer konular 30 soru
-     (10 kolay, 10 orta, 6 zor, 4 uzman; ~14 dk). Bu sırayla (`lvl`: easy/medium/hard/expert). 20 soruluk
-     setlerde Q-Bot yorumu 4-8 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-19 arası.
+   - Soru sayısı ve dağılım (28 Ara 2026, kullanıcı kararı; yeni yazılan tüm setler):
+     - **Normal konular 30 soru:** 7 kolay + 7 orta + 7 zor + 7 uzman + 1 İMKANSIZ + 1 BONUS.
+     - **81 İl, Ülkeler, Topluluklar ve ünlü serileri (Oyuncular, Sporcular, Şarkıcılar, Bilim İnsanları, Tarihî Şahsiyetler,
+       Yazarlar ve Şairler) 18 soru:** 4 kolay + 4 orta + 4 zor + 2 uzman + 1 İMKANSIZ + 1 BONUS.
+     - Sıra: kolaylar, ortalar, zorlar, uzmanlar, sonra İMKANSIZ, en sonda BONUS (`lvl`: easy/medium/hard/expert/impossible).
+     - **İMKANSIZ:** ayrı bir soru, `"lvl": "impossible"`. Setin en zor sorusu olmalı (uzmanlardan da zor) ama yine de merak
+       uyandırmalı; kanca açılışında gösterilir. `imkansiz_q` alanına gerek yok.
+     - **BONUS:** `"bonus": true` ve `lvl` alanı 4 seviyeden RASTGELE biri (her gün farklı; o seviyenin zorluğunda yazılır).
+       Puanı o seviyenin 2 katı. Videoda cevabı açıklanmaz; izleyici yorumlara yazar, sistem 2 gün sonra kanal yorumu olarak
+       doğru cevabı (ve varsa `fact` bilgisini) paylaşır. Bu yüzden BONUS sorunun cevabı tartışmasız ve tek olmalı, güncel
+       olaydan değişebilecek bir şey olmamalı; `fact` alanına cevabın kısa ve ilginç açıklamasını yaz (yorumda kullanılır).
+     - İMKANSIZ ve BONUS soru: `thumb_q`, `reel_picks`, `carousel_picks`, `story_pick` olarak SEÇİLMEZ (sistem de Shorts/Reels'ten çıkarır).
+     - İngilizce (EN) setler şimdilik eski düzende kalır (İMKANSIZ/BONUS yok; 30 soru 10/10/6/4, seri 20 soru 7/6/4/3).
+     - 18 soruluk setlerde Q-Bot yorumu 4-6 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-17 arası.
    - (30 soruluk setlerde) Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
    - (30 soruluk setlerde) tam 4 soruda `fact` (bilgi kartı).
    - Görseller (kullanıcı isteği; 24 Ara: ALAKASIZ GÖRSEL KESİNLİKLE YOK): her soruya `img` alanı ekle: Vikipedi'de

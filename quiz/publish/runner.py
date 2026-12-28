@@ -81,6 +81,10 @@ def do_youtube(day):
             st["done"][key(e)] = {"id": youtube.upload(e, log), "channel": e["channel"], "slot": e.get("slot", ""),
                                   "at": datetime.now(TZ).isoformat()}
             if e["kind"] == "video": vids[(e["channel"], e.get("slot", ""))] = st["done"][key(e)]["id"]
+            if e["kind"] == "video" and e.get("bonus_cevap"):   # BONUS cevabı: yayından 2 gün sonra kanal yorumu
+                due = datetime.fromisoformat(e["publish_at"]) + timedelta(days=int(e.get("bonus_gun", 2)))
+                st.setdefault("comments", []).append({"video": st["done"][key(e)]["id"], "channel": e["channel"], "slot": e.get("slot", ""),
+                                                      "text": e["bonus_cevap"], "due": due.isoformat()})
         except Exception as ex:
             st["errors"].append(f"{key(e)}: {ex}"); log("HATA", key(e), ex)
             save_state(st); continue
@@ -91,9 +95,28 @@ def do_youtube(day):
         except Exception as ex:
             log("oynatma listesi hatası:", ex)
 
+def do_comments(now):
+    """Vakti gelen BONUS cevap yorumlarını yazar (durum dosyalarından; 5 gün geriye bakar)."""
+    from . import youtube
+    for k in range(5):
+        day = str(now.date() - timedelta(days=k)); p = os.path.join(ROOT, "state", f"{day}.json")
+        if not os.path.exists(p): continue
+        st = load_state(day); ch = False
+        for c in st.get("comments", []):
+            if c.get("done") or c.get("dropped"): continue
+            due = datetime.fromisoformat(c["due"])
+            if due > now or now - due > timedelta(hours=30): continue
+            try:
+                c["done"] = youtube.comment(c["channel"], c["video"], c["text"], log); ch = True
+            except Exception as ex:
+                st["errors"].append(f"yorum {c['video']}: {ex}"); log("HATA yorum", c["video"], ex); ch = True
+        if ch: save_state(st)
+
 def do_due():
     from . import instagram
     now = datetime.now(TZ)
+    try: do_comments(now)
+    except Exception as ex: log("yorum adımı hatası:", ex)
     for d in (now.date() - timedelta(days=1), now.date()):
         day = str(d); st = load_state(day)
         if st.get("cancelled"):
@@ -136,6 +159,8 @@ def do_redo(day, slot="", lang=""):
             except Exception as ex:
                 log("silinemedi", k, ex)
             st.setdefault("replaced", {})[k] = v["id"]; del st["done"][k]
+    for c in st.get("comments", []):   # silinen videonun bekleyen yorumu düşer; yeni yüklemede yeniden eklenir
+        if (c.get("slot") or "") == slot and (not lang or c.get("channel") == lang) and not c.get("done"): c["dropped"] = True
     save_state(st)
 
 if __name__ == "__main__":

@@ -51,6 +51,12 @@ def upload(entry, log=print):
             log(f"[youtube/{entry['channel']}] kapak yüklenemedi: {e}")
     return vid
 
+def comment(channel, video_id, text, log=print):
+    """Kanal adına videoya üst düzey yorum (BONUS sorunun cevabı). Sabitleme API'de yok."""
+    r = service(channel).commentThreads().insert(part="snippet", body={"snippet": {"videoId": video_id,
+        "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
+    log(f"[youtube/{channel}] yorum yazıldı: {video_id} -> {r['id']}"); return r["id"]
+
 def delete(channel, video_id, log=print):
     service(channel).videos().delete(id=video_id).execute()
     log(f"[youtube/{channel}] silindi: {video_id}")

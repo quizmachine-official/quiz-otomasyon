@@ -29,11 +29,13 @@ V2 = {
     "tr": dict(hook="Bu soruyu çok az kişi biliyor. Cevabı en sonda! Kolaydan imkansıza {n} soru, puanları topla!",
                q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Tam yüz puan değerinde!",
                rule="Kural basit: bildiğin her sorunun puanını topla, sonda seviyeni göreceğiz!", wait="İMKANSIZ soru hâlâ seni bekliyor!",
-               outro="Kaç puan topladın? Yorumlara yaz! Sıradaki videoda: {nx}. Kaçırmamak için abone ol!"),
+               outro="Kaç puan topladın? Yorumlara yaz! Sıradaki videoda: {nx}. Kaçırmamak için abone ol!",
+               bonus_a="Süre doldu! Bu sorunun cevabını burada söylemiyoruz. Cevabını yorumlara yaz, doğru cevabı iki gün sonra yorumlarda açıklayacağız!"),
     "en": dict(hook="Very few know this one! Answer at the end. {n} questions, easy to impossible, collect the points!",
                q="Question {n}.", ans="The answer is: {o}!", imp="And here is the IMPOSSIBLE question from the start! Worth a hundred points!",
                rule="Simple rule: add up the points of every question you get right, and see your level at the end!", wait="The IMPOSSIBLE question is still waiting!",
-               outro="How many points did you get? Tell us in the comments! Next video: {nx}. Subscribe so you don't miss it!"),
+               outro="How many points did you get? Tell us in the comments! Next video: {nx}. Subscribe so you don't miss it!",
+               bonus_a="Time's up! We're not revealing this one here. Write your answer in the comments, and we'll reveal it in the comments in two days!"),
 }
 
 
@@ -49,7 +51,7 @@ def script_v2(S):
             if lv in ("medium", "expert"): sb = (sb + " " + T["wait"]).strip()
             if sb: out.append((f"sec_{lv}", "co", sb))
         out.append((f"q{i}", "host", q["q"]))   # numara ekranda yazıyor; spiker doğrudan soruyu okur
-        out.append((f"a{i}", "co", T["ans"].format(o=q["opts"][q["a"]])))
+        out.append((f"a{i}", "co", T["bonus_a"] if lv == "bonus" else T["ans"].format(o=q["opts"][q["a"]])))
         if q.get("fact"):
             out.append((f"f{i}", "co", q["fact"]))
     nx = S.get("_next")

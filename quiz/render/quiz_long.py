@@ -39,12 +39,19 @@ POINTS = {"easy": 10, "medium": 20, "hard": 30, "expert": 50, "impossible": 100}
 LV_COL = {"easy": (34, 197, 94), "medium": (255, 170, 30), "hard": (255, 107, 26), "expert": (168, 85, 247), "impossible": (239, 68, 68)}
 V2TXT = {"tr": {"hook_top": "VİDEONUN SONUNDA", "hook_sub": "Cevabı en sonda!", "pts": "PUAN", "total": "Toplam {p} puan",
                 "imp": "Sadece 1 soru, 100 puan!", "rule": "Puanları topla, seviyeni gör!", "cum": "Şu ana kadar en fazla {p} puan",
-                "wait": "İMKANSIZ soru seni bekliyor…", "next": "SIRADAKİ VİDEO", "noimg": "?"},
+                "wait": "İMKANSIZ soru seni bekliyor…", "next": "SIRADAKİ VİDEO", "noimg": "?",
+                "bonus": "{lv} seviye · 2X puan: {p} · Cevap videoda yok", "b1": "CEVABINI YORUMLARA YAZ!", "b2": "Doğru cevabı 2 gün sonra yorumlarda açıklıyoruz",
+                "b_score": "+ BONUS {p} puan: cevap 2 gün sonra yorumlarda"},
          "en": {"hook_top": "AT THE END OF THIS VIDEO", "hook_sub": "Answer at the very end!", "pts": "PTS", "total": "{p} points total",
                 "imp": "Just 1 question, 100 points!", "rule": "Collect the points, find your level!", "cum": "Up to {p} points so far",
-                "wait": "The IMPOSSIBLE question is waiting…", "next": "NEXT VIDEO", "noimg": "?"}}
+                "wait": "The IMPOSSIBLE question is waiting…", "next": "NEXT VIDEO", "noimg": "?",
+                "bonus": "{lv} level · 2X points: {p} · No answer in the video", "b1": "WRITE YOUR ANSWER IN THE COMMENTS!", "b2": "We reveal the answer in the comments in 2 days",
+                "b_score": "+ BONUS {p} pts: answer in the comments in 2 days"}}
 THINK["impossible"] = 7.0
-MUSIC_LV = {"easy": 0.85, "medium": 0.95, "hard": 1.05, "expert": 1.15, "impossible": 0.3}
+# BONUS (28 Ara): en sonda, İMKANSIZ'dan sonra; rastgele bir seviyeden, o seviyenin 2 katı puan; cevabı videoda yok,
+# izleyici yorumlara yazar, kanal 2 gün sonra yorumda açıklar.
+THINK["bonus"] = 6.0; LV_COL["bonus"] = (255, 196, 0)
+MUSIC_LV = {"easy": 0.85, "medium": 0.95, "hard": 1.05, "expert": 1.15, "impossible": 0.3, "bonus": 0.9}
 
 
 def placeholder(lvl, out_dir="/tmp/qm_ph"):
@@ -65,10 +72,25 @@ def placeholder(lvl, out_dir="/tmp/qm_ph"):
 
 
 
+def pick_bonus(S):
+    """BONUS soru indeksi (meta.bonus_q 1'den, ya da soruda "bonus": true); yoksa None."""
+    m = S.get("meta") or {}; qs = S["questions"]; n = m.get("bonus_q")
+    if isinstance(n, int) and 1 <= n <= len(qs): return n - 1
+    for i, q in enumerate(qs):
+        if q.get("bonus") is True: return i
+    return None
+
+
+def bonus_points(q):
+    return 2 * POINTS.get(q.get("_blv") or q.get("lvl"), 10)
+
+
 def pick_impossible(S):
-    """En zor ve en merak uyandıran soru: önce elle seçilen (meta.imkansiz_q), sonra kapak sorusu (meta.thumb_q) uzman/zorsa,
-    yoksa son uzman soru."""
+    """En zor ve en merak uyandıran soru: önce ayrı İMKANSIZ soru (seviyesi "impossible" ya da "imkansiz": true),
+    sonra elle seçilen (meta.imkansiz_q), sonra kapak sorusu (meta.thumb_q) uzman/zorsa, yoksa son uzman soru."""
     m = S.get("meta") or {}; qs = S["questions"]
+    for i, q in enumerate(qs):
+        if q.get("lvl") == "impossible" or q.get("imkansiz") is True: return i
     for key in ("imkansiz_q", "thumb_q"):
         n = m.get(key)
         if isinstance(n, int) and 1 <= n <= len(qs) and (key == "imkansiz_q" or qs[n - 1].get("lvl") in ("hard", "expert")):
@@ -80,17 +102,29 @@ def pick_impossible(S):
 def prepare_v2(S):
     """Uzun video için v2 düzeni: İMKANSIZ soru en sona alınır; kanca açılışta o soru gösterilir; puan tablosu puana göre."""
     if S.get("_v2_ready"): return S
-    qs = list(S["questions"]); i = pick_impossible(S)
-    imp = dict(qs.pop(i)); imp["lvl"] = "impossible"; qs.append(imp)
+    qs0 = list(S["questions"]); bi = pick_bonus(S); bon = None
+    if bi is not None:   # İMKANSIZ, BONUS hariç seçilir (sıra numaraları özgün setten)
+        S2 = dict(S, questions=[dict(q, lvl="_x") if k == bi else q for k, q in enumerate(qs0)],
+                  meta=dict(S.get("meta") or {}, imkansiz_q=(S.get("meta") or {}).get("imkansiz_q") if (S.get("meta") or {}).get("imkansiz_q") != bi + 1 else None))
+        i = pick_impossible(S2)
+        bon = dict(qs0[bi]); bon["_blv"] = bon["lvl"] if bon["lvl"] in POINTS and bon["lvl"] != "impossible" else "medium"
+        bon["lvl"] = "bonus"; bon["_bonus"] = True
+    else:
+        i = pick_impossible(S)
+    imp = dict(qs0[i]); imp["lvl"] = "impossible"
+    qs = [q for k, q in enumerate(qs0) if k not in (i, bi)] + [imp]
     S["questions"] = qs; S["_v2"] = True; S["_v2_ready"] = True
     S.setdefault("levels", {}).setdefault("impossible", "İMKANSIZ" if S.get("lang", "tr") == "tr" else "IMPOSSIBLE")
-    mx = sum(POINTS.get(q["lvl"], 1) for q in qs)
+    mx = sum(POINTS.get(q["lvl"], 1) for q in qs)   # puan tablosu BONUS hariç (cevabı videoda yok)
     cuts = [0, round(mx * 0.25 / 10) * 10, round(mx * 0.5 / 10) * 10, round(mx * 0.75 / 10) * 10, mx]
     labs = [r[1] for r in S.get("score_rows") or []] or ["", "", "", ""]
     S["score_rows"] = [[f"{cuts[k] + (10 if k else 0)}–{cuts[k + 1]}", labs[k] if k < len(labs) else ""] for k in range(4)]
     S["_max_points"] = mx
     if S.get("lang", "tr") == "tr": S["score_title"] = "Puanın kaç?"; S["score_cta"] = "Puanını yorumlara yaz!"
     qs[-1].pop("fact", None)   # İMKANSIZ'dan sonra bilgi kartı yok: cevaptan doğrudan puan tablosuna
+    if bon is not None:
+        bon.pop("fact", None); qs.append(bon); S["_bonus_pts"] = bonus_points(bon)
+        S["levels"] = dict(S["levels"], bonus="BONUS")
     for q in qs:
         if not q.get("_img") and q.get("ikon") and not q.get("emoji"):
             q["_ikon"] = q["ikon"]
@@ -99,6 +133,9 @@ def prepare_v2(S):
             except Exception: pass
     sb = S.setdefault("section_bubbles", {})
     sb.setdefault("impossible", "Ve geldik İMKANSIZ soruya!" if S.get("lang", "tr") == "tr" else "Here comes the IMPOSSIBLE question!")
+    if bon is not None:
+        S["section_bubbles"] = dict(sb, bonus=("Ama bitmedi! Bir de BONUS soru var, puanı tam iki katı!" if S.get("lang", "tr") == "tr"
+                                               else "Not done yet! Here's a BONUS question, worth double points!"))
     return S
 
 _fc = {}
@@ -634,6 +671,8 @@ def frame_score(t, S):
         d.text((x0 + 300, y + 26), lab, font=font(F_BOLD if hi else F_REG, 48), fill=with_alpha(WHITE, 255 * a))
     a = ease((t - 1.6) / 0.5)
     ctext(d, W / 2, 870, S["score_cta"], font(F_BOLD, 56), with_alpha(ORANGE, 255 * a))
+    if S.get("_bonus_pts"):
+        ctext(d, W / 2, 950, V2TXT[S.get("lang", "tr")]["b_score"].format(p=S["_bonus_pts"]), font(F_BOLD, 42), with_alpha(LV_COL["bonus"], 255 * a))
     img.alpha_composite(ov)
     return img
 
@@ -768,7 +807,8 @@ def integrated(path, hide=0.0):
 
 def chip_v3(d, S, lvl):
     """Ayrı iki çip (kullanıcı tercihi): sarı çerçeveli "+10 PUAN" ve renkli seviye etiketi."""
-    f = font(F_DISP, 34); t1 = S["levels"][lvl]; t2 = f'+{POINTS.get(lvl, 10)} {V2TXT[S.get("lang", "tr")]["pts"]}'
+    f = font(F_DISP, 34); t1 = S["levels"][lvl]
+    t2 = f'+{S.get("_bonus_pts", 0) if lvl == "bonus" else POINTS.get(lvl, 10)} {V2TXT[S.get("lang", "tr")]["pts"]}' + (" · 2X" if lvl == "bonus" else "")
     w1 = d.textlength(t1, font=f); x1 = W - 60; x0 = x1 - w1 - 60
     d.rounded_rectangle((x0, 34, x1, 98), radius=32, fill=with_alpha(LV_COL.get(lvl, ORANGE), 255))
     d.text(((x0 + x1) / 2, 66), t1, font=f, fill=WHITE, anchor="mm")
@@ -796,9 +836,26 @@ def particles(d, t, col, n=26, seed=7):
 
 def last_of_section(S, qi):
     qs = S["questions"]; lv = qs[qi]["lvl"]
-    return lv != "impossible" and (qi + 1 == len(qs) or qs[qi + 1]["lvl"] != lv)
+    return lv not in ("impossible", "bonus") and (qi + 1 == len(qs) or qs[qi + 1]["lvl"] != lv)
 
 def frame_question_v3(t, S, qi, R=0.0, TA=None):
+    q = S["questions"][qi]
+    if q.get("lvl") == "bonus" and t - R >= (TA or T_ASK) - 0.04:   # BONUS: cevap açılmaz; yorum kartı
+        img = _frame_question_v3(R + (TA or T_ASK) - 0.05, S, qi, R, TA)
+        tm = t - R - (TA or T_ASK); a = ease(tm / 0.4); L = V2TXT[S.get("lang", "tr")]
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+        d.rectangle((0, 0, W, H), fill=(5, 7, 14, int(120 * a)))
+        cy = 620 + (1 - a) * 40; c = LV_COL["bonus"]
+        d.rounded_rectangle((W / 2 - 760, cy - 150, W / 2 + 760, cy + 150), radius=50, fill=with_alpha(NAVY, 245 * a), outline=with_alpha(c, 255 * a), width=6)
+        ctext(d, W / 2, cy - 105, L["b1"], font(F_DISP, 84), with_alpha(c, 255 * a))
+        ctext(d, W / 2, cy + 20, L["b2"], font(F_BOLD, 52), with_alpha(WHITE, 255 * a))
+        b = pop((tm - 0.3) / 0.4)
+        img.alpha_composite(ov)
+        if b > 0: paste_mascot(img, 150, W / 2 + 740, cy - 160, scale=max(0.01, b))
+        return img
+    return _frame_question_v3(t, S, qi, R, TA)
+
+def _frame_question_v3(t, S, qi, R=0.0, TA=None):
     global CUR_Q
     q = S["questions"][qi]; CUR_Q = q; TA = TA or T_ASK; tm = t - R
     asking = tm < TA
@@ -975,11 +1032,14 @@ def frame_section_v3(t, S, lvl, a, b, dur=None, cum=0, first=False):
     while d.textlength(txt, font=f) > 1700: f = font(F_DISP, f.size - 10)
     ctext(d, W / 2, 400 + (1 - ease(t / 0.5)) * 30, txt, f, with_alpha(WHITE, 255 * ease(t / 0.4) * fade))
     L = V2TXT[S.get("lang", "tr")]
-    sub = L["imp"] if lvl == "impossible" else S["section_range"].format(a=a, b=b) + f'  ·  her soru +{POINTS.get(lvl, 10)} {L["pts"]}' if S.get("lang", "tr") == "tr" else S["section_range"].format(a=a, b=b) + f'  ·  +{POINTS.get(lvl, 10)} {L["pts"]} each'
+    _bq = next((q for q in S["questions"] if q.get("lvl") == "bonus"), {})
+    _bl = (S.get("levels") or {}).get(_bq.get("_blv"), "")
+    _bl = _bl.title() if S.get("lang", "tr") != "tr" else _bl[:1] + _bl[1:].replace("I", "ı").replace("İ", "i").lower()
+    sub = L["bonus"].format(p=S.get("_bonus_pts", 0), lv=_bl) if lvl == "bonus" else L["imp"] if lvl == "impossible" else S["section_range"].format(a=a, b=b) + f'  ·  her soru +{POINTS.get(lvl, 10)} {L["pts"]}' if S.get("lang", "tr") == "tr" else S["section_range"].format(a=a, b=b) + f'  ·  +{POINTS.get(lvl, 10)} {L["pts"]} each'
     ctext(d, W / 2, 690, sub, font(F_BOLD, 50), with_alpha(LV_COL.get(lvl, ORANGE), 255 * ease((t - 0.3) / 0.4) * fade))
     a3 = ease((t - 0.6) / 0.4) * fade
     if first: ctext(d, W / 2, 775, L["rule"], font(F_BOLD, 48), with_alpha((255, 214, 0), 255 * a3))
-    elif lvl != "impossible": ctext(d, W / 2, 775, L["cum"].format(p=cum), font(F_BOLD, 46), with_alpha((255, 214, 0), 255 * a3))
+    elif lvl not in ("impossible", "bonus"): ctext(d, W / 2, 775, L["cum"].format(p=cum), font(F_BOLD, 46), with_alpha((255, 214, 0), 255 * a3))
     if lvl in ("medium", "hard", "expert"):
         a4 = ease((t - 0.9) / 0.4) * fade; fw = font(F_BOLD, 42); tx = L["wait"]; tw = d.textlength(tx, font=fw)
         d.rounded_rectangle((W / 2 - tw / 2 - 40, 875, W / 2 + tw / 2 + 40, 945), radius=35, fill=with_alpha((150, 20, 25), 230 * a4))
@@ -1007,11 +1067,12 @@ def timeline(S):
             if S.get("_v2"): kw_.update(cum=cum, first=first); first = False
             scenes.append(("section", d, kw_))
             prev = q["lvl"]
-        cum += POINTS.get(q["lvl"], 1)
+        cum += POINTS.get(q["lvl"], 0)
         if S.get("_v2"):
             TA = THINK.get(q["lvl"], 4.0)
             R = (v[f"q{i}"] + 0.3) if f"q{i}" in v else 1.2
             rev = max(3.0, v.get(f"a{i}", 0) + 1.0) if f"a{i}" in v else 3.0
+            if q["lvl"] == "bonus": rev = max(5.0, v.get(f"a{i}", 0) + 1.8)
             scenes.append(("question", R + TA + rev, {"qi": i, "R": R, "TA": TA}))
         elif f"q{i}" in v:
             R = v[f"q{i}"] + 0.6
