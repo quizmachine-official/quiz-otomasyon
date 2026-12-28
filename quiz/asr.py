@@ -24,7 +24,7 @@ def _model():
 def _low(s, lang):
     if lang == "tr": s = s.replace("I", "ı").replace("İ", "i")
     s = s.lower().replace("’", "'")
-    s = re.sub(r"'[a-zçğıöşü]+", "", s)          # kesme işaretli ekler: Listemetre'de → listemetre
+    s = re.sub(r"(?<=\w)'[a-zçğıöşü]+", "", s)          # kesme işaretli ekler: Listemetre'de → listemetre
     s = re.sub(r"[^\w\s]", " ", s).replace("virgül beş", "buçuk")
     if lang == "tr": s = re.sub(r"\bkm\b", "kilometre", s); s = s.replace("ch", "ç").replace("sh", "ş").replace("w", "v").replace("x", "ks")   # Whisper yabancı yazım → Türkçe
     return s.split()
