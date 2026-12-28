@@ -43,7 +43,10 @@ def words(text, lang):
 
 def _sim(a, b):
     # Whisper kısa seslerde ı/i ve c/ç'yi karıştırıyor; bunlar okuma hatası sayılmaz
-    f = lambda x: x.replace("ı", "i").replace("ç", "c").replace("ğ", "g")
+    import re as _r
+    def f(x):   # sıra sayısı ↔ sayı ("dördüncü" ↔ Whisper'ın "4." yazımı → "dört") aynı sayılır
+        x = _r.sub(r"(inci|ıncı|uncu|üncü|nci|ncı|ncu|ncü)$", "", x) if len(x) > 5 else x
+        return x.replace("dörd", "dört").replace("ı", "i").replace("ç", "c").replace("ğ", "g")
     return difflib.SequenceMatcher(None, f(a), f(b)).ratio()
 
 
