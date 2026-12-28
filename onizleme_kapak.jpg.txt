@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 14
+kapak görseli (thumb_img): Dorudon atrox Senckenberg.jpg — EvaK (CC BY-SA 2.5)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/d178cbc63902.jpg
