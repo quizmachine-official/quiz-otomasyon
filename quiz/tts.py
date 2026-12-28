@@ -61,8 +61,13 @@ def _gemini(text, lang, voice):
     body = {"contents": [{"role": "user", "parts": [{"text": f"{STYLE[lang]} {text}"}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    if not _NO_LANG[0]:   # 28 Ara: dil sabit; yoksa model İngilizce kökenli kelimede aksan değiştiriyor
+        body["generationConfig"]["speechConfig"]["languageCode"] = {"tr": "tr-TR", "en": "en-US"}[lang]
     r = requests.post("https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash-tts:generateContent",
                       params={"key": os.environ["GEMINI_TTS_KEY"]}, json=body, timeout=180)
+    if r.status_code == 400 and "language" in r.text.lower() and not _NO_LANG[0]:
+        print("[tts] languageCode desteklenmedi, onsuz devam:", r.text[:150]); _NO_LANG[0] = True
+        return _gemini(text, lang, voice)
     r.raise_for_status()
     part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
     sr = int(part.get("mimeType", "rate=24000").split("rate=")[-1].split(";")[0] or 24000)
@@ -131,8 +136,41 @@ def rakamlari_oku(text):
     return re.sub(r"(?<![\w.,])(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?(?:['’]([a-zçğıöşü]+))?(?![\w])", rep, text)
 
 
+_NO_LANG = [False]
+
+# 28 Ara: Türkçe cümle içindeki yabancı adlar Türkçe söylenişiyle yazılır; model aksan değiştirip
+# ikinci (Türkçe) kelimeyi yabancı aksanla okumasın. Ekrandaki yazı değişmez. (Büyük/küçük harf duyarsız, tam kelime.)
+FONETIK_TR = [
+    ("National Geographic", "Neşınıl Ciyografik"), ("Guinness", "Ginis"), ("Smithsonian", "Smitsonyın"),
+    ("BBC", "Bi Bi Si"), ("CNN", "Si En En"), ("Wildlife", "Vayldlayf"), ("Max Planck", "Maks Plank"),
+    ("NASA", "Nasa"), ("UNESCO", "Unesko"), ("Discovery", "Diskıvıri"), ("Forbes", "Forbs"),
+    ("Oxford", "Oksford"), ("Cambridge", "Keymbriç"), ("Harvard", "Harvırd"), ("Times", "Tayms"),
+    ("IMDb", "Ay Em Di Bi"), ("Netflix", "Netfliks"), ("YouTube", "Yutub"), ("Google", "Gugıl"),
+    ("Spotify", "Spotifay"), ("Billboard", "Bilbord"), ("World", "Vörld"), ("Records", "Rekırds"),
+    ("Worldometer", "Vörldometır"), ("Statista", "Statista"), ("Burj Khalifa", "Burç Halife"),
+    ("New York", "Nevyork"), ("Los Angeles", "Los Ancelıs"), ("Hollywood", "Holivud"), ("Disney", "Disni"),
+    ("Marvel", "Marvıl"), ("Box Office Mojo", "Boks Ofis Moco"), ("Rotten Tomatoes", "Rotın Tometoz"),
+    ("Michelin", "Mişlen"), ("TasteAtlas", "Teyst Atlas"), ("Smithsonian's", "Smitsonyın'ın"),
+    ("Academy", "Akademi"), ("Emmy", "Emi"), ("Grammy", "Gremi"), ("Golden Globe", "Golden Glob"),
+    ("springbok", "springbok"), ("pronking", "pronking"),
+]
+
+
+def _fonetik(text, lang):
+    import re
+    if lang != "tr": return text
+    for a, b in sorted(FONETIK_TR, key=lambda x: -len(x[0])):
+        text = re.sub(rf"(?<![\wçğıöşüÇĞİÖŞÜ]){re.escape(a)}(?![\wçğıöşüÇĞİÖŞÜ])", b, text, flags=re.I)
+    return text
+
+
+
+
 def speak(text, lang, role="host"):
-    """Metni seslendirir, 44.1 kHz mono float dizi döndürür. Gemini iki kez denenir, olmazsa Chirp."""
+    """Metni seslendirir, 44.1 kHz mono float dizi döndürür. Her ses yazıya dökülüp metinle karşılaştırılır
+    (quiz/asr.py); yutulan/bozuk kelime ya da tekrar varsa yeniden üretilir. Olmazsa Chirp."""
+    orig = text
+    text = _fonetik(text, lang)
     if lang == "tr": text = rakamlari_oku(text)
     g, c = VOICES[lang][role]
     if os.environ.get("GEMINI_TTS_KEY") and month_spend() < MONTHLY_CAP_USD:
@@ -143,15 +181,22 @@ def speak(text, lang, role="host"):
                 # 28 Ara: Gemini TTS ara sıra cümleyi iki kez okuyor ("3 soru geliyor" tekrarı). Süre metne göre çok
                 # uzunsa (beklenenin ~1,7 katı) yeniden üretilir; 3 denemede düzelmezse en kısa olan kullanılır.
                 exp = len(text) / 13.0 + 0.6
-                if len(x) / SR <= 1.7 * exp + 0.5 or attempt >= 2:
-                    return x if best is None or len(x) <= len(best) else best
-                print(f"[tts] uzun ses ({len(x) / SR:.1f} sn, beklenen ~{exp:.1f}), tekrar okuma şüphesi: yeniden üretiliyor")
-                best = x if best is None or len(x) < len(best) else best
+                long_ = len(x) / SR > 1.7 * exp + 0.5
+                from quiz import asr
+                r = None if long_ else asr.check(x, SR, [text, orig], lang)
+                sc = 0.3 if long_ else (1.0 if r is None else r[0])
+                if sc >= asr.OK: return x
+                why = f"uzun ses {len(x) / SR:.1f} sn" if long_ else f"puan {sc:.2f}: {', '.join(r[1][:4])}"
+                print(f"[tts] okuma hatası şüphesi ({why}), yeniden üretiliyor · {orig[:60]}")
+                if best is None or sc > best[0]: best = (sc, x)
+                if attempt >= 2:
+                    if best[0] < 0.75: print(f"[tts] UYARI: 3 denemede temiz okuma yok, en iyisi ({best[0]:.2f}) · {orig[:60]}")
+                    return best[1]
                 continue
             except Exception as e:
                 err = e
                 import time; time.sleep((10, 20, 40, 60, 0)[attempt] if "429" in str(e) else 3 + attempt * 5)
-        if best is not None: return best
+        if best is not None: return best[1]
         print(f"[tts] Gemini hatası, Chirp'e geçiliyor: {err!s:.150}")
         _record("chirp", fallbacks=1)
     return _chirp(text, lang, c)

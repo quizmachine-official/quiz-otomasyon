@@ -1,0 +1,82 @@
+"""Seslendirme denetimi (28 Ara 2026, kullanıcı: "kelime harf yutma olmasın").
+Üretilen sesi faster-whisper ile yazıya döker ve gönderilen metinle kelime kelime karşılaştırır.
+Yutulan, kesilen ya da bozuk okunan kelime varsa çağıran taraf sesi yeniden ürettirir.
+faster-whisper kurulu değilse (yerel deneme) denetim sessizce atlanır."""
+import difflib, os, re, threading
+
+import numpy as np
+
+_M, _LOCK, _OFF = None, threading.Lock(), False
+
+
+def _model():
+    global _M, _OFF
+    if _M is None and not _OFF:
+        try:
+            from faster_whisper import WhisperModel
+            _M = WhisperModel(os.environ.get("ASR_MODEL", "small"), device="cpu", compute_type="int8",
+                              cpu_threads=max(1, (os.cpu_count() or 2)))
+        except Exception as e:
+            print(f"[asr] denetim kapalı: {e!s:.120}"); _OFF = True
+    return _M
+
+
+def _low(s, lang):
+    if lang == "tr": s = s.replace("I", "ı").replace("İ", "i")
+    s = s.lower().replace("’", "'")
+    s = re.sub(r"'[a-zçğıöşü]+", "", s)          # kesme işaretli ekler: Listemetre'de → listemetre
+    return re.sub(r"[^\w\s]", " ", s).split()
+
+
+def words(text, lang):
+    if lang == "tr":
+        try:
+            from lm.tts import rakamlari_oku
+        except Exception:
+            try: from quiz.tts import rakamlari_oku
+            except Exception: rakamlari_oku = lambda x: x
+        text = rakamlari_oku(text)
+    return _low(text, lang)
+
+
+def _sim(a, b):
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
+def check(audio, sr, refs, lang):
+    """audio: float dizi; refs: aynı cümlenin kabul edilen yazımları (gönderilen + ekrandaki).
+    Döner: (puan 0–1, sorunlu kelimeler) ya da denetim yoksa None."""
+    m = _model()
+    if m is None: return None
+    x = np.asarray(audio, np.float32)
+    if sr != 16000:
+        t = np.arange(int(len(x) * 16000 / sr)) / 16000
+        x = np.interp(t, np.arange(len(x)) / sr, x).astype(np.float32)
+    with _LOCK:
+        segs, _ = m.transcribe(x, language=lang[:2], beam_size=5, vad_filter=False,
+                               condition_on_previous_text=False, without_timestamps=True)
+        hyp = words(" ".join(s.text for s in segs), lang)
+    best = None
+    for ref in refs:
+        rw = words(ref, lang)
+        if not rw: continue
+        bad = []
+        for i, w in enumerate(rw):
+            if len(w) < 3: continue
+            # konumuna yakın pencerede en iyi eşleşme (Whisper birleşik/ayrık yazabilir: bitişik çiftleri de dene)
+            lo, hi = max(0, i - 4), min(len(hyp), i + 5)
+            cand = hyp[lo:hi] + [a + b for a, b in zip(hyp[lo:hi], hyp[lo + 1:hi + 1])]
+            if not cand or max(_sim(w, c) for c in cand) < (0.8 if len(w) >= 5 else 0.67): bad.append(w)
+        long_ = [w for w in rw if len(w) >= 3]
+        score = 1 - len(bad) / max(1, len(long_))
+        if best is None or score > best[0]: best = (score, bad, rw)
+    if best is None: return None
+    score, bad, rw = best
+    # ilk ve son kelime (kesilmeye en açık yerler) mutlaka doğru olmalı; tekrar okuma: metinden çok uzun yazı
+    edge = [w for w in (rw[0], rw[-1]) if w in bad and len(w) >= 3]
+    if edge: score = min(score, 0.5)
+    if len(hyp) > 1.5 * len(rw) + 3: score = min(score, 0.4); bad = bad + ["<tekrar>"]
+    return score, bad
+
+
+OK = 0.92   # bu puanın altı yeniden üretilir
