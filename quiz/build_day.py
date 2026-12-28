@@ -372,7 +372,7 @@ def manifest_entries(S, files, day, row):
             chap = ("Bölümler:" if lang == "tr" else "Chapters:") + "\n" + "\n".join(f"{ts(t0)} {lb}" for t0, lb in lines)
     desc = f'{m.get("youtube_intro", "")}\n\n{s["description_tail"]}\n\n{" ".join(s["hashtags"])}'.strip()
     if chap: desc = desc + "\n\n" + chap
-    bcev = None
+    bcev = bold = bnew = None
     try:
         import quiz_long
         bi = quiz_long.pick_bonus(S)
@@ -382,8 +382,10 @@ def manifest_entries(S, files, day, row):
                     f'Yeni videolarda yeni BONUS sorular seni bekliyor.' if lang == "tr" else
                     f'The BONUS answer: {opt}\nCongrats if you got it, add {2 * quiz_long.POINTS.get(bq.get("lvl"), 10)} points! More BONUS questions in the next videos.')
             if bq.get("fact"): bcev += "\n\n" + bq["fact"]
-            desc = (("BONUS sorunun cevabı 2 gün sonra yorumlarda! Tahminini şimdiden yorumlara yaz." if lang == "tr" else
-                     "The BONUS answer will be revealed in the comments in 2 days! Drop your guess now.") + "\n\n" + desc)
+            bold = ("BONUS sorunun cevabı 2 gün sonra yorumlarda! Tahminini şimdiden yorumlara yaz." if lang == "tr" else
+                    "The BONUS answer will be revealed in the comments in 2 days! Drop your guess now.")
+            bnew = (f"BONUS SORUNUN CEVABI: {opt}" if lang == "tr" else f"BONUS ANSWER: {opt}")
+            desc = bold + "\n\n" + desc
     except Exception as e:
         log(f"[{lang}] bonus cevabı hazırlanamadı: {e!s:.100}")
     if cr: desc = (desc + "\n\n" + cr)[:4900]
@@ -393,7 +395,7 @@ def manifest_entries(S, files, day, row):
     if yt.get("enabled"):
         E.append(dict(platform="youtube", channel=lang, kind="video", file=files["video"], thumbnail=files["thumbnail"],
                       title=title[:100], description=desc, tags=tags, category_id=yt["category_id"],
-                      language=yt["default_language"], publish_at=at(day, yt["video_time"]), **({"bonus_cevap": bcev, "bonus_gun": 2} if bcev else {})))
+                      language=yt["default_language"], publish_at=at(day, yt["video_time"]), **({"bonus_cevap": bcev, "bonus_gun": 2, "bonus_desc_old": bold, "bonus_desc_new": bnew} if bcev else {})))
         base_t = (m.get("thumb_top") or S["title"]).strip()
         for sh in yt.get("shorts", []):
             lv = sh["level"]

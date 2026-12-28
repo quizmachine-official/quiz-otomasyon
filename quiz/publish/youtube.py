@@ -57,6 +57,15 @@ def comment(channel, video_id, text, log=print):
         "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
     log(f"[youtube/{channel}] yorum yazıldı: {video_id} -> {r['id']}"); return r["id"]
 
+def desc_replace(channel, video_id, old, new, log=print):
+    """Video açıklamasında bir satırı değiştirir (BONUS cevabı açıklamanın en üstüne). Diğer alanlar korunur."""
+    yt = service(channel); r = yt.videos().list(part="snippet", id=video_id).execute()["items"][0]; sn = r["snippet"]
+    d = sn.get("description", "")
+    d2 = d.replace(old, new, 1) if old and old in d else (new + "\n\n" + d)
+    body = {"id": video_id, "snippet": {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if k in sn}}
+    body["snippet"]["description"] = d2[:5000]
+    yt.videos().update(part="snippet", body=body).execute(); log(f"[youtube/{channel}] açıklama güncellendi: {video_id}")
+
 def delete(channel, video_id, log=print):
     service(channel).videos().delete(id=video_id).execute()
     log(f"[youtube/{channel}] silindi: {video_id}")

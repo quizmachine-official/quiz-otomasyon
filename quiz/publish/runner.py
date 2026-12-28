@@ -84,7 +84,8 @@ def do_youtube(day):
             if e["kind"] == "video" and e.get("bonus_cevap"):   # BONUS cevabı: yayından 2 gün sonra kanal yorumu
                 due = datetime.fromisoformat(e["publish_at"]) + timedelta(days=int(e.get("bonus_gun", 2)))
                 st.setdefault("comments", []).append({"video": st["done"][key(e)]["id"], "channel": e["channel"], "slot": e.get("slot", ""),
-                                                      "text": e["bonus_cevap"], "due": due.isoformat()})
+                                                      "text": e["bonus_cevap"], "due": due.isoformat(),
+                                                      "desc_old": e.get("bonus_desc_old"), "desc_new": e.get("bonus_desc_new")})
         except Exception as ex:
             st["errors"].append(f"{key(e)}: {ex}"); log("HATA", key(e), ex)
             save_state(st); continue
@@ -108,6 +109,9 @@ def do_comments(now):
             if due > now or now - due > timedelta(hours=30): continue
             try:
                 c["done"] = youtube.comment(c["channel"], c["video"], c["text"], log); ch = True
+                if c.get("desc_new"):   # API yorumu sabitleyemiyor: cevap açıklamanın en üstüne de yazılır (her zaman görünür)
+                    try: youtube.desc_replace(c["channel"], c["video"], c.get("desc_old"), c["desc_new"], log); c["desc_done"] = True
+                    except Exception as ex2: st["errors"].append(f"açıklama {c['video']}: {ex2}"); log("HATA açıklama", ex2)
             except Exception as ex:
                 st["errors"].append(f"yorum {c['video']}: {ex}"); log("HATA yorum", c["video"], ex); ch = True
         if ch: save_state(st)
