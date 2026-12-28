@@ -974,12 +974,12 @@ def _frame_question_v3(t, S, qi, R=0.0, TA=None):
     if shake != (0, 0): img = Image.fromarray(np.roll(np.asarray(img), shake, axis=(1, 0)))
     return img
 
-HOOK_FLASH = 1.2   # 28 Ara kullanıcı: İMKANSIZ soru kancada çok kısa görünsün, izleyici okuyup düşünemeden geçilsin
+HOOK_FLASH = 2.0   # 28 Ara kullanıcı: İMKANSIZ soru kancada çok kısa görünsün, izleyici okuyup düşünemeden geçilsin
 
 def frame_hook_v3(t, S, dur=None):
     """Kanca (v3): İMKANSIZ soru yalnız HOOK_FLASH sn görünür (hızlı giriş), sonra sert geçişle merak kartı."""
     if t < HOOK_FLASH:
-        return _frame_hook_q(t * 2.2, S, 99)   # tüm öğeler ~0,25 sn'de ekranda; soluklaşma yok
+        return _frame_hook_q(t * 1.5, S, 99)   # tüm öğeler ~0,5 sn.de ekranda; soluklaşma yok
     return _frame_hook_card(t - HOOK_FLASH, S, (dur or 6) - HOOK_FLASH, t)
 
 def _frame_hook_card(t, S, dur, tt):
