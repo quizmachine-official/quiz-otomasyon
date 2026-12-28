@@ -29,7 +29,7 @@
  ],
  "thumb_top": "ADANA",
  "thumb_badge": "GERÇEK ADANALI 20/20",
- "thumb_img": "Varda Viaduct",
+ "thumb_img": "Mopsuestia",
  "reel_caption": "Adana'yı ne kadar tanıyorsun? Cevabını yorumlara yaz 🌶️ #quiz #adana #81ilserisi #çukurova",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🌶️ #quiz #adana #çukurova #türkiye",
  "questions": [
@@ -80,7 +80,9 @@
    "konu_alt": [
     "Adana farmland plain",
     "Wheat field Turkey"
-   ]
+   ],
+   "konu_dosya": "Toprakkale 04 2004 Blick über die obere Çukurova.jpg",
+   "konu_onay": true
   },
   {
    "q": "Adana'daki Sabancı Merkez Camii'nin kaç minaresi vardır?",
@@ -188,7 +190,9 @@
    "konu_alt": [
     "Ramazanoğlu Mansion Adana",
     "Adana old town stone house"
-   ]
+   ],
+   "konu_dosya": "ov:59bd17fc-b8a1-42b7-9905-37b503f3bdae",
+   "konu_onay": true
   },
   {
    "q": "Adana'da düzenlenen köklü 'Altın Koza' festivali hangi sanat dalındadır?",
@@ -283,7 +287,11 @@
    "konu_alt": [
     "Göksu River Feke",
     "Seyhan River Adana"
-   ]
+   ],
+   "konu_dosya": "ov:65e3f9a5-cb35-43fc-8f9b-0ed2c022a26c",
+   "konu_onay": true,
+   "konu_genel": true,
+   "img_acik": true
   },
   {
    "q": "Ceyhan Nehri hangi ilin topraklarından doğar?",
@@ -300,7 +308,10 @@
    "konu_alt": [
     "Ceyhan Nehri",
     "Ceyhan Adana river"
-   ]
+   ],
+   "konu_dosya": "Ceyhan River - Ceyhan Nehri 07.JPG",
+   "konu_onay": true,
+   "img_acik": true
   },
   {
    "q": "Kozan'daki Anavarza antik kentinde doğan ünlü antik hekim kimdir?",
@@ -352,7 +363,10 @@
    "konu_alt": [
     "Seyhan Nehri",
     "Seyhan river city view"
-   ]
+   ],
+   "konu_dosya": "Seyhan River, Adana 02.JPG",
+   "konu_onay": true,
+   "img_acik": true
   }
  ],
  "reel_picks": [
@@ -368,5 +382,14 @@
   12,
   15
  ],
- "story_pick": 2
+ "story_pick": 2,
+ "thumb_q": 19,
+ "thumb_style": "kart",
+ "thumb_dosya": "MisisBrücke.jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "ADANA'NIN",
+  "GİZLİ HAZİNESİ"
+ ],
+ "imkansiz_q": 20
 }
