@@ -8,7 +8,7 @@ from quiz import tts
 L = "ABCD"
 SHORT = {
     "tr": dict(hook_lv="{lv} seviye turu! {n} soru geliyor.", hook="{n} soru geliyor! Sonuncusu çok zor, hazır mısın?",
-               ans="Cevap: {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı YouTube'daki tam testte! Tahminini yorumlara yaz.",
+               ans="Cevap: {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı kanaldaki tam videoda! Tahminini yorumlara yaz.",
                end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!",
                lad_hook="{t} {n} basamak! Bakalım {w} kaç yapacaksın?",
                lad_end="{w} kaç yaptın? Yorumlara yaz! Testin tamamı YouTube kanalımızda.",

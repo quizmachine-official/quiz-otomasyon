@@ -17,7 +17,7 @@ TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
            "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",
            "lv_big": "{lv} SEVİYE", "lv_sub": "{n} soru · kaçını bilirsin?", "lv_end1": "{total} sorunun tamamı kanalda!",
-           "lv_end2": "Skorunu yorumlara yaz!", "open1": "CEVABI YOUTUBE'DA!", "open2": "Tam test Quiz Makinesi kanalında",
+           "lv_end2": "Skorunu yorumlara yaz!", "open1": "CEVABI TAM VİDEODA!", "open2": "Tam test Quiz Makinesi kanalında",
            "lad_big": "KOLAYDAN UZMANA", "lad_sub": "{n} basamak · {n}'te kaç yapacaksın?", "lad_end1": "{n}'te kaç yaptın?",
            "lad_end2": "Yorumlara yaz! Tam test YouTube'da",
            "ig_end1": "{n}'TE KAÇ YAPTIN?", "ig_end2": "Skorunu yorumlara yaz · Her gün yeni test için takip et"},
