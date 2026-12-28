@@ -85,7 +85,12 @@ def check(audio, sr, refs, lang):
     # ilk ve son kelime (kesilmeye en açık yerler) mutlaka doğru olmalı; tekrar okuma: metinden çok uzun yazı
     edge = [w for w in (rw[0], rw[-1]) if w in bad and len(w) >= 3]
     if edge: score = min(score, 0.5)
-    if len(hyp) > 1.5 * len(rw) + 3: score = min(score, 0.4); bad = bad + ["<tekrar>"]
+    # tekrar okuma: duyulan metin gönderilenden belirgin uzunsa ya da metnin ikinci yarısı baştan yeniden duyuluyorsa
+    rep = len(hyp) > 1.3 * len(rw) + 2
+    if not rep and len(rw) >= 4:
+        head = " ".join(rw[:4]); joined = " ".join(hyp)
+        rep = joined.count(head) >= 2 or _sim(" ".join(hyp[len(rw):len(rw) + 4]), head) > 0.8
+    if rep: score = min(score, 0.4); bad = bad + ["<tekrar>"]
     if hyp[:2] in (["türkçe", "oku"], ["read", "this"]) or any(w in hyp for w in ("telaffuzla", "talimat", "abartısız", "host")):
         score = 0.0; bad = bad + ["<talimat okundu>"]
     if score < OK: print(f"[asr] duyulan: {' '.join(hyp)[:160]}")
