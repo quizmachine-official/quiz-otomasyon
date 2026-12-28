@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 30
+kapak görseli (thumb_img): Nintendo-Switch-Pro-Controller-FL.jpg — Evan-Amos (Public domain)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/7056a3bfdc9b.jpg
