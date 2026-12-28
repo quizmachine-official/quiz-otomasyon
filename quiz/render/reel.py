@@ -266,6 +266,11 @@ def img_score(q):
     return (2 if net else 0) + (3 if onay else 0) + (1.5 if not q.get("_konu") else 0) + min(2.0, w * h / 2.0e6) - (3 if min(w, h) < 700 else 0)
 
 
+def cover_score(q):
+    """Kapak için: NET kullanılabilen fotoğraf açık ara önde (bulanık kapak kötü görünür), sonra genel görsel puanı."""
+    return img_score(q) + (5 if (q.get("img_acik") is True or q.get("_konu")) and img_score(q) >= 0 else 0)
+
+
 def best_picks(S, level, n=3, avoid=()):
     """Seviyenin en etkili görselli n sorusu (en iyisi başta: Shorts/Reels kapağı ilk sorudan); eşitlikte soru sırası."""
     idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == level]
@@ -329,7 +334,7 @@ def render_reel(S, picks, out, frames=False, voice=None):
                 print("[reel] sesli Reel çok uzun, seslendirmesiz 4 soruyla üretiliyor"); vo = vod = None; picks = orig_picks
         except Exception as e:
             print(f"[reel] seslendirme yok: {e!s:.150}"); vo = vod = None; picks = orig_picks
-    init(S.get("_v3")); sc = scenes(S, picks, vod); n = len(picks)
+    init(S.get("_v3")); sc = scenes(S, picks, vod); n = len(picks); S["_final_picks"] = list(picks)
     if frames:
         last = sc[-1]
         fr = [draw("hook", 1.5, S, T, {}, n), draw("q", 3.0, S, T, sc[1][2], n), draw("q", 6.5, S, T, sc[1][2], n),

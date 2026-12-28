@@ -8,13 +8,13 @@ from quiz import tts
 L = "ABCD"
 SHORT = {
     "tr": dict(hook_lv="{lv} seviye turu! {n} soru geliyor.", hook="{n} soru geliyor! Sonuncusu çok zor, hazır mısın?",
-               ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı YouTube'daki tam testte! Tahminini yorumlara yaz.",
+               ans="Cevap: {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı YouTube'daki tam testte! Tahminini yorumlara yaz.",
                end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!",
                lad_hook="Kolaydan zora {n} basamak! Bakalım {w} kaç yapacaksın?",
                lad_end="{w} kaç yaptın? Yorumlara yaz! Testin tamamı YouTube kanalımızda.",
                ig_end="{w} kaç yaptın? Skorunu yorumlara yaz, her gün yeni test için takip et!"),
     "en": dict(hook_lv="{lv} level round! {n} questions coming up.", hook="{n} questions coming up! The last one is tough, ready?",
-               ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!", open="The answer is in the full quiz on YouTube! Drop your guess in the comments.",
+               ans="It's {o}!", fin="What's your answer? Drop it in the comments!", open="The answer is in the full quiz on YouTube! Drop your guess in the comments.",
                end="All {total} questions are on the channel! Drop your score in the comments!",
                lad_hook="{n} steps from easy to expert! How many will you get?",
                lad_end="How many out of {n}? Tell us in the comments! The full quiz is on our YouTube channel.",

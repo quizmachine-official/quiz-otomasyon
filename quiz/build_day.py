@@ -298,7 +298,8 @@ def render_all(S, day, outdir, row, log=log):
         rk = None
         try:  # Instagram kapağı: Reel'in ilk sorusu (merdivende rozet "KOLAYDAN UZMANA")
             import ig_cover
-            q0 = (max(m["reel_picks"], key=lambda i: reel.img_score(S["questions"][i])) if ladder else m["reel_picks"][0])
+            if ladder and S.get("_final_picks"): m["reel_picks"] = S["_final_picks"]   # süre yüzünden basamak düştüyse
+            q0 = (max(m["reel_picks"], key=lambda i: reel.cover_score(S["questions"][i])) if ladder else m["reel_picks"][0])
             rk = ig_cover.make(S, q0, S["questions"][q0].get("lvl", "easy"), p("reel_kapak.jpg"), lang, n=len(m["reel_picks"]),
                                badge=__import__("reel_v3").lad_title(S, None) if ladder else None)
         except Exception as e:
@@ -331,6 +332,12 @@ def render_all(S, day, outdir, row, log=log):
             dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log, cover=ig_kapak(S, lv, files, p, lang, log))
             d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],
                                      capture_output=True, text=True).stdout or 0)
+            if d > 46:   # 3 soru sığmadıysa en iyi görselli 2 soruyla yeniden (atlamak yerine)
+                log(f"[{lang}] ek reel ({lv}) {d:.0f} sn, 2 soruyla yeniden üretiliyor")
+                reel.render_level_ig(S, lv, p(f"igreel_{lv}.mp4"), n=2, avoid=ig_av, voice=voice)
+                shutil.copy(p(f"igreel_{lv}.mp4"), dst); ig_safe(dst, log, cover=ig_kapak(S, lv, files, p, lang, log))
+                d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],
+                                         capture_output=True, text=True).stdout or 0)
             if d > 46:
                 log(f"[{lang}] ek reel ({lv}) {d:.0f} sn, Instagram sınırını aşıyor, atlandı"); continue
             files[f"reel_{lv}"] = dst
