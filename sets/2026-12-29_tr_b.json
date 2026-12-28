@@ -45,7 +45,12 @@
    "why": "Mario ve kardeşi Luigi tesisatçı olarak bilinir.",
    "lvl": "easy",
    "bubble_ask": "Oyun başladı, hazır mısın?",
-   "bubble_reveal": "Borular senden sorulur!"
+   "bubble_reveal": "Borular senden sorulur!",
+   "konu_img": "Pipe wrench",
+   "konu_alt": [
+    "Plumbing pipes",
+    "Plumber tools"
+   ]
   },
   {
    "q": "Hızıyla ünlü oyun karakteri Sonic ne tür bir hayvandır?",
@@ -59,7 +64,8 @@
    "why": "Sonic, mavi renkli süper hızlı bir kirpidir.",
    "lvl": "easy",
    "img": "Hedgehog",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Igel.JPG"
   },
   {
    "q": "Tetris'te düşen parçaların her biri kaç kareden oluşur?",
@@ -71,7 +77,11 @@
    ],
    "a": 1,
    "why": "Tetris parçaları dört kareli 'tetromino'lardır.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_img": "Wooden block puzzle",
+   "konu_alt": [
+    "Tetromino wooden puzzle"
+   ]
   },
   {
    "q": "Minecraft'ta dünya temel olarak nelerden oluşur?",
@@ -83,7 +93,11 @@
    ],
    "a": 1,
    "why": "Minecraft dünyası küp şeklindeki bloklardan kurulur.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_img": "Wooden cubes",
+   "konu_alt": [
+    "Wooden toy blocks"
+   ]
   },
   {
    "q": "Nokia telefonlarla ünlenen, yem yedikçe uzayan hayvanlı oyun hangisi?",
@@ -96,7 +110,11 @@
    "a": 2,
    "why": "Snake, Nokia telefonlarda milyonlarca kişiye ulaştı.",
    "lvl": "easy",
-   "bubble_reveal": "3310 nostaljisi geldi mi?"
+   "bubble_reveal": "3310 nostaljisi geldi mi?",
+   "konu_img": "Grass snake",
+   "konu_alt": [
+    "Corn snake"
+   ]
   },
   {
    "q": "Xbox oyun konsolunu hangi şirket üretir?",
@@ -109,8 +127,10 @@
    "a": 2,
    "why": "İlk Xbox 2001'de piyasaya çıktı.",
    "lvl": "easy",
-   "img": "Xbox (console)",
-   "img_onay": true
+   "konu_img": "Video game controller",
+   "konu_alt": [
+    "Gamepad"
+   ]
   },
   {
    "q": "Kare, üçgen, daire ve çarpı tuşları hangi konsolun kumandasındadır?",
@@ -124,7 +144,10 @@
    "why": "Bu dört simge PlayStation kumandalarının imzasıdır.",
    "lvl": "easy",
    "img": "DualShock",
-   "img_onay": true
+   "img_ara": [
+    "PlayStation controller buttons",
+    "DualShock buttons closeup"
+   ]
   },
   {
    "q": "Mario Kart hangi tür bir oyundur?",
@@ -137,8 +160,11 @@
    "a": 0,
    "why": "Mario Kart, karakterlerin go-kart yarıştırdığı bir seridir.",
    "lvl": "easy",
-   "img": "Kart racing",
-   "img_onay": true
+   "img": "Go-kart",
+   "img_ara": [
+    "Go-kart racing kart",
+    "Kart racing chassis"
+   ]
   },
   {
    "q": "Eskiden atari salonlarında oyun için makineye ne atılırdı?",
@@ -152,7 +178,8 @@
    "why": "Salonlarda oyunlar jetonla çalışırdı.",
    "lvl": "easy",
    "img": "Token coin",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Exonumia.jpg"
   },
   {
    "q": "Angry Birds'te kuşlar neyle fırlatılır?",
@@ -164,7 +191,11 @@
    ],
    "a": 1,
    "why": "Oyuncu kuşları dev bir sapanla domuzlara fırlatır.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_img": "Slingshot",
+   "konu_alt": [
+    "Wooden slingshot"
+   ]
   },
   {
    "q": "Tetris ilk kez hangi ülkede geliştirildi?",
@@ -177,8 +208,11 @@
    "a": 2,
    "why": "Aleksey Pajitnov, Tetris'i 1984'te Moskova'da yazdı.",
    "lvl": "medium",
-   "img": "Saint Basil's Cathedral",
-   "img_onay": true
+   "img": "Moscow Kremlin",
+   "img_ara": [
+    "Kremlin Moscow river",
+    "Moscow Kremlin towers"
+   ]
   },
   {
    "q": "Sonic hangi oyun şirketinin maskotudur?",
@@ -191,8 +225,10 @@
    "a": 1,
    "why": "Sonic, 1991'de Sega'nın maskotu olarak doğdu.",
    "lvl": "medium",
-   "img": "Sega Genesis",
-   "img_onay": true
+   "konu_img": "Retro video game cartridges",
+   "konu_alt": [
+    "Game cartridge"
+   ]
   },
   {
    "q": "1980'de çıkan Pac-Man hangi ülkenin şirketi tarafından geliştirildi?",
@@ -205,7 +241,11 @@
    "a": 1,
    "why": "Pac-Man, Japon şirketi Namco'nun oyunudur.",
    "lvl": "medium",
-   "fact": "Tasarımcı Toru Iwatani, Pac-Man'in bir dilimi eksik pizzadan esinlendiğini anlatır."
+   "fact": "Tasarımcı Toru Iwatani, Pac-Man'in bir dilimi eksik pizzadan esinlendiğini anlatır.",
+   "konu_img": "Arcade cabinet",
+   "konu_alt": [
+    "Arcade machines"
+   ]
   },
   {
    "q": "Super Mario Bros. ilk olarak hangi yıl çıktı?",
@@ -218,8 +258,10 @@
    "a": 1,
    "why": "Oyun 1985'te Nintendo'nun NES konsolu için çıktı.",
    "lvl": "medium",
-   "img": "Nintendo Entertainment System",
-   "img_onay": true
+   "konu_img": "Retro video game controller",
+   "konu_alt": [
+    "Old game controller"
+   ]
   },
   {
    "q": "Nintendo'nun el konsolu Game Boy ilk kez hangi yıl satışa çıktı?",
@@ -231,7 +273,11 @@
    ],
    "a": 1,
    "why": "Game Boy 1989'da Japonya'da satışa sunuldu.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_img": "Handheld game console",
+   "konu_alt": [
+    "Portable game console"
+   ]
   },
   {
    "q": "1996'da Japonya'da çıkan Tamagotchi nedir?",
@@ -244,8 +290,10 @@
    "a": 1,
    "why": "Tamagotchi'de küçük bir sanal hayvanı besleyip büyütürsün.",
    "lvl": "medium",
-   "img": "Tamagotchi",
-   "img_onay": true
+   "konu_img": "Virtual pet toy",
+   "konu_alt": [
+    "Digital pet keychain"
+   ]
   },
   {
    "q": "The Legend of Zelda serisinde oynadığımız kahramanın adı nedir?",
@@ -257,7 +305,8 @@
    ],
    "a": 1,
    "why": "Zelda prensesin adıdır; kahraman Link'tir.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_yok": true
   },
   {
    "q": "Minecraft'ı geliştiren Mojang stüdyosu hangi ülkededir?",
@@ -269,7 +318,11 @@
    ],
    "a": 1,
    "why": "Mojang, Stockholm'de kurulmuş bir İsveç stüdyosudur.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_img": "Stockholm Gamla stan",
+   "konu_alt": [
+    "Stockholm old town"
+   ]
   },
   {
    "q": "Hareket algılayan kumandasıyla ünlenen 2006 yapımı Nintendo konsolu?",
@@ -283,7 +336,10 @@
    "why": "Wii Remote, hareketleri ekrana aktaran kumandasıyla ünlendi.",
    "lvl": "medium",
    "img": "Wii Remote",
-   "img_onay": true
+   "img_ara": [
+    "Wii Remote controller",
+    "Wiimote"
+   ]
   },
   {
    "q": "Mount & Blade serisini geliştiren TaleWorlds hangi ülkenin stüdyosudur?",
@@ -296,7 +352,11 @@
    "a": 1,
    "why": "TaleWorlds Entertainment, Ankara merkezli bir Türk stüdyosudur.",
    "lvl": "medium",
-   "bubble_reveal": "Yerli ve milli oyun gücü!"
+   "bubble_reveal": "Yerli ve milli oyun gücü!",
+   "konu_img": "Ankara Castle",
+   "konu_alt": [
+    "Ankara Kalesi"
+   ]
   },
   {
    "q": "Mario ilk kez hangi oyunda görünmüştür?",
@@ -309,9 +369,11 @@
    "a": 1,
    "why": "Mario ilk kez 1981'deki atari oyunu Donkey Kong'da çıktı.",
    "lvl": "hard",
-   "img": "Donkey Kong (arcade game)",
    "fact": "Mario, Donkey Kong'da tesisatçı değil marangoz olarak tasarlanmıştı.",
-   "img_onay": true
+   "konu_img": "Arcade game machine",
+   "konu_alt": [
+    "Retro arcade cabinet"
+   ]
   },
   {
    "q": "Atari'nin 1972'de çıkardığı, masa tenisinden esinlenen oyun hangisi?",
@@ -323,7 +385,11 @@
    ],
    "a": 0,
    "why": "Pong, ticari başarı kazanan ilk video oyunlarındandır.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "konu_img": "Table tennis",
+   "konu_alt": [
+    "Ping pong paddle ball"
+   ]
   },
   {
    "q": "NES oyunu Duck Hunt'ta ördekleri vurmak için ne kullanılır?",
@@ -336,8 +402,10 @@
    "a": 1,
    "why": "Oyun, Zapper adlı ışık tabancasıyla oynanır.",
    "lvl": "hard",
-   "img": "NES Zapper",
-   "img_onay": true
+   "konu_img": "Mallard duck flying",
+   "konu_alt": [
+    "Flying ducks"
+   ]
   },
   {
    "q": "İlk PlayStation konsolu Japonya'da hangi yıl satışa çıktı?",
@@ -350,8 +418,10 @@
    "a": 1,
    "why": "PlayStation, Aralık 1994'te Japonya'da satışa sunuldu.",
    "lvl": "hard",
-   "img": "PlayStation SCPH-1001 console",
-   "img_onay": true
+   "konu_img": "Gamepad controller",
+   "konu_alt": [
+    "Game controller closeup"
+   ]
   },
   {
    "q": "Nintendo 1889'da kurulduğunda ne üretiyordu?",
@@ -367,7 +437,8 @@
    "img": "Hanafuda",
    "bubble_ask": "Bunu bilen gerçek tarihçi!",
    "fact": "Nintendo, Kyoto'da 1889'da el yapımı hanafuda kartları üreten küçük bir dükkân olarak kuruldu.",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Hanafuda Koi-Koi Setup 1.jpg"
   },
   {
    "q": "İlk Pokémon oyunları 1996'da hangi konsol için çıktı?",
@@ -379,7 +450,11 @@
    ],
    "a": 0,
    "why": "Pokémon Red ve Green, 1996'da Game Boy'da çıktı.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "konu_img": "Portable game console",
+   "konu_alt": [
+    "Handheld video game"
+   ]
   },
   {
    "q": "Donkey Kong'un Amerikan sürümünde Mario'ya verilen ilk ad neydi?",
@@ -391,7 +466,8 @@
    ],
    "a": 0,
    "why": "Karakter önce 'Jumpman' diye anıldı, sonra Mario oldu.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "konu_yok": true
   },
   {
    "q": "Pac-Man'in Japonya'daki ilk adı neydi?",
@@ -403,7 +479,11 @@
    ],
    "a": 0,
    "why": "Oyun Japonya'da 'Puck Man' adıyla çıktı.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "konu_img": "Arcade joystick",
+   "konu_alt": [
+    "Arcade buttons joystick"
+   ]
   },
   {
    "q": "'Tetris' adı hangi iki kelimenin birleşimidir?",
@@ -418,7 +498,8 @@
    "lvl": "expert",
    "img": "Tennis ball",
    "fact": "Pajitnov, oyunun adını parçaların dört kareden oluşmasından ve en sevdiği spor tenisten türetti.",
-   "img_onay": true
+   "img_onay": true,
+   "img_dosya": "Closeup of a tennis ball (2).jpg"
   },
   {
    "q": "Ünlü 'Konami kodu' hangi tuşla başlar?",
@@ -433,7 +514,10 @@
    "lvl": "expert",
    "img": "D-pad",
    "bubble_reveal": "Hile kodu ustası!",
-   "img_onay": true
+   "img_ara": [
+    "D-pad controller closeup",
+    "Directional pad"
+   ]
   }
  ],
  "reel_picks": [
