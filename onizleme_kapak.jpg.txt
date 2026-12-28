@@ -1,0 +1,4 @@
+stil: premium  kapak sorusu: 14
+kapak görseli (thumb_img): ov:2a44bb83-1e57-4087-b48b-adb209fb24b7 — AhmadElhan (CC BY-SA 4.0) https://commons.wikimedia.org/w/index.php?curid=110896895
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/01a3ae389d61.jpg
