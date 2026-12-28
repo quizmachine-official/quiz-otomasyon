@@ -72,7 +72,10 @@
    "a": 1,
    "why": "Iran lies along Afghanistan's western border.",
    "lvl": "easy",
-   "img": "Flag of Iran"
+   "img": "Azadi Tower",
+   "img_ara": [
+    "Azadi Tower Tehran"
+   ]
   },
   {
    "q": "Which mountain range dominates central Afghanistan?",

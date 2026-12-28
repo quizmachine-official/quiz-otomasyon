@@ -126,7 +126,10 @@
    "a": 3,
    "why": "Kazakistan ile Afganistan arasında Özbekistan ve Türkmenistan vardır.",
    "lvl": "easy",
-   "img": "Flag of Kazakhstan"
+   "img": "Bayterek Tower",
+   "img_ara": [
+    "Baiterek Astana"
+   ]
   },
   {
    "q": "Türk edebiyatının büyük şairi Ali Şir Nevâî hangi şehirde doğdu?",

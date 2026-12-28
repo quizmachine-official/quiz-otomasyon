@@ -190,9 +190,12 @@
    "a": 1,
    "why": "Bu döneme 'Lale Çılgınlığı' denir.",
    "lvl": "medium",
-   "img": "Tulip mania",
+   "img": "Tulip field Netherlands",
    "fact": "Lale Hollanda'ya Osmanlı'dan ulaştı; Avrupa dillerindeki 'tulip' adı Türkçe 'tülbent'ten gelir.",
-   "bubble_reveal": "Bir çiçek bir eve bedel!"
+   "bubble_reveal": "Bir çiçek bir eve bedel!",
+   "img_ara": [
+    "Tulips Keukenhof"
+   ]
   },
   {
    "q": "Ünlü mücevherli Fabergé yumurtaları hangi ülkenin çarları için yapıldı?",
@@ -218,8 +221,11 @@
    "a": 0,
    "why": "Alaska 7,2 milyon dolara satıldı.",
    "lvl": "medium",
-   "img": "Alaska Purchase",
-   "fact": "Bu fiyatla Alaska'nın kilometrekaresi yaklaşık 5 dolara satılmış oldu."
+   "img": "Denali",
+   "fact": "Bu fiyatla Alaska'nın kilometrekaresi yaklaşık 5 dolara satılmış oldu.",
+   "img_ara": [
+    "Alaska mountains landscape"
+   ]
   },
   {
    "q": "Misk kedisinin sindiriminden geçen çekirdeklerle yapılan pahalı kahve?",
@@ -297,7 +303,10 @@
    "a": 1,
    "why": "Louisiana Satın Alımı ile ABD'nin yüzölçümü neredeyse iki katına çıktı.",
    "lvl": "medium",
-   "img": "Louisiana Purchase"
+   "img": "Mississippi River New Orleans",
+   "img_ara": [
+    "New Orleans French Quarter"
+   ]
   },
   {
    "q": "19. yüzyılın ortalarında altından bile pahalı olan metal hangisidir?",
@@ -417,7 +426,11 @@
    "a": 0,
    "why": "Kırmızı-beyaz alevli desenli bu çeşit servet değerindeydi.",
    "lvl": "expert",
-   "img": "Semper Augustus"
+   "img": "Rembrandt tulip",
+   "img_ara": [
+    "Flamed tulip",
+    "Broken tulip"
+   ]
   },
   {
    "q": "Bill Gates'in 1994'te 30,8 milyon dolara aldığı Leonardo defteri?",
