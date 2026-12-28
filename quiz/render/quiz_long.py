@@ -974,7 +974,40 @@ def _frame_question_v3(t, S, qi, R=0.0, TA=None):
     if shake != (0, 0): img = Image.fromarray(np.roll(np.asarray(img), shake, axis=(1, 0)))
     return img
 
+HOOK_FLASH = 1.2   # 28 Ara kullanıcı: İMKANSIZ soru kancada çok kısa görünsün, izleyici okuyup düşünemeden geçilsin
+
 def frame_hook_v3(t, S, dur=None):
+    """Kanca (v3): İMKANSIZ soru yalnız HOOK_FLASH sn görünür (hızlı giriş), sonra sert geçişle merak kartı."""
+    if t < HOOK_FLASH:
+        return _frame_hook_q(t * 2.2, S, 99)   # tüm öğeler ~0,25 sn'de ekranda; soluklaşma yok
+    return _frame_hook_card(t - HOOK_FLASH, S, (dur or 6) - HOOK_FLASH, t)
+
+def _frame_hook_card(t, S, dur, tt):
+    """Kancanın devamı: soru kaybolur; büyük soru işareti + 'cevabı en sonda' merak kartı."""
+    L = V2TXT[S.get("lang", "tr")]; img = bgl(S, "impossible").copy()
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    particles(d, tt, (239, 68, 68)); paste_mascot(img, 66, 88, 66); brand(d, 140, 44, 38, S)
+    fade = 1 - ease((t - (dur - 0.3)) / 0.3)
+    k = pop(t / 0.35)
+    d.text((W / 2, 330), "?", font=font(F_DISP, int(300 * max(0.3, k))), fill=with_alpha(WHITE, 235 * fade), anchor="mm")
+    tr = S.get("lang", "tr") == "tr"
+    l1 = "BU SORUYU ÇOK AZ KİŞİ BİLİYOR" if tr else "VERY FEW PEOPLE KNOW THIS"
+    l2 = "CEVABI EN SONDA!" if tr else "ANSWER AT THE VERY END!"
+    n = len(S["questions"])
+    l3 = (f"Kolaydan imkansıza {n} soru · puanları topla!" if tr else f"{n} questions, easy to impossible · collect the points!")
+    a1 = ease((t - 0.15) / 0.3) * fade; a2 = pop((t - 0.45) / 0.35); a3 = ease((t - 0.9) / 0.4) * fade
+    ctext(d, W / 2, 560, l1, font(F_DISP, 76), with_alpha(WHITE, 255 * a1))
+    if a2 > 0:
+        f2 = font(F_DISP, int(96 * max(0.3, a2))); tw = d.textlength(l2, font=f2)
+        d.rounded_rectangle((W / 2 - tw / 2 - 50, 680, W / 2 + tw / 2 + 50, 680 + f2.size + 46), radius=40, fill=with_alpha(RED, 245 * fade))
+        d.text((W / 2, 680 + (f2.size + 46) / 2), l2, font=f2, fill=with_alpha(WHITE, 255 * fade), anchor="mm")
+    ctext(d, W / 2, 870, l3, font(F_BOLD, 50), with_alpha((255, 214, 0), 255 * a3))
+    img.alpha_composite(ov)
+    fl = max(0.0, 0.7 * (1 - t / 0.18))   # sert geçiş: kısa beyaz parlama
+    if fl > 0: img = Image.blend(img, Image.new(img.mode, (W, H), (255, 255, 255, 255)), fl)
+    return img
+
+def _frame_hook_q(t, S, dur=None):
     """Kanca (v3): İMKANSIZ soru, soru sahnesiyle aynı tasarımda; cevap verilmez."""
     q = S["questions"][-1]; L = V2TXT[S.get("lang", "tr")]; dur = dur or 6
     ph = q.get("_ph") or not q.get("_img")
@@ -1186,6 +1219,8 @@ def build_audio(S, scenes, path, vo=None):
             add(tone(110, 1.2, 0.35, decay=2.5, harm=(1.0, 0.5, 0.25)), t0 + 0.2)          # derin vuruş
             for k, f in enumerate([392, 466.16, 587.33]): add(tone(f, 0.5, 0.18), t0 + 0.25 + k * 0.14)
             say("intro", t0 + 0.35)
+            if S.get("_v3"):   # soru kaybolurken sert geçiş sesi
+                add(whoosh(0.45, 0.2, seed=99), t0 + HOOK_FLASH - 0.15); add(tone(55, 1.0, 0.45, decay=3.0, harm=(1.0, 0.6, 0.3)), t0 + HOOK_FLASH)
         elif kind == "section":
             if S.get("_v3"): add(whoosh(0.6, 0.2, seed=3), t0)
             say(f"sec_{kw['lvl']}", t0 + 0.4)
