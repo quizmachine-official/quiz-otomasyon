@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:27:02.539098+03:00",
+ "updated": "2026-12-28T16:04:31.372367+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -10,9 +10,61 @@
     "handle": "@quizmakinesi",
     "subs": 17,
     "views": 15220,
-    "videos": 89,
+    "videos": 93,
     "verified": true,
     "list": [
+     {
+      "id": "VDmgiO3kkBs",
+      "title": "2026'NIN ÖZETİ | Uzman Seviye Turu #shorts",
+      "published": "2026-12-28T13:00:04Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 45,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=VDmgiO3kkBs"
+     },
+     {
+      "id": "6XewKAJ2hm4",
+      "title": "2026'NIN ÖZETİ | Kolay Seviye Turu #shorts",
+      "published": "2026-12-28T12:29:43Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 1,
+      "comments": 0,
+      "duration": 45,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=6XewKAJ2hm4"
+     },
+     {
+      "id": "J_187xIDOHI",
+      "title": "2026'nın Özeti: Bu Yıl Neler Oldu? Kaçını Hatırlıyorsun? 📅",
+      "published": "2026-12-28T09:00:06Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 6,
+      "likes": 1,
+      "comments": 1,
+      "duration": 463,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=J_187xIDOHI"
+     },
+     {
+      "id": "PW8lr3JqdJU",
+      "title": "FUTBOL TARİHİ | Zor Seviye Turu #shorts",
+      "published": "2026-12-28T07:00:20Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "duration": 39,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=PW8lr3JqdJU"
+     },
      {
       "id": "pfp40gAYeCg",
       "title": "Kemal Sunal | Orta Seviye Turu #shorts",
@@ -53,51 +105,12 @@
       "url": "https://www.youtube.com/watch?v=yLWbemjwE5I"
      },
      {
-      "id": "LCOxj3A91Ts",
-      "title": "2026'NIN ÖZETİ | Uzman Seviye Turu #shorts",
-      "published": "2026-12-28T01:43:31Z",
-      "publish_at": "2026-12-28T13:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 45,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=LCOxj3A91Ts"
-     },
-     {
-      "id": "3zaKwkgBckE",
-      "title": "2026'NIN ÖZETİ | Kolay Seviye Turu #shorts",
-      "published": "2026-12-28T01:43:24Z",
-      "publish_at": "2026-12-28T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 53,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=3zaKwkgBckE"
-     },
-     {
-      "id": "J_187xIDOHI",
-      "title": "2026'nın Özeti: Bu Yıl Neler Oldu? Kaçını Hatırlıyorsun? 📅",
-      "published": "2026-12-28T01:43:17Z",
-      "publish_at": "2026-12-28T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 463,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=J_187xIDOHI"
-     },
-     {
       "id": "bF7sMSG68B4",
       "title": "FUTBOL TARİHİ | Orta Seviye Turu #shorts",
       "published": "2026-12-27T18:30:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -149,7 +162,7 @@
       "published": "2026-12-27T09:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 860,
@@ -168,19 +181,6 @@
       "duration": 35,
       "short": true,
       "url": "https://www.youtube.com/watch?v=hloXoxkqWVE"
-     },
-     {
-      "id": "PW8lr3JqdJU",
-      "title": "FUTBOL TARİHİ | Zor Seviye Turu #shorts",
-      "published": "2026-12-26T19:41:21Z",
-      "publish_at": "2026-12-28T07:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 39,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=PW8lr3JqdJU"
      },
      {
       "id": "avYAhIHqTww",
@@ -1265,10 +1265,37 @@
    },
    "instagram": {
     "username": "quizmakinesi",
-    "followers": 8,
+    "followers": 9,
     "following": 0,
-    "posts": 46,
+    "posts": 49,
     "list": [
+     {
+      "id": "18112255079357989",
+      "type": "REELS",
+      "caption": "2026'yı ne kadar hatırlıyorsun? Son cevabı yorumlara yaz 📅 #quiz #2026 #genelkültür #yılın",
+      "time": "2026-12-28T09:55:39+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhfOolaJYh1/"
+     },
+     {
+      "id": "18096581015231238",
+      "type": "REELS",
+      "caption": "FUTBOL TARİHİ · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\nGö",
+      "time": "2026-12-28T08:20:41+0000",
+      "likes": 1,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhfDw14NvCa/"
+     },
+     {
+      "id": "18116707262351982",
+      "type": "REELS",
+      "caption": "FUTBOL TARİHİ · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\nG",
+      "time": "2026-12-28T08:19:54+0000",
+      "likes": 1,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhfDrDCNC7z/"
+     },
      {
       "id": "18200541832392912",
       "type": "REELS",
@@ -2293,408 +2320,6 @@
       0.067
      ]
     ],
-    "mweTj0vCtp0": [
-     [
-      0.01,
-      0.448
-     ],
-     [
-      0.02,
-      0.586
-     ],
-     [
-      0.03,
-      0.586
-     ],
-     [
-      0.04,
-      0.241
-     ],
-     [
-      0.05,
-      0.241
-     ],
-     [
-      0.06,
-      0.276
-     ],
-     [
-      0.07,
-      0.207
-     ],
-     [
-      0.08,
-      0.276
-     ],
-     [
-      0.09,
-      0.241
-     ],
-     [
-      0.1,
-      0.103
-     ],
-     [
-      0.11,
-      0.103
-     ],
-     [
-      0.12,
-      0.103
-     ],
-     [
-      0.13,
-      0.138
-     ],
-     [
-      0.14,
-      0.241
-     ],
-     [
-      0.15,
-      0.172
-     ],
-     [
-      0.16,
-      0.241
-     ],
-     [
-      0.17,
-      0.172
-     ],
-     [
-      0.18,
-      0.103
-     ],
-     [
-      0.19,
-      0.103
-     ],
-     [
-      0.2,
-      0.103
-     ],
-     [
-      0.21,
-      0.103
-     ],
-     [
-      0.22,
-      0.103
-     ],
-     [
-      0.23,
-      0.103
-     ],
-     [
-      0.24,
-      0.103
-     ],
-     [
-      0.25,
-      0.103
-     ],
-     [
-      0.26,
-      0.103
-     ],
-     [
-      0.27,
-      0.103
-     ],
-     [
-      0.28,
-      0.103
-     ],
-     [
-      0.29,
-      0.103
-     ],
-     [
-      0.3,
-      0.103
-     ],
-     [
-      0.31,
-      0.103
-     ],
-     [
-      0.32,
-      0.103
-     ],
-     [
-      0.33,
-      0.103
-     ],
-     [
-      0.34,
-      0.103
-     ],
-     [
-      0.35,
-      0.103
-     ],
-     [
-      0.36,
-      0.103
-     ],
-     [
-      0.37,
-      0.103
-     ],
-     [
-      0.38,
-      0.103
-     ],
-     [
-      0.39,
-      0.103
-     ],
-     [
-      0.4,
-      0.103
-     ],
-     [
-      0.41,
-      0.103
-     ],
-     [
-      0.42,
-      0.103
-     ],
-     [
-      0.43,
-      0.103
-     ],
-     [
-      0.44,
-      0.103
-     ],
-     [
-      0.45,
-      0.103
-     ],
-     [
-      0.46,
-      0.103
-     ],
-     [
-      0.47,
-      0.103
-     ],
-     [
-      0.48,
-      0.103
-     ],
-     [
-      0.49,
-      0.103
-     ],
-     [
-      0.5,
-      0.103
-     ],
-     [
-      0.51,
-      0.103
-     ],
-     [
-      0.52,
-      0.138
-     ],
-     [
-      0.53,
-      0.138
-     ],
-     [
-      0.54,
-      0.103
-     ],
-     [
-      0.55,
-      0.103
-     ],
-     [
-      0.56,
-      0.138
-     ],
-     [
-      0.57,
-      0.138
-     ],
-     [
-      0.58,
-      0.138
-     ],
-     [
-      0.59,
-      0.103
-     ],
-     [
-      0.6,
-      0.103
-     ],
-     [
-      0.61,
-      0.103
-     ],
-     [
-      0.62,
-      0.103
-     ],
-     [
-      0.63,
-      0.103
-     ],
-     [
-      0.64,
-      0.103
-     ],
-     [
-      0.65,
-      0.103
-     ],
-     [
-      0.66,
-      0.103
-     ],
-     [
-      0.67,
-      0.138
-     ],
-     [
-      0.68,
-      0.138
-     ],
-     [
-      0.69,
-      0.207
-     ],
-     [
-      0.7,
-      0.138
-     ],
-     [
-      0.71,
-      0.069
-     ],
-     [
-      0.72,
-      0.069
-     ],
-     [
-      0.73,
-      0.103
-     ],
-     [
-      0.74,
-      0.103
-     ],
-     [
-      0.75,
-      0.207
-     ],
-     [
-      0.76,
-      0.069
-     ],
-     [
-      0.77,
-      0.103
-     ],
-     [
-      0.78,
-      0.138
-     ],
-     [
-      0.79,
-      0.103
-     ],
-     [
-      0.8,
-      0.069
-     ],
-     [
-      0.81,
-      0.103
-     ],
-     [
-      0.82,
-      0.069
-     ],
-     [
-      0.83,
-      0.103
-     ],
-     [
-      0.84,
-      0.069
-     ],
-     [
-      0.85,
-      0.069
-     ],
-     [
-      0.86,
-      0.103
-     ],
-     [
-      0.87,
-      0.069
-     ],
-     [
-      0.88,
-      0.069
-     ],
-     [
-      0.89,
-      0.103
-     ],
-     [
-      0.9,
-      0.069
-     ],
-     [
-      0.91,
-      0.069
-     ],
-     [
-      0.92,
-      0.069
-     ],
-     [
-      0.93,
-      0.069
-     ],
-     [
-      0.94,
-      0.069
-     ],
-     [
-      0.95,
-      0.069
-     ],
-     [
-      0.96,
-      0.069
-     ],
-     [
-      0.97,
-      0.069
-     ],
-     [
-      0.98,
-      0.069
-     ],
-     [
-      0.99,
-      0.069
-     ],
-     [
-      1,
-      0.069
-     ]
-    ],
     "_all": [
      [
       0.01,
@@ -3095,406 +2720,6 @@
      [
       1,
       0.067
-     ],
-     [
-      0.01,
-      0.448
-     ],
-     [
-      0.02,
-      0.586
-     ],
-     [
-      0.03,
-      0.586
-     ],
-     [
-      0.04,
-      0.241
-     ],
-     [
-      0.05,
-      0.241
-     ],
-     [
-      0.06,
-      0.276
-     ],
-     [
-      0.07,
-      0.207
-     ],
-     [
-      0.08,
-      0.276
-     ],
-     [
-      0.09,
-      0.241
-     ],
-     [
-      0.1,
-      0.103
-     ],
-     [
-      0.11,
-      0.103
-     ],
-     [
-      0.12,
-      0.103
-     ],
-     [
-      0.13,
-      0.138
-     ],
-     [
-      0.14,
-      0.241
-     ],
-     [
-      0.15,
-      0.172
-     ],
-     [
-      0.16,
-      0.241
-     ],
-     [
-      0.17,
-      0.172
-     ],
-     [
-      0.18,
-      0.103
-     ],
-     [
-      0.19,
-      0.103
-     ],
-     [
-      0.2,
-      0.103
-     ],
-     [
-      0.21,
-      0.103
-     ],
-     [
-      0.22,
-      0.103
-     ],
-     [
-      0.23,
-      0.103
-     ],
-     [
-      0.24,
-      0.103
-     ],
-     [
-      0.25,
-      0.103
-     ],
-     [
-      0.26,
-      0.103
-     ],
-     [
-      0.27,
-      0.103
-     ],
-     [
-      0.28,
-      0.103
-     ],
-     [
-      0.29,
-      0.103
-     ],
-     [
-      0.3,
-      0.103
-     ],
-     [
-      0.31,
-      0.103
-     ],
-     [
-      0.32,
-      0.103
-     ],
-     [
-      0.33,
-      0.103
-     ],
-     [
-      0.34,
-      0.103
-     ],
-     [
-      0.35,
-      0.103
-     ],
-     [
-      0.36,
-      0.103
-     ],
-     [
-      0.37,
-      0.103
-     ],
-     [
-      0.38,
-      0.103
-     ],
-     [
-      0.39,
-      0.103
-     ],
-     [
-      0.4,
-      0.103
-     ],
-     [
-      0.41,
-      0.103
-     ],
-     [
-      0.42,
-      0.103
-     ],
-     [
-      0.43,
-      0.103
-     ],
-     [
-      0.44,
-      0.103
-     ],
-     [
-      0.45,
-      0.103
-     ],
-     [
-      0.46,
-      0.103
-     ],
-     [
-      0.47,
-      0.103
-     ],
-     [
-      0.48,
-      0.103
-     ],
-     [
-      0.49,
-      0.103
-     ],
-     [
-      0.5,
-      0.103
-     ],
-     [
-      0.51,
-      0.103
-     ],
-     [
-      0.52,
-      0.138
-     ],
-     [
-      0.53,
-      0.138
-     ],
-     [
-      0.54,
-      0.103
-     ],
-     [
-      0.55,
-      0.103
-     ],
-     [
-      0.56,
-      0.138
-     ],
-     [
-      0.57,
-      0.138
-     ],
-     [
-      0.58,
-      0.138
-     ],
-     [
-      0.59,
-      0.103
-     ],
-     [
-      0.6,
-      0.103
-     ],
-     [
-      0.61,
-      0.103
-     ],
-     [
-      0.62,
-      0.103
-     ],
-     [
-      0.63,
-      0.103
-     ],
-     [
-      0.64,
-      0.103
-     ],
-     [
-      0.65,
-      0.103
-     ],
-     [
-      0.66,
-      0.103
-     ],
-     [
-      0.67,
-      0.138
-     ],
-     [
-      0.68,
-      0.138
-     ],
-     [
-      0.69,
-      0.207
-     ],
-     [
-      0.7,
-      0.138
-     ],
-     [
-      0.71,
-      0.069
-     ],
-     [
-      0.72,
-      0.069
-     ],
-     [
-      0.73,
-      0.103
-     ],
-     [
-      0.74,
-      0.103
-     ],
-     [
-      0.75,
-      0.207
-     ],
-     [
-      0.76,
-      0.069
-     ],
-     [
-      0.77,
-      0.103
-     ],
-     [
-      0.78,
-      0.138
-     ],
-     [
-      0.79,
-      0.103
-     ],
-     [
-      0.8,
-      0.069
-     ],
-     [
-      0.81,
-      0.103
-     ],
-     [
-      0.82,
-      0.069
-     ],
-     [
-      0.83,
-      0.103
-     ],
-     [
-      0.84,
-      0.069
-     ],
-     [
-      0.85,
-      0.069
-     ],
-     [
-      0.86,
-      0.103
-     ],
-     [
-      0.87,
-      0.069
-     ],
-     [
-      0.88,
-      0.069
-     ],
-     [
-      0.89,
-      0.103
-     ],
-     [
-      0.9,
-      0.069
-     ],
-     [
-      0.91,
-      0.069
-     ],
-     [
-      0.92,
-      0.069
-     ],
-     [
-      0.93,
-      0.069
-     ],
-     [
-      0.94,
-      0.069
-     ],
-     [
-      0.95,
-      0.069
-     ],
-     [
-      0.96,
-      0.069
-     ],
-     [
-      0.97,
-      0.069
-     ],
-     [
-      0.98,
-      0.069
-     ],
-     [
-      0.99,
-      0.069
-     ],
-     [
-      1,
-      0.069
      ]
     ]
    }
@@ -3508,9 +2733,35 @@
     "handle": "@quizmachinee",
     "subs": 3,
     "views": 1388,
-    "videos": 88,
+    "videos": 90,
     "verified": true,
     "list": [
+     {
+      "id": "PNF-URMgV2c",
+      "title": "FOOTBALL HISTORY | Medium Level Round #shorts",
+      "published": "2026-12-28T11:00:38Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "duration": 43,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=PNF-URMgV2c"
+     },
+     {
+      "id": "gYuchChJJME",
+      "title": "FOOTBALL HISTORY | Easy Level Round #shorts",
+      "published": "2026-12-28T09:00:03Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 37,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=gYuchChJJME"
+     },
      {
       "id": "KJJYy7I2psM",
       "title": "Football History Quiz: Only True Fans Know ⚽",
@@ -3595,7 +2846,7 @@
       "published": "2026-12-27T17:00:56Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "duration": 35,
@@ -3608,7 +2859,7 @@
       "published": "2026-12-27T14:00:11Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 19,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "duration": 33,
@@ -3647,7 +2898,7 @@
       "published": "2026-12-26T22:00:26Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 972,
@@ -3679,32 +2930,6 @@
       "duration": 42,
       "short": true,
       "url": "https://www.youtube.com/watch?v=Q6dmSHvLvAM"
-     },
-     {
-      "id": "PNF-URMgV2c",
-      "title": "FOOTBALL HISTORY | Medium Level Round #shorts",
-      "published": "2026-12-26T19:41:37Z",
-      "publish_at": "2026-12-28T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 43,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=PNF-URMgV2c"
-     },
-     {
-      "id": "gYuchChJJME",
-      "title": "FOOTBALL HISTORY | Easy Level Round #shorts",
-      "published": "2026-12-26T19:41:34Z",
-      "publish_at": "2026-12-28T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 37,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=gYuchChJJME"
      },
      {
       "id": "oIS72Vlc7QQ",
@@ -3829,7 +3054,7 @@
       "published": "2026-12-24T22:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 941,
@@ -5529,16 +4754,16 @@
    "date": "2026-12-28",
    "tr_yt_subs": 17,
    "tr_yt_views": 15220,
-   "tr_yt_short_views": 14978,
-   "tr_yt_long_views": 242,
+   "tr_yt_short_views": 14983,
+   "tr_yt_long_views": 249,
    "tr_watch_hours": 6.0,
    "tr_shorts_90": 3774,
-   "tr_ig_followers": 8,
-   "tr_ig_likes": 69,
+   "tr_ig_followers": 9,
+   "tr_ig_likes": 71,
    "en_yt_subs": 3,
    "en_yt_views": 1388,
-   "en_yt_short_views": 1377,
-   "en_yt_long_views": 17,
+   "en_yt_short_views": 1382,
+   "en_yt_long_views": 20,
    "en_watch_hours": 0.1,
    "en_shorts_90": 336,
    "en_ig_followers": 0,
@@ -5591,7 +4816,7 @@
      "sub": "Zor",
      "theme": "Spor: Futbol Tarihi",
      "at": "2026-12-28T10:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "PW8lr3JqdJU",
      "error": null
     },
@@ -5602,8 +4827,8 @@
      "sub": "soru 1/3",
      "theme": "Oyuncular Serisi: Kemal Sunal",
      "at": "2026-12-28T10:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17916049125669765",
      "error": null
     },
     {
@@ -5613,8 +4838,8 @@
      "sub": "soru 2/3",
      "theme": "Oyuncular Serisi: Kemal Sunal",
      "at": "2026-12-28T10:00:01+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18112811141634005",
      "error": null
     },
     {
@@ -5624,8 +4849,8 @@
      "sub": "soru 3/3",
      "theme": "Oyuncular Serisi: Kemal Sunal",
      "at": "2026-12-28T10:00:02+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18111838742148280",
      "error": null
     },
     {
@@ -5635,19 +4860,8 @@
      "sub": "Kolay",
      "theme": "Sports: Football History",
      "at": "2026-12-28T12:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "gYuchChJJME",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Sports: Football History",
-     "at": "2026-12-28T14:00:00+03:00",
-     "status": "zamanlandı",
-     "id": "PNF-URMgV2c",
      "error": null
     },
     {
@@ -5657,8 +4871,8 @@
      "sub": "cevaplar",
      "theme": "Oyuncular Serisi: Kemal Sunal",
      "at": "2026-12-28T14:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17960798361342119",
      "error": null
     },
     {
@@ -5668,7 +4882,7 @@
      "sub": "soru 1/3",
      "theme": "Movie Stars Series: Charlie Chaplin",
      "at": "2026-12-28T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -5679,7 +4893,7 @@
      "sub": "soru 2/3",
      "theme": "Movie Stars Series: Charlie Chaplin",
      "at": "2026-12-28T16:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -5690,7 +4904,7 @@
      "sub": "soru 3/3",
      "theme": "Movie Stars Series: Charlie Chaplin",
      "at": "2026-12-28T16:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -5703,17 +4917,6 @@
      "at": "2026-12-28T17:00:00+03:00",
      "status": "zamanlandı",
      "id": "Q6dmSHvLvAM",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Sports: Football History",
-     "at": "2026-12-28T20:00:00+03:00",
-     "status": "zamanlandı",
-     "id": "llb_LcWW7b4",
      "error": null
     },
     {
@@ -5878,17 +5081,6 @@
      "error": null
     },
     {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Movie Stars Series: Charlie Chaplin",
-     "at": "2026-12-29T14:00:00+03:00",
-     "status": "zamanlandı",
-     "id": "Hq1yNSwIs88",
-     "error": null
-    },
-    {
      "lang": "tr",
      "platform": "instagram",
      "kind": "story",
@@ -5952,17 +5144,6 @@
      "at": "2026-12-29T19:00:00+03:00",
      "status": "bekliyor",
      "id": null,
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Uzman",
-     "theme": "Movie Stars Series: Charlie Chaplin",
-     "at": "2026-12-29T20:00:00+03:00",
-     "status": "zamanlandı",
-     "id": "WPvg6UsqY24",
      "error": null
     },
     {
@@ -6790,43 +5971,45 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-28T04:54:17Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52227520742"
+    "at": "2026-12-28T11:35:44Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52286659699"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-28T06:25:57Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52239308331"
+    "at": "2026-12-28T13:02:53Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52300594221"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2524,
+   "used": 2624,
    "limit": 2000,
-   "used_usd": 13.44,
+   "used_usd": 14.0,
    "limit_usd": 12.0,
-   "per_day_usd": 1.188,
-   "projected_usd": 17.88,
-   "per_month_usd": 36.84,
-   "per_day": 237,
-   "projected": 3407,
-   "per_month_at_pace": 7338,
+   "per_day_usd": 1.254,
+   "projected_usd": 18.33,
+   "per_month_usd": 38.87,
+   "per_day": 247,
+   "projected": 3478,
+   "per_month_at_pace": 7657,
    "by_workflow": {
     "Günlük üretim": 903,
-    "Instagram paylaşımları": 473,
-    "Videoyu yeniden üret": 208,
+    "Instagram paylaşımları": 483,
+    "Videoyu yeniden üret": 240,
     "Simülasyon deneme": 206,
-    "İstatistik": 187,
-    "Uzun video v2 örneği": 154,
+    "İstatistik": 189,
+    "Uzun video v2 örneği": 162,
     "Görsel önizleme": 104,
     "Format örneği": 80,
     "Seslendirmeli video testi": 55,
     "Kapak örnekleri": 39,
+    "Dikey format örnekleri": 34,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
     "Listemetre video": 17,
     "Instagram yükleme testi": 14,
+    "Instagram süre testi (yayınsız)": 14,
     "Görsel adayları": 9,
     "YouTube izni bağla": 6,
     "Listemetre örnek video": 6,
@@ -6844,16 +6027,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 8.55,
+   "gemini_usd": 8.67,
    "cap_usd": 20.0,
-   "gemini_min": 563.8,
+   "gemini_min": 571.3,
    "chirp_chars": 6366,
    "chirp_free": 1000000,
    "fallbacks": 133,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 291.45
+   "trial_credit_left_est": 291.33
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
