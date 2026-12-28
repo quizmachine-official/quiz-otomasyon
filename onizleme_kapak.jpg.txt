@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 14
+kapak görseli (thumb_img): Apollo 11 Launch - GPN-2000-000630.jpg — NASA (Public domain)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/37d1110c4014.jpg
