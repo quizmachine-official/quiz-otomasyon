@@ -62,10 +62,8 @@
    "why": "It was bred for hunting in cold mountains.",
    "lvl": "easy",
    "img": "Afghan Hound",
-   "img_ara": [
-    "Afghan Hound dog",
-    "Afghan hound show"
-   ]
+   "img_onay": true,
+   "img_dosya": "AKC Helena Fall Dog Show 2011.jpg"
   },
   {
    "q": "Which of these countries borders Afghanistan?",
@@ -233,10 +231,8 @@
    "why": "Mantu are meat-filled dumplings topped with yogurt.",
    "lvl": "medium",
    "img": "Manti (food)",
-   "img_ara": [
-    "Afghan mantu",
-    "Mantu dumplings yogurt"
-   ]
+   "img_onay": true,
+   "img_dosya": "Mantu (4415169109).jpg"
   },
   {
    "q": "Which dynasty built the 65-metre Minaret of Jam?",
@@ -251,10 +247,9 @@
    "lvl": "hard",
    "img": "Minaret of Jam",
    "bubble_ask": "Climbing higher, like the minaret!",
-   "img_ara": [
-    "Minaret of Jam Afghanistan",
-    "Jam minaret Ghor"
-   ]
+   "img_onay": true,
+   "img_dosya": "ov:2a44bb83-1e57-4087-b48b-adb209fb24b7",
+   "img_acik": true
   },
   {
    "q": "In 1747, who founded the empire seen as the start of modern Afghanistan?",
@@ -267,11 +262,7 @@
    "a": 1,
    "why": "He founded the Durrani Empire, centred on Kandahar.",
    "lvl": "hard",
-   "img": "Mausoleum of Ahmad Shah Durrani",
-   "img_ara": [
-    "Ahmad Shah Durrani Mausoleum Kandahar",
-    "Mausoleum of Ahmad Shah Baba"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Which great poet and patron of the Timurid era was born in Herat in 1441?",
@@ -316,11 +307,7 @@
    "a": 1,
    "why": "The rubab is called the 'lion of instruments'.",
    "lvl": "expert",
-   "img": "Rubab (instrument)",
-   "img_ara": [
-    "Afghan rubab",
-    "Rubab lute"
-   ]
+   "konu_yok": true
   },
   {
    "q": "The narrow Wakhan Corridor gives Afghanistan a border with which country?",
@@ -352,10 +339,9 @@
    "lvl": "expert",
    "img": "Noshaq",
    "bubble_reveal": "Summit reached!",
-   "img_ara": [
-    "Noshaq mountain",
-    "Noshaq peak Wakhan"
-   ]
+   "img_onay": true,
+   "img_dosya": "Mount Noshaq seen from the base camp (photo Louis Meunier).jpg",
+   "img_acik": true
   }
  ],
  "reel_picks": [
@@ -371,5 +357,13 @@
   11,
   16
  ],
- "story_pick": 2
+ "story_pick": 2,
+ "thumb_q": 14,
+ "thumb_style": "kart",
+ "thumb_dosya": "ov:2a44bb83-1e57-4087-b48b-adb209fb24b7",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "HIDDEN IN",
+  "THE MOUNTAINS"
+ ]
 }
