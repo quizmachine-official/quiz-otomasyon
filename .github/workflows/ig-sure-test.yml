@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       sureler: {description: "saniyeler", required: true, default: "48,60,75,90"}
+      kbps: {description: "bit hızı (boş: normal)", required: false, default: ""}
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -17,3 +18,4 @@ jobs:
         env:
           IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
           IG_USER_ID_TR: ${{ secrets.IG_USER_ID_TR }}
+          KBPS: ${{ inputs.kbps }}

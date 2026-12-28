@@ -8,10 +8,14 @@ src, secs = sys.argv[1], [int(x) for x in sys.argv[2].split(",")]
 for s in secs:
     out = f"/tmp/test_{s}.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "3", "-i", src, "-t", str(s), "-c", "copy", out], check=True)
-    ig_safe(out)
+    if os.environ.get("KBPS"):   # boyut mu süre mi: düşük bit hızıyla aynı süre
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-c:v", "libx264", "-preset", "veryfast", "-b:v", os.environ["KBPS"] + "k",
+                        "-maxrate", os.environ["KBPS"] + "k", "-bufsize", str(2 * int(os.environ["KBPS"])) + "k", "-r", "30", "-g", "60", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "96k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out + ".k.mp4"], check=True); os.replace(out + ".k.mp4", out)
+    else: ig_safe(out)
     d = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip()
     import requests
-    for mode in ("parca", "tek"):
+    for mode in ("tek",):
         try:
             cid = IG._container("tr", "REELS")
             if mode == "tek": IG._upload("tr", cid, out)
