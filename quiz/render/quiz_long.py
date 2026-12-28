@@ -1001,7 +1001,6 @@ def _frame_hook_card(t, S, dur, tt):
         f2 = font(F_DISP, int(96 * max(0.3, a2))); tw = d.textlength(l2, font=f2)
         d.rounded_rectangle((W / 2 - tw / 2 - 50, 680, W / 2 + tw / 2 + 50, 680 + f2.size + 46), radius=40, fill=with_alpha(RED, 245 * fade))
         d.text((W / 2, 680 + (f2.size + 46) / 2), l2, font=f2, fill=with_alpha(WHITE, 255 * fade), anchor="mm")
-    ctext(d, W / 2, 870, l3, font(F_BOLD, 50), with_alpha((255, 214, 0), 255 * a3))
     img.alpha_composite(ov)
     fl = max(0.0, 0.7 * (1 - t / 0.18))   # sert geçiş: kısa beyaz parlama
     if fl > 0: img = Image.blend(img, Image.new(img.mode, (W, H), (255, 255, 255, 255)), fl)
@@ -1086,7 +1085,8 @@ T_ASK_VOICED = 5.0   # seslendirmeli videoda soru okunduktan sonraki düşünme 
 def timeline(S):
     v = S.get("_vod") or {}
     if S.get("_v2"):
-        dh = max(4.5, v.get("intro", 0) + (0.5 if S.get("_v3") else 0.9)); scenes = [("hook", dh, {"dur": dh})]
+        dh = (max(3.2, v.get("intro", 0) + 0.4) if S.get("_v3") and "intro2" in v else max(4.5, v.get("intro", 0) + (0.5 if S.get("_v3") else 0.9)))
+        scenes = [("hook", dh, {"dur": dh})]
     else:
         scenes = [("intro", max(T_INTRO, v.get("intro", 0) + 1.2), {})]
     qs = S["questions"]; prev = None; cum = 0; first = True
@@ -1095,7 +1095,7 @@ def timeline(S):
             j = i
             while j + 1 < len(qs) and qs[j + 1]["lvl"] == q["lvl"]: j += 1
             d = max(T_SECTION, v.get(f"sec_{q['lvl']}", 0) + 0.9)
-            if S.get("_v2"): d = max(2.2, v.get(f"sec_{q['lvl']}", 0) + 0.6)
+            if S.get("_v2"): d = max(2.2, v.get(f"sec_{q['lvl']}", 0) + 0.6 + ((v.get("intro2", 0) + 0.3) if first and "intro2" in v else 0))
             kw_ = {"lvl": q["lvl"], "a": qs[i].get("_no") or i + 1, "b": qs[j].get("_no") or j + 1, "dur": d}
             if S.get("_v2"): kw_.update(cum=cum, first=first); first = False
             scenes.append(("section", d, kw_))
@@ -1223,7 +1223,9 @@ def build_audio(S, scenes, path, vo=None):
                 add(whoosh(0.45, 0.2, seed=99), t0 + HOOK_FLASH - 0.15); add(tone(55, 1.0, 0.45, decay=3.0, harm=(1.0, 0.6, 0.3)), t0 + HOOK_FLASH)
         elif kind == "section":
             if S.get("_v3"): add(whoosh(0.6, 0.2, seed=3), t0)
-            say(f"sec_{kw['lvl']}", t0 + 0.4)
+            i2 = (len(vo["intro2"]) / SR + 0.3) if kw.get("first") and vo.get("intro2") is not None else 0
+            if i2: say("intro2", t0 + 0.3)
+            say(f"sec_{kw['lvl']}", t0 + 0.4 + i2)
             n = np.random.default_rng(1).standard_normal(int(SR * 0.5))
             env = np.sin(np.linspace(0, np.pi, len(n))) ** 2
             add(0.05 * n * env, t0)

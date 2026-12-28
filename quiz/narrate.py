@@ -36,12 +36,12 @@ TXT = {
 
 
 V2 = {
-    "tr": dict(hook="Bu soruyu çok az kişi biliyor. Cevabı en sonda! Kolaydan imkansıza {n} soru, puanları topla!",
+    "tr": dict(hook="Bu soruyu çok az kişi biliyor. Cevabı en sonda!", hook2="Kolaydan imkansıza {n} soru, puanları topla!",
                q="Soru {n}.", ans="Doğru cevap: {o}!", imp="Ve geldik videonun başındaki İMKANSIZ soruya! Tam yüz puan değerinde!",
                rule="Kural basit: bildiğin her sorunun puanını topla, sonda seviyeni göreceğiz!", wait="İMKANSIZ soru hâlâ seni bekliyor!",
                outro="Kaç puan topladın? Yorumlara yaz! Sıradaki videoda: {nx}. Kaçırmamak için abone ol!",
                bonus_a="Süre doldu! Bu sorunun cevabını burada söylemiyoruz. Cevabını yorumlara yaz, doğru cevabı iki gün sonra yorumlarda açıklayacağız!"),
-    "en": dict(hook="Very few know this one! Answer at the end. {n} questions, easy to impossible, collect the points!",
+    "en": dict(hook="Very few know this one! Answer at the very end.", hook2="{n} questions, easy to impossible, collect the points!",
                q="Question {n}.", ans="The answer is: {o}!", imp="And here is the IMPOSSIBLE question from the start! Worth a hundred points!",
                rule="Simple rule: add up the points of every question you get right, and see your level at the end!", wait="The IMPOSSIBLE question is still waiting!",
                outro="How many points did you get? Tell us in the comments! Next video: {nx}. Subscribe so you don't miss it!",
@@ -52,6 +52,8 @@ V2 = {
 def script_v2(S):
     """v2: kanca açılış; sunucu sadece soruyu okur, süre bitince sadece cevabı söyler."""
     lang = S["lang"]; T = V2[lang]; out = [("intro", "co", T["hook"].format(n=len(S["questions"])))]
+    # 28 Ara kullanıcı: "Kolaydan imkansıza…" cümlesi söylenirken kancadan sonraki sahneye (ilk bölüm) geçilmiş olsun
+    out.append(("intro2", "co", T["hook2"].format(n=len(S["questions"]))))
     seen = set()
     for i, q in enumerate(S["questions"]):
         lv = q.get("lvl")
