@@ -17,15 +17,15 @@ TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
            "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",
            "lv_big": "{lv} SEVİYE", "lv_sub": "{n} soru · kaçını bilirsin?", "lv_end1": "{total} sorunun tamamı kanalda!",
-           "lv_end2": "Skorunu yorumlara yaz!", "open1": "CEVABI UZUN VİDEODA!", "open2": "Tahminini yorumlara yaz",
-           "lad_big": "KOLAYDAN UZMANA", "lad_sub": "{n} basamak · kaçıncıda eleneceksin?", "lad_end1": "Kaçıncı soruda elendin?",
-           "lad_end2": "Yorumlara yaz! Tam test kanalda"},
+           "lv_end2": "Skorunu yorumlara yaz!", "open1": "CEVABI YOUTUBE'DA!", "open2": "Tam test Quiz Makinesi kanalında",
+           "lad_big": "KOLAYDAN UZMANA", "lad_sub": "{n} basamak · {n}'te kaç yapacaksın?", "lad_end1": "{n}'te kaç yaptın?",
+           "lad_end2": "Yorumlara yaz! Tam test YouTube'da"},
     "en": {"hook_big": "{n} QUESTIONS", "hook_sub": "Can you get them all?", "q": "QUESTION", "end1": "Drop your answer below!",
            "end2": "Full quiz on YouTube", "bubble": "The last one is tough!",
            "lv_big": "{lv} LEVEL", "lv_sub": "{n} questions · how many can you get?", "lv_end1": "All {total} questions on the channel!",
-           "lv_end2": "Drop your score below!", "open1": "ANSWER IN THE FULL VIDEO!", "open2": "Drop your guess below",
-           "lad_big": "EASY TO EXPERT", "lad_sub": "{n} steps · where will you fall?", "lad_end1": "Which step did you fall on?",
-           "lad_end2": "Tell us below! Full quiz on the channel"},
+           "lv_end2": "Drop your score below!", "open1": "ANSWER ON YOUTUBE!", "open2": "Full quiz on the Quiz Machine channel",
+           "lad_big": "EASY TO EXPERT", "lad_sub": "{n} steps · how many will you get?", "lad_end1": "How many out of {n}?",
+           "lad_end2": "Tell us below! Full quiz on YouTube"},
 }
 
 def make_bg():
@@ -146,7 +146,7 @@ def frame_q(t, S, T, q, idx, n, reveal, final, R=0.0):
         d.rounded_rectangle((90, yb, 990, yb + 170), radius=40, fill=with_alpha(ORANGE, 255 * a))
         if MODE["level"]:
             ct(d, W / 2, yb + 22, T["open1"], font(F_BOLD, 58), with_alpha(WHITE, 255 * a))
-            ct(d, W / 2, yb + 98, T["open2"] + " · " + " ".join(S["brand"]), font(F_REG, 40), with_alpha(WHITE, 255 * a))
+            ct(d, W / 2, yb + 98, T["open2"], font(F_REG, 40), with_alpha(WHITE, 255 * a))
         else:
             ct(d, W / 2, yb + 22, T["end1"], font(F_BOLD, 58), with_alpha(WHITE, 255 * a))
             ct(d, W / 2, yb + 98, T["end2"] + ": " + " ".join(S["brand"]), font(F_REG, 40), with_alpha(WHITE, 255 * a))

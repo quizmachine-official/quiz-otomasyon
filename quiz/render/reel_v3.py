@@ -80,7 +80,7 @@ def frame_end(t, S, T, total, lvl):
     particles(d, t, ORANGE); header(img, d, S)
     k = pop(t / 0.5); Q.paste_mascot(img, 300, W / 2, 700, scale=max(0.01, k))
     a = ease((t - 0.3) / 0.4)
-    e1, e2 = (T["lad_end1"], T["lad_end2"]) if S.get("_ladder") else (T["lv_end1"].format(total=total), T["lv_end2"])
+    e1, e2 = (T["lad_end1"].format(n=len(S.get("_lad_lv") or [0] * 4)), T["lad_end2"]) if S.get("_ladder") else (T["lv_end1"].format(total=total), T["lv_end2"])
     f = font(Q.F_DISP, 84); ls = wrap(d, e1.upper(), f, 960); y = 940
     for ln in ls: ct(d, W / 2, y + (1 - a) * 25, ln, f, with_alpha(WHITE, 255 * a)); y += 104
     ct(d, W / 2, y + 30, e2, font(F_BOLD, 54), with_alpha(YEL, 255 * ease((t - 0.6) / 0.4)))
@@ -173,5 +173,5 @@ def frame_q(t, S, T, q, idx, n, final, R, lvl, TA):
         d.rounded_rectangle((x0, yb, x1, yb + 160), radius=40, fill=with_alpha(ORANGE, 255 * a))
         key1, key2 = ("open1", "open2") if lvl else ("end1", "end2")
         ct(d, W / 2, yb + 20, T[key1], font(Q.F_DISP, 52), with_alpha(WHITE, 255 * a))
-        ct(d, W / 2, yb + 96, T[key2] + " · " + " ".join(S["brand"]), font(F_REG, 38), with_alpha(WHITE, 255 * a))
+        ct(d, W / 2, yb + 96, T[key2] if lvl else T[key2] + " · " + " ".join(S["brand"]), font(F_REG, 38), with_alpha(WHITE, 255 * a))
     img.alpha_composite(ov); return img

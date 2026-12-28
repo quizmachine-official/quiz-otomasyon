@@ -8,15 +8,15 @@ from quiz import tts
 L = "ABCD"
 SHORT = {
     "tr": dict(hook_lv="{lv} seviye turu! {n} soru geliyor.", hook="{n} soru geliyor! Sonuncusu çok zor, hazır mısın?",
-               ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı uzun videoda! Tahminini yorumlara yaz.",
+               ans="Doğru cevap... {l}, {o}!", fin="Sence cevap ne? Yorumlara yaz!", open="Bunun cevabı YouTube'daki tam testte! Tahminini yorumlara yaz.",
                end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!",
-               lad_hook="Kolaydan uzmana {n} basamak! Bakalım kaçıncı soruda eleneceksin?",
-               lad_end="Kaçıncı soruda elendin? Yorumlara yaz! Testin tamamı kanalda."),
+               lad_hook="Kolaydan zora {n} basamak! Bakalım {w} kaç yapacaksın?",
+               lad_end="{w} kaç yaptın? Yorumlara yaz! Testin tamamı YouTube kanalımızda."),
     "en": dict(hook_lv="{lv} level round! {n} questions coming up.", hook="{n} questions coming up! The last one is tough, ready?",
-               ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!", open="The answer is in the full video! Drop your guess in the comments.",
+               ans="The answer is... {l}, {o}!", fin="What's your answer? Drop it in the comments!", open="The answer is in the full quiz on YouTube! Drop your guess in the comments.",
                end="All {total} questions are on the channel! Drop your score in the comments!",
-               lad_hook="{n} steps from easy to expert! Let's see where you fall!",
-               lad_end="Which step did you fall on? Tell us in the comments! The full quiz is on the channel."),
+               lad_hook="{n} steps from easy to expert! How many will you get?",
+               lad_end="How many out of {n}? Tell us in the comments! The full quiz is on our YouTube channel."),
 }
 
 TXT = {
@@ -116,7 +116,8 @@ def short_script(S, picks, level=None):
     lang = S["lang"]; T = SHORT[lang]; n = len(picks); out = []
     lv = (S.get("levels") or {}).get(level, level or "") if level else ""
     lad = S.get("_ladder")
-    out.append(("h", "co", T["lad_hook"].format(n=n) if lad else T["hook_lv"].format(lv=lv.capitalize(), n=n) if level else T["hook"].format(n=n)))
+    w = ({3: "üçte", 4: "dörtte", 5: "beşte"}.get(n, f"{n}'te") if lang == "tr" else "")
+    out.append(("h", "co", T["lad_hook"].format(n=n, w=w) if lad else T["hook_lv"].format(lv=lv.capitalize(), n=n) if level else T["hook"].format(n=n)))
     for j, qi in enumerate(picks):
         q = S["questions"][qi]
         # Shorts ve Reel kısa ve hızlı olsun: şıklar ekranda, sadece soru okunur
@@ -126,7 +127,7 @@ def short_script(S, picks, level=None):
         elif final: txt = T["fin"]
         else: txt = T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])
         out.append((f"a{j}", "co", txt))
-    if lad: out.append(("end", "co", T["lad_end"]))
+    if lad: out.append(("end", "co", T["lad_end"].format(n=n, w=w[:1].upper() + w[1:])))
     elif level:
         out.append(("end", "co", T["end"].format(total=len(S["questions"]))))
     return out
