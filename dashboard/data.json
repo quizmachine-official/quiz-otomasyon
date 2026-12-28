@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:05:11.008560+03:00",
+ "updated": "2026-12-28T09:27:02.539098+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,7 +9,7 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 15162,
+    "views": 15220,
     "videos": 89,
     "verified": true,
     "list": [
@@ -3738,7 +3738,7 @@
       "published": "2026-12-26T11:00:20Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 38,
+      "views": 39,
       "likes": 1,
       "comments": 1,
       "duration": 42,
@@ -5528,7 +5528,7 @@
   {
    "date": "2026-12-28",
    "tr_yt_subs": 17,
-   "tr_yt_views": 15162,
+   "tr_yt_views": 15220,
    "tr_yt_short_views": 14978,
    "tr_yt_long_views": 242,
    "tr_watch_hours": 6.0,
@@ -5537,7 +5537,7 @@
    "tr_ig_likes": 69,
    "en_yt_subs": 3,
    "en_yt_views": 1388,
-   "en_yt_short_views": 1376,
+   "en_yt_short_views": 1377,
    "en_yt_long_views": 17,
    "en_watch_hours": 0.1,
    "en_shorts_90": 336,
@@ -6796,28 +6796,28 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-28T06:02:52Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52236244615"
+    "at": "2026-12-28T06:25:57Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52239308331"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2520,
+   "used": 2524,
    "limit": 2000,
    "used_usd": 13.44,
    "limit_usd": 12.0,
-   "per_day_usd": 1.187,
+   "per_day_usd": 1.188,
    "projected_usd": 17.88,
-   "per_month_usd": 36.81,
-   "per_day": 236,
-   "projected": 3405,
-   "per_month_at_pace": 7325,
+   "per_month_usd": 36.84,
+   "per_day": 237,
+   "projected": 3407,
+   "per_month_at_pace": 7338,
    "by_workflow": {
     "Günlük üretim": 903,
     "Instagram paylaşımları": 473,
     "Videoyu yeniden üret": 208,
     "Simülasyon deneme": 206,
-    "İstatistik": 183,
+    "İstatistik": 187,
     "Uzun video v2 örneği": 154,
     "Görsel önizleme": 104,
     "Format örneği": 80,
