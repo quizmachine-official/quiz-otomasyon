@@ -1,0 +1,4 @@
+stil: buyutec  kapak sorusu: 19
+kapak görseli (thumb_img): Dorudon atrox Senckenberg.jpg — EvaK (CC BY-SA 2.5)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/88b25af6aa77.jpg
