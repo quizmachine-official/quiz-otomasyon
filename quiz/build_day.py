@@ -309,6 +309,11 @@ def render_all(S, day, outdir, row, log=log):
         except Exception as e:
             log(f"[{lang}] reel kapağı üretilemedi: {e!s:.120}")
         ig_safe(p("reel.mp4"), log, cover=rk)
+        import subprocess as _sp
+        _d = float(_sp.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p("reel.mp4")], capture_output=True, text=True).stdout or 0)
+        if ladder and _d > reel.IG_MAX_SEC:   # 28 Ara: 3 basamak sığmadıysa hızlı modda (spiker soruyu okumaz) yeniden
+            log(f"[{lang}] merdiven {_d:.0f} sn, hızlı modda yeniden üretiliyor")
+            reel.render_ladder(S, m["reel_picks"], p("reel.mp4"), voice=voice, fast=True); ig_safe(p("reel.mp4"), log, cover=rk)
     files["reel"] = p("reel.mp4")
     av = sorted(short_avoid(S))
     for sh in ch["youtube"].get("shorts", []):
@@ -336,13 +341,13 @@ def render_all(S, day, outdir, row, log=log):
             dst = p(f"reel_{lv}.mp4"); shutil.copy(src, dst); ig_safe(dst, log, cover=ig_kapak(S, lv, files, p, lang, log))
             d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],
                                      capture_output=True, text=True).stdout or 0)
-            if d > 46:   # 3 soru sığmadıysa en iyi görselli 2 soruyla yeniden (atlamak yerine)
+            if d > reel.IG_MAX_SEC:   # 3 soru sığmadıysa en iyi görselli 2 soruyla yeniden (atlamak yerine)
                 log(f"[{lang}] ek reel ({lv}) {d:.0f} sn, 2 soruyla yeniden üretiliyor")
                 reel.render_level_ig(S, lv, p(f"igreel_{lv}.mp4"), n=2, avoid=ig_av, voice=voice)
                 shutil.copy(p(f"igreel_{lv}.mp4"), dst); ig_safe(dst, log, cover=ig_kapak(S, lv, files, p, lang, log))
                 d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],
                                          capture_output=True, text=True).stdout or 0)
-            if d > 46:
+            if d > reel.IG_MAX_SEC:
                 log(f"[{lang}] ek reel ({lv}) {d:.0f} sn, Instagram sınırını aşıyor, atlandı"); continue
             files[f"reel_{lv}"] = dst
         except Exception as e:

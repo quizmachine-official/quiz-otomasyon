@@ -12,7 +12,7 @@ W, H, FPS = 1080, 1920, 30
 LEVEL_COLORS = {"easy": (46, 204, 113), "medium": (255, 140, 26), "hard": (231, 76, 60), "expert": (155, 89, 182)}
 MODE = {"level": None, "ladder": False}  # seviye Shorts'u üretilirken {"level": "easy"} vb.
 T_HOOK, T_ASK, T_REV, T_END = 2.2, 3.0, 2.6, 3.8   # Shorts düşünme süresi 3 sn (28 Ara)
-IG_MAX_SEC = 46  # Instagram API Reel yüklemesi (Aralık 2026 testi): 45 sn geçiyor, 55 sn reddediliyor
+IG_MAX_SEC = 44  # Instagram API Reel yüklemesi (Aralık 2026 testi): 45 sn geçiyor, 48 sn reddediliyor; kapak sonu ve yuvarlama için pay
 TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
            "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",
@@ -280,12 +280,12 @@ def best_picks(S, level, n=3, avoid=()):
     return pick
 
 
-def render_ladder(S, picks, out, frames=False, voice=None):
+def render_ladder(S, picks, out, frames=False, voice=None, fast=False):
     """Merdiven Reels'i (28 Ara): her seviyeden 1 soru, kolaydan uzmana; son basamak açık uçlu (cevabı uzun videoda)."""
     global T_ASK
     MODE["ladder"] = True; S["_ladder"] = True; S["_ig"] = True   # merdiven yalnız Instagram'da
     old = T_ASK
-    if FAST_LADDER: S["_fast"] = True; T_ASK = 3.5   # hızlı mod (denendi, kapalı): spiker soruyu okumaz
+    if FAST_LADDER or fast: S["_fast"] = True; T_ASK = 3.5   # hızlı mod (denendi, kapalı): spiker soruyu okumaz
     try:
         return render_reel(S, picks, out, frames=frames, voice=voice)
     finally:

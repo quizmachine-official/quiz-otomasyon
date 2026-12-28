@@ -60,6 +60,7 @@ jobs:
             out/${{ steps.d.outputs.date }}/manifest.json
             out/${{ steps.d.outputs.date }}/*_set.json
             out/${{ steps.d.outputs.date }}/*_reel*.mp4
+            out/${{ steps.d.outputs.date }}/*.kapak_ms
             out/${{ steps.d.outputs.date }}/*_story*.mp4
             out/${{ steps.d.outputs.date }}/*_carousel/*.mp4
       - name: Önizleme bildirimi (GitHub uygulamasına gelir)

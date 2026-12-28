@@ -1,0 +1,44 @@
+# Instagram paketini yeniden üretir (YouTube'a ve kayıtlara dokunmaz). 28 Ara: süre sınırını aşan Reels için.
+name: Instagram paketini yeniden üret
+on:
+  workflow_dispatch:
+    inputs:
+      date: { description: "Tarih (YYYY-AA-GG)", required: true }
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ig-yeniden
+  cancel-in-progress: false
+jobs:
+  ig:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+      - name: İçeriği üret (kayıt tutmadan)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+        run: python -m quiz.build_day --date ${{ inputs.date }} --no-record
+      - name: Reels sürelerini denetle
+        run: |
+          for f in out/${{ inputs.date }}/*_reel*.mp4; do d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); echo "$f $d"; done
+      - name: Instagram paketini sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-${{ inputs.date }}
+          retention-days: 4
+          path: |
+            out/${{ inputs.date }}/manifest.json
+            out/${{ inputs.date }}/*_set.json
+            out/${{ inputs.date }}/*_reel*.mp4
+            out/${{ inputs.date }}/*.kapak_ms
+            out/${{ inputs.date }}/*_story*.mp4
+            out/${{ inputs.date }}/*_carousel/*.mp4
