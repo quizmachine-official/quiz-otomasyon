@@ -29,7 +29,6 @@
  ],
  "thumb_top": "OYUN TESTİ",
  "thumb_badge": "EFSANE OYUNLAR",
- "thumb_img": "D-pad",
  "reel_caption": "Gerçek oyuncu musun? Cevabını yorumlara yaz 🎮 #quiz #oyun #videooyunları #nostalji",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🎮 #quiz #mario #tetris #oyun",
  "questions": [
@@ -502,13 +501,11 @@
   26
  ],
  "story_pick": 0,
- "thumb_q": 30,
- "thumb_style": "kart",
- "thumb_dosya": "D-Pad of an Xbox One controller.jpg",
- "thumb_img_onay": true,
+ "thumb_q": 23,
+ "thumb_style": "buyutec",
  "thumb_hook": [
-  "HİLE KODUNU",
-  "BİLİR MİSİN?"
+  "EFSANE",
+  "NOSTALJİ!"
  ],
  "imkansiz_q": 28
 }
