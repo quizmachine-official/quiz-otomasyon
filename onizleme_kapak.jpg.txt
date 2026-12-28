@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 9
+kapak görseli (thumb_img): Afghanistan's Grand Canyon.jpg — USAID (Public domain)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/b2571d922525.jpg
