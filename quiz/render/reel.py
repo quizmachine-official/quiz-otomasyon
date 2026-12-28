@@ -193,7 +193,7 @@ def draw(kind, t, S, T, kw, n):
         if kind == "hook": return V.frame_hook(t, S, T, n, MODE["level"])
         if kind == "end": return V.frame_end(t, S, T, len(S["questions"]), MODE["level"])
         return V.frame_q(t, S, T, S["questions"][kw["qi"]], kw["idx"], n, kw["final"], kw.get("R", 0.0),
-                         MODE["level"] or (S["questions"][kw["qi"]].get("lvl") if MODE.get("ladder") else None), T_ASK)
+                         MODE["level"] or ((S["questions"][kw["qi"]].get("_lad") or S["questions"][kw["qi"]].get("lvl")) if MODE.get("ladder") else None), T_ASK)
     if kind == "hook": return frame_hook(t, S, T, n)
     if kind == "end": return frame_end(t, S, T)
     R = kw.get("R", 0.0)
@@ -298,12 +298,14 @@ def render_level_ig(S, level, out, n=3, avoid=(), voice=None):
         S.pop("_ig", None)
 
 
-def ladder_picks(S, avoid=()):
-    """Her seviyeden en etkili görselli 1 soru (seviye Shorts'larında kullanılanlar hariç), kolaydan uzmana sırayla."""
+def ladder_picks(S, avoid=(), imp=None):
+    """Her seviyeden en etkili görselli 1 soru (seviye Shorts'larında kullanılanlar hariç), kolaydan uzmana sırayla;
+    imp verilirse 5. basamak İMKANSIZ soru (28 Ara, kullanıcı: Instagram kitlesi ayrı, kancayla çelişmez)."""
     out = []
     for lv in ("easy", "medium", "hard", "expert"):
-        c = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv and i not in avoid]
+        c = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv and i not in avoid and i != imp]
         if c: out.append(sorted(c, key=lambda i: (-img_score(S["questions"][i]), i))[0])
+    if imp is not None: out.append(imp)
     return out
 
 
@@ -327,8 +329,9 @@ def render_reel(S, picks, out, frames=False, voice=None):
         try:
             vo, vod = voice(S, picks, MODE["level"])
             while MODE.get("ladder") and len(picks) > 3 and sum(d for _, d, _ in scenes(S, picks, vod)) > IG_MAX_SEC:
-                picks = [p_ for p_ in picks if S["questions"][p_].get("lvl") != "medium"] if any(S["questions"][p_].get("lvl") == "medium" for p_ in picks) else picks[:-1]
-                S["_lad_lv"] = [S["questions"][p_]["lvl"] for p_ in picks]; S["_n_pick"] = len(picks); vo, vod = voice(S, picks, MODE["level"])
+                drop = next((p_ for lv_ in ("medium", "hard", "easy") for p_ in picks if S["questions"][p_].get("_lad") == lv_), None)
+                picks = [p_ for p_ in picks if p_ != drop] if drop is not None else picks[:-1]
+                S["_lad_lv"] = [S["questions"][p_].get("_lad") or S["questions"][p_]["lvl"] for p_ in picks]; S["_n_pick"] = len(picks); vo, vod = voice(S, picks, MODE["level"])
                 print(f"[reel] merdiven uzun, {len(picks)} basamağa indirildi")
             if not MODE["level"] and not MODE.get("ladder") and sum(d for _, d, _ in scenes(S, picks, vod)) > IG_MAX_SEC:
                 print("[reel] sesli Reel çok uzun, seslendirmesiz 4 soruyla üretiliyor"); vo = vod = None; picks = orig_picks

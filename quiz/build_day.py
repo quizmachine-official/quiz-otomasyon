@@ -289,9 +289,13 @@ def render_all(S, day, outdir, row, log=log):
         except Exception: pass
         lvp = {sh["level"]: reel.best_picks(S, sh["level"], 3, base) for sh in ch["youtube"].get("shorts", [])}
         used = set(base).union(*lvp.values()) if lvp else set(base)
-        lp = reel.ladder_picks(S, used)
+        imp = None
+        try: imp = quiz_long.pick_impossible(dict(S, questions=[dict(q, lvl="_x") if k == b else q for k, q in enumerate(S["questions"])]))
+        except Exception: pass
+        lp = reel.ladder_picks(S, used, imp)
         if len(lp) >= 3:
-            m["reel_picks"] = lp; S["_short_picks"] = lvp; S["_lad_lv"] = [S["questions"][i]["lvl"] for i in lp]
+            for i in lp: S["questions"][i]["_lad"] = "impossible" if i == imp else S["questions"][i]["lvl"]
+            m["reel_picks"] = lp; S["_short_picks"] = lvp; S["_lad_lv"] = [S["questions"][i]["_lad"] for i in lp]
         else: ladder = False
     if not (reuse and os.path.exists(p("reel.mp4"))):
         (reel.render_ladder if ladder else reel.render_reel)(S, m["reel_picks"], p("reel.mp4"), voice=voice)

@@ -17,15 +17,18 @@ b = quiz_long.pick_bonus(S)
 if b is not None: base.add(b)
 base.add(quiz_long.pick_impossible(S))
 lvp = {sh["level"]: reel.best_picks(S, sh["level"], 3, base) for sh in ch["youtube"]["shorts"]}
-lp = reel.ladder_picks(S, base.union(*lvp.values()))
-S["meta"]["reel_picks"] = lp; S["_short_picks"] = lvp; S["_lad_lv"] = [S["questions"][i]["lvl"] for i in lp]
+imp = quiz_long.pick_impossible(S)
+lp = reel.ladder_picks(S, base.union(*lvp.values()), imp)
+for i in lp: S["questions"][i]["_lad"] = "impossible" if i == imp else S["questions"][i]["lvl"]
+S["meta"]["reel_picks"] = lp; S["_short_picks"] = lvp; S["_lad_lv"] = [S["questions"][i]["_lad"] for i in lp]
 lv = list(lvp)[0]; av = sorted(B.short_avoid(S))
 
 def dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
 reel.render_ladder(S, lp, os.path.join(out, "1_merdiven_instagram.mp4"), voice=voice)
 reel.render_level_ig(S, lv, os.path.join(out, f"2_seviye_instagram_{lv}.mp4"), avoid=av, voice=voice)
 reel.render_level_short(S, lv, os.path.join(out, f"3_seviye_youtube_shorts_{lv}.mp4"), avoid=av, voice=voice)
-q0 = max(lp, key=lambda i: reel.img_score(S["questions"][i]))
+lp = S.get("_final_picks") or lp
+q0 = max(lp, key=lambda i: reel.cover_score(S["questions"][i]))
 ig_cover.make(S, q0, S["questions"][q0]["lvl"], os.path.join(out, "kapak_merdiven.jpg"), "tr", n=len(lp), badge=__import__("reel_v3").lad_title(S, None))
 ig_cover.make(S, lvp[lv][0], lv, os.path.join(out, f"kapak_seviye_{lv}.jpg"), "tr")
 for f in sorted(os.listdir(out)):
