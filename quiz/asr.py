@@ -25,7 +25,9 @@ def _low(s, lang):
     if lang == "tr": s = s.replace("I", "ı").replace("İ", "i")
     s = s.lower().replace("’", "'")
     s = re.sub(r"'[a-zçğıöşü]+", "", s)          # kesme işaretli ekler: Listemetre'de → listemetre
-    return re.sub(r"[^\w\s]", " ", s).split()
+    s = re.sub(r"[^\w\s]", " ", s).replace("virgül beş", "buçuk")
+    if lang == "tr": s = s.replace("ch", "ç").replace("sh", "ş").replace("w", "v").replace("x", "ks")   # Whisper yabancı yazım → Türkçe
+    return s.split()
 
 
 def words(text, lang):
@@ -76,7 +78,19 @@ def check(audio, sr, refs, lang):
     edge = [w for w in (rw[0], rw[-1]) if w in bad and len(w) >= 3]
     if edge: score = min(score, 0.5)
     if len(hyp) > 1.5 * len(rw) + 3: score = min(score, 0.4); bad = bad + ["<tekrar>"]
+    if hyp[:2] in (["türkçe", "oku"], ["read", "this"]) or any(w in hyp for w in ("telaffuzla", "talimat", "abartısız", "host")):
+        score = 0.0; bad = bad + ["<talimat okundu>"]
+    if score < OK: print(f"[asr] duyulan: {' '.join(hyp)[:160]}")
     return score, bad
+
+
+def transcribe(audio, sr, lang):
+    m = _model()
+    x = np.asarray(audio, np.float32)
+    t = np.arange(int(len(x) * 16000 / sr)) / 16000
+    x = np.interp(t, np.arange(len(x)) / sr, x).astype(np.float32)
+    segs, _ = m.transcribe(x, language=lang[:2], beam_size=5, condition_on_previous_text=False, word_timestamps=True)
+    return [(w.start, w.end, w.word) for s in segs for w in s.words]
 
 
 OK = 0.92   # bu puanın altı yeniden üretilir
