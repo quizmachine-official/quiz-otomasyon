@@ -377,13 +377,23 @@ def render_reel(S, picks, out, frames=False, voice=None):
     tmp = out + ".v.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+    XF = 0.4; prev_sc = None   # 28 Ara kullanıcı: sahneler arası yumuşak geçiş
     for kind, dur, kw in sc:
+        pf = None
+        if prev_sc is not None:
+            try: pf = np.asarray(draw(prev_sc[0], max(0.0, prev_sc[1] - 1.0 / FPS), S, T, prev_sc[2], n).convert("RGB"), np.float32)
+            except Exception as e: print("[geçiş]", e)
+        prev_sc = (kind, dur, kw)
         wins = [] if (S.get("_v3") and kind in ("hook", "end")) else static_window(kind, dur, kw)
         if S.get("_v3") and kind == "q" and not (S["questions"][kw["qi"]].get("_img") and not S["questions"][kw["qi"]].get("_ph")):
             wins = [w for w in wins if w[0] > kw.get("R", 0.0)]   # maskot süzülürken önbellek yok
         cache = {}
         for f in range(int(round(dur * FPS))):
             t = f / FPS
+            if pf is not None and t < XF:
+                a_ = t / XF; a_ = a_ * a_ * (3 - 2 * a_)
+                cur = np.asarray(draw(kind, t, S, T, kw, n).convert("RGB"), np.float32)
+                p.stdin.write((cur * a_ + pf * (1 - a_)).astype(np.uint8).tobytes()); continue
             w = next((i for i, (a, b) in enumerate(wins) if a <= t < b), None)
             if w is not None and w in cache:
                 p.stdin.write(cache[w]); continue

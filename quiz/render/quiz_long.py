@@ -1171,8 +1171,12 @@ def draw(kind, t, S, kw):
     if kind == "fact": return frame_fact(t, S, kw["qi"], kw.get("dur"))
     return frame_outro(t, S)
 
+XFADE = 0.5   # 28 Ara kullanıcı: sahneler arası yumuşak geçiş (önceki sahnenin son karesinden çözülme; süreler değişmez)
+
+
 def render_scene(args):
-    idx, kind, dur, kw, S, outdir = args
+    idx, kind, dur, kw, S, outdir = args[:6]
+    prev = args[6] if len(args) > 6 else None
     init(S.get("bg_motif"), S.get("_v3"))
     path = os.path.join(outdir, f"s{idx:03d}.mp4"); tmp = path + ".tmp.mp4"
     n = int(round(dur * FPS))
@@ -1181,8 +1185,16 @@ def render_scene(args):
                           "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
     kw_w = dict(kw, _v3=S.get("_v3"), _ph=(S["questions"][kw["qi"]].get("_ph") if kind == "question" else None))
     wins = static_window(kind, dur, kw_w); cache = {}
+    pf = None
+    if prev is not None:
+        try: pf = np.asarray(draw(prev[0], max(0.0, prev[1] - 1.0 / FPS), S, prev[2]).convert("RGB"), np.float32)
+        except Exception as e: print("[geçiş]", e)
     for f in range(n):
         t = f / FPS
+        if pf is not None and t < XFADE:
+            a_ = t / XFADE; a_ = a_ * a_ * (3 - 2 * a_)
+            cur = np.asarray(draw(kind, t, S, kw).convert("RGB"), np.float32)
+            p.stdin.write((cur * a_ + pf * (1 - a_)).astype(np.uint8).tobytes()); continue
         w = next((i for i, (a, b) in enumerate(wins) if a <= t < b), None)
         if w is not None and w in cache:
             p.stdin.write(cache[w]); continue
@@ -1335,7 +1347,7 @@ def render_video(S, out, workers=None, vo=None):
     import shutil
     scenes = timeline(S); set_chapters(S, scenes)
     work = os.path.splitext(out)[0] + "_parts"; os.makedirs(work, exist_ok=True)
-    jobs = [(i, k, d, kw, S, work) for i, (k, d, kw) in enumerate(scenes)]
+    jobs = [(i, k, d, kw, S, work, scenes[i - 1] if i else None) for i, (k, d, kw) in enumerate(scenes)]
     with Pool(workers or min(len(jobs), os.cpu_count() or 2)) as pool:
         parts = pool.map(render_scene, jobs)
     with open(os.path.join(work, "list.txt"), "w") as f:
