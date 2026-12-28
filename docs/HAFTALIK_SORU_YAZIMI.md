@@ -32,9 +32,8 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
    - Uzunluk: soru ≤ 80 karakter, şık ≤ 26, açıklama (why) ≤ 85, bilgi kartı (fact) ≤ 105.
    - Az bilinen ad kuralı (26 Ara 2026, izleyici yorumu üzerine): Türk izleyicinin okulda farklı adla öğrendiği ya da yeni kabul edilen adlar şıkta tek başına kullanılmaz. Şıkta Türkiye'de en bilinen adı kullan (≤26 karaktere sığıyorsa diğerini parantezle ekle), diğer adı `why` açıklamasında ver. Örnek: şık "Antarktika Okyanusu", why "Güney Okyanusu olarak da bilinir; 2021'de 5. okyanus kabul edildi." Diğer örnekler: Myanmar (Burma), Eswatini (Svaziland), Çekya (Çek Cumhuriyeti), Türkiye'nin eski/yeni il-ilçe adları, yeni gezegen/cüce gezegen sınıflamaları. İngilizce setlerde de aynı mantık (ör. "Southern (Antarctic) Ocean").
    - Soru sayısı ve dağılım (28 Ara 2026, kullanıcı kararı; yeni yazılan tüm setler):
-     - **Normal konular 30 soru:** 7 kolay + 7 orta + 7 zor + 7 uzman + 1 İMKANSIZ + 1 BONUS.
-     - **81 İl, Ülkeler, Topluluklar ve ünlü serileri (Oyuncular, Sporcular, Şarkıcılar, Bilim İnsanları, Tarihî Şahsiyetler,
-       Yazarlar ve Şairler) 18 soru:** 4 kolay + 4 orta + 4 zor + 2 uzman + 1 İMKANSIZ + 1 BONUS.
+     - **TÜM uzun videolar 20 soru** (28 Ara 2026, kullanıcı: "izleyiciyi sıkmamak gerek"; ~5,5 dk): 6 kolay + 5 orta + 4 zor +
+       3 uzman + 1 İMKANSIZ + 1 BONUS. 12:00 ve 20:00, ünlü serileri, 81 İl, Ülkeler, Topluluklar, Futbol/Spor Günü dahil.
      - Sıra: kolaylar, ortalar, zorlar, uzmanlar, sonra İMKANSIZ, en sonda BONUS (`lvl`: easy/medium/hard/expert/impossible).
      - **İMKANSIZ:** ayrı bir soru, `"lvl": "impossible"`. Setin en zor sorusu olmalı (uzmanlardan da zor) ama yine de merak
        uyandırmalı; kanca açılışında gösterilir. `imkansiz_q` alanına gerek yok.
@@ -44,9 +43,9 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
        olaydan değişebilecek bir şey olmamalı; `fact` alanına cevabın kısa ve ilginç açıklamasını yaz (yorumda kullanılır).
      - İMKANSIZ ve BONUS soru: `thumb_q`, `reel_picks`, `carousel_picks`, `story_pick` olarak SEÇİLMEZ (sistem de Shorts/Reels'ten çıkarır).
      - İngilizce (EN) setler şimdilik eski düzende kalır (İMKANSIZ/BONUS yok; 30 soru 10/10/6/4, seri 20 soru 7/6/4/3).
-     - 18 soruluk setlerde Q-Bot yorumu 4-6 soruda, bilgi kartı tam 3 tane; reel_picks/carousel_picks 0-17 arası.
-   - (30 soruluk setlerde) Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
-   - (30 soruluk setlerde) tam 4 soruda `fact` (bilgi kartı).
+     - Q-Bot yorumu 4-6 soruda, bilgi kartı tam 3 tane (İMKANSIZ ve BONUS hariç sorularda); reel_picks/carousel_picks 0-19 arası.
+   - (EN 30 soruluk setlerde) Q-Bot yorumu sadece 5-8 soruda (bubble_ask ve/veya bubble_reveal), esprili ve o soruya özel. İlk ve son soruda olsun.
+   - (EN 30 soruluk setlerde) tam 4 soruda `fact` (bilgi kartı).
    - Görseller (kullanıcı isteği; 24 Ara: ALAKASIZ GÖRSEL KESİNLİKLE YOK): her soruya `img` alanı ekle: Vikipedi'de
      (İngilizce) kendi maddesi olan, 2-5 kelimelik, TEK ANLAMLI İngilizce arama ifadesi. **Fotoğraf cevap gelene kadar
      bulanık gizlenir; bu yüzden görsel doğrudan CEVABI ya da sorunun asıl konusunu göstermeli** (ör. Tulpar → "Tulpar
@@ -97,7 +96,7 @@ düşünülür, aynı konu iki hafta içinde tekrar etmez. `calendar_b.csv` sat�
 **Sabit seri günleri (kullanıcı isteği, 24 Ara güncellemesi; ana video 20:00):** Pazartesi **Ünlüler** — bir hafta
 Şarkıcılar, bir hafta Oyuncular (dönüşümlü; 28 Ara Oyuncular, 4 Oca Şarkıcılar, 11 Oca Oyuncular…) · Salı 81 İl ·
 Çarşamba Ülkeler · Perşembe Sporcular · Cuma dönüşümlü seri (bir hafta Bilim İnsanları, bir hafta Tarihî Şahsiyetler,
-bir hafta Yazarlar ve Şairler, sonra baştan) · **Cumartesi Karışık** (30 soru, serbest genel kültür konusu; seri yok) ·
+bir hafta Yazarlar ve Şairler, sonra baştan) · **Cumartesi Karışık** (TR 20 soru, serbest genel kültür konusu; seri yok) ·
 **Pazar Futbol Günü** (20:00) ve **Spor Günü** (pazar 12:00).
 
 **12:00 ikinci video = oyun formatları (kullanıcı isteği, 24 Ara):** Pazartesi 🎡 Harf Çarkı · Salı 🚩 Bayrak & Silüet ·
@@ -133,7 +132,7 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
 - **Bu Ülkeleri Duydun mu?** (ayda 1): listede OLMAYAN küçük ve az bilinen ülkelerden 8-10 tanesi tek bölümde
   (her ülkeye 3-4 soru). Tema: "Bu Ülkeleri Duydun mu? #N: Dünyanın En Az Bilinen Ülkeleri"; İngilizcede
   "Have You Heard of These Countries? #N". Daha önceki bölümlerde işlenen ülkeleri tekrar etme.
-- **Futbol Günü** (her pazar 20:00, 30 soru, kullanıcı isteği; eski "Takımlar Serisi"nin yerini aldı): Süper Lig
+- **Futbol Günü** (her pazar 20:00, TR 20 soru, kullanıcı isteği; eski "Takımlar Serisi"nin yerini aldı): Süper Lig
   ağırlıklı (yaklaşık %60), kalanı Premier League, La Liga, Serie A, Bundesliga, Şampiyonlar Ligi, milli takımlar.
   Her bölümün bir vurgusu olsun ve dönüşümlü gitsin: karışık Süper Lig · şampiyonlar ve efsaneler · "bu futbolcu hangi
   takımda oynadı/oynamadı" · milli takımlar ve turnuvalar · derbiler, stadyumlar, rekorlar. Soru tipleri: hangi
@@ -143,7 +142,7 @@ büyük?"), atasözleri/deyimler, şehirler. En kötüleri: olimpiyatlar, hayvan
   Aktif futbolcuların kulüp geçmişini "2026 sonuna kadar" diye tarihle. Rakip kulüplere laf atma, taraf tutma yok.
   Tema: "Futbol Günü #N: vurgu"; başlık "Futbol Testi #N: ... | Futbol Günü". İngilizcede "Football Sunday #N"
   (Premier League ağırlıklı). Oynatma listesi "Futbol Günü" / "Football Sunday".
-- **Spor Günü** (her pazar 12:00, 30 soru): futbol dışındaki tüm spor dalları karışık ya da bir iki dal ağırlıklı
+- **Spor Günü** (her pazar 12:00, TR 20 soru): futbol dışındaki tüm spor dalları karışık ya da bir iki dal ağırlıklı
   (basketbol, voleybol, tenis, F1, güreş, halter, atletizm, yüzme, olimpiyatlar, Türk sporcuların başarıları).
   Tema: "Spor Günü #N: vurgu"; İngilizcede "Sports Sunday #N". Oynatma listesi "Spor Günü" / "Sports Sunday".
 - **Topluluklar Serisi** (iki haftada 1): halklar ve topluluklar (ör. Yörükler, Türk dünyası halkları; İngilizcede
