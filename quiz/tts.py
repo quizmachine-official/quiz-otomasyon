@@ -136,12 +136,22 @@ def speak(text, lang, role="host"):
     if lang == "tr": text = rakamlari_oku(text)
     g, c = VOICES[lang][role]
     if os.environ.get("GEMINI_TTS_KEY") and month_spend() < MONTHLY_CAP_USD:
+        best = None
         for attempt in range(5):  # kota (429) geçicidir: sesler karışmasın diye Chirp'e geçmeden önce sabırla bekle
             try:
-                return _gemini(text, lang, g)
+                x = _gemini(text, lang, g)
+                # 28 Ara: Gemini TTS ara sıra cümleyi iki kez okuyor ("3 soru geliyor" tekrarı). Süre metne göre çok
+                # uzunsa (beklenenin ~1,7 katı) yeniden üretilir; 3 denemede düzelmezse en kısa olan kullanılır.
+                exp = len(text) / 13.0 + 0.6
+                if len(x) / SR <= 1.7 * exp + 0.5 or attempt >= 2:
+                    return x if best is None or len(x) <= len(best) else best
+                print(f"[tts] uzun ses ({len(x) / SR:.1f} sn, beklenen ~{exp:.1f}), tekrar okuma şüphesi: yeniden üretiliyor")
+                best = x if best is None or len(x) < len(best) else best
+                continue
             except Exception as e:
                 err = e
                 import time; time.sleep((10, 20, 40, 60, 0)[attempt] if "429" in str(e) else 3 + attempt * 5)
+        if best is not None: return best
         print(f"[tts] Gemini hatası, Chirp'e geçiliyor: {err!s:.150}")
         _record("chirp", fallbacks=1)
     return _chirp(text, lang, c)
