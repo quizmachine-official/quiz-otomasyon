@@ -115,8 +115,16 @@ def transcribe(audio, sr, lang):
     x = np.asarray(audio, np.float32)
     t = np.arange(int(len(x) * 16000 / sr)) / 16000
     x = np.interp(t, np.arange(len(x)) / sr, x).astype(np.float32)
-    segs, _ = m.transcribe(x, language=lang[:2], beam_size=5, condition_on_previous_text=False, word_timestamps=True)
-    return [(w.start, w.end, w.word) for s in segs for w in s.words]
+    out, off = [], 0
+    for _ in range(4):   # Whisper erken durursa kalan sesi de çöz
+        segs, _ = m.transcribe(x[off:], language=lang[:2], beam_size=5, condition_on_previous_text=False, word_timestamps=True)
+        ws = [w for sg in segs for w in (sg.words or [])]
+        out += [(off / 16000 + w.start, off / 16000 + w.end, w.word) for w in ws]
+        if not ws: break
+        end = off + int((ws[-1].end + 0.15) * 16000); rest = x[end:]
+        if len(rest) < 8000 or float(np.sqrt(np.mean(rest ** 2))) < 0.01: break
+        off = end
+    return out
 
 
 OK = 0.92   # bu puanın altı yeniden üretilir
