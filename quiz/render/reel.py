@@ -284,7 +284,8 @@ def render_ladder(S, picks, out, frames=False, voice=None):
     """Merdiven Reels'i (28 Ara): her seviyeden 1 soru, kolaydan uzmana; son basamak açık uçlu (cevabı uzun videoda)."""
     global T_ASK
     MODE["ladder"] = True; S["_ladder"] = True; S["_ig"] = True   # merdiven yalnız Instagram'da
-    S["_fast"] = True; old = T_ASK; T_ASK = 3.5   # hızlı mod (28 Ara): spiker soruyu okumaz, izleyici okur; 46 sn sınırına 5 basamak sığar
+    old = T_ASK
+    if FAST_LADDER: S["_fast"] = True; T_ASK = 3.5   # hızlı mod (denendi, kapalı): spiker soruyu okumaz
     try:
         return render_reel(S, picks, out, frames=frames, voice=voice)
     finally:
@@ -301,14 +302,23 @@ def render_level_ig(S, level, out, n=3, avoid=(), voice=None):
         S.pop("_ig", None)
 
 
+FAST_LADDER = False
+LADDER_LEVELS = ("easy", "hard")   # 28 Ara kullanıcı: merdiven 3 soru, normal mod -> kolay, zor, İMKANSIZ (46 sn sınırı)
+
+
 def ladder_picks(S, avoid=(), imp=None):
     """Her seviyeden en etkili görselli 1 soru (seviye Shorts'larında kullanılanlar hariç), kolaydan uzmana sırayla;
     imp verilirse 5. basamak İMKANSIZ soru (28 Ara, kullanıcı: Instagram kitlesi ayrı, kancayla çelişmez)."""
     out = []
-    for lv in ("easy", "medium", "hard", "expert"):
-        c = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv and i not in avoid and i != imp]
-        if c: out.append(sorted(c, key=lambda i: (-img_score(S["questions"][i]), i))[0])
+    alt = {"easy": ("easy", "medium"), "hard": ("hard", "expert", "medium")}
+    for lv in LADDER_LEVELS:
+        for lv2 in alt.get(lv, (lv,)):   # o seviyede boş soru kalmadıysa yakın seviyeden
+            c = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv2 and i not in avoid and i != imp and i not in out]
+            if c: out.append(sorted(c, key=lambda i: (-img_score(S["questions"][i]), i))[0]); break
     if imp is not None: out.append(imp)
+    else:
+        c = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == "expert" and i not in avoid and i not in out]
+        if c: out.append(sorted(c, key=lambda i: (-img_score(S["questions"][i]), i))[0])
     return out
 
 
