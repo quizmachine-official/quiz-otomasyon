@@ -46,7 +46,9 @@
    "lvl": "easy",
    "img": "Darul Aman Palace",
    "bubble_ask": "Our first country, first question!",
-   "bubble_reveal": "Off to a flying start!"
+   "bubble_reveal": "Off to a flying start!",
+   "img_onay": true,
+   "img_dosya": "Darulaman palace.jpg"
   },
   {
    "q": "The Afghan Hound dog breed is best known for what?",
@@ -59,7 +61,11 @@
    "a": 1,
    "why": "It was bred for hunting in cold mountains.",
    "lvl": "easy",
-   "img": "Afghan Hound"
+   "img": "Afghan Hound",
+   "img_ara": [
+    "Afghan Hound dog",
+    "Afghan hound show"
+   ]
   },
   {
    "q": "Which of these countries borders Afghanistan?",
@@ -73,9 +79,8 @@
    "why": "Iran lies along Afghanistan's western border.",
    "lvl": "easy",
    "img": "Azadi Tower",
-   "img_ara": [
-    "Azadi Tower Tehran"
-   ]
+   "img_onay": true,
+   "img_dosya": "Azadi Tower (29358497718).jpg"
   },
   {
    "q": "Which mountain range dominates central Afghanistan?",
@@ -88,7 +93,9 @@
    "a": 2,
    "why": "The Hindu Kush runs across the middle of the country.",
    "lvl": "easy",
-   "img": "Hindu Kush"
+   "img": "Hindu Kush",
+   "img_onay": true,
+   "img_dosya": "Hindu Kush mountains (30357238428).jpg"
   },
   {
    "q": "The city of Kandahar is famous for which fruit?",
@@ -101,7 +108,9 @@
    "a": 0,
    "why": "Kandahar pomegranates are prized for their size and juice.",
    "lvl": "easy",
-   "img": "Pomegranate"
+   "img": "Pomegranate",
+   "img_onay": true,
+   "img_dosya": "Pomegranate Juice (2019).jpg"
   },
   {
    "q": "What is the currency of Afghanistan?",
@@ -114,7 +123,7 @@
    "a": 1,
    "why": "The afghani is the national currency.",
    "lvl": "easy",
-   "img": "Afghan afghani"
+   "konu_yok": true
   },
   {
    "q": "Kabuli palaw, the national dish, is mainly based on what?",
@@ -128,7 +137,9 @@
    "why": "It is rice with lamb, carrots and raisins.",
    "lvl": "easy",
    "img": "Kabuli palaw",
-   "bubble_reveal": "Rice to meet you!"
+   "bubble_reveal": "Rice to meet you!",
+   "img_onay": true,
+   "img_dosya": "Urazmat-Plov.jpg"
   },
   {
    "q": "Which deep-blue stone has been mined in Badakhshan for thousands of years?",
@@ -142,7 +153,9 @@
    "why": "Badakhshan's lapis mines are among the oldest on Earth.",
    "lvl": "medium",
    "img": "Lapis lazuli",
-   "fact": "Lapis from Badakhshan reached ancient Egypt and Mesopotamia thousands of years ago."
+   "fact": "Lapis from Badakhshan reached ancient Egypt and Mesopotamia thousands of years ago.",
+   "img_onay": true,
+   "img_dosya": "Lapis-lazuli hg.jpg"
   },
   {
    "q": "The historic Khyber Pass links Afghanistan with which country?",
@@ -155,7 +168,10 @@
    "a": 1,
    "why": "The pass lies on the road from Kabul to Peshawar.",
    "lvl": "medium",
-   "img": "Khyber Pass"
+   "img": "Khyber Pass",
+   "img_onay": true,
+   "img_dosya": "KhyberPassPakistan.jpg",
+   "img_acik": true
   },
   {
    "q": "Babur, buried in Kabul's Bagh-e Babur, founded which empire?",
@@ -168,7 +184,10 @@
    "a": 2,
    "why": "Babur founded the Mughal Empire in India in 1526.",
    "lvl": "medium",
-   "img": "Gardens of Babur"
+   "img": "Gardens of Babur",
+   "img_onay": true,
+   "img_dosya": "Garden of Babur By Dani.jpg",
+   "img_acik": true
   },
   {
    "q": "Band-e Amir, famous for turquoise lakes, became what in 2009?",
@@ -181,7 +200,10 @@
    "a": 1,
    "why": "It became Afghanistan's first national park.",
    "lvl": "medium",
-   "img": "Band-e Amir National Park"
+   "img": "Band-e Amir National Park",
+   "img_onay": true,
+   "img_dosya": "Afghanistan's Grand Canyon.jpg",
+   "img_acik": true
   },
   {
    "q": "Ancient Greeks knew the Amu Darya river by which name?",
@@ -194,7 +216,10 @@
    "a": 0,
    "why": "The Jaxartes was the Greek name for the Syr Darya.",
    "lvl": "medium",
-   "img": "Amu Darya"
+   "img": "Amu Darya",
+   "img_onay": true,
+   "img_dosya": "Amudarya by Nukus, Uzbekistan (Амударья рядом города Нукус).jpg",
+   "img_acik": true
   },
   {
    "q": "In Afghan cuisine, what are 'mantu'?",
@@ -207,7 +232,11 @@
    "a": 0,
    "why": "Mantu are meat-filled dumplings topped with yogurt.",
    "lvl": "medium",
-   "img": "Manti (food)"
+   "img": "Manti (food)",
+   "img_ara": [
+    "Afghan mantu",
+    "Mantu dumplings yogurt"
+   ]
   },
   {
    "q": "Which dynasty built the 65-metre Minaret of Jam?",
@@ -221,7 +250,11 @@
    "why": "It was built in the 12th century under the Ghurids.",
    "lvl": "hard",
    "img": "Minaret of Jam",
-   "bubble_ask": "Climbing higher, like the minaret!"
+   "bubble_ask": "Climbing higher, like the minaret!",
+   "img_ara": [
+    "Minaret of Jam Afghanistan",
+    "Jam minaret Ghor"
+   ]
   },
   {
    "q": "In 1747, who founded the empire seen as the start of modern Afghanistan?",
@@ -234,7 +267,11 @@
    "a": 1,
    "why": "He founded the Durrani Empire, centred on Kandahar.",
    "lvl": "hard",
-   "img": "Mausoleum of Ahmad Shah Durrani"
+   "img": "Mausoleum of Ahmad Shah Durrani",
+   "img_ara": [
+    "Ahmad Shah Durrani Mausoleum Kandahar",
+    "Mausoleum of Ahmad Shah Baba"
+   ]
   },
   {
    "q": "Which great poet and patron of the Timurid era was born in Herat in 1441?",
@@ -247,7 +284,10 @@
    "a": 2,
    "why": "Nava'i wrote mainly in Chagatai Turkic and lived in Herat.",
    "lvl": "hard",
-   "img": "Herat Citadel"
+   "img": "Herat Citadel",
+   "img_onay": true,
+   "img_dosya": "View of Herat Citadel from atop the premises.jpg",
+   "img_acik": true
   },
   {
    "q": "Which Afghan city was the capital of Sultan Mahmud's empire around 1000 AD?",
@@ -261,7 +301,9 @@
    "why": "Ghazni was the capital of the Ghaznavid Empire.",
    "lvl": "hard",
    "img": "Minarets of Ghazni",
-   "fact": "Under Mahmud of Ghazni (998–1030), Ghazni became a major centre of art and learning."
+   "fact": "Under Mahmud of Ghazni (998–1030), Ghazni became a major centre of art and learning.",
+   "img_onay": true,
+   "img_dosya": "Citadel of Ghazni, seen from Tapa Sardar.jpg"
   },
   {
    "q": "Which lute-like instrument is seen as Afghanistan's national instrument?",
@@ -274,7 +316,11 @@
    "a": 1,
    "why": "The rubab is called the 'lion of instruments'.",
    "lvl": "expert",
-   "img": "Rubab (instrument)"
+   "img": "Rubab (instrument)",
+   "img_ara": [
+    "Afghan rubab",
+    "Rubab lute"
+   ]
   },
   {
    "q": "The narrow Wakhan Corridor gives Afghanistan a border with which country?",
@@ -288,7 +334,10 @@
    "why": "Its eastern tip touches China.",
    "lvl": "expert",
    "img": "Wakhan Corridor",
-   "fact": "The Wakhan Corridor is only about 13 km wide at its narrowest point."
+   "fact": "The Wakhan Corridor is only about 13 km wide at its narrowest point.",
+   "img_onay": true,
+   "img_dosya": "Wakhan Langar.jpg",
+   "img_acik": true
   },
   {
    "q": "What is the highest mountain in Afghanistan?",
@@ -302,7 +351,11 @@
    "why": "Noshaq, about 7,492 m, sits on the border with Pakistan.",
    "lvl": "expert",
    "img": "Noshaq",
-   "bubble_reveal": "Summit reached!"
+   "bubble_reveal": "Summit reached!",
+   "img_ara": [
+    "Noshaq mountain",
+    "Noshaq peak Wakhan"
+   ]
   }
  ],
  "reel_picks": [
