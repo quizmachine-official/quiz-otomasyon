@@ -58,10 +58,24 @@
    "playlisted": true
   },
   "youtube:tr:video:2026-12-28T12:00:00+03:00": {
-   "id": "3E_B9OXydOg",
+   "id": "J_187xIDOHI",
    "channel": "tr",
    "slot": "b",
-   "at": "2026-12-27T22:14:39.510810+03:00",
+   "at": "2026-12-28T04:43:23.400405+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-28T14:00:00+03:00": {
+   "id": "3zaKwkgBckE",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-28T04:43:30.843237+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-28T16:00:00+03:00": {
+   "id": "LCOxj3A91Ts",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-28T04:43:37.108778+03:00",
    "playlisted": true
   }
  },
@@ -69,5 +83,8 @@
   "youtube:tr:short:2026-12-28T14:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
   "youtube:tr:short:2026-12-28T16:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
  ],
- "cancelled": false
+ "cancelled": false,
+ "replaced": {
+  "youtube:tr:video:2026-12-28T12:00:00+03:00": "3E_B9OXydOg"
+ }
 }
