@@ -24,13 +24,14 @@ S["meta"]["reel_picks"] = lp; S["_short_picks"] = lvp; S["_lad_lv"] = [S["questi
 lv = list(lvp)[0]; av = sorted(B.short_avoid(S))
 
 def dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
-reel.render_ladder(S, lp, os.path.join(out, "1_merdiven_instagram.mp4"), voice=voice)
-reel.render_level_ig(S, lv, os.path.join(out, f"2_seviye_instagram_{lv}.mp4"), avoid=av, voice=voice)
-reel.render_level_short(S, lv, os.path.join(out, f"3_seviye_youtube_shorts_{lv}.mp4"), avoid=av, voice=voice)
+reel.render_ladder(S, lp, os.path.join(out, "merdiven_hizli_mod.mp4"), voice=voice)
+if os.environ.get("SADECE") != "merdiven":
+    reel.render_level_ig(S, lv, os.path.join(out, f"2_seviye_instagram_{lv}.mp4"), avoid=av, voice=voice)
+    reel.render_level_short(S, lv, os.path.join(out, f"3_seviye_youtube_shorts_{lv}.mp4"), avoid=av, voice=voice)
 lp = S.get("_final_picks") or lp
 q0 = max(lp, key=lambda i: reel.cover_score(S["questions"][i]))
 ig_cover.make(S, q0, S["questions"][q0]["lvl"], os.path.join(out, "kapak_merdiven.jpg"), "tr", n=len(lp), badge=__import__("reel_v3").lad_title(S, None))
-ig_cover.make(S, lvp[lv][0], lv, os.path.join(out, f"kapak_seviye_{lv}.jpg"), "tr")
+if os.environ.get("SADECE") != "merdiven": ig_cover.make(S, lvp[lv][0], lv, os.path.join(out, f"kapak_seviye_{lv}.jpg"), "tr")
 for f in sorted(os.listdir(out)):
     if f.endswith(".mp4"): print(f, round(dur(os.path.join(out, f)), 1), "sn")
 print("merdiven:", [i + 1 for i in lp], "seviye", lv, [i + 1 for i in lvp[lv]])

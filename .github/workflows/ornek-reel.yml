@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       gun: {description: "set (2026-12-29 ya da 2026-12-29_b)", required: true, default: "2026-12-29_b"}
+      sadece: {description: "merdiven = yalnız merdiven", required: false, default: ""}
 permissions:
   contents: write
 jobs:
@@ -18,6 +19,7 @@ jobs:
         env:
           GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+          SADECE: ${{ inputs.sadece }}
       - name: Sonucu ornek-reel dalına koy
         run: |
           git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com

@@ -282,11 +282,14 @@ def best_picks(S, level, n=3, avoid=()):
 
 def render_ladder(S, picks, out, frames=False, voice=None):
     """Merdiven Reels'i (28 Ara): her seviyeden 1 soru, kolaydan uzmana; son basamak açık uçlu (cevabı uzun videoda)."""
+    global T_ASK
     MODE["ladder"] = True; S["_ladder"] = True; S["_ig"] = True   # merdiven yalnız Instagram'da
+    S["_fast"] = True; old = T_ASK; T_ASK = 3.5   # hızlı mod (28 Ara): spiker soruyu okumaz, izleyici okur; 46 sn sınırına 5 basamak sığar
     try:
         return render_reel(S, picks, out, frames=frames, voice=voice)
     finally:
-        MODE["ladder"] = False; S.pop("_ladder", None); S.pop("_ig", None)
+        MODE["ladder"] = False; T_ASK = old
+        for k in ("_ladder", "_ig", "_fast"): S.pop(k, None)
 
 
 def render_level_ig(S, level, out, n=3, avoid=(), voice=None):

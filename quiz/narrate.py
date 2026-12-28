@@ -12,13 +12,17 @@ SHORT = {
                end="{total} sorunun tamamı kanalda! Skorunu yorumlara yaz!",
                lad_hook="Kolaydan zora {n} basamak! Bakalım {w} kaç yapacaksın?",
                lad_end="{w} kaç yaptın? Yorumlara yaz! Testin tamamı YouTube kanalımızda.",
-               ig_end="{w} kaç yaptın? Skorunu yorumlara yaz, her gün yeni test için takip et!"),
+               ig_end="{w} kaç yaptın? Skorunu yorumlara yaz, her gün yeni test için takip et!",
+               fast_hook="Kolaydan imkansıza {n} basamak! Hazır mısın?", fast_end="{w} kaç yaptın? Yorumlara yaz, takip et!",
+               step={"easy": "Kolay!", "medium": "Orta!", "hard": "Zor!", "expert": "Uzman!", "impossible": "Ve İMKANSIZ!"}),
     "en": dict(hook_lv="{lv} level round! {n} questions coming up.", hook="{n} questions coming up! The last one is tough, ready?",
                ans="It's {o}!", fin="What's your answer? Drop it in the comments!", open="The answer is in the full quiz on YouTube! Drop your guess in the comments.",
                end="All {total} questions are on the channel! Drop your score in the comments!",
                lad_hook="{n} steps from easy to expert! How many will you get?",
                lad_end="How many out of {n}? Tell us in the comments! The full quiz is on our YouTube channel.",
-               ig_end="How many out of {n}? Drop your score in the comments, and follow for a new quiz every day!"),
+               ig_end="How many out of {n}? Drop your score in the comments, and follow for a new quiz every day!",
+               fast_hook="{n} steps, easy to impossible! Ready?", fast_end="How many out of {n}? Comment and follow!",
+               step={"easy": "Easy!", "medium": "Medium!", "hard": "Hard!", "expert": "Expert!", "impossible": "And IMPOSSIBLE!"}),
 }
 
 TXT = {
@@ -119,11 +123,12 @@ def short_script(S, picks, level=None):
     lv = (S.get("levels") or {}).get(level, level or "") if level else ""
     lad = S.get("_ladder")
     w = ({3: "üçte", 4: "dörtte", 5: "beşte"}.get(n, f"{n}'te") if lang == "tr" else "")
-    out.append(("h", "co", T["lad_hook"].format(n=n, w=w) if lad else T["hook_lv"].format(lv=lv.capitalize(), n=n) if level else T["hook"].format(n=n)))
+    fast = S.get("_fast")
+    out.append(("h", "co", T["fast_hook"].format(n=n) if fast else T["lad_hook"].format(n=n, w=w) if lad else T["hook_lv"].format(lv=lv.capitalize(), n=n) if level else T["hook"].format(n=n)))
     for j, qi in enumerate(picks):
         q = S["questions"][qi]
         # Shorts ve Reel kısa ve hızlı olsun: şıklar ekranda, sadece soru okunur
-        out.append((f"q{j}", "host", q["q"]))
+        out.append((f"q{j}", "host", T["step"].get(q.get("_lad") or q.get("lvl"), "") if fast else q["q"]))
         final = (j == n - 1)
         ig = S.get("_ig")
         if final and ig: txt = T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])
@@ -131,7 +136,8 @@ def short_script(S, picks, level=None):
         elif final: txt = T["fin"]
         else: txt = T["ans"].format(l=L[q["a"]], o=q["opts"][q["a"]])
         out.append((f"a{j}", "co", txt))
-    if S.get("_ig"): out.append(("end", "co", T["ig_end"].format(n=n, w=w[:1].upper() + w[1:])))
+    if fast: out.append(("end", "co", T["fast_end"].format(n=n, w=w[:1].upper() + w[1:])))
+    elif S.get("_ig"): out.append(("end", "co", T["ig_end"].format(n=n, w=w[:1].upper() + w[1:])))
     elif lad: out.append(("end", "co", T["lad_end"].format(n=n, w=w[:1].upper() + w[1:])))
     elif level:
         out.append(("end", "co", T["end"].format(total=len(S["questions"]))))
