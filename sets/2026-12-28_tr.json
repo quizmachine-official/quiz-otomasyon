@@ -339,10 +339,11 @@
    "a": 1,
    "why": "Filmde Kemal Sunal ile Metin Akpınar birlikte rol aldı.",
    "lvl": "expert",
-   "konu_img": "Cinema building",
-   "konu_dosya": "Ptuj, city cinema.jpg",
-   "konu_onay": true,
-   "konu_genel": true
+   "konu_img": "Film clapperboard",
+   "konu_alt": [
+    "Clapperboard slate cinema",
+    "35 mm film reel"
+   ]
   },
   {
    "q": "1989'da Ankara Film Festivali'nde hangi filmle ödül aldı?",
