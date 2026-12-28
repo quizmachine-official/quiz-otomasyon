@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 19
+kapak görseli (thumb_img): MisisBrücke.jpg — Klaus-Peter Simon (CC BY 3.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/daed5e6bc540.jpg
