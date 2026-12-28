@@ -8,7 +8,7 @@ voiceover:
 # Uzun video v2 formatı (kanca açılış, seviyeye göre süre, puan sistemi, tek İMKANSIZ soru). Kapatmak için langs: []
 long_v2:
   langs: [tr]
-  v3: false   # yeni şablon (tam ekran fotoğraf, lacivert, başlık yazı tipi) — kullanıcı onaylayınca true
+  v3: true   # yeni şablon (tam ekran fotoğraf, lacivert, başlık yazı tipi) — kullanıcı onaylayınca true
 
 models:
   generate: claude-sonnet-5-5     # soruları yazan model
