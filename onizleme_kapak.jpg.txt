@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 24
+kapak görseli (thumb_img): Fliperama.jpg — Andrevruas (CC BY-SA 3.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/241f197f060c.jpg
