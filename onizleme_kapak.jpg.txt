@@ -1,0 +1,4 @@
+stil: buyutec  kapak sorusu: 23
+kapak görseli (thumb_img): YOK
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/fe49d16eb32d.jpg
