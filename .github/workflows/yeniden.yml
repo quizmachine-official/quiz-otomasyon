@@ -6,6 +6,7 @@ on:
       date: { description: "Tarih (YYYY-AA-GG)", required: true }
       slot: { description: "Yuva: boş = ana video, b = ikinci video", required: false, default: "" }
       langs: { description: "Diller (tr,en | tr | en)", required: false, default: "tr,en" }
+      kind: { description: "Yalnız bu tür: boş = hepsi, short = sadece Shorts (uzun video korunur)", required: false, default: "" }
 permissions:
   contents: write
 concurrency:
@@ -35,7 +36,7 @@ jobs:
           YT_REFRESH_TOKEN_TR: ${{ secrets.YT_REFRESH_TOKEN_TR }}
           YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
         run: |
-          python -m quiz.publish.runner --redo ${{ inputs.date }} --slot "${{ inputs.slot }}" --lang "$( [ "${{ inputs.langs }}" = "en" ] && echo en || ( [ "${{ inputs.langs }}" = "tr" ] && echo tr || echo "" ) )"
+          python -m quiz.publish.runner --redo ${{ inputs.date }} --slot "${{ inputs.slot }}" --lang "$( [ "${{ inputs.langs }}" = "en" ] && echo en || ( [ "${{ inputs.langs }}" = "tr" ] && echo tr || echo "" ) )" --kind "${{ inputs.kind }}"
           python -m quiz.publish.runner --youtube ${{ inputs.date }}
           python -c "import json;st=json.load(open('state/${{ inputs.date }}.json'));[print(k,v['id']) for k,v in st['done'].items() if k.startswith('youtube')];print('HATALAR:',st['errors'][-5:])"
       - name: Durumu kaydet
