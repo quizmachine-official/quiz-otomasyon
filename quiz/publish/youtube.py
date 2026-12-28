@@ -33,7 +33,7 @@ def upload(entry, log=print):
                     "categoryId": entry.get("category_id", "27"), "defaultLanguage": entry.get("language"),
                     "defaultAudioLanguage": entry.get("language")},
         "status": {"privacyStatus": "private", "publishAt": publish_at, "selfDeclaredMadeForKids": False,
-                   "containsSyntheticMedia": False},
+                   "containsSyntheticMedia": True},   # 28 Ara: gerçekçi yapay seslendirme -> "değiştirilmiş içerik" beyanı
     }
     if datetime.fromisoformat(entry["publish_at"]).astimezone(timezone.utc) < datetime.now(timezone.utc).replace(microsecond=0):
         body["status"].pop("publishAt"); body["status"]["privacyStatus"] = "public"  # saati geçmiş (yeniden yükleme): hemen yayınla

@@ -51,7 +51,11 @@ V2 = {
 
 def script_v2(S):
     """v2: kanca açılış; sunucu sadece soruyu okur, süre bitince sadece cevabı söyler."""
-    lang = S["lang"]; T = V2[lang]; out = [("intro", "co", T["hook"].format(n=len(S["questions"])))]
+    lang = S["lang"]; T = V2[lang]
+    try:
+        import quiz_long; hk = quiz_long.hook_variant(S)[2] if S.get("_v3") else T["hook"]
+    except Exception: hk = T["hook"]
+    out = [("intro", "co", hk)]
     # 28 Ara kullanıcı: "Kolaydan imkansıza…" cümlesi söylenirken kancadan sonraki sahneye (ilk bölüm) geçilmiş olsun
     out.append(("intro2", "co", T["hook2"].format(n=S.get("_n_total") or len(S["questions"]))))
     seen = set()

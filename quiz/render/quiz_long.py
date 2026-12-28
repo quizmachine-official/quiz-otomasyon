@@ -974,6 +974,22 @@ def _frame_question_v3(t, S, qi, R=0.0, TA=None):
     if shake != (0, 0): img = Image.fromarray(np.roll(np.asarray(img), shake, axis=(1, 0)))
     return img
 
+HOOK_VARIANTS = {   # 28 Ara: format çeşitliliği (her video aynı kancayla açılmasın); uydurma istatistik YOK
+    "tr": [("BU SORUYU ÇOK AZ KİŞİ BİLİYOR", "CEVABI EN SONDA!", "Bu soruyu çok az kişi biliyor. Cevabı en sonda!"),
+           ("BU SORU TAM 100 PUAN", "CEVABI EN SONDA!", "Bu soru tam yüz puan! Cevabını en sonda açıklıyoruz."),
+           ("İLK TAHMİNİN NE?", "AKLINDA TUT, CEVABI EN SONDA!", "İlk tahminin ne? Aklında tut, cevabı en sonda!"),
+           ("BUNU BİLEN ÇIKAR MI?", "CEVABI EN SONDA!", "Bunu bilen çıkar mı? Cevabı en sonda!"),
+           ("SONA KADAR DAYANABİLECEK MİSİN?", "BU SORU SENİ BEKLİYOR!", "Sona kadar dayanabilecek misin? Bu soru seni bekliyor!")],
+    "en": [("VERY FEW PEOPLE KNOW THIS", "ANSWER AT THE VERY END!", "Very few know this one! Answer at the very end."),
+           ("THIS ONE IS WORTH 100 POINTS", "ANSWER AT THE VERY END!", "This one is worth a hundred points! Answer at the very end."),
+           ("WHAT'S YOUR FIRST GUESS?", "HOLD IT, ANSWER AT THE END!", "What's your first guess? Hold on to it, the answer comes at the end!"),
+           ("CAN ANYONE GET THIS?", "ANSWER AT THE VERY END!", "Can anyone get this one? Answer at the very end!")]}
+
+def hook_variant(S):
+    import zlib
+    L = HOOK_VARIANTS[S.get("lang", "tr")]
+    return L[zlib.crc32(f'{S.get("theme", "")}|{S.get("title", "")}'.encode()) % len(L)]
+
 HOOK_FLASH = 2.0   # 28 Ara kullanıcı: İMKANSIZ soru kancada çok kısa görünsün, izleyici okuyup düşünemeden geçilsin
 
 def frame_hook_v3(t, S, dur=None):
@@ -991,14 +1007,17 @@ def _frame_hook_card(t, S, dur, tt):
     k = pop(t / 0.35)
     d.text((W / 2, 330), "?", font=font(F_DISP, int(300 * max(0.3, k))), fill=with_alpha(WHITE, 235 * fade), anchor="mm")
     tr = S.get("lang", "tr") == "tr"
-    l1 = "BU SORUYU ÇOK AZ KİŞİ BİLİYOR" if tr else "VERY FEW PEOPLE KNOW THIS"
-    l2 = "CEVABI EN SONDA!" if tr else "ANSWER AT THE VERY END!"
+    l1, l2, _ = hook_variant(S)
     n = len(S["questions"])
     l3 = (f"Kolaydan imkansıza {n} soru · puanları topla!" if tr else f"{n} questions, easy to impossible · collect the points!")
     a1 = ease((t - 0.15) / 0.3) * fade; a2 = pop((t - 0.45) / 0.35); a3 = ease((t - 0.9) / 0.4) * fade
-    ctext(d, W / 2, 560, l1, font(F_DISP, 76), with_alpha(WHITE, 255 * a1))
+    s1 = 76
+    while d.textlength(l1, font=font(F_DISP, s1)) > 1700 and s1 > 44: s1 -= 4
+    ctext(d, W / 2, 560, l1, font(F_DISP, s1), with_alpha(WHITE, 255 * a1))
     if a2 > 0:
-        f2 = font(F_DISP, int(96 * max(0.3, a2))); tw = d.textlength(l2, font=f2)
+        s2 = 96
+        while d.textlength(l2, font=font(F_DISP, s2)) > 1600 and s2 > 50: s2 -= 4
+        f2 = font(F_DISP, int(s2 * max(0.3, a2))); tw = d.textlength(l2, font=f2)
         d.rounded_rectangle((W / 2 - tw / 2 - 50, 680, W / 2 + tw / 2 + 50, 680 + f2.size + 46), radius=40, fill=with_alpha(RED, 245 * fade))
         d.text((W / 2, 680 + (f2.size + 46) / 2), l2, font=f2, fill=with_alpha(WHITE, 255 * fade), anchor="mm")
     img.alpha_composite(ov)

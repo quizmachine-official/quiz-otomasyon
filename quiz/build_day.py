@@ -222,13 +222,12 @@ def mix_levels(ch, S, day):
     sh = ch["youtube"].get("shorts", [])
     if len(have) < 2 or not sh: return ch
     rng = random.Random(zlib.crc32(f'{day}|{S.get("_slot", "")}|{S["lang"]}'.encode()))
+    er_ = ch["instagram"].get("extra_reels", [])
+    need = max(len(sh), len(er_))
     pool = []
-    while len(pool) < len(sh): pool += rng.sample(have, len(have))
-    old = [x["level"] for x in sh]
+    while len(pool) < need: pool += rng.sample(have, len(have))
     for x, lv in zip(sh, pool): x["level"] = lv
-    m = dict(zip(old, pool))
-    for er in ch["instagram"].get("extra_reels", []):  # ek Reels aynı videonun Shorts'larını kullanır
-        er["level"] = m.get(er["level"], er["level"])
+    for x, lv in zip(er_, pool): x["level"] = lv   # Instagram seviye Reels'leri: ilkleri Shorts'la aynı seviye, kalanlar farklı
     return ch
 
 def render_all(S, day, outdir, row, log=log):
