@@ -292,7 +292,8 @@ def render_all(S, day, outdir, row, log=log):
         imp = None
         try: imp = quiz_long.pick_impossible(dict(S, questions=[dict(q, lvl="_x") if k == b else q for k, q in enumerate(S["questions"])]))
         except Exception: pass
-        lp = reel.ladder_picks(S, used, imp)
+        import zlib
+        lp = reel.ladder_picks(S, used, imp, seed=zlib.crc32(f'lad|{day}|{S.get("_slot", "")}|{lang}'.encode()))
         if len(lp) >= 3:
             for i in lp: S["questions"][i]["_lad"] = "impossible" if i == imp else S["questions"][i]["lvl"]
             m["reel_picks"] = lp; S["_short_picks"] = lvp; S["_lad_lv"] = [S["questions"][i]["_lad"] for i in lp]

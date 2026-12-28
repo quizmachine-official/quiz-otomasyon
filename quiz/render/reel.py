@@ -306,7 +306,23 @@ FAST_LADDER = False
 LADDER_LEVELS = ("easy", "hard")   # 28 Ara kullanıcı: merdiven 3 soru, normal mod -> kolay, zor, İMKANSIZ (46 sn sınırı)
 
 
-def ladder_picks(S, avoid=(), imp=None):
+def ladder_picks(S, avoid=(), imp=None, seed=None):
+    """seed verilirse (28 Ara kullanıcı) basamaklar rastgele: 5 seviyeden (kolay…İMKANSIZ) artan sırada 3'ü, ör. kolay-orta-zor,
+    kolay-zor-İMKANSIZ, zor-uzman-İMKANSIZ; boş sorusu olmayan kombinasyon seçilmez."""
+    if seed is not None:
+        import itertools, random
+        order = ["easy", "medium", "hard", "expert", "impossible"]
+        def free(lv):
+            if lv == "impossible": return [imp] if imp is not None and imp not in avoid else []
+            return [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv and i not in avoid and i != imp]
+        combos = [c for c in itertools.combinations(order, 3) if all(free(l) for l in c)]
+        if combos:
+            c = random.Random(seed).choice(combos)
+            return [free(l)[0] if l == "impossible" else sorted(free(l), key=lambda i: (-img_score(S["questions"][i]), i))[0] for l in c]
+    return _ladder_fixed(S, avoid, imp)
+
+
+def _ladder_fixed(S, avoid=(), imp=None):
     """Her seviyeden en etkili görselli 1 soru (seviye Shorts'larında kullanılanlar hariç), kolaydan uzmana sırayla;
     imp verilirse 5. basamak İMKANSIZ soru (28 Ara, kullanıcı: Instagram kitlesi ayrı, kancayla çelişmez)."""
     out = []

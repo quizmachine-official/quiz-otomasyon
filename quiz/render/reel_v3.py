@@ -53,9 +53,12 @@ def particles(d, t, col, n=22):
         d.ellipse((x - r, yy - r, x + r, yy + r), fill=with_alpha(col, a))
 
 def lad_title(S, T):
-    last = (S.get("_lad_lv") or ["expert"])[-1]
-    if S.get("lang", "tr") == "tr": return "KOLAYDAN " + {"impossible": "İMKANSIZA", "expert": "UZMANA", "hard": "ZORA", "medium": "ORTAYA"}.get(last, "UZMANA")
-    return "EASY TO " + {"impossible": "IMPOSSIBLE", "expert": "EXPERT", "hard": "HARD", "medium": "MEDIUM"}.get(last, "EXPERT")
+    lv = S.get("_lad_lv") or ["easy", "expert"]; first, last = lv[0], lv[-1]
+    if S.get("lang", "tr") == "tr":
+        return ({"easy": "KOLAYDAN", "medium": "ORTADAN", "hard": "ZORDAN", "expert": "UZMANDAN"}.get(first, "KOLAYDAN") + " "
+                + {"impossible": "İMKANSIZA", "expert": "UZMANA", "hard": "ZORA", "medium": "ORTAYA"}.get(last, "UZMANA"))
+    return ({"easy": "EASY", "medium": "MEDIUM", "hard": "HARD", "expert": "EXPERT"}.get(first, "EASY") + " TO "
+            + {"impossible": "IMPOSSIBLE", "expert": "EXPERT", "hard": "HARD", "medium": "MEDIUM"}.get(last, "EXPERT"))
 
 def frame_hook(t, S, T, n, lvl):
     img = bg(lvl).copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
