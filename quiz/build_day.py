@@ -127,11 +127,28 @@ def story_slots(ig, n):
     return slots + [("cevaplar", ig["story_answer_time"]), ("yeni video", ig["story_new_video_time"])]
 
 def ig_kapak(S, lv, files, p, lang, log=log):
-    """Seviye Reels'i için Instagram kapağı (ig_cover, I tasarımı); Shorts'un ilk sorusunun fotoğrafı kullanılır."""
+    """Seviye Reels'i için Instagram kapağı (ig_cover, I tasarımı). Kapak fotoğrafı sayfanın kimliği (kullanıcı 28 Ara):
+    konuyla doğrudan ilgili, en kaliteli, NET fotoğraf seçilir. Öncelik: set meta.ig_kapak[lv] (elle seçilen soru no, 1'den)
+    > o Reels'in sorularından onaylı ve cevabı ele vermeyen (net kullanılabilen) en yüksek çözünürlüklü fotoğraf
+    > bulanık zorunlu olanlar > maskot."""
     try:
         import ig_cover
-        qi = (S.get("_short_first") or {}).get(lv)
-        if qi is None: qi = next(i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv)
+        from PIL import Image
+        qs = S["questions"]; man = ((S.get("meta") or {}).get("ig_kapak") or {}).get(lv)
+        picks = (S.get("_short_picks") or {}).get(lv) or []
+        def score(i):
+            q = qs[i]; pth = q.get("_img")
+            if not pth or q.get("_ph") or not os.path.exists(pth): return -1
+            try: w, h = Image.open(pth).size
+            except Exception: return -1
+            net = q.get("img_acik") is True or bool(q.get("_konu"))
+            onay = bool(q.get("img_onay") or q.get("konu_onay"))
+            return (4 if net else 0) + (2 if onay else 0) + min(2.0, w * h / 2.0e6) - (3 if min(w, h) < 700 else 0)
+        if man: qi = int(man) - 1
+        else:
+            cand = [c for c in picks if 0 <= c < len(qs)]   # yalnız o Reels'teki sorular: kapak videonun içeriğini anlatmalı
+            qi = max(cand, key=score) if cand and max(map(score, cand)) >= 0 else (picks[0] if picks else next(i for i, q in enumerate(qs) if q.get("lvl") == lv))
+        log(f"[{lang}] {lv} reel kapağı: soru {qi + 1} fotoğrafı")
         return ig_cover.make(S, qi, lv, p(f"reel_{lv}_kapak.jpg"), lang)
     except Exception as e:
         log(f"[{lang}] {lv} reel kapağı üretilemedi: {e!s:.120}"); return files.get(f"short_{lv}_kapak")
@@ -277,7 +294,7 @@ def render_all(S, day, outdir, row, log=log):
             import short_cover
             idx = [i for i, q in enumerate(S["questions"]) if q.get("lvl") == lv]
             pk = [i for i in idx if i not in av][:2] or idx[:1]
-            if pk: S.setdefault("_short_first", {})[lv] = pk[0]
+            S.setdefault("_short_picks", {})[lv] = [i for i in idx if i not in av][:3]
             if pk: files[f"short_{lv}_kapak"] = short_cover.make(S, pk[0], lv, p(f"short_{lv}_kapak.jpg"), lang)
         except Exception as e:
             log(f"[{lang}] shorts kapağı ({lv}) üretilemedi: {e!s:.120}")
