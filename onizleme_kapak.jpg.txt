@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 16
+kapak görseli (thumb_img): ov:578886a8-4a6d-47ff-853f-9d12e3268031 — Cobragym1 (CC BY-SA 3.0) https://commons.wikimedia.org/w/index.php?curid=31572768
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/8e3c702d1f7f.jpg
