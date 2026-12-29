@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:29:02.651209+03:00",
+ "updated": "2026-12-29T23:03:56.976366+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,19 +9,123 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 15242,
-    "videos": 99,
+    "views": 15246,
+    "videos": 101,
     "verified": true,
     "list": [
+     {
+      "id": "ImMbWA08uYU",
+      "title": "HANGİSİ PAHALI? | Zor Seviye Turu #shorts",
+      "published": "2026-12-29T19:41:27Z",
+      "publish_at": "2026-12-30T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 50,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=ImMbWA08uYU"
+     },
+     {
+      "id": "bxeVDE_V-LA",
+      "title": "Hangisi Daha Pahalı? Şaşırtan Fiyat Karşılaştırmaları 💰",
+      "published": "2026-12-29T19:41:18Z",
+      "publish_at": "2026-12-30T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 470,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=bxeVDE_V-LA"
+     },
+     {
+      "id": "SdKyXWfFhE8",
+      "title": "AFGANİSTAN | Orta Seviye Turu #shorts",
+      "published": "2026-12-29T19:40:47Z",
+      "publish_at": "2026-12-31T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 49,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=SdKyXWfFhE8"
+     },
+     {
+      "id": "r1ngmd370oE",
+      "title": "AFGANİSTAN | Kolay Seviye Turu #shorts",
+      "published": "2026-12-29T19:40:41Z",
+      "publish_at": "2026-12-30T18:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 44,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=r1ngmd370oE"
+     },
+     {
+      "id": "y4-qm-7_idg",
+      "title": "Afganistan Testi: Hindukuş'un Ülkesi 🏔️ | Ülkeler Serisi #1",
+      "published": "2026-12-29T19:40:31Z",
+      "publish_at": "2026-12-30T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 326,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=y4-qm-7_idg"
+     },
+     {
+      "id": "LoraDjC1M5U",
+      "title": "ADANA | Kolay Seviye Turu #shorts",
+      "published": "2026-12-29T18:30:32Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 41,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=LoraDjC1M5U"
+     },
+     {
+      "id": "O7EmXG9xBWc",
+      "title": "Adana Testi: Gerçek Adanalı Kaçını Bilir? 🌶️ | 81 İl Serisi #01",
+      "published": "2026-12-29T17:00:04Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "duration": 327,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=O7EmXG9xBWc"
+     },
+     {
+      "id": "Tp6NQW_QC6Y",
+      "title": "ADANA | Orta Seviye Turu #shorts",
+      "published": "2026-12-29T13:59:34Z",
+      "publish_at": "2026-12-30T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 46,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Tp6NQW_QC6Y"
+     },
      {
       "id": "pJxFJxjv7Ho",
       "title": "OYUN TESTİ | Zor Seviye Turu #shorts",
       "published": "2026-12-29T13:24:45Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 47,
       "short": true,
       "url": "https://www.youtube.com/watch?v=pJxFJxjv7Ho"
@@ -32,9 +136,9 @@
       "published": "2026-12-29T13:24:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 44,
       "short": true,
       "url": "https://www.youtube.com/watch?v=t4w70o1dDi0"
@@ -45,9 +149,9 @@
       "published": "2026-12-29T13:24:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 2,
+      "likes": 1,
+      "comments": 1,
       "duration": 451,
       "short": false,
       "url": "https://www.youtube.com/watch?v=SHObBgToo38"
@@ -58,7 +162,7 @@
       "published": "2026-12-29T07:00:24Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 43,
@@ -66,25 +170,12 @@
       "url": "https://www.youtube.com/watch?v=pfp40gAYeCg"
      },
      {
-      "id": "O7EmXG9xBWc",
-      "title": "Adana Testi: Gerçek Adanalı Kaçını Bilir? 🌶️ | 81 İl Serisi #01",
-      "published": "2026-12-28T20:14:51Z",
-      "publish_at": "2026-12-29T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 327,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=O7EmXG9xBWc"
-     },
-     {
       "id": "7rKsuiNl5Lc",
       "title": "Kemal Sunal | Zor Seviye Turu #shorts",
       "published": "2026-12-28T18:30:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 1,
       "comments": 1,
       "duration": 47,
@@ -123,7 +214,7 @@
       "published": "2026-12-28T12:29:43Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 13,
       "likes": 1,
       "comments": 1,
       "duration": 45,
@@ -1319,8 +1410,26 @@
     "username": "quizmakinesi",
     "followers": 10,
     "following": 0,
-    "posts": 56,
+    "posts": 58,
     "list": [
+     {
+      "id": "18153650695574830",
+      "type": "REELS",
+      "caption": "EFSANE OYUNLAR TESTİ · Zor seviye turu! Kaç tane bildin? 👇\nSkorunu yorumlara yaz! Her gün ",
+      "time": "2026-12-29T19:44:48+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dhi22PNRHoE/"
+     },
+     {
+      "id": "18124657694005470",
+      "type": "REELS",
+      "caption": "Adana'yı ne kadar tanıyorsun? Cevabını yorumlara yaz 🌶️ #quiz #adana #81ilserisi #çukurova",
+      "time": "2026-12-29T19:02:33+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhiyAfaKLYg/"
+     },
      {
       "id": "18365283742172055",
       "type": "REELS",
@@ -1752,32 +1861,14 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.instagram.com/p/DhFdftJDvPY/"
-     },
-     {
-      "id": "17983926021148243",
-      "type": "FEED",
-      "caption": "Kaydır, cevapla, son sayfada kontrol et! 🇹🇷 #quiz #genelkültür #türkiye #şehirler",
-      "time": "2026-12-15T10:43:08+0000",
-      "likes": 0,
-      "comments": 1,
-      "url": "https://www.instagram.com/p/Dg91yaKE8UR/"
-     },
-     {
-      "id": "18165906253503224",
-      "type": "REELS",
-      "caption": "İnsan vücudu testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🫀 #quiz #gen",
-      "time": "2026-12-14T17:22:16+0000",
-      "likes": 0,
-      "comments": 2,
-      "url": "https://www.instagram.com/reel/Dg7-pGIAG-T/"
      }
     ]
    },
    "ypp": {
     "as_of": "2026-12-27",
-    "long_watch_hours_365": 7.7,
-    "long_views_365": 242,
-    "shorts_views_90": 3777,
+    "long_watch_hours_365": 8.9,
+    "long_views_365": 258,
+    "shorts_views_90": 3788,
     "shorts_metric": "engagedViews",
     "videos": {
      "OzRhra-lzZo": {
@@ -1790,7 +1881,7 @@
      },
      "TKE8xnMwqy4": {
       "avd": 36,
-      "avp": 44.8
+      "avp": 44.5
      },
      "QEwy0Fe_98U": {
       "avd": 28,
@@ -1957,20 +2048,20 @@
       "avp": 45.5
      },
      "AJwuzV2I9E8": {
-      "avd": 24,
-      "avp": 63.4
+      "avd": 22,
+      "avp": 58.5
      },
      "UAuUZVnpCwQ": {
       "avd": 31,
       "avp": 84.2
      },
+     "LBe14I4zAPA": {
+      "avd": 118,
+      "avp": 14.1
+     },
      "wpxwOYlqr4Q": {
       "avd": 10,
       "avp": 29.6
-     },
-     "LBe14I4zAPA": {
-      "avd": 125,
-      "avp": 14.9
      },
      "n5n_Qfya6Jo": {
       "avd": 22,
@@ -1988,17 +2079,82 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1459,
-    "videos": 95,
+    "views": 1464,
+    "videos": 97,
     "verified": true,
     "list": [
+     {
+      "id": "svrfjfL2DEw",
+      "title": "AFGHANISTAN | Easy Level Round #shorts",
+      "published": "2026-12-29T19:41:11Z",
+      "publish_at": "2026-12-31T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 47,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=svrfjfL2DEw"
+     },
+     {
+      "id": "vyC_qG5o-HY",
+      "title": "AFGHANISTAN | Hard Level Round #shorts",
+      "published": "2026-12-29T19:41:05Z",
+      "publish_at": "2026-12-31T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 56,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=vyC_qG5o-HY"
+     },
+     {
+      "id": "7rLpjj7mvis",
+      "title": "Afghanistan Quiz: Land of the Hindu Kush 🏔️ | Countries Series #1",
+      "published": "2026-12-29T19:40:55Z",
+      "publish_at": "2026-12-30T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 650,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=7rLpjj7mvis"
+     },
+     {
+      "id": "WPvg6UsqY24",
+      "title": "Charlie Chaplin | Expert Level Round #shorts",
+      "published": "2026-12-29T17:00:39Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 1,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=WPvg6UsqY24"
+     },
+     {
+      "id": "5a9ieyNxMhs",
+      "title": "Charlie Chaplin | Hard Level Round #shorts",
+      "published": "2026-12-29T14:00:19Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "duration": 43,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=5a9ieyNxMhs"
+     },
      {
       "id": "Hq1yNSwIs88",
       "title": "Charlie Chaplin | Medium Level Round #shorts",
       "published": "2026-12-29T11:00:21Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 8,
       "likes": 1,
       "comments": 1,
       "duration": 42,
@@ -2102,7 +2258,7 @@
       "published": "2026-12-28T11:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 13,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "duration": 43,
@@ -2134,32 +2290,6 @@
       "duration": 952,
       "short": false,
       "url": "https://www.youtube.com/watch?v=KJJYy7I2psM"
-     },
-     {
-      "id": "WPvg6UsqY24",
-      "title": "Charlie Chaplin | Expert Level Round #shorts",
-      "published": "2026-12-27T19:14:31Z",
-      "publish_at": "2026-12-29T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 42,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=WPvg6UsqY24"
-     },
-     {
-      "id": "5a9ieyNxMhs",
-      "title": "Charlie Chaplin | Hard Level Round #shorts",
-      "published": "2026-12-27T19:14:29Z",
-      "publish_at": "2026-12-29T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 43,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=5a9ieyNxMhs"
      },
      {
       "id": "-9-aZI6kLgY",
@@ -2349,7 +2479,7 @@
       "published": "2026-12-24T22:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 941,
@@ -2401,7 +2531,7 @@
       "published": "2026-12-24T09:00:18Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "comments": 1,
       "duration": 37,
@@ -3298,8 +3428,26 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 26,
+    "posts": 28,
     "list": [
+     {
+      "id": "18028143686951858",
+      "type": "FEED",
+      "caption": "Swipe, answer, check the last page! 🚀 #quiz #alabama #geography #trivia",
+      "time": "2026-12-29T19:08:59+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/p/DhiyzZ7lNWg/"
+     },
+     {
+      "id": "18122991152016243",
+      "type": "REELS",
+      "caption": "CHARLIE CHAPLIN · Medium level round! How many did you get? 👇\nFull quiz on YouTube: Quiz M",
+      "time": "2026-12-29T19:01:32+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dhix44aq9SZ/"
+     },
      {
       "id": "18017879408814369",
       "type": "REELS",
@@ -3539,13 +3687,13 @@
    "ypp": {
     "as_of": "2026-12-27",
     "long_watch_hours_365": 0.1,
-    "long_views_365": 16,
-    "shorts_views_90": 387,
+    "long_views_365": 19,
+    "shorts_views_90": 410,
     "shorts_metric": "engagedViews",
     "videos": {
      "soHp70VM7mg": {
       "avd": 19,
-      "avp": 48.7
+      "avp": 47.3
      },
      "pAo_N0FvlQU": {
       "avd": 20,
@@ -3577,7 +3725,7 @@
      },
      "oIS72Vlc7QQ": {
       "avd": 15,
-      "avp": 38.8
+      "avp": 36.9
      },
      "1FqamAjvomI": {
       "avd": 18,
@@ -3635,6 +3783,10 @@
       "avd": 57,
       "avp": 60.9
      },
+     "RqREHEm4T7Q": {
+      "avd": 12,
+      "avp": 38.9
+     },
      "MVtC4SDr-6Y": {
       "avd": 32,
       "avp": 34.7
@@ -3663,6 +3815,10 @@
       "avd": 31,
       "avp": 28.8
      },
+     "-9-aZI6kLgY": {
+      "avd": 13,
+      "avp": 38.5
+     },
      "DLHXLRlxoTQ": {
       "avd": 29,
       "avp": 81
@@ -3683,6 +3839,10 @@
       "avd": 19,
       "avp": 51.6
      },
+     "TNZVTm1FmCw": {
+      "avd": 11,
+      "avp": 29.9
+     },
      "xFDJVn2OUG4": {
       "avd": 39,
       "avp": 42.5
@@ -3690,10 +3850,6 @@
      "L9vgImp_ayQ": {
       "avd": 32,
       "avp": 33.8
-     },
-     "TNZVTm1FmCw": {
-      "avd": 4,
-      "avp": 11.6
      },
      "TS_yD88h4OE": {
       "avd": 4,
@@ -3719,6 +3875,10 @@
       "avd": 36,
       "avp": 31.8
      },
+     "RXX57ihw8uQ": {
+      "avd": 16,
+      "avp": 48.6
+     },
      "gZ1qnBxeAkE": {
       "avd": 42,
       "avp": 114.3
@@ -3730,18 +3890,6 @@
      "T_UTYVnirm4": {
       "avd": 17,
       "avp": 47.2
-     },
-     "6nFUCmspWWw": {
-      "avd": 54,
-      "avp": 53.4
-     },
-     "TSTNv0RSU9c": {
-      "avd": 50,
-      "avp": 48.5
-     },
-     "X4wBBJZ5iow": {
-      "avd": 87,
-      "avp": 96.5
      }
     }
    },
@@ -4085,19 +4233,19 @@
   {
    "date": "2026-12-29",
    "tr_yt_subs": 17,
-   "tr_yt_views": 15242,
-   "tr_yt_short_views": 14980,
-   "tr_yt_long_views": 270,
-   "tr_watch_hours": 7.7,
-   "tr_shorts_90": 3777,
+   "tr_yt_views": 15246,
+   "tr_yt_short_views": 14991,
+   "tr_yt_long_views": 276,
+   "tr_watch_hours": 8.9,
+   "tr_shorts_90": 3788,
    "tr_ig_followers": 10,
    "tr_ig_likes": 74,
    "en_yt_subs": 3,
-   "en_yt_views": 1459,
-   "en_yt_short_views": 1449,
-   "en_yt_long_views": 22,
+   "en_yt_views": 1464,
+   "en_yt_short_views": 1464,
+   "en_yt_long_views": 21,
    "en_watch_hours": 0.1,
-   "en_shorts_90": 387,
+   "en_shorts_90": 410,
    "en_ig_followers": 0,
    "en_ig_likes": 0
   }
@@ -4225,8 +4373,8 @@
      "sub": "soru 1/3",
      "theme": "US States Series: Alabama",
      "at": "2026-12-29T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18110431016530732",
      "error": null
     },
     {
@@ -4236,8 +4384,8 @@
      "sub": "soru 2/3",
      "theme": "US States Series: Alabama",
      "at": "2026-12-29T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18095680223251973",
      "error": null
     },
     {
@@ -4247,8 +4395,8 @@
      "sub": "soru 3/3",
      "theme": "US States Series: Alabama",
      "at": "2026-12-29T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17971167360218945",
      "error": null
     },
     {
@@ -4258,7 +4406,7 @@
      "sub": "Zor",
      "theme": "Movie Stars Series: Charlie Chaplin",
      "at": "2026-12-29T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "5a9ieyNxMhs",
      "error": null
     },
@@ -4269,8 +4417,8 @@
      "sub": null,
      "theme": "US States Series: Alabama",
      "at": "2026-12-29T19:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18028143686951858",
      "error": null
     },
     {
@@ -4280,7 +4428,7 @@
      "sub": null,
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "O7EmXG9xBWc",
      "error": null
     },
@@ -4291,8 +4439,8 @@
      "sub": "yeni video",
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T20:15:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17923106748519140",
      "error": null
     },
     {
@@ -4302,8 +4450,8 @@
      "sub": null,
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T21:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18124657694005470",
      "error": null
     },
     {
@@ -4314,7 +4462,7 @@
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T21:30:00+03:00",
      "status": "hata",
-     "id": null,
+     "id": "LoraDjC1M5U",
      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the nu"
     },
     {
@@ -4324,8 +4472,8 @@
      "sub": "cevaplar",
      "theme": "US States Series: Alabama",
      "at": "2026-12-29T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18117931604616712",
      "error": null
     }
    ]
@@ -4376,7 +4524,7 @@
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-30T10:00:00+03:00",
      "status": "hata",
-     "id": null,
+     "id": "Tp6NQW_QC6Y",
      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the nu"
     },
     {
@@ -4485,8 +4633,8 @@
      "sub": null,
      "theme": "Ülkeler Serisi 01: Afganistan",
      "at": "2026-12-30T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "y4-qm-7_idg",
      "error": null
     },
     {
@@ -4518,8 +4666,8 @@
      "sub": "Orta",
      "theme": "Ülkeler Serisi 01: Afganistan",
      "at": "2026-12-30T21:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "r1ngmd370oE",
      "error": null
     },
     {
@@ -5284,54 +5432,54 @@
  "system": {
   "sets_ready_until": "2027-01-03",
   "sets_ahead_days": 5,
-  "questions_used": 1490,
+  "questions_used": 1560,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-28T18:32:19Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52358939008"
+    "at": "2026-12-29T18:58:32Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52591283748"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-29T11:35:37Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52512061880"
+    "at": "2026-12-29T19:42:41Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52599134235"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-29T13:28:09Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52530738271"
+    "at": "2026-12-29T20:02:50Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52602651381"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 3029,
+   "used": 3233,
    "limit": 2000,
-   "used_usd": 16.19,
+   "used_usd": 17.3,
    "limit_usd": 12.0,
-   "per_day_usd": 1.501,
-   "projected_usd": 19.84,
-   "per_month_usd": 46.52,
-   "per_day": 289,
-   "projected": 3733,
-   "per_month_at_pace": 8955,
+   "per_day_usd": 1.423,
+   "projected_usd": 20.38,
+   "per_month_usd": 44.12,
+   "per_day": 276,
+   "projected": 3831,
+   "per_month_at_pace": 8560,
    "by_workflow": {
-    "Günlük üretim": 1007,
-    "Instagram paylaşımları": 524,
-    "Videoyu yeniden üret": 313,
-    "İstatistik": 207,
+    "Günlük üretim": 1052,
+    "Instagram paylaşımları": 549,
+    "Videoyu yeniden üret": 346,
+    "İstatistik": 209,
     "Simülasyon deneme": 206,
     "Uzun video v2 örneği": 204,
-    "Görsel önizleme": 127,
+    "Instagram paketini yeniden üret": 158,
+    "Görsel önizleme": 136,
     "Format örneği": 80,
-    "Instagram paketini yeniden üret": 77,
     "Seslendirmeli video testi": 55,
     "Kapak örnekleri": 39,
     "Dikey format örnekleri": 39,
+    "Görsel adayları": 33,
     "Seslendirme denemesi": 28,
-    "Görsel adayları": 24,
     "Teşhis": 19,
     "Listemetre video": 17,
     "Instagram yükleme testi": 14,
@@ -5354,16 +5502,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 9.33,
+   "gemini_usd": 9.89,
    "cap_usd": 20.0,
-   "gemini_min": 614.7,
+   "gemini_min": 651.4,
    "chirp_chars": 6366,
    "chirp_free": 1000000,
    "fallbacks": 133,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 290.67
+   "trial_credit_left_est": 290.11
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
