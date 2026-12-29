@@ -21,6 +21,9 @@ def seri(S, lang):
         s = thumb_v3.seri_name(S, lang)
         if s: return s
     except Exception: pass
+    m = S.get("meta") or {}   # 29 Ara: seri yoksa setin kendi rozeti ("EFSANE OYUNLAR"); genel "GÜNÜN TESTİ" en son
+    for k in ("thumb_badge", "thumb_top"):
+        if m.get(k) or S.get(k): return _up(str(m.get(k) or S.get(k)).replace(" TESTİ", "").replace(" TESTI", ""), lang)
     return TX[lang]["seri"]
 
 
@@ -37,15 +40,29 @@ def konu(S, lang):
 def make(S, qi, level, out, lang=None, n=3, badge=None):
     lang = lang or S.get("lang", "tr"); q = S["questions"][qi]; c = SC.LVC.get(level, STRIP)
     path = q.get("_img") if q.get("_img") and os.path.exists(q["_img"]) and not q.get("_ph") else None
+    fg_bottom = 980
     if path:
-        img = SC._cover(path, blur=not (q.get("img_acik") is True or q.get("emoji")))
+        blur = not (q.get("img_acik") is True or q.get("emoji"))
+        src = Image.open(path).convert("RGB")
+        if src.width / src.height > 0.85:
+            # 29 Ara kullanıcı: yatay fotoğraf dikeye zorla kırpılınca anlamsız bir parça ve bulanık görünüyordu.
+            # Fotoğraf tam genişlikte, bütün hâliyle; arkasında aynı fotoğrafın koyu bulanık zemini.
+            img = SC._cover(path, blur=True)
+            img = Image.blend(img, Image.new("RGBA", (W, H), NAVY + (255,)), 0.45)
+            fw = W; fh = int(src.height * W / src.width)
+            if fh > 900: fh = 900; fw = int(src.width * 900 / src.height)
+            fg = src.resize((fw, fh), Image.LANCZOS)
+            if blur: fg = fg.resize((max(1, fw // 10), max(1, fh // 10)), Image.BILINEAR).filter(ImageFilter.GaussianBlur(3)).resize((fw, fh), Image.BICUBIC)
+            y0 = 452; img.paste(fg, ((W - fw) // 2, y0)); fg_bottom = y0 + fh - 120
+        else:
+            img = SC._cover(path, blur=blur)
     else:
         img = Image.new("RGBA", (W, H), NAVY + (255,)); gl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(gl).ellipse((W / 2 - 380, 430, W / 2 + 380, 1100), fill=STRIP + (120,)); img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(110)))
         m = Image.open(SC.A("mascot.png")).convert("RGBA").resize((360, 360), Image.LANCZOS); img.alpha_composite(m, (W // 2 - 180, 560))
     # alttan lacivert geçiş
     import numpy as np
-    yy = np.arange(H, dtype=np.float32); g = np.clip((yy - 980) / 230, 0, 1)
+    yy = np.arange(H, dtype=np.float32); g = np.clip((yy - fg_bottom) / 230, 0, 1)
     ov = Image.new("RGBA", (W, H), NAVY + (255,)); ov.putalpha(Image.fromarray((np.repeat(g[:, None], W, 1) * 255).astype(np.uint8), "L")); img.alpha_composite(ov)
     d = ImageDraw.Draw(img)
     # seri şeridi
