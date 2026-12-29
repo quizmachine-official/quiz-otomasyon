@@ -76,11 +76,7 @@
    "a": 2,
    "why": "1988, 1992 ve 1996'da üst üste üç altın kazandı.",
    "lvl": "easy",
-   "img": "Olympic gold medal",
-   "img_ara": [
-    "Gold medal Olympic Games",
-    "Olympic medal gold"
-   ]
+   "konu_yok": true
   },
   {
    "q": "İlk olimpiyat altınını hangi şehirde kazandı?",
@@ -93,9 +89,13 @@
    "a": 0,
    "why": "İlk altınını 1988 Seul Olimpiyatları'nda kazandı.",
    "lvl": "easy",
-   "img": "N Seoul Tower",
+   "img": "Olympic gold medal",
    "img_onay": true,
-   "img_dosya": "ov:42cbf543-6a2f-46a6-b392-fe96bef4470c"
+   "img_dosya": "ov:c796889c-3030-42d2-8397-71ea7d33ebd3",
+   "img_ara": [
+    "Gold medal Olympic Games",
+    "Olympic medal gold"
+   ]
   },
   {
    "q": "Olimpiyat altınlarını hangi ülke adına kazandı?",
@@ -122,10 +122,8 @@
    "why": "Yaklaşık 1,47 m boyundaydı.",
    "lvl": "easy",
    "img": "Tape measure",
-   "img_ara": [
-    "Measuring tape",
-    "Tailor measuring tape"
-   ]
+   "img_onay": true,
+   "img_dosya": "2023 Metr krawiecki.jpg"
   },
   {
    "q": "Erkekler halterinde kullanılan olimpik barın kendi ağırlığı kaç kg'dır?",
@@ -139,10 +137,9 @@
    "why": "Erkek barı 20 kg, kadın barı 15 kg'dır.",
    "lvl": "easy",
    "img": "Olympic barbell",
-   "img_ara": [
-    "Barbell bar",
-    "Weightlifting bar"
-   ]
+   "img_onay": true,
+   "img_dosya": "Barbell pad.jpg",
+   "img_acik": true
   },
   {
    "q": "İkinci olimpiyat altınını 1992'de hangi şehirde kazandı?",
@@ -230,11 +227,7 @@
    "why": "342,5 kg hem dünya hem olimpiyat rekoruydu.",
    "lvl": "medium",
    "fact": "Seul'de toplamda ikinci olan rakibinden 30 kg fazla kaldırdı.",
-   "konu_img": "Weightlifting platform",
-   "konu_alt": [
-    "Weightlifting competition platform",
-    "Bumper plates platform"
-   ]
+   "konu_yok": true
   },
   {
    "q": "1996 Atlanta'daki unutulmaz düelloyu hangi ülkenin haltercisiyle yaptı?",
@@ -262,11 +255,7 @@
    "why": "Yaklaşık 60 kiloyken silkmede 190 kg kaldırdı.",
    "lvl": "hard",
    "fact": "190 kg, onun vücut ağırlığının üç katından fazlaydı.",
-   "konu_img": "Weightlifting chalk",
-   "konu_alt": [
-    "Magnesium carbonate chalk block",
-    "Lifting chalk bowl"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Naim Süleymanoğlu Bulgaristan'ın hangi iline bağlı bir köyde doğdu?",
@@ -342,11 +331,7 @@
    "lvl": "expert",
    "bubble_reveal": "Gerçek Cep Herkülü hayranı!",
    "fact": "Koparmada bar tek hamlede yerden başın üstüne kaldırılır; silkmede iki aşamada.",
-   "konu_img": "Weightlifting shoes",
-   "konu_alt": [
-    "Weightlifting shoe",
-    "Olympic weightlifting shoes"
-   ]
+   "konu_yok": true
   }
  ],
  "reel_picks": [
