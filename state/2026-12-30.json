@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-30",
+ "done": {
+  "youtube:tr:video:2026-12-30T20:00:00+03:00": {
+   "id": "y4-qm-7_idg",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-29T22:40:39.570176+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-30T21:30:00+03:00": {
+   "id": "r1ngmd370oE",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-29T22:40:46.315241+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-31T10:00:00+03:00": {
+   "id": "SdKyXWfFhE8",
+   "channel": "tr",
+   "slot": "",
+   "at": "2026-12-29T22:40:53.621782+03:00",
+   "playlisted": true
+  },
+  "youtube:en:video:2026-12-31T01:00:00+03:00": {
+   "id": "7rLpjj7mvis",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-29T22:41:03.717456+03:00"
+  },
+  "youtube:en:short:2026-12-31T12:00:00+03:00": {
+   "id": "vyC_qG5o-HY",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-29T22:41:10.118687+03:00",
+   "playlisted": true
+  },
+  "youtube:en:short:2026-12-31T17:00:00+03:00": {
+   "id": "svrfjfL2DEw",
+   "channel": "en",
+   "slot": "",
+   "at": "2026-12-29T22:41:16.830674+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:video:2026-12-30T12:00:00+03:00": {
+   "id": "bxeVDE_V-LA",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-29T22:41:26.270971+03:00",
+   "playlisted": true
+  },
+  "youtube:tr:short:2026-12-30T14:00:00+03:00": {
+   "id": "ImMbWA08uYU",
+   "channel": "tr",
+   "slot": "b",
+   "at": "2026-12-29T22:41:32.935073+03:00",
+   "playlisted": true
+  }
+ },
+ "errors": [
+  "youtube:tr:short:2026-12-30T16:00:00+03:00: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+ ],
+ "cancelled": false
+}
