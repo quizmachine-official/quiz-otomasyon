@@ -59,7 +59,11 @@
    "a": 0,
    "why": "The ball reaches the bottom at the stroke of midnight.",
    "lvl": "easy",
-   "img": "Times Square Ball"
+   "img": "Times Square Ball",
+   "img_ara": [
+    "Times Square New Year ball",
+    "New Year ball drop crystal ball"
+   ]
   },
   {
    "q": "Tết is the New Year festival of which country?",
@@ -124,7 +128,11 @@
    "a": 1,
    "why": "Gunpowder was discovered in China centuries ago.",
    "lvl": "easy",
-   "img": "Fireworks"
+   "img": "Fireworks display",
+   "img_ara": [
+    "Firework explosion night sky",
+    "Fireworks closeup"
+   ]
   },
   {
    "q": "Which colour dominates Chinese New Year decorations for luck?",
@@ -205,7 +213,11 @@
    "a": 0,
    "why": "Burns wrote down the Scots song in 1788.",
    "lvl": "medium",
-   "img": "Burns Cottage"
+   "img": "Burns Cottage Alloway",
+   "img_ara": [
+    "Burns Cottage, Alloway",
+    "Robert Burns Birthplace Museum"
+   ]
   },
   {
    "q": "What do Scots call their New Year's Eve celebrations?",
@@ -231,7 +243,11 @@
    "a": 1,
    "why": "Whoever finds the coin is lucky all year.",
    "lvl": "medium",
-   "img": "Vasilopita"
+   "img": "Vasilopita",
+   "img_ara": [
+    "Vasilopita cake",
+    "Greek New Year cake coin"
+   ]
   },
   {
    "q": "Why do some Colombians walk around the block with an empty suitcase?",
@@ -271,7 +287,11 @@
    "why": "Long 'toshikoshi soba' noodles stand for a long life.",
    "lvl": "medium",
    "img": "Toshikoshi soba",
-   "fact": "The noodles snap easily, a symbol of letting go of the old year's troubles."
+   "fact": "The noodles snap easily, a symbol of letting go of the old year's troubles.",
+   "img_ara": [
+    "Soba noodles bowl",
+    "Kake soba"
+   ]
   },
   {
    "q": "In the Chinese calendar, 2027 is the year of which animal?",
@@ -378,7 +398,11 @@
    "a": 0,
    "why": "The Stonehaven Fireballs parade is held at midnight.",
    "lvl": "hard",
-   "img": "Stonehaven"
+   "img": "Stonehaven harbour",
+   "img_ara": [
+    "Stonehaven",
+    "Dunnottar Stonehaven"
+   ]
   },
   {
    "q": "Which uninhabited US island is among the last places to see the new year?",
@@ -391,7 +415,11 @@
    "a": 0,
    "why": "Baker Island lies in the UTC−12 time zone.",
    "lvl": "expert",
-   "img": "Baker Island"
+   "img": "Baker Island atoll",
+   "img_ara": [
+    "Baker Island National Wildlife Refuge",
+    "Baker Island Pacific Ocean"
+   ]
   },
   {
    "q": "In Scottish 'first-footing', what has the first guest traditionally brought?",
@@ -417,7 +445,11 @@
    "a": 2,
    "why": "In Persian, 'haft' means seven and 'sin' is the letter S.",
    "lvl": "expert",
-   "img": "Samanu"
+   "img": "Sabzeh",
+   "img_ara": [
+    "Samanu dish",
+    "Haft sin sabzeh wheat sprouts"
+   ]
   },
   {
    "q": "Which Roman leader introduced a calendar with a leap year every four years?",

@@ -59,7 +59,11 @@
    "a": 1,
    "why": "Times Meydanı'ndaki top gece yarısı yere ulaşır.",
    "lvl": "easy",
-   "img": "Times Square Ball"
+   "img": "Times Square Ball",
+   "img_ara": [
+    "Times Square New Year ball",
+    "New Year ball drop crystal ball"
+   ]
   },
   {
    "q": "Liman köprüsü ve opera binası üzerindeki havai fişeklerle ünlü şehir?",
@@ -137,7 +141,11 @@
    "a": 1,
    "why": "Barut, Çin'de yüzyıllar önce bulundu.",
    "lvl": "easy",
-   "img": "Fireworks"
+   "img": "Fireworks display",
+   "img_ara": [
+    "Firework explosion night sky",
+    "Fireworks closeup"
+   ]
   },
   {
    "q": "Türkiye'de yılbaşında oynanan tombalada kaç sayı vardır?",
@@ -150,7 +158,12 @@
    "a": 2,
    "why": "Tombala torbasında 1'den 90'a kadar pullar bulunur.",
    "lvl": "easy",
-   "img": "Bingo (American version)"
+   "img": "Tombala",
+   "img_ara": [
+    "Bingo balls",
+    "Bingo cage balls",
+    "Bingo card numbers"
+   ]
   },
   {
    "q": "Çin Yeni Yılı süslemelerinde şans getirdiğine inanılan baskın renk?",
@@ -243,7 +256,11 @@
    "a": 1,
    "why": "Parayı dilimde bulan kişiye yıl boyu şans dilenir.",
    "lvl": "medium",
-   "img": "Vasilopita"
+   "img": "Vasilopita",
+   "img_ara": [
+    "Vasilopita cake",
+    "Greek New Year cake coin"
+   ]
   },
   {
    "q": "Kolombiya'da bazıları yılbaşında sokakta boş bavulla dolaşır. Dilek ne?",
@@ -269,8 +286,12 @@
    "a": 0,
    "why": "Oliebollen, pudra şekeriyle yenen yılbaşı lokmalarıdır.",
    "lvl": "medium",
-   "img": "Oliebol",
-   "bubble_reveal": "Hollanda usulü lokma!"
+   "img": "Oliebollen",
+   "bubble_reveal": "Hollanda usulü lokma!",
+   "img_ara": [
+    "Oliebol",
+    "Oliebollen powdered sugar"
+   ]
   },
   {
    "q": "Çin takvimine göre 2027 hangi hayvanın yılıdır?",
@@ -404,7 +425,11 @@
    "a": 0,
    "why": "ABD'ye ait Baker Adası UTC−12 saat dilimindedir.",
    "lvl": "expert",
-   "img": "Baker Island"
+   "img": "Baker Island atoll",
+   "img_ara": [
+    "Baker Island National Wildlife Refuge",
+    "Baker Island Pacific Ocean"
+   ]
   },
   {
    "q": "Nevruz'daki Heft-sin sofrasında hangi harfle başlayan 7 öğe bulunur?",
@@ -417,7 +442,11 @@
    "a": 2,
    "why": "Farsçada 'heft' yedi, 'sin' S harfi demektir.",
    "lvl": "expert",
-   "img": "Samanu"
+   "img": "Sabzeh",
+   "img_ara": [
+    "Samanu dish",
+    "Haft sin sabzeh wheat sprouts"
+   ]
   },
   {
    "q": "İskoçya'da gece yarısından sonra eve ilk giren misafir geleneği?",
