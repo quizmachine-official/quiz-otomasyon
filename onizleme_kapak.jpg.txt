@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 17
+kapak görseli (thumb_img): Seoul Olympic Park from Lotte World Tower.jpg — Tristan Surtel (CC BY-SA 4.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/aadb809b5289.jpg
