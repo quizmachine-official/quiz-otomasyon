@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 4
+kapak görseli (thumb_img): Praia de Copacabana - Rio de Janeiro, Brasil.jpg — [www.flickr.com/photos/26912057@N02/ bisonlux] (CC BY 2.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/012fe7f2d56b.jpg
