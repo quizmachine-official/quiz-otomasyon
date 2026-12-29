@@ -29,8 +29,8 @@
  ],
  "thumb_top": "Naim Süleymanoğlu",
  "thumb_badge": "GERÇEK HAYRANLAR 20/20",
- "thumb_img": "Barbell",
- "thumb_style": "spor:halter",
+ "thumb_img": "Weight plate",
+ "thumb_style": "kart",
  "reel_caption": "Naim Süleymanoğlu'nu ne kadar tanıyorsun? Cevabını yorumlara yaz 🏋️ #quiz #naimsüleymanoğlu #cepherkülü #halter",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🏋️ #quiz #halter #olimpiyat #sporcularserisi",
  "questions": [
@@ -47,7 +47,10 @@
    "lvl": "easy",
    "img": "Weight plate",
    "bubble_ask": "İlk kaldırış senden!",
-   "bubble_reveal": "Lakap da kendisi kadar efsane!"
+   "bubble_reveal": "Lakap da kendisi kadar efsane!",
+   "img_onay": true,
+   "img_dosya": "ov:578886a8-4a6d-47ff-853f-9d12e3268031",
+   "img_acik": true
   },
   {
    "q": "Naim Süleymanoğlu hangi ülkede doğdu?",
@@ -60,7 +63,7 @@
    "a": 1,
    "why": "1967'de Bulgaristan'ın Kırcaali bölgesinde doğdu.",
    "lvl": "easy",
-   "img": "Flag of Bulgaria"
+   "konu_yok": true
   },
   {
    "q": "Naim Süleymanoğlu kaç olimpiyat altın madalyası kazandı?",
@@ -73,7 +76,11 @@
    "a": 2,
    "why": "1988, 1992 ve 1996'da üst üste üç altın kazandı.",
    "lvl": "easy",
-   "img": "Olympic medal"
+   "img": "Olympic gold medal",
+   "img_ara": [
+    "Gold medal Olympic Games",
+    "Olympic medal gold"
+   ]
   },
   {
    "q": "İlk olimpiyat altınını hangi şehirde kazandı?",
@@ -86,7 +93,9 @@
    "a": 0,
    "why": "İlk altınını 1988 Seul Olimpiyatları'nda kazandı.",
    "lvl": "easy",
-   "img": "N Seoul Tower"
+   "img": "N Seoul Tower",
+   "img_onay": true,
+   "img_dosya": "ov:42cbf543-6a2f-46a6-b392-fe96bef4470c"
   },
   {
    "q": "Olimpiyat altınlarını hangi ülke adına kazandı?",
@@ -99,7 +108,7 @@
    "a": 1,
    "why": "Üç olimpiyat altınını da Türkiye adına kazandı.",
    "lvl": "easy",
-   "img": "Flag of Turkey"
+   "konu_yok": true
   },
   {
    "q": "Lakabındaki 'cep' sözcüğü neyi anlatır?",
@@ -112,7 +121,11 @@
    "a": 0,
    "why": "Yaklaşık 1,47 m boyundaydı.",
    "lvl": "easy",
-   "img": "Tape measure"
+   "img": "Tape measure",
+   "img_ara": [
+    "Measuring tape",
+    "Tailor measuring tape"
+   ]
   },
   {
    "q": "Erkekler halterinde kullanılan olimpik barın kendi ağırlığı kaç kg'dır?",
@@ -125,7 +138,11 @@
    "a": 2,
    "why": "Erkek barı 20 kg, kadın barı 15 kg'dır.",
    "lvl": "easy",
-   "img": "Barbell"
+   "img": "Olympic barbell",
+   "img_ara": [
+    "Barbell bar",
+    "Weightlifting bar"
+   ]
   },
   {
    "q": "İkinci olimpiyat altınını 1992'de hangi şehirde kazandı?",
@@ -138,7 +155,9 @@
    "a": 1,
    "why": "1992 Barselona'da 60 kg'da yine altın aldı.",
    "lvl": "medium",
-   "img": "Montjuïc"
+   "img": "Montjuïc",
+   "img_onay": true,
+   "img_dosya": "Fale - Spain - Barcelona - 8.jpg"
   },
   {
    "q": "Üçüncü olimpiyat altınını hangi şehirde kazandı?",
@@ -151,7 +170,9 @@
    "a": 0,
    "why": "1996 Atlanta'da 64 kg'da altın madalya kazandı.",
    "lvl": "medium",
-   "img": "Downtown Atlanta"
+   "img": "Downtown Atlanta",
+   "img_onay": true,
+   "img_dosya": "AATL202503-0850.jpg"
   },
   {
    "q": "Naim Süleymanoğlu hangi yıl Türkiye'ye geldi?",
@@ -164,7 +185,7 @@
    "a": 1,
    "why": "1986'da Avustralya'daki bir yarışmanın ardından Türkiye'ye geldi.",
    "lvl": "medium",
-   "img": "Flag of Turkey"
+   "konu_yok": true
   },
   {
    "q": "Katıldığı son olimpiyat hangisiydi?",
@@ -177,7 +198,9 @@
    "a": 1,
    "why": "2000 Sidney'de 62 kg'da yarıştı.",
    "lvl": "medium",
-   "img": "Sydney Opera House"
+   "img": "Sydney Opera House",
+   "img_onay": true,
+   "img_dosya": "Sydney opera house side view.jpg"
   },
   {
    "q": "Hayatını anlatan 'Cep Herkülü' filmi hangi yıl vizyona girdi?",
@@ -190,7 +213,10 @@
    "a": 2,
    "why": "Film Kasım 2019'da sinemalarda gösterime girdi.",
    "lvl": "medium",
-   "img": "Movie projector"
+   "img": "Movie projector",
+   "img_onay": true,
+   "img_dosya": "Projecteur cinématographique 35mm.jpg",
+   "img_acik": true
   },
   {
    "q": "Seul 1988'de 342,5 kg'lık toplamıyla neyi başardı?",
@@ -203,8 +229,12 @@
    "a": 0,
    "why": "342,5 kg hem dünya hem olimpiyat rekoruydu.",
    "lvl": "medium",
-   "img": "Olympic flag",
-   "fact": "Seul'de toplamda ikinci olan rakibinden 30 kg fazla kaldırdı."
+   "fact": "Seul'de toplamda ikinci olan rakibinden 30 kg fazla kaldırdı.",
+   "konu_img": "Weightlifting platform",
+   "konu_alt": [
+    "Weightlifting competition platform",
+    "Bumper plates platform"
+   ]
   },
   {
    "q": "1996 Atlanta'daki unutulmaz düelloyu hangi ülkenin haltercisiyle yaptı?",
@@ -217,8 +247,8 @@
    "a": 1,
    "why": "Yunan halterci Valerios Leonidis ile rekor üstüne rekor kırdılar.",
    "lvl": "hard",
-   "img": "Flag of Greece",
-   "bubble_ask": "Tarihin en heyecanlı düellolarından biri!"
+   "bubble_ask": "Tarihin en heyecanlı düellolarından biri!",
+   "konu_yok": true
   },
   {
    "q": "Seul 1988'de silkmede kaç kilogram kaldırdı?",
@@ -231,8 +261,12 @@
    "a": 2,
    "why": "Yaklaşık 60 kiloyken silkmede 190 kg kaldırdı.",
    "lvl": "hard",
-   "img": "Barbell",
-   "fact": "190 kg, onun vücut ağırlığının üç katından fazlaydı."
+   "fact": "190 kg, onun vücut ağırlığının üç katından fazlaydı.",
+   "konu_img": "Weightlifting chalk",
+   "konu_alt": [
+    "Magnesium carbonate chalk block",
+    "Lifting chalk bowl"
+   ]
   },
   {
    "q": "Naim Süleymanoğlu Bulgaristan'ın hangi iline bağlı bir köyde doğdu?",
@@ -245,7 +279,9 @@
    "a": 0,
    "why": "Kırcaali iline bağlı Ptiçar köyünde doğdu.",
    "lvl": "hard",
-   "img": "Kardzhali"
+   "img": "Kardzhali",
+   "img_onay": true,
+   "img_dosya": "Kardzhali 2011e PD 53.JPG"
   },
   {
    "q": "1988 Seul'de hangi sıklette altın madalya kazandı?",
@@ -258,7 +294,10 @@
    "a": 2,
    "why": "Seul'de ve Barselona'da 60 kg'da yarıştı.",
    "lvl": "hard",
-   "img": "Seoul Olympic Park"
+   "img": "Seoul Olympic Park",
+   "img_onay": true,
+   "img_dosya": "Seoul Olympic Park from Lotte World Tower.jpg",
+   "img_acik": true
   },
   {
    "q": "Seul 1988'de 60 kg'da gümüş madalyayı kim kazandı?",
@@ -271,7 +310,7 @@
    "a": 0,
    "why": "Bulgar Topurov ikinci, Çinli Ye Huanming üçüncü oldu.",
    "lvl": "expert",
-   "img": "Silver medal"
+   "konu_yok": true
   },
   {
    "q": "1996 Atlanta'da hangi sıklette yarıştı?",
@@ -285,7 +324,10 @@
    "why": "Atlanta'da 64 kg'da altın kazandı.",
    "lvl": "expert",
    "img": "Weighing scale",
-   "bubble_reveal": "Sıklet bilgisi de tamam!"
+   "bubble_reveal": "Sıklet bilgisi de tamam!",
+   "img_onay": true,
+   "img_dosya": "Balance à tabac 1850.JPG",
+   "img_acik": true
   },
   {
    "q": "Koparmada vücut ağırlığının kaç katını kaldıran ilk ve tek halterci sayılır?",
@@ -298,9 +340,13 @@
    "a": 1,
    "why": "Koparmada vücut ağırlığının iki buçuk katını kaldırdı.",
    "lvl": "expert",
-   "img": "Bumper plate",
    "bubble_reveal": "Gerçek Cep Herkülü hayranı!",
-   "fact": "Koparmada bar tek hamlede yerden başın üstüne kaldırılır; silkmede iki aşamada."
+   "fact": "Koparmada bar tek hamlede yerden başın üstüne kaldırılır; silkmede iki aşamada.",
+   "konu_img": "Weightlifting shoes",
+   "konu_alt": [
+    "Weightlifting shoe",
+    "Olympic weightlifting shoes"
+   ]
   }
  ],
  "reel_picks": [
@@ -316,5 +362,14 @@
   14,
   16
  ],
- "story_pick": 3
+ "story_pick": 3,
+ "thumb_q": 1,
+ "thumb_dosya": "ov:578886a8-4a6d-47ff-853f-9d12e3268031",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "NAİM",
+  "SÜLEYMANOĞLU"
+ ],
+ "thumb_kicker": "GERÇEK HAYRAN MISIN?",
+ "imkansiz_q": 18
 }
