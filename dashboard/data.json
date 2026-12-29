@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:53:00.537389+03:00",
+ "updated": "2026-12-29T16:04:04.513808+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -10,9 +10,22 @@
     "handle": "@quizmakinesi",
     "subs": 17,
     "views": 15242,
-    "videos": 95,
+    "videos": 96,
     "verified": true,
     "list": [
+     {
+      "id": "pfp40gAYeCg",
+      "title": "Kemal Sunal | Orta Seviye Turu #shorts",
+      "published": "2026-12-29T07:00:24Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 43,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=pfp40gAYeCg"
+     },
      {
       "id": "O7EmXG9xBWc",
       "title": "Adana Testi: Gerçek Adanalı Kaçını Bilir? 🌶️ | 81 İl Serisi #01",
@@ -58,7 +71,7 @@
       "published": "2026-12-28T13:00:04Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 45,
@@ -71,7 +84,7 @@
       "published": "2026-12-28T12:29:43Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 6,
+      "views": 8,
       "likes": 1,
       "comments": 1,
       "duration": 45,
@@ -103,19 +116,6 @@
       "duration": 39,
       "short": true,
       "url": "https://www.youtube.com/watch?v=PW8lr3JqdJU"
-     },
-     {
-      "id": "pfp40gAYeCg",
-      "title": "Kemal Sunal | Orta Seviye Turu #shorts",
-      "published": "2026-12-28T02:02:03Z",
-      "publish_at": "2026-12-29T07:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 43,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=pfp40gAYeCg"
      },
      {
       "id": "bF7sMSG68B4",
@@ -513,7 +513,7 @@
       "published": "2026-12-21T16:30:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 738,
+      "views": 739,
       "likes": 6,
       "comments": 2,
       "duration": 87,
@@ -578,7 +578,7 @@
       "published": "2026-12-20T16:30:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 418,
+      "views": 419,
       "likes": 1,
       "comments": 2,
       "duration": 82,
@@ -1278,10 +1278,46 @@
    },
    "instagram": {
     "username": "quizmakinesi",
-    "followers": 9,
+    "followers": 10,
     "following": 0,
-    "posts": 52,
+    "posts": 56,
     "list": [
+     {
+      "id": "18365283742172055",
+      "type": "REELS",
+      "caption": "Gerçek oyuncu musun? Cevabını yorumlara yaz 🎮 #quiz #oyun #videooyunları #nostalji\nSkorunu",
+      "time": "2026-12-29T09:53:58+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhhzO25tg59/"
+     },
+     {
+      "id": "18023331605995005",
+      "type": "FEED",
+      "caption": "Kaydır, cevapla, son sayfada kontrol et! 🌶️ #quiz #adana #çukurova #türkiye",
+      "time": "2026-12-29T09:53:10+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/p/DhhzMNaAcBa/"
+     },
+     {
+      "id": "18066221573804549",
+      "type": "REELS",
+      "caption": "KEMAL SUNAL TESTİ · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi",
+      "time": "2026-12-29T08:01:44+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhhmYhHqtpW/"
+     },
+     {
+      "id": "18393234559237601",
+      "type": "REELS",
+      "caption": "KEMAL SUNAL TESTİ · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makines",
+      "time": "2026-12-29T08:00:53+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhhmSaYKOdw/"
+     },
      {
       "id": "17959189911301470",
       "type": "REELS",
@@ -1695,42 +1731,6 @@
       "likes": 0,
       "comments": 2,
       "url": "https://www.instagram.com/reel/Dg7-pGIAG-T/"
-     },
-     {
-      "id": "18105606008430895",
-      "type": "REELS",
-      "caption": "Hayvanlar alemi testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🐾 #quiz #",
-      "time": "2026-12-13T18:19:48+0000",
-      "likes": 1,
-      "comments": 1,
-      "url": "https://www.instagram.com/reel/Dg5gbetgmbZ/"
-     },
-     {
-      "id": "18137067001687039",
-      "type": "REELS",
-      "caption": "Olimpiyat testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🥇 #quiz #genelk",
-      "time": "2026-12-12T17:51:14+0000",
-      "likes": 0,
-      "comments": 1,
-      "url": "https://www.instagram.com/reel/Dg24WkvqcLr/"
-     },
-     {
-      "id": "18080036936780680",
-      "type": "REELS",
-      "caption": "Dünya Dağ Günü özel! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz ⛰️ #quiz #g",
-      "time": "2026-12-11T17:09:52+0000",
-      "likes": 1,
-      "comments": 1,
-      "url": "https://www.instagram.com/reel/Dg0O1ckshZy/"
-     },
-     {
-      "id": "17927478060220660",
-      "type": "FEED",
-      "caption": "Kaydır, cevapla, son sayfada kontrol et! ⛰️ #quiz #genelkültür #coğrafya #dağlar",
-      "time": "2026-12-11T10:43:15+0000",
-      "likes": 0,
-      "comments": 1,
-      "url": "https://www.instagram.com/p/DgzinT5AN76/"
      }
     ]
    },
@@ -1950,9 +1950,35 @@
     "handle": "@quizmachinee",
     "subs": 3,
     "views": 1459,
-    "videos": 93,
+    "videos": 95,
     "verified": true,
     "list": [
+     {
+      "id": "Hq1yNSwIs88",
+      "title": "Charlie Chaplin | Medium Level Round #shorts",
+      "published": "2026-12-29T11:00:21Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=Hq1yNSwIs88"
+     },
+     {
+      "id": "-O-mWaYHmSo",
+      "title": "Charlie Chaplin | Easy Level Round #shorts",
+      "published": "2026-12-29T09:00:22Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "duration": 38,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=-O-mWaYHmSo"
+     },
      {
       "id": "xt50K-PGsJ4",
       "title": "Charlie Chaplin Quiz: Only True Fans Get 20/20 🎬 | Movie Stars Series",
@@ -2037,7 +2063,7 @@
       "published": "2026-12-28T11:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 43,
@@ -2097,32 +2123,6 @@
       "url": "https://www.youtube.com/watch?v=5a9ieyNxMhs"
      },
      {
-      "id": "Hq1yNSwIs88",
-      "title": "Charlie Chaplin | Medium Level Round #shorts",
-      "published": "2026-12-27T19:14:27Z",
-      "publish_at": "2026-12-29T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 42,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=Hq1yNSwIs88"
-     },
-     {
-      "id": "-O-mWaYHmSo",
-      "title": "Charlie Chaplin | Easy Level Round #shorts",
-      "published": "2026-12-27T19:14:24Z",
-      "publish_at": "2026-12-29T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 38,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=-O-mWaYHmSo"
-     },
-     {
       "id": "-9-aZI6kLgY",
       "title": "MENTAL MATH | Expert Level Round #shorts",
       "published": "2026-12-27T17:00:56Z",
@@ -2141,7 +2141,7 @@
       "published": "2026-12-27T14:00:11Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 29,
+      "views": 30,
       "likes": 1,
       "comments": 1,
       "duration": 33,
@@ -4047,15 +4047,15 @@
    "date": "2026-12-29",
    "tr_yt_subs": 17,
    "tr_yt_views": 15242,
-   "tr_yt_short_views": 14975,
+   "tr_yt_short_views": 14980,
    "tr_yt_long_views": 270,
    "tr_watch_hours": 7.7,
    "tr_shorts_90": 3777,
-   "tr_ig_followers": 9,
-   "tr_ig_likes": 76,
+   "tr_ig_followers": 10,
+   "tr_ig_likes": 74,
    "en_yt_subs": 3,
    "en_yt_views": 1459,
-   "en_yt_short_views": 1442,
+   "en_yt_short_views": 1449,
    "en_yt_long_views": 20,
    "en_watch_hours": 0.1,
    "en_shorts_90": 387,
@@ -4109,7 +4109,7 @@
      "sub": "Zor",
      "theme": "Oyuncular Serisi: Kemal Sunal",
      "at": "2026-12-29T10:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "pfp40gAYeCg",
      "error": null
     },
@@ -4120,8 +4120,8 @@
      "sub": "soru 1/3",
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T10:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18445098592177980",
      "error": null
     },
     {
@@ -4131,8 +4131,8 @@
      "sub": "soru 2/3",
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T10:00:01+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18162745888520006",
      "error": null
     },
     {
@@ -4142,8 +4142,8 @@
      "sub": "soru 3/3",
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T10:00:02+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18137239337309204",
      "error": null
     },
     {
@@ -4153,7 +4153,7 @@
      "sub": "Kolay",
      "theme": "Movie Stars Series: Charlie Chaplin",
      "at": "2026-12-29T12:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "-O-mWaYHmSo",
      "error": null
     },
@@ -4164,8 +4164,8 @@
      "sub": null,
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T12:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18023331605995005",
      "error": null
     },
     {
@@ -4175,8 +4175,8 @@
      "sub": "cevaplar",
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T14:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18130933717923449",
      "error": null
     },
     {
@@ -4186,7 +4186,7 @@
      "sub": "soru 1/3",
      "theme": "US States Series: Alabama",
      "at": "2026-12-29T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -4197,7 +4197,7 @@
      "sub": "soru 2/3",
      "theme": "US States Series: Alabama",
      "at": "2026-12-29T16:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -4208,7 +4208,7 @@
      "sub": "soru 3/3",
      "theme": "US States Series: Alabama",
      "at": "2026-12-29T16:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -5256,35 +5256,35 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-29T05:40:00Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52458177769"
+    "at": "2026-12-29T11:35:37Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52512061880"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-29T06:49:55Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52467579951"
+    "at": "2026-12-29T13:02:52Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52526376459"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2967,
+   "used": 2986,
    "limit": 2000,
-   "used_usd": 15.9,
+   "used_usd": 15.94,
    "limit_usd": 12.0,
-   "per_day_usd": 1.486,
-   "projected_usd": 19.93,
-   "per_month_usd": 46.06,
-   "per_day": 287,
-   "projected": 3745,
-   "per_month_at_pace": 8884,
+   "per_day_usd": 1.465,
+   "projected_usd": 19.53,
+   "per_month_usd": 45.43,
+   "per_day": 283,
+   "projected": 3681,
+   "per_month_at_pace": 8773,
    "by_workflow": {
     "Günlük üretim": 1007,
-    "Instagram paylaşımları": 510,
+    "Instagram paylaşımları": 524,
     "Videoyu yeniden üret": 272,
     "Simülasyon deneme": 206,
+    "İstatistik": 205,
     "Uzun video v2 örneği": 204,
-    "İstatistik": 201,
     "Görsel önizleme": 127,
     "Format örneği": 80,
     "Instagram paketini yeniden üret": 77,
@@ -5307,7 +5307,8 @@
     "Bildirim testi": 1,
     "Instagram bağlantı kontrolü": 1,
     "Videoyu acil kaldır": 1,
-    "Instagram yorum yanıtı": 1
+    "Instagram yorum yanıtı": 1,
+    "Instagram kapaklarını göster (yalnız okuma)": 1
    },
    "resets": "2027-01-01",
    "billing_url": "https://github.com/settings/billing/usage"
