@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:09:18.549798+03:00",
+ "updated": "2026-12-29T09:03:55.986927+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -14,12 +14,25 @@
     "verified": true,
     "list": [
      {
+      "id": "O7EmXG9xBWc",
+      "title": "Adana Testi: Gerçek Adanalı Kaçını Bilir? 🌶️ | 81 İl Serisi #01",
+      "published": "2026-12-28T20:14:51Z",
+      "publish_at": "2026-12-29T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 327,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=O7EmXG9xBWc"
+     },
+     {
       "id": "7rKsuiNl5Lc",
       "title": "Kemal Sunal | Zor Seviye Turu #shorts",
       "published": "2026-12-28T18:30:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 1,
       "comments": 1,
       "duration": 47,
@@ -58,7 +71,7 @@
       "published": "2026-12-28T12:29:43Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 1,
       "comments": 1,
       "duration": 45,
@@ -71,7 +84,7 @@
       "published": "2026-12-28T09:00:06Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 10,
+      "views": 13,
       "likes": 1,
       "comments": 1,
       "duration": 463,
@@ -708,7 +721,7 @@
       "published": "2026-12-18T15:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 855,
@@ -877,7 +890,7 @@
       "published": "2026-12-16T06:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 126,
+      "views": 128,
       "likes": 0,
       "comments": 1,
       "duration": 84,
@@ -1310,7 +1323,7 @@
       "type": "REELS",
       "caption": "FUTBOL TARİHİ · Zor seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n\nGö",
       "time": "2026-12-28T08:20:41+0000",
-      "likes": 2,
+      "likes": 5,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhfDw14NvCa/"
      },
@@ -1722,7 +1735,7 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "long_watch_hours_365": 7.7,
     "long_views_365": 242,
     "shorts_views_90": 3777,
@@ -1937,16 +1950,68 @@
     "handle": "@quizmachinee",
     "subs": 3,
     "views": 1400,
-    "videos": 92,
+    "videos": 93,
     "verified": true,
     "list": [
+     {
+      "id": "xt50K-PGsJ4",
+      "title": "Charlie Chaplin Quiz: Only True Fans Get 20/20 🎬 | Movie Stars Series",
+      "published": "2026-12-28T22:00:34Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 667,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=xt50K-PGsJ4"
+     },
+     {
+      "id": "lsW0Tad0We8",
+      "title": "ALABAMA | Medium Level Round #shorts",
+      "published": "2026-12-28T20:15:12Z",
+      "publish_at": "2026-12-30T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 50,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=lsW0Tad0We8"
+     },
+     {
+      "id": "35qgSNZx4ic",
+      "title": "ALABAMA | Hard Level Round #shorts",
+      "published": "2026-12-28T20:15:07Z",
+      "publish_at": "2026-12-30T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 50,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=35qgSNZx4ic"
+     },
+     {
+      "id": "1SV9GaYOLI0",
+      "title": "Alabama Quiz: How Well Do You Know Alabama? | US States #1",
+      "published": "2026-12-28T20:14:57Z",
+      "publish_at": "2026-12-29T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 667,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=1SV9GaYOLI0"
+     },
      {
       "id": "llb_LcWW7b4",
       "title": "FOOTBALL HISTORY | Expert Level Round #shorts",
       "published": "2026-12-28T17:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 33,
       "likes": 0,
       "comments": 1,
       "duration": 40,
@@ -1972,7 +2037,7 @@
       "published": "2026-12-28T11:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 9,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "duration": 43,
@@ -2058,25 +2123,12 @@
       "url": "https://www.youtube.com/watch?v=-O-mWaYHmSo"
      },
      {
-      "id": "xt50K-PGsJ4",
-      "title": "Charlie Chaplin Quiz: Only True Fans Get 20/20 🎬 | Movie Stars Series",
-      "published": "2026-12-27T19:14:17Z",
-      "publish_at": "2026-12-28T22:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 667,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=xt50K-PGsJ4"
-     },
-     {
       "id": "-9-aZI6kLgY",
       "title": "MENTAL MATH | Expert Level Round #shorts",
       "published": "2026-12-27T17:00:56Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 17,
+      "views": 19,
       "likes": 0,
       "comments": 1,
       "duration": 35,
@@ -2089,7 +2141,7 @@
       "published": "2026-12-27T14:00:11Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 27,
+      "views": 29,
       "likes": 1,
       "comments": 1,
       "duration": 33,
@@ -3207,8 +3259,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 25,
+    "posts": 26,
     "list": [
+     {
+      "id": "18017879408814369",
+      "type": "REELS",
+      "caption": "How well do you know Charlie Chaplin? Drop your last answer below 🎬 #quiz #charliechaplin ",
+      "time": "2026-12-28T23:30:16+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dhgr2YOqUiv/"
+     },
      {
       "id": "17982702086931619",
       "type": "REELS",
@@ -3437,7 +3498,7 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "long_watch_hours_365": 0.1,
     "long_views_365": 16,
     "shorts_views_90": 387,
@@ -3981,214 +4042,28 @@
    "en_shorts_90": 387,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-29",
+   "tr_yt_subs": 17,
+   "tr_yt_views": 15222,
+   "tr_yt_short_views": 14975,
+   "tr_yt_long_views": 270,
+   "tr_watch_hours": 7.7,
+   "tr_shorts_90": 3777,
+   "tr_ig_followers": 9,
+   "tr_ig_likes": 76,
+   "en_yt_subs": 3,
+   "en_yt_views": 1400,
+   "en_yt_short_views": 1443,
+   "en_yt_long_views": 20,
+   "en_watch_hours": 0.1,
+   "en_shorts_90": 387,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-28",
-   "theme_tr": "Oyuncular Serisi: Kemal Sunal",
-   "theme_en": "Movie Stars Series: Charlie Chaplin",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Sports: Football History",
-     "at": "2026-12-28T01:00:00+03:00",
-     "status": "yayında",
-     "id": "KJJYy7I2psM",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Sports: Football History",
-     "at": "2026-12-28T02:00:00+03:00",
-     "status": "yayında",
-     "id": "18114479506945626",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Sports: Football History",
-     "at": "2026-12-28T02:30:00+03:00",
-     "status": "yayında",
-     "id": "17922419223263209",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Spor: Futbol Tarihi",
-     "at": "2026-12-28T10:00:00+03:00",
-     "status": "yayında",
-     "id": "PW8lr3JqdJU",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Oyuncular Serisi: Kemal Sunal",
-     "at": "2026-12-28T10:00:00+03:00",
-     "status": "yayında",
-     "id": "17916049125669765",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Oyuncular Serisi: Kemal Sunal",
-     "at": "2026-12-28T10:00:01+03:00",
-     "status": "yayında",
-     "id": "18112811141634005",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Oyuncular Serisi: Kemal Sunal",
-     "at": "2026-12-28T10:00:02+03:00",
-     "status": "yayında",
-     "id": "18111838742148280",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "Sports: Football History",
-     "at": "2026-12-28T12:00:00+03:00",
-     "status": "yayında",
-     "id": "gYuchChJJME",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Oyuncular Serisi: Kemal Sunal",
-     "at": "2026-12-28T14:00:00+03:00",
-     "status": "yayında",
-     "id": "17960798361342119",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Movie Stars Series: Charlie Chaplin",
-     "at": "2026-12-28T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18670898290034696",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Movie Stars Series: Charlie Chaplin",
-     "at": "2026-12-28T16:00:01+03:00",
-     "status": "yayında",
-     "id": "18675769795008339",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Movie Stars Series: Charlie Chaplin",
-     "at": "2026-12-28T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18119910011166323",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Sports: Football History",
-     "at": "2026-12-28T17:00:00+03:00",
-     "status": "yayında",
-     "id": "Q6dmSHvLvAM",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Oyuncular Serisi: Kemal Sunal",
-     "at": "2026-12-28T20:00:00+03:00",
-     "status": "yayında",
-     "id": "YzjNBd3AUV8",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Oyuncular Serisi: Kemal Sunal",
-     "at": "2026-12-28T20:15:00+03:00",
-     "status": "yayında",
-     "id": "18092261237742493",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Oyuncular Serisi: Kemal Sunal",
-     "at": "2026-12-28T21:00:00+03:00",
-     "status": "yayında",
-     "id": "18160974910524599",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Oyuncular Serisi: Kemal Sunal",
-     "at": "2026-12-28T21:30:00+03:00",
-     "status": "yayında",
-     "id": "7rKsuiNl5Lc",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Movie Stars Series: Charlie Chaplin",
-     "at": "2026-12-28T22:00:00+03:00",
-     "status": "yayında",
-     "id": "18080883527466445",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-29",
    "theme_tr": "81 İl Serisi 01: Adana",
@@ -4201,7 +4076,7 @@
      "sub": null,
      "theme": "Movie Stars Series: Charlie Chaplin",
      "at": "2026-12-29T01:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "xt50K-PGsJ4",
      "error": null
     },
@@ -4212,8 +4087,8 @@
      "sub": null,
      "theme": "Movie Stars Series: Charlie Chaplin",
      "at": "2026-12-29T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18017879408814369",
      "error": null
     },
     {
@@ -4223,8 +4098,8 @@
      "sub": "yeni video",
      "theme": "Movie Stars Series: Charlie Chaplin",
      "at": "2026-12-29T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17889025101522602",
      "error": null
     },
     {
@@ -4366,8 +4241,8 @@
      "sub": null,
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "O7EmXG9xBWc",
      "error": null
     },
     {
@@ -4399,6 +4274,211 @@
      "sub": "Orta",
      "theme": "81 İl Serisi 01: Adana",
      "at": "2026-12-29T21:30:00+03:00",
+     "status": "hata",
+     "id": null,
+     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the nu"
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "US States Series: Alabama",
+     "at": "2026-12-29T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "theme_tr": "Ülkeler Serisi 01: Afganistan",
+   "theme_en": "Countries Series #1: Afghanistan",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "US States Series: Alabama",
+     "at": "2026-12-30T01:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "1SV9GaYOLI0",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "US States Series: Alabama",
+     "at": "2026-12-30T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "US States Series: Alabama",
+     "at": "2026-12-30T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "81 İl Serisi 01: Adana",
+     "at": "2026-12-30T10:00:00+03:00",
+     "status": "hata",
+     "id": null,
+     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the nu"
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Ülkeler Serisi 01: Afganistan",
+     "at": "2026-12-30T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Ülkeler Serisi 01: Afganistan",
+     "at": "2026-12-30T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Ülkeler Serisi 01: Afganistan",
+     "at": "2026-12-30T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "US States Series: Alabama",
+     "at": "2026-12-30T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "35qgSNZx4ic",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Ülkeler Serisi 01: Afganistan",
+     "at": "2026-12-30T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Countries Series #1: Afghanistan",
+     "at": "2026-12-30T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Countries Series #1: Afghanistan",
+     "at": "2026-12-30T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Countries Series #1: Afghanistan",
+     "at": "2026-12-30T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "US States Series: Alabama",
+     "at": "2026-12-30T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "lsW0Tad0We8",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Ülkeler Serisi 01: Afganistan",
+     "at": "2026-12-30T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Ülkeler Serisi 01: Afganistan",
+     "at": "2026-12-30T20:15:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Ülkeler Serisi 01: Afganistan",
+     "at": "2026-12-30T21:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Ülkeler Serisi 01: Afganistan",
+     "at": "2026-12-30T21:30:00+03:00",
      "status": "bekliyor",
      "id": null,
      "error": null
@@ -4408,8 +4488,8 @@
      "platform": "instagram",
      "kind": "story",
      "sub": "cevaplar",
-     "theme": "US States Series: Alabama",
-     "at": "2026-12-29T22:00:00+03:00",
+     "theme": "Countries Series #1: Afghanistan",
+     "at": "2026-12-30T22:00:00+03:00",
      "status": "bekliyor",
      "id": null,
      "error": null
@@ -5026,14 +5106,6 @@
  ],
  "calendar_b": [
   {
-   "date": "2026-12-28",
-   "tr": "2026'nın Özeti: Yılın olayları, rekorları ve trendleri",
-   "en": "2026 Year in Review",
-   "playlist_tr": "Özel Gün Testleri",
-   "playlist_en": "Special Day Quizzes",
-   "questions": "30"
-  },
-  {
    "date": "2026-12-29",
    "tr": "Oyun testi: Efsane video oyunları",
    "en": "Video Game Quiz: Legendary Games",
@@ -5172,49 +5244,50 @@
  ],
  "system": {
   "sets_ready_until": "2027-01-03",
-  "sets_ahead_days": 6,
-  "questions_used": 1420,
+  "sets_ahead_days": 5,
+  "questions_used": 1490,
   "runs": [
    {
     "name": "Günlük üretim",
-    "status": "in_progress",
+    "status": "success",
     "at": "2026-12-28T18:32:19Z",
     "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52358939008"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-28T19:41:03Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52370950752"
+    "at": "2026-12-29T05:40:00Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52458177769"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-28T20:08:20Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52375686243"
+    "at": "2026-12-29T06:02:59Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52461151570"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 2769,
+   "used": 2965,
    "limit": 2000,
-   "used_usd": 14.75,
+   "used_usd": 15.89,
    "limit_usd": 12.0,
-   "per_day_usd": 1.325,
-   "projected_usd": 18.94,
-   "per_month_usd": 41.07,
-   "per_day": 260,
-   "projected": 3589,
-   "per_month_at_pace": 8047,
+   "per_day_usd": 1.485,
+   "projected_usd": 19.97,
+   "per_month_usd": 46.05,
+   "per_day": 286,
+   "projected": 3752,
+   "per_month_at_pace": 8879,
    "by_workflow": {
-    "Günlük üretim": 903,
-    "Instagram paylaşımları": 503,
+    "Günlük üretim": 1007,
+    "Instagram paylaşımları": 510,
     "Videoyu yeniden üret": 272,
     "Simülasyon deneme": 206,
     "Uzun video v2 örneği": 204,
-    "İstatistik": 197,
+    "İstatistik": 199,
     "Görsel önizleme": 127,
     "Format örneği": 80,
+    "Instagram paketini yeniden üret": 77,
     "Seslendirmeli video testi": 55,
     "Kapak örnekleri": 39,
     "Dikey format örnekleri": 39,
@@ -5226,6 +5299,7 @@
     "Instagram süre testi (yayınsız)": 14,
     "YouTube izni bağla": 6,
     "Listemetre örnek video": 6,
+    "Seslendirme karşılaştırma örneği": 6,
     "YouTube bağlantı kontrolü": 4,
     "Kanal açıklaması güncelle": 4,
     "Kapak raporu": 3,
@@ -5240,16 +5314,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 8.77,
+   "gemini_usd": 9.21,
    "cap_usd": 20.0,
-   "gemini_min": 578.1,
+   "gemini_min": 606.6,
    "chirp_chars": 6366,
    "chirp_free": 1000000,
    "fallbacks": 133,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 291.23
+   "trial_credit_left_est": 290.79
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
