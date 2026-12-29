@@ -177,7 +177,10 @@
    "konu_alt": [
     "Beach umbrella on sand",
     "Sun lounger beach"
-   ]
+   ],
+   "konu_dosya": "Nusa-Dua Bali Indonesia Sunbeds-01.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "January is named after which two-faced Roman god of doorways?",
@@ -194,7 +197,9 @@
    "konu_alt": [
     "Roman doorway ruins",
     "Ancient wooden door"
-   ]
+   ],
+   "konu_dosya": "Ancient Roman Senate Bronze doors.jpg",
+   "konu_onay": true
   },
   {
    "q": "Which country's Line Islands (UTC+14) are among the first to see the new year?",
