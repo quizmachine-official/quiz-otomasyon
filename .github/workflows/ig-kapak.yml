@@ -1,0 +1,26 @@
+name: Instagram kapaklarını göster (yalnız okuma)
+on:
+  workflow_dispatch:
+    inputs:
+      kanal: {description: "TR | EN", required: true, default: "TR"}
+      adet: {description: "Kaç paylaşım", required: true, default: "8"}
+permissions:
+  contents: write
+jobs:
+  bak:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pyyaml
+      - env:
+          IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
+          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
+          IG_USER_ID_TR: ${{ secrets.IG_USER_ID_TR }}
+          IG_USER_ID_EN: ${{ secrets.IG_USER_ID_EN }}
+        run: python -m quiz.tools.ig_kapak_bak ${{ inputs.kanal }} ${{ inputs.adet }} /tmp/k
+      - run: |
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          git checkout -q --orphan ig-kapak && git rm -rqf --cached . && git clean -fdq
+          cp /tmp/k/* . && git add . && git commit -qm "kapaklar" && git push -qf origin ig-kapak
