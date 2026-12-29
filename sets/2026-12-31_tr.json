@@ -157,7 +157,9 @@
    "konu_alt": [
     "Gunpowder",
     "Gunpowder grains"
-   ]
+   ],
+   "konu_dosya": "Black Powder-1.JPG",
+   "konu_onay": true
   },
   {
    "q": "Türkiye'de yılbaşında oynanan tombalada kaç sayı vardır?",
@@ -248,10 +250,10 @@
    "a": 1,
    "why": "Çin'de yeni yıla 'Bahar Bayramı' (Chunjie) denir.",
    "lvl": "medium",
-   "konu_img": "Chinese red lanterns",
+   "konu_img": "Jiaozi",
    "konu_alt": [
-    "Red lanterns Chinese New Year",
-    "Chinese lantern"
+    "Chinese dumplings",
+    "Jiaozi dumplings plate"
    ]
   },
   {
@@ -347,7 +349,9 @@
    "konu_alt": [
     "Tear-off calendar",
     "Desk calendar"
-   ]
+   ],
+   "konu_dosya": "ov:018d7b89-d3c8-45da-8376-60aa0201882b",
+   "konu_onay": true
   },
   {
    "q": "Times Meydanı'nda yılbaşı topu ilk kez hangi yılın son gecesi indirildi?",
@@ -376,10 +380,7 @@
    "why": "Takvim 1582'de yürürlüğe girdi.",
    "lvl": "hard",
    "fact": "1582'de 4 Ekim'in ertesi günü 15 Ekim oldu; takvimden 10 gün atlandı.",
-   "konu_img": "Inter gravissimas",
-   "konu_alt": [
-    "Gregorian calendar 1582 papal bull"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Japonya'da yılbaşı gecesi tapınak çanları kaç kez çalınır?",

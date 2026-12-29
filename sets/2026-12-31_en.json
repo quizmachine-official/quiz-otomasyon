@@ -142,7 +142,9 @@
    "konu_alt": [
     "Gunpowder",
     "Gunpowder grains"
-   ]
+   ],
+   "konu_dosya": "Black Powder-1.JPG",
+   "konu_onay": true
   },
   {
    "q": "Which colour dominates Chinese New Year decorations for luck?",
@@ -376,10 +378,7 @@
    "why": "It was introduced in 1582.",
    "lvl": "hard",
    "fact": "In 1582, 4 October was followed by 15 October, skipping 10 days.",
-   "konu_img": "Inter gravissimas",
-   "konu_alt": [
-    "Gregorian calendar 1582 papal bull"
-   ]
+   "konu_yok": true
   },
   {
    "q": "How many times are Japanese temple bells rung on New Year's Eve?",
