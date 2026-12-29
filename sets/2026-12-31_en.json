@@ -29,7 +29,7 @@
  ],
  "thumb_top": "NEW YEAR QUIZ",
  "thumb_badge": "TRADITIONS AROUND THE WORLD",
- "thumb_img": "Vasilopita",
+ "thumb_img": "Copacabana Beach",
  "reel_caption": "Which country greets the new year first? Answer in the comments 🎆 #quiz #newyear #2027 #trivia",
  "carousel_caption": "Swipe, answer, check the last page! 🎆 #quiz #newyearseve #traditions #trivia",
  "questions": [
@@ -46,7 +46,10 @@
    "lvl": "easy",
    "img": "Grapes",
    "bubble_ask": "Countdown time, are you ready?",
-   "bubble_reveal": "Twelve grapes, twelve wishes!"
+   "bubble_reveal": "Twelve grapes, twelve wishes!",
+   "img_onay": true,
+   "img_dosya": "Grapes, Rostov-on-Don, Russia.jpg",
+   "img_acik": true
   },
   {
    "q": "What is lowered in New York's Times Square on New Year's Eve?",
@@ -60,10 +63,8 @@
    "why": "The ball reaches the bottom at the stroke of midnight.",
    "lvl": "easy",
    "img": "Times Square Ball",
-   "img_ara": [
-    "Times Square New Year ball",
-    "New Year ball drop crystal ball"
-   ]
+   "img_onay": true,
+   "img_dosya": "2000 times square ball at waterford.JPG"
   },
   {
    "q": "Tết is the New Year festival of which country?",
@@ -76,7 +77,9 @@
    "a": 1,
    "why": "Tết follows the lunar calendar.",
    "lvl": "easy",
-   "img": "Bánh chưng"
+   "img": "Bánh chưng",
+   "img_onay": true,
+   "img_dosya": "Banh chung vuong.jpg"
   },
   {
    "q": "What colour do Brazilians traditionally wear on New Year's Eve beaches?",
@@ -89,7 +92,10 @@
    "a": 2,
    "why": "White stands for peace and good luck.",
    "lvl": "easy",
-   "img": "Copacabana Beach"
+   "img": "Copacabana Beach",
+   "img_onay": true,
+   "img_dosya": "Praia de Copacabana - Rio de Janeiro, Brasil.jpg",
+   "img_acik": true
   },
   {
    "q": "Which city's harbour bridge hosts world-famous New Year fireworks?",
@@ -102,7 +108,9 @@
    "a": 0,
    "why": "Sydney is one of the first big cities to see the new year.",
    "lvl": "easy",
-   "img": "Sydney Harbour Bridge"
+   "img": "Sydney Harbour Bridge",
+   "img_onay": true,
+   "img_dosya": "Sydney Harbour Bridge from Circular Quay.jpg"
   },
   {
    "q": "How many animals are there in the Chinese zodiac?",
@@ -115,7 +123,9 @@
    "a": 2,
    "why": "Each year is named after one of 12 animals.",
    "lvl": "easy",
-   "img": "Chinese zodiac"
+   "img": "Chinese zodiac",
+   "img_onay": true,
+   "img_dosya": "Chinese Zodiac carvings on ceiling of Kushida Shrine, Fukuoka.jpg"
   },
   {
    "q": "Fireworks were first invented in which country?",
@@ -128,10 +138,10 @@
    "a": 1,
    "why": "Gunpowder was discovered in China centuries ago.",
    "lvl": "easy",
-   "img": "Fireworks display",
-   "img_ara": [
-    "Firework explosion night sky",
-    "Fireworks closeup"
+   "konu_img": "Black powder",
+   "konu_alt": [
+    "Gunpowder",
+    "Gunpowder grains"
    ]
   },
   {
@@ -145,7 +155,9 @@
    "a": 1,
    "why": "Red lanterns and envelopes stand for luck and wealth.",
    "lvl": "easy",
-   "img": "Red envelope"
+   "img": "Red envelope",
+   "img_onay": true,
+   "img_dosya": "Ang pow.jpg"
   },
   {
    "q": "In the Southern Hemisphere, New Year's Day falls in which season?",
@@ -158,8 +170,12 @@
    "a": 2,
    "why": "Australians often celebrate on the beach.",
    "lvl": "easy",
-   "img": "Bondi Beach",
-   "bubble_reveal": "Fireworks on the beach, why not?"
+   "bubble_reveal": "Fireworks on the beach, why not?",
+   "konu_img": "Beach umbrella",
+   "konu_alt": [
+    "Beach umbrella on sand",
+    "Sun lounger beach"
+   ]
   },
   {
    "q": "January is named after which two-faced Roman god of doorways?",
@@ -172,7 +188,11 @@
    "a": 1,
    "why": "Janus looked back to the old year and ahead to the new.",
    "lvl": "easy",
-   "img": "Temple of Janus (Roman Forum)"
+   "konu_img": "Ancient Roman door",
+   "konu_alt": [
+    "Roman doorway ruins",
+    "Ancient wooden door"
+   ]
   },
   {
    "q": "Which country's Line Islands (UTC+14) are among the first to see the new year?",
@@ -186,7 +206,9 @@
    "why": "Kiribati's Line Islands greet each new year first.",
    "lvl": "medium",
    "img": "Kiritimati",
-   "fact": "In 1995 Kiribati moved the date line so all its islands share the same calendar day."
+   "fact": "In 1995 Kiribati moved the date line so all its islands share the same calendar day.",
+   "img_onay": true,
+   "img_dosya": "ov:e385ecfd-5d96-4ce4-9031-43f649646751"
   },
   {
    "q": "In Denmark, what do people smash against friends' doors at New Year?",
@@ -200,7 +222,9 @@
    "why": "A big pile of broken plates means lots of friends.",
    "lvl": "medium",
    "img": "Plate (dishware)",
-   "bubble_reveal": "Lots of plates, lots of friends!"
+   "bubble_reveal": "Lots of plates, lots of friends!",
+   "img_onay": true,
+   "img_dosya": "Botanical plate with spray of fruiting Indian Bean Tree MET DP-1687-038 (cropped).jpg"
   },
   {
    "q": "'Auld Lang Syne', sung at midnight, comes from a poem by whom?",
@@ -214,10 +238,8 @@
    "why": "Burns wrote down the Scots song in 1788.",
    "lvl": "medium",
    "img": "Burns Cottage Alloway",
-   "img_ara": [
-    "Burns Cottage, Alloway",
-    "Robert Burns Birthplace Museum"
-   ]
+   "img_onay": true,
+   "img_dosya": "ov:60853bd1-e682-4b67-97d4-5f7f80008078"
   },
   {
    "q": "What do Scots call their New Year's Eve celebrations?",
@@ -230,7 +252,9 @@
    "a": 0,
    "why": "Hogmanay is Scotland's biggest winter festival.",
    "lvl": "medium",
-   "img": "Hogmanay"
+   "img": "Hogmanay",
+   "img_onay": true,
+   "img_dosya": "EdinburghNYE.jpg"
   },
   {
    "q": "In Greece, what is hidden inside the New Year cake 'vasilopita'?",
@@ -244,10 +268,9 @@
    "why": "Whoever finds the coin is lucky all year.",
    "lvl": "medium",
    "img": "Vasilopita",
-   "img_ara": [
-    "Vasilopita cake",
-    "Greek New Year cake coin"
-   ]
+   "img_onay": true,
+   "img_dosya": "Vasilopita-2026.jpg",
+   "img_acik": true
   },
   {
    "q": "Why do some Colombians walk around the block with an empty suitcase?",
@@ -260,7 +283,9 @@
    "a": 0,
    "why": "It is believed to bring a year full of travel.",
    "lvl": "medium",
-   "img": "Suitcase"
+   "img": "Suitcase",
+   "img_onay": true,
+   "img_dosya": "Suitcase1.jpg"
   },
   {
    "q": "Oliebollen, fried dough balls, are a New Year treat in which country?",
@@ -273,7 +298,10 @@
    "a": 1,
    "why": "They are dusted with powdered sugar.",
    "lvl": "medium",
-   "img": "Oliebol"
+   "img": "Oliebollen",
+   "img_onay": true,
+   "img_dosya": "Oliebol - Lanskroon 2024-12-04.jpg",
+   "img_acik": true
   },
   {
    "q": "What do many Japanese eat on New Year's Eve, wishing for a long life?",
@@ -288,10 +316,8 @@
    "lvl": "medium",
    "img": "Toshikoshi soba",
    "fact": "The noodles snap easily, a symbol of letting go of the old year's troubles.",
-   "img_ara": [
-    "Soba noodles bowl",
-    "Kake soba"
-   ]
+   "img_onay": true,
+   "img_dosya": "Toshikosi-soba20111231.jpg"
   },
   {
    "q": "In the Chinese calendar, 2027 is the year of which animal?",
@@ -304,7 +330,9 @@
    "a": 1,
    "why": "2026 was the Horse; the Goat year begins on 6 February 2027.",
    "lvl": "medium",
-   "img": "Domestic goat"
+   "img": "Domestic goat",
+   "img_onay": true,
+   "img_dosya": "Hausziege 04.jpg"
   },
   {
    "q": "Nowruz, the Persian New Year, begins on which seasonal event?",
@@ -317,7 +345,9 @@
    "a": 1,
    "why": "Nowruz falls around 20 or 21 March.",
    "lvl": "medium",
-   "img": "Haft-sin"
+   "img": "Haft-sin",
+   "img_onay": true,
+   "img_dosya": "Haft-sin, Nowruz, Still-life-3205068.jpg"
   },
   {
    "q": "In which year was the first Times Square New Year ball lowered?",
@@ -330,9 +360,9 @@
    "a": 1,
    "why": "The first ball dropped on 31 December 1907.",
    "lvl": "hard",
-   "img": "One Times Square",
    "bubble_ask": "Time for the history buffs!",
-   "fact": "The first ball was made of iron and wood and lit by 100 light bulbs."
+   "fact": "The first ball was made of iron and wood and lit by 100 light bulbs.",
+   "konu_yok": true
   },
   {
    "q": "In which year did the Gregorian calendar first come into use?",
@@ -345,8 +375,11 @@
    "a": 1,
    "why": "It was introduced in 1582.",
    "lvl": "hard",
-   "img": "Gregorian calendar",
-   "fact": "In 1582, 4 October was followed by 15 October, skipping 10 days."
+   "fact": "In 1582, 4 October was followed by 15 October, skipping 10 days.",
+   "konu_img": "Inter gravissimas",
+   "konu_alt": [
+    "Gregorian calendar 1582 papal bull"
+   ]
   },
   {
    "q": "How many times are Japanese temple bells rung on New Year's Eve?",
@@ -359,7 +392,10 @@
    "a": 3,
    "why": "The tradition is called Joya no Kane.",
    "lvl": "hard",
-   "img": "Bonshō"
+   "img": "Bonshō",
+   "img_onay": true,
+   "img_dosya": "RyoanJi-Kane.jpg",
+   "img_acik": true
   },
   {
    "q": "The early Roman calendar began the year in which month?",
@@ -372,7 +408,10 @@
    "a": 1,
    "why": "That is why 'December' comes from the Latin for ten.",
    "lvl": "hard",
-   "img": "Fasti Antiates Maiores"
+   "img": "Fasti Antiates Maiores",
+   "img_onay": true,
+   "img_dosya": "Fasti Praenestini Massimo n1.jpg",
+   "img_acik": true
   },
   {
    "q": "In Korea, which rice cake soup is eaten at the New Year?",
@@ -385,7 +424,9 @@
    "a": 1,
    "why": "Tteokguk is the classic dish of Seollal.",
    "lvl": "hard",
-   "img": "Tteokguk"
+   "img": "Tteokguk",
+   "img_onay": true,
+   "img_dosya": "Tteokguk.jpg"
   },
   {
    "q": "In which Scottish town do people swing giant fireballs at Hogmanay?",
@@ -399,10 +440,8 @@
    "why": "The Stonehaven Fireballs parade is held at midnight.",
    "lvl": "hard",
    "img": "Stonehaven harbour",
-   "img_ara": [
-    "Stonehaven",
-    "Dunnottar Stonehaven"
-   ]
+   "img_onay": true,
+   "img_dosya": "ov:0d6ace8a-6cd8-4053-847c-8c72f42f5437"
   },
   {
    "q": "Which uninhabited US island is among the last places to see the new year?",
@@ -416,10 +455,8 @@
    "why": "Baker Island lies in the UTC−12 time zone.",
    "lvl": "expert",
    "img": "Baker Island atoll",
-   "img_ara": [
-    "Baker Island National Wildlife Refuge",
-    "Baker Island Pacific Ocean"
-   ]
+   "img_onay": true,
+   "img_dosya": "ov:2a0d928d-c543-4941-8ea9-3e07b0b8e0c9"
   },
   {
    "q": "In Scottish 'first-footing', what has the first guest traditionally brought?",
@@ -432,7 +469,9 @@
    "a": 0,
    "why": "Coal stood for warmth in the year ahead.",
    "lvl": "expert",
-   "img": "Coal"
+   "img": "Coal",
+   "img_onay": true,
+   "img_dosya": "Bituminous Coal.JPG"
   },
   {
    "q": "The Nowruz 'Haft-sin' table has seven items starting with which letter?",
@@ -446,10 +485,8 @@
    "why": "In Persian, 'haft' means seven and 'sin' is the letter S.",
    "lvl": "expert",
    "img": "Sabzeh",
-   "img_ara": [
-    "Samanu dish",
-    "Haft sin sabzeh wheat sprouts"
-   ]
+   "img_onay": true,
+   "img_dosya": "Samanoo-Samanou-Persian-sweet-paste-for-Nowruz-Haft-Sin-Tablet.jpg"
   },
   {
    "q": "Which Roman leader introduced a calendar with a leap year every four years?",
@@ -462,8 +499,8 @@
    "a": 1,
    "why": "The Julian calendar took effect in 45 BC.",
    "lvl": "expert",
-   "img": "Julian calendar",
-   "bubble_reveal": "Happy New Year, expert!"
+   "bubble_reveal": "Happy New Year, expert!",
+   "konu_yok": true
   }
  ],
  "reel_picks": [
@@ -479,5 +516,13 @@
   16,
   23
  ],
- "story_pick": 3
+ "story_pick": 3,
+ "thumb_style": "kart",
+ "thumb_q": 4,
+ "thumb_dosya": "Praia de Copacabana - Rio de Janeiro, Brasil.jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "DO YOU KNOW",
+  "THIS CUSTOM?"
+ ]
 }
