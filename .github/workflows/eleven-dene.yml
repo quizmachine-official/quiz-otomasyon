@@ -1,0 +1,20 @@
+name: ElevenLabs ses denemesi
+on: { workflow_dispatch: {} }
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - run: python -m quiz.tools.eleven_dene /tmp/e
+        env: { ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}", GEMINI_TTS_KEY: "${{ secrets.GEMINI_TTS_KEY }}", GOOGLE_TTS_KEY: "${{ secrets.GOOGLE_TTS_KEY }}" }
+      - run: |
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          for f in /tmp/e/*.wav; do [ -f "$f" ] && ffmpeg -y -loglevel error -i $f -b:a 128k ${f%.wav}.mp3; done
+          git checkout -q --orphan eleven-dene && git rm -rqf --cached . && git clean -fdq
+          cp /tmp/e/*.mp3 . && git add *.mp3 && git commit -qm deneme && git push -qf origin eleven-dene
