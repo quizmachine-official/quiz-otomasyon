@@ -46,7 +46,10 @@
    "lvl": "easy",
    "img": "Desk calendar",
    "bubble_ask": "Yeni yılın ilk sorusu!",
-   "bubble_reveal": "Harika bir başlangıç!"
+   "bubble_reveal": "Harika bir başlangıç!",
+   "img_dosya": "Desk calendar 2022 July 11 - 03-53PM.jpeg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Standart bir oyun zarında karşılıklı yüzlerin toplamı kaçtır?",
@@ -59,7 +62,9 @@
    "a": 1,
    "why": "1-6, 2-5 ve 3-4 karşılıklıdır; her çiftin toplamı 7'dir.",
    "lvl": "easy",
-   "img": "Dice"
+   "img": "Dice",
+   "img_dosya": "6sided dice (cropped).jpg",
+   "img_onay": true
   },
   {
    "q": "Diziyi tamamla: 3, 6, 12, 24, ?",
@@ -72,7 +77,10 @@
    "a": 2,
    "why": "Her sayı bir öncekinin iki katıdır.",
    "lvl": "easy",
-   "img": "Abacus"
+   "img": "Abacus",
+   "img_dosya": "ov:697c922b-a9cf-4eda-aa9b-04921e5812e3",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Saat tam 3'te akrep ile yelkovan arasındaki açı kaç derecedir?",
@@ -85,7 +93,10 @@
    "a": 2,
    "why": "Saatte her saat aralığı 30 derecedir; 3 aralık 90 eder.",
    "lvl": "easy",
-   "img": "Wall clock"
+   "img": "Wall clock",
+   "img_dosya": "ov:5f60dd06-e492-450f-bcc6-b3bf9f222f38",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Ali Ayşe'den uzun, Ayşe Can'dan uzun. En kısa olan kimdir?",
@@ -98,7 +109,11 @@
    "a": 2,
    "why": "Sıralama: Ali > Ayşe > Can.",
    "lvl": "easy",
-   "img": "Tape measure"
+   "img": "Tape measure",
+   "img_ara": [
+    "Measuring tape roll",
+    "Height measuring scale"
+   ]
   },
   {
    "q": "Hangisi diğerlerinden farklıdır?",
@@ -111,7 +126,11 @@
    "a": 3,
    "why": "Küp üç boyutlu bir cisimdir; diğerleri düz şekillerdir.",
    "lvl": "easy",
-   "img": "Cube"
+   "img": "Wooden cube",
+   "img_ara": [
+    "Cube block",
+    "Wooden geometric shapes"
+   ]
   },
   {
    "q": "Bir düzine yumurtanın yarısının yarısı kaç yumurtadır?",
@@ -124,7 +143,10 @@
    "a": 1,
    "why": "12'nin yarısı 6, 6'nın yarısı 3'tür.",
    "lvl": "easy",
-   "img": "Egg carton"
+   "img": "Egg carton",
+   "img_dosya": "Eierdoosmet10eierengevuld2010.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Bir yılda kaç ay en az 28 gün çeker?",
@@ -137,8 +159,8 @@
    "a": 3,
    "why": "Bütün aylar en az 28 gün sürer.",
    "lvl": "easy",
-   "img": "Gregorian calendar",
-   "bubble_reveal": "Şubat'a haksızlık etmedin!"
+   "bubble_reveal": "Şubat'a haksızlık etmedin!",
+   "konu_yok": true
   },
   {
    "q": "Satranç tahtasında kaç küçük kare vardır?",
@@ -151,7 +173,9 @@
    "a": 2,
    "why": "Tahta 8 × 8 = 64 karedir.",
    "lvl": "easy",
-   "img": "Chessboard"
+   "img": "Chessboard",
+   "img_dosya": "Modern Fianchetto Setup. Chess game Staunton No. 6.jpg",
+   "img_onay": true
   },
   {
    "q": "Eksik sayıyı bul: 1, 4, 9, 16, ?, 36",
@@ -164,7 +188,10 @@
    "a": 2,
    "why": "Sayılar 1, 2, 3, 4, 5, 6'nın kareleridir.",
    "lvl": "easy",
-   "img": "Square number"
+   "konu_img": "House number tiles",
+   "konu_dosya": "New Orleans 2007 House number tiles 35 and a half.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "Terazide 3 elma ile 1 kavun dengede. 2 kavun kaç elmaya denktir?",
@@ -177,7 +204,10 @@
    "a": 2,
    "why": "1 kavun 3 elma ederse, 2 kavun 6 elma eder.",
    "lvl": "medium",
-   "img": "Balance scale"
+   "img": "Balance scale",
+   "img_dosya": "Balance à tabac 1850.JPG",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Bir koşuda ikinci sıradaki kişiyi geçersen kaçıncı olursun?",
@@ -191,7 +221,10 @@
    "why": "İkinciyi geçince onun yerine, yani ikinciliğe geçersin.",
    "lvl": "medium",
    "img": "Running track",
-   "bubble_reveal": "Birinci olduğunu sanan çok!"
+   "bubble_reveal": "Birinci olduğunu sanan çok!",
+   "img_dosya": "Track and field stadium.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Bir ipi 5 parçaya ayırmak için kaç kez kesmek gerekir?",
@@ -204,7 +237,10 @@
    "a": 0,
    "why": "Her kesik parça sayısını bir artırır: 4 kesik, 5 parça.",
    "lvl": "medium",
-   "img": "Rope"
+   "img": "Rope",
+   "img_dosya": "Cordage en chanvre.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Bir annenin 3 kızı var; her kızın 1 erkek kardeşi var. Annenin kaç çocuğu var?",
@@ -217,7 +253,7 @@
    "a": 0,
    "why": "Erkek kardeş hepsi için aynı kişidir: 3 kız + 1 oğul.",
    "lvl": "medium",
-   "img": "Family tree"
+   "konu_yok": true
   },
   {
    "q": "3 kırmızı, 3 mavi çorap var. Aynı renk bir çift için en az kaç çorap çekilmeli?",
@@ -230,7 +266,7 @@
    "a": 1,
    "why": "3 çorabın en az ikisi aynı renkte olmak zorundadır.",
    "lvl": "medium",
-   "img": "Sock"
+   "konu_yok": true
   },
   {
    "q": "Dünden önceki gün Cuma ise, yarından sonraki gün hangisidir?",
@@ -243,7 +279,7 @@
    "a": 1,
    "why": "Bugün Pazar'dır; yarından sonraki gün Salı'dır.",
    "lvl": "medium",
-   "img": "Perpetual calendar"
+   "konu_yok": true
   },
   {
    "q": "Kare bir bahçenin her kenarında köşeler dahil 4 ağaç var. Toplam kaç ağaç?",
@@ -256,7 +292,10 @@
    "a": 0,
    "why": "4 × 4 = 16, ama 4 köşe ağacı iki kez sayılır: 16 − 4 = 12.",
    "lvl": "medium",
-   "img": "Orchard"
+   "img": "Orchard",
+   "img_dosya": "Orchard Lanes.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "2027 yılı Romen rakamlarıyla nasıl yazılır?",
@@ -270,7 +309,10 @@
    "why": "MM = 2000, XX = 20, VII = 7.",
    "lvl": "medium",
    "img": "Roman numeral clock",
-   "fact": "Romen rakamlarında sıfır yoktur; sayılar harflerin toplanıp çıkarılmasıyla yazılır."
+   "fact": "Romen rakamlarında sıfır yoktur; sayılar harflerin toplanıp çıkarılmasıyla yazılır.",
+   "img_dosya": "Vertical bronze sundial with Roman numerals.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "1. kattan 3. kata 40 basamak var. 1. kattan 6. kata kaç basamak çıkılır?",
@@ -283,7 +325,10 @@
    "a": 1,
    "why": "1'den 3'e iki kat çıkılır (kat başı 20); 1'den 6'ya 5 kat: 100.",
    "lvl": "medium",
-   "img": "Staircase steps"
+   "img": "Staircase steps",
+   "img_dosya": "At Victoria and Albert Museum 2025 018.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Saat 12:00'den 14:00'e kadar yelkovan kaç derece döner?",
@@ -296,7 +341,10 @@
    "a": 2,
    "why": "Yelkovan saatte bir tam tur (360°) atar; 2 saatte 720°.",
    "lvl": "medium",
-   "img": "Pocket watch"
+   "img": "Pocket watch",
+   "img_dosya": "Pocket Watch (Savonette).jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "10 m'lik kuyuda salyangoz gündüz 3 m çıkıp gece 2 m kayıyor. Kaçıncı gün çıkar?",
@@ -310,7 +358,10 @@
    "why": "7 günde 7 m'ye ulaşır; 8. gün 3 m çıkıp kuyudan kurtulur.",
    "lvl": "hard",
    "img": "Snail",
-   "bubble_ask": "Acele etme, tuzak var!"
+   "bubble_ask": "Acele etme, tuzak var!",
+   "img_dosya": "Snail.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Hangisi hem 3'e hem 4'e tam bölünür?",
@@ -323,7 +374,7 @@
    "a": 2,
    "why": "24 = 3 × 8 = 4 × 6; diğerleri ikisinden birine bölünmez.",
    "lvl": "hard",
-   "img": "Wooden number tiles"
+   "konu_yok": true
   },
   {
    "q": "Akrep ile yelkovan 24 saatte kaç kez üst üste gelir?",
@@ -336,7 +387,10 @@
    "a": 1,
    "why": "12 saatte 11 kez çakışırlar; 24 saatte 22 kez.",
    "lvl": "hard",
-   "img": "Alarm clock"
+   "img": "Alarm clock",
+   "img_dosya": "001 2020 04 21 Uhren fuer den Innenbereich.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Şubat 2028 kaç gün çeker?",
@@ -349,7 +403,7 @@
    "a": 1,
    "why": "2028, 4'e bölünen bir artık yıldır.",
    "lvl": "hard",
-   "img": "Leap year"
+   "konu_yok": true
   },
   {
    "q": "Kitap ve kalem 110 TL. Kitap kalemden 100 TL pahalı. Kalem kaç TL?",
@@ -363,7 +417,11 @@
    "why": "Kalem 5, kitap 105 TL: toplam 110, fark 100.",
    "lvl": "hard",
    "img": "Pencil",
-   "fact": "Bu soruda çoğu kişi hızlıca 10 der; ama o zaman kitap 110 olur ve toplam 120'yi bulur."
+   "fact": "Bu soruda çoğu kişi hızlıca 10 der; ama o zaman kitap 110 olur ve toplam 120'yi bulur.",
+   "img_ara": [
+    "Pencils",
+    "Graphite pencil"
+   ]
   },
   {
    "q": "5 makine 5 dakikada 5 ürün yapıyor. 100 makine 100 ürünü kaç dakikada yapar?",
@@ -376,7 +434,10 @@
    "a": 1,
    "why": "Her makine bir ürünü 5 dakikada yapar.",
    "lvl": "hard",
-   "img": "Assembly line"
+   "img": "Assembly line",
+   "img_dosya": "A321 final assembly (9351765668).jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Satranç tahtasında her boyuttan toplam kaç kare vardır?",
@@ -389,7 +450,10 @@
    "a": 2,
    "why": "1'den 8'e kadar sayıların kareleri toplamı: 204.",
    "lvl": "expert",
-   "img": "Empty chessboard"
+   "img": "Empty chessboard",
+   "img_dosya": "Empty wooden chessboard.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Nilüferler her gün ikiye katlanıp gölü 48 günde dolduruyor. Yarısı kaçıncı gün?",
@@ -403,7 +467,10 @@
    "why": "Bir gün sonra iki katına çıkacağı için yarısı 47. gündedir.",
    "lvl": "expert",
    "img": "Nymphaea",
-   "fact": "İkiye katlanan büyümede son gün, önceki bütün günlerin toplamı kadar büyüme olur."
+   "fact": "İkiye katlanan büyümede son gün, önceki bütün günlerin toplamı kadar büyüme olur.",
+   "img_dosya": "Nymphaea alba.001 - Breendonk.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "1'den 100'e kadar sayılar yazılırken kaç tane 9 rakamı kullanılır?",
@@ -416,7 +483,10 @@
    "a": 3,
    "why": "Birler basamağında 10, onlar basamağında 10 tane 9 vardır.",
    "lvl": "expert",
-   "img": "Seven-segment display"
+   "img": "Seven-segment display",
+   "img_dosya": "LED-7-Segment-Display.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "2027 Cuma günü başlıyor ve artık yıl değil. 2027'de kaç Cuma var?",
@@ -431,7 +501,10 @@
    "lvl": "expert",
    "img": "Wall calendar",
    "bubble_reveal": "Yılın dahisi sensin!",
-   "fact": "Artık olmayan bir yıl hangi günle başlarsa, o günden yıl içinde 53 tane olur."
+   "fact": "Artık olmayan bir yıl hangi günle başlarsa, o günden yıl içinde 53 tane olur.",
+   "img_dosya": "WallCalendar.jpg",
+   "img_onay": true,
+   "img_acik": true
   }
  ],
  "reel_picks": [
