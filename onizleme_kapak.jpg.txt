@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 22
+kapak görseli (thumb_img): Rubiks cube by keqs.jpg — Lars Karlsson (Keqs) (CC BY-SA 3.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/ff4ab1061199.jpg
