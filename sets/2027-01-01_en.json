@@ -29,7 +29,7 @@
  ],
  "thumb_top": "BRAIN TEASERS",
  "thumb_badge": "30 LOGIC PUZZLES",
- "thumb_img": "Tangram",
+ "thumb_img": "Snail",
  "reel_caption": "How fast can you solve this one? Answer in the comments 🧩 #quiz #brainteaser #logic #riddle",
  "carousel_caption": "Swipe, think, check the last page! 🧩 #quiz #logicpuzzles #riddles #2027",
  "questions": [
@@ -90,7 +90,10 @@
    "konu_alt": [
     "Letter blocks",
     "Alphabet letter tiles"
-   ]
+   ],
+   "konu_dosya": "Blocks, alphabet (51359801586).jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "How many minutes are there in two and a half hours?",
@@ -252,11 +255,7 @@
    "a": 1,
    "why": "With 3 socks, two must share a colour.",
    "lvl": "medium",
-   "konu_img": "Black and white socks",
-   "konu_alt": [
-    "Wool socks",
-    "Socks drawer"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Floor 1 to floor 3 is 30 steps. How many steps from floor 1 to floor 5?",
@@ -372,7 +371,10 @@
    "konu_alt": [
     "Number magnets",
     "Plastic numbers"
-   ]
+   ],
+   "konu_dosya": "New Orleans 2007 House number tiles 35 and a half.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "A snail climbs 5 m by day, slips 4 m by night. Days to escape a 20 m well?",
@@ -463,7 +465,9 @@
    "konu_alt": [
     "Open pocket watch",
     "Antique pocket watch"
-   ]
+   ],
+   "konu_dosya": "Pocket Watch (Savonette).jpg",
+   "konu_onay": true
   },
   {
    "q": "A clock strikes 6 in 5 seconds. How long does it take to strike 12?",
@@ -476,11 +480,7 @@
    "a": 1,
    "why": "6 strikes have 5 gaps of 1 s; 12 strikes have 11 gaps.",
    "lvl": "hard",
-   "konu_img": "Bronze bell",
-   "konu_alt": [
-    "Church bell",
-    "Clock bell"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Lily pads double every day and cover a lake in 48 days. When is it half covered?",
@@ -571,5 +571,13 @@
   18,
   24
  ],
- "story_pick": 0
+ "story_pick": 0,
+ "thumb_q": 21,
+ "thumb_style": "kart",
+ "thumb_dosya": "Snail.jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "CAN YOU SOLVE",
+  "THIS RIDDLE?"
+ ]
 }
