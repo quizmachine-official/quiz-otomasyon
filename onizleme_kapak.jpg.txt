@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 14
+kapak görseli (thumb_img): Ukrainian microscope (cropped).jpg — Ann 2000 (CC BY-SA 4.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/314c41a4db3d.jpg
