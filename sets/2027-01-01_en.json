@@ -44,9 +44,13 @@
    "a": 1,
    "why": "365 days is 52 weeks plus 1 day, so it moves one day on.",
    "lvl": "easy",
-   "img": "Calendar",
+   "img": "Desk calendar",
    "bubble_ask": "First puzzle of the year!",
-   "bubble_reveal": "Great start to 2027!"
+   "bubble_reveal": "Great start to 2027!",
+   "img_ara": [
+    "Page-a-day calendar",
+    "Tear-off calendar"
+   ]
   },
   {
    "q": "What comes next: 5, 10, 20, 40, ?",
@@ -59,7 +63,11 @@
    "a": 2,
    "why": "Each number doubles.",
    "lvl": "easy",
-   "img": "Abacus"
+   "img": "Abacus",
+   "img_ara": [
+    "Wooden abacus",
+    "Counting frame"
+   ]
   },
   {
    "q": "Which letter comes next: J, F, M, A, M, ?",
@@ -72,7 +80,11 @@
    "a": 0,
    "why": "They are the first letters of the months; June is next.",
    "lvl": "easy",
-   "img": "Gregorian calendar"
+   "img": "Monthly calendar",
+   "img_ara": [
+    "Paper calendar months",
+    "Calendar pages"
+   ]
   },
   {
    "q": "How many minutes are there in two and a half hours?",
@@ -85,7 +97,11 @@
    "a": 2,
    "why": "2 × 60 + 30 = 150.",
    "lvl": "easy",
-   "img": "Hourglass"
+   "img": "Hourglass",
+   "img_ara": [
+    "Sand timer",
+    "Sandglass"
+   ]
   },
   {
    "q": "On a standard die, opposite faces always add up to what?",
@@ -98,7 +114,9 @@
    "a": 1,
    "why": "1–6, 2–5 and 3–4 are opposite each other.",
    "lvl": "easy",
-   "img": "Dice"
+   "img": "Dice",
+   "img_onay": true,
+   "img_dosya": "6sided dice (cropped).jpg"
   },
   {
    "q": "Which is the odd one out?",
@@ -111,7 +129,9 @@
    "a": 2,
    "why": "A carrot is a vegetable; the others are fruits.",
    "lvl": "easy",
-   "img": "Carrot"
+   "img": "Carrot",
+   "img_onay": true,
+   "img_dosya": "Vegetable-Carrot-Bundle-wStalks.jpg"
   },
   {
    "q": "A dozen eggs minus half a dozen leaves how many eggs?",
@@ -124,7 +144,10 @@
    "a": 1,
    "why": "12 − 6 = 6.",
    "lvl": "easy",
-   "img": "Egg carton"
+   "img": "Egg carton",
+   "img_onay": true,
+   "img_dosya": "Eierdoosmet10eierengevuld2010.jpg",
+   "img_acik": true
   },
   {
    "q": "How many small squares are on a chessboard?",
@@ -137,7 +160,9 @@
    "a": 2,
    "why": "The board is 8 × 8.",
    "lvl": "easy",
-   "img": "Chessboard"
+   "img": "Chessboard",
+   "img_onay": true,
+   "img_dosya": "Modern Fianchetto Setup. Chess game Staunton No. 6.jpg"
   },
   {
    "q": "What time is it 3 hours before 1 pm?",
@@ -150,7 +175,11 @@
    "a": 1,
    "why": "1 pm minus 3 hours is 10 am.",
    "lvl": "easy",
-   "img": "Clock face"
+   "img": "Alarm clock",
+   "img_ara": [
+    "Analog alarm clock",
+    "Mechanical alarm clock"
+   ]
   },
   {
    "q": "A farmer has 17 sheep. All but 9 run away. How many are left?",
@@ -164,7 +193,10 @@
    "why": "'All but 9' means 9 stay.",
    "lvl": "easy",
    "img": "Sheep",
-   "bubble_reveal": "Didn't fall for it!"
+   "bubble_reveal": "Didn't fall for it!",
+   "img_onay": true,
+   "img_dosya": "New Mexico Bighorn Sheep.JPG",
+   "img_acik": true
   },
   {
    "q": "If you overtake the runner in second place, what place are you in?",
@@ -177,7 +209,10 @@
    "a": 1,
    "why": "You take their place: second.",
    "lvl": "medium",
-   "img": "Running track"
+   "img": "Running track",
+   "img_onay": true,
+   "img_dosya": "Track and field stadium.jpg",
+   "img_acik": true
   },
   {
    "q": "How many cuts do you need to cut a log into 6 pieces?",
@@ -190,7 +225,10 @@
    "a": 1,
    "why": "Each cut adds one piece: 5 cuts make 6 pieces.",
    "lvl": "medium",
-   "img": "Firewood"
+   "img": "Firewood",
+   "img_onay": true,
+   "img_dosya": "Špalek na štípání.jpg",
+   "img_acik": true
   },
   {
    "q": "4 black and 4 white socks: how many must you take to be sure of a pair?",
@@ -203,7 +241,11 @@
    "a": 1,
    "why": "With 3 socks, two must share a colour.",
    "lvl": "medium",
-   "img": "Sock"
+   "img": "Pair of socks",
+   "img_ara": [
+    "Socks",
+    "Wool socks"
+   ]
   },
   {
    "q": "Floor 1 to floor 3 is 30 steps. How many steps from floor 1 to floor 5?",
@@ -216,7 +258,11 @@
    "a": 1,
    "why": "Each floor is 15 steps; floor 1 to 5 is 4 floors.",
    "lvl": "medium",
-   "img": "Staircase"
+   "img": "Staircase steps",
+   "img_ara": [
+    "Stairs",
+    "Stone staircase"
+   ]
   },
   {
    "q": "Two US coins make 30 cents, and one of them is not a nickel. What are they?",
@@ -229,7 +275,9 @@
    "a": 1,
    "why": "One is a quarter, which is not a nickel; the other is.",
    "lvl": "medium",
-   "img": "Nickel (United States coin)"
+   "img": "Nickel (United States coin)",
+   "img_onay": true,
+   "img_dosya": "US Nickel 2013 Rev.png"
   },
   {
    "q": "How do you write 2027 in Roman numerals?",
@@ -242,8 +290,12 @@
    "a": 0,
    "why": "MM = 2000, XX = 20, VII = 7.",
    "lvl": "medium",
-   "img": "Roman numerals",
-   "fact": "Roman numerals have no zero; numbers are built by adding and subtracting letters."
+   "img": "Roman numeral clock",
+   "fact": "Roman numerals have no zero; numbers are built by adding and subtracting letters.",
+   "img_ara": [
+    "Clock face Roman numerals",
+    "Roman numerals sundial"
+   ]
   },
   {
    "q": "A square garden has 5 trees on each side, corners included. How many trees?",
@@ -256,7 +308,10 @@
    "a": 0,
    "why": "5 × 4 = 20, minus the 4 corners counted twice.",
    "lvl": "medium",
-   "img": "Orchard"
+   "img": "Orchard",
+   "img_onay": true,
+   "img_dosya": "Orchard Lanes.jpg",
+   "img_acik": true
   },
   {
    "q": "How many months of the year have 31 days?",
@@ -268,8 +323,7 @@
    ],
    "a": 2,
    "why": "Jan, Mar, May, Jul, Aug, Oct and Dec.",
-   "lvl": "medium",
-   "img": "Knuckle mnemonic"
+   "lvl": "medium"
   },
   {
    "q": "Mary's father has four daughters: Nana, Nene, Nini and who?",
@@ -282,7 +336,6 @@
    "a": 2,
    "why": "Mary is the fourth daughter.",
    "lvl": "medium",
-   "img": "Family tree",
    "bubble_reveal": "Always read the question twice!"
   },
   {
@@ -296,7 +349,11 @@
    "a": 2,
    "why": "Each number is the sum of the two before it: 5 + 8.",
    "lvl": "medium",
-   "img": "Fibonacci sequence"
+   "img": "Romanesco broccoli",
+   "img_ara": [
+    "Sunflower head seeds spiral",
+    "Nautilus shell"
+   ]
   },
   {
    "q": "A snail climbs 5 m by day, slips 4 m by night. Days to escape a 20 m well?",
@@ -310,7 +367,10 @@
    "why": "After 15 days it is at 15 m; on day 16 it climbs out.",
    "lvl": "hard",
    "img": "Snail",
-   "bubble_ask": "Careful, there's a trap!"
+   "bubble_ask": "Careful, there's a trap!",
+   "img_onay": true,
+   "img_dosya": "Snail.jpg",
+   "img_acik": true
   },
   {
    "q": "A bat and a ball cost $1.10. The bat costs $1 more than the ball. Ball price?",
@@ -323,8 +383,12 @@
    "a": 0,
    "why": "Ball 5 cents, bat $1.05: total $1.10.",
    "lvl": "hard",
-   "img": "Baseball bat",
-   "fact": "Most people answer 10 cents first, but then the bat would be $1.10 and the total $1.20."
+   "img": "Baseball bat and ball",
+   "fact": "Most people answer 10 cents first, but then the bat would be $1.10 and the total $1.20.",
+   "img_ara": [
+    "Baseball bat",
+    "Baseball ball on grass"
+   ]
   },
   {
    "q": "5 machines make 5 widgets in 5 minutes. How long for 100 machines to make 100?",
@@ -337,7 +401,10 @@
    "a": 1,
    "why": "Each machine makes one widget in 5 minutes.",
    "lvl": "hard",
-   "img": "Assembly line"
+   "img": "Assembly line",
+   "img_onay": true,
+   "img_dosya": "A321 final assembly (9351765668).jpg",
+   "img_acik": true
   },
   {
    "q": "What is the angle between the clock hands at 3:15?",
@@ -350,7 +417,11 @@
    "a": 1,
    "why": "The hour hand has moved a quarter of the way to 4.",
    "lvl": "hard",
-   "img": "Clock"
+   "img": "Wall clock",
+   "img_ara": [
+    "Analog wall clock",
+    "Kitchen wall clock"
+   ]
   },
   {
    "q": "How many times do the hour and minute hands overlap in 24 hours?",
@@ -363,7 +434,11 @@
    "a": 1,
    "why": "They overlap 11 times every 12 hours.",
    "lvl": "hard",
-   "img": "Grandfather clock"
+   "img": "Grandfather clock",
+   "img_ara": [
+    "Longcase clock",
+    "Tall case clock"
+   ]
   },
   {
    "q": "A clock strikes 6 in 5 seconds. How long does it take to strike 12?",
@@ -376,7 +451,11 @@
    "a": 1,
    "why": "6 strikes have 5 gaps of 1 s; 12 strikes have 11 gaps.",
    "lvl": "hard",
-   "img": "Big Ben"
+   "img": "Mantel clock",
+   "img_ara": [
+    "Chiming clock",
+    "Striking clock mechanism"
+   ]
   },
   {
    "q": "Lily pads double every day and cover a lake in 48 days. When is it half covered?",
@@ -390,7 +469,10 @@
    "why": "They double on the last day, so half was the day before.",
    "lvl": "expert",
    "img": "Nymphaea",
-   "fact": "With doubling, the last day alone adds as much as all the days before it."
+   "fact": "With doubling, the last day alone adds as much as all the days before it.",
+   "img_onay": true,
+   "img_dosya": "Nymphaea alba.001 - Breendonk.jpg",
+   "img_acik": true
   },
   {
    "q": "How many squares of all sizes are there on a chessboard?",
@@ -403,7 +485,11 @@
    "a": 2,
    "why": "1² + 2² + … + 8² = 204.",
    "lvl": "expert",
-   "img": "Chess"
+   "img": "Empty chessboard",
+   "img_ara": [
+    "Chess pieces",
+    "Wooden chess set"
+   ]
   },
   {
    "q": "How many Fridays are there in 2027?",
@@ -416,7 +502,10 @@
    "a": 2,
    "why": "2027 starts on a Friday and has 52 weeks plus 1 day.",
    "lvl": "expert",
-   "img": "Wall calendar"
+   "img": "Wall calendar",
+   "img_onay": true,
+   "img_dosya": "WallCalendar.jpg",
+   "img_acik": true
   },
   {
    "q": "Writing the numbers 1 to 100, how many times do you write the digit 7?",
@@ -431,7 +520,11 @@
    "lvl": "expert",
    "img": "Seven-segment display",
    "bubble_reveal": "Genius of the year!",
-   "fact": "The same is true for every digit from 2 to 9; the digit 1 appears 21 times because of 100."
+   "fact": "The same is true for every digit from 2 to 9; the digit 1 appears 21 times because of 100.",
+   "img_ara": [
+    "Seven-segment LED digits",
+    "Digital clock display"
+   ]
   }
  ],
  "reel_picks": [
