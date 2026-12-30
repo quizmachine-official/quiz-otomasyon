@@ -15,7 +15,7 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
       - run: |
-          git fetch -q origin ornek-reel && git show origin/ornek-reel:3_seviye_youtube_shorts_medium.mp4 > /tmp/src.mp4
+          git fetch -q origin ornek-reel && git show origin/ornek-reel:merdiven_hizli_mod.mp4 > /tmp/src.mp4
           mkdir -p /tmp/t; for s in $(echo ${{ inputs.sureler }} | tr , ' '); do ffmpeg -y -loglevel error -stream_loop 3 -i /tmp/src.mp4 -t $s -c:v libx264 -preset veryfast -b:v 3500k -maxrate 3500k -bufsize 7000k -r 30 -g 60 -pix_fmt yuv420p -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart /tmp/t/test_$s.mp4; done
           gh release create ig-sure-test /tmp/t/*.mp4 --title "gecici test" --notes "gecici, silinecek" --prerelease
         env: { GH_TOKEN: "${{ github.token }}" }
