@@ -44,7 +44,7 @@
    "a": 1,
    "why": "7 gün sonra haftanın aynı günü gelir.",
    "lvl": "easy",
-   "img": "Calendar",
+   "img": "Desk calendar",
    "bubble_ask": "Yeni yılın ilk sorusu!",
    "bubble_reveal": "Harika bir başlangıç!"
   },
@@ -85,7 +85,7 @@
    "a": 2,
    "why": "Saatte her saat aralığı 30 derecedir; 3 aralık 90 eder.",
    "lvl": "easy",
-   "img": "Clock face"
+   "img": "Wall clock"
   },
   {
    "q": "Ali Ayşe'den uzun, Ayşe Can'dan uzun. En kısa olan kimdir?",
@@ -269,7 +269,7 @@
    "a": 0,
    "why": "MM = 2000, XX = 20, VII = 7.",
    "lvl": "medium",
-   "img": "Roman numerals",
+   "img": "Roman numeral clock",
    "fact": "Romen rakamlarında sıfır yoktur; sayılar harflerin toplanıp çıkarılmasıyla yazılır."
   },
   {
@@ -283,7 +283,7 @@
    "a": 1,
    "why": "1'den 3'e iki kat çıkılır (kat başı 20); 1'den 6'ya 5 kat: 100.",
    "lvl": "medium",
-   "img": "Staircase"
+   "img": "Staircase steps"
   },
   {
    "q": "Saat 12:00'den 14:00'e kadar yelkovan kaç derece döner?",
@@ -323,7 +323,7 @@
    "a": 2,
    "why": "24 = 3 × 8 = 4 × 6; diğerleri ikisinden birine bölünmez.",
    "lvl": "hard",
-   "img": "Divisibility rule"
+   "img": "Wooden number tiles"
   },
   {
    "q": "Akrep ile yelkovan 24 saatte kaç kez üst üste gelir?",
@@ -336,7 +336,7 @@
    "a": 1,
    "why": "12 saatte 11 kez çakışırlar; 24 saatte 22 kez.",
    "lvl": "hard",
-   "img": "Grandfather clock"
+   "img": "Alarm clock"
   },
   {
    "q": "Şubat 2028 kaç gün çeker?",
@@ -389,7 +389,7 @@
    "a": 2,
    "why": "1'den 8'e kadar sayıların kareleri toplamı: 204.",
    "lvl": "expert",
-   "img": "Chessboard"
+   "img": "Empty chessboard"
   },
   {
    "q": "Nilüferler her gün ikiye katlanıp gölü 48 günde dolduruyor. Yarısı kaçıncı gün?",
@@ -429,7 +429,7 @@
    "a": 2,
    "why": "365 gün = 52 hafta + 1 gün; fazla gün de Cuma'dır.",
    "lvl": "expert",
-   "img": "Calendar",
+   "img": "Wall calendar",
    "bubble_reveal": "Yılın dahisi sensin!",
    "fact": "Artık olmayan bir yıl hangi günle başlarsa, o günden yıl içinde 53 tane olur."
   }
