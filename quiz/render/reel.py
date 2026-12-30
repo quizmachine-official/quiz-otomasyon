@@ -12,7 +12,7 @@ W, H, FPS = 1080, 1920, 30
 LEVEL_COLORS = {"easy": (46, 204, 113), "medium": (255, 140, 26), "hard": (231, 76, 60), "expert": (155, 89, 182)}
 MODE = {"level": None, "ladder": False}  # seviye Shorts'u üretilirken {"level": "easy"} vb.
 T_HOOK, T_ASK, T_REV, T_END = 2.2, 3.0, 2.6, 3.8   # Shorts düşünme süresi 3 sn (28 Ara)
-IG_MAX_SEC = 44  # Instagram API Reel yüklemesi (Aralık 2026 testi): 45 sn geçiyor, 48 sn reddediliyor; kapak sonu ve yuvarlama için pay
+IG_MAX_SEC = 85  # 30 Ara: 44 sn üstü Reels "video_url" yöntemiyle gider (90 sn test edildi); merdivende spiker soruları okur (hızlı mod yok)  # Instagram API Reel yüklemesi (Aralık 2026 testi): 45 sn geçiyor, 48 sn reddediliyor; kapak sonu ve yuvarlama için pay
 TXT = {
     "tr": {"hook_big": "{n} SORU", "hook_sub": "Hepsini bilebilir misin?", "q": "SORU", "end1": "Cevabını yorumlara yaz!",
            "end2": "Tam test YouTube'da", "bubble": "Sonuncusu çok zor!",

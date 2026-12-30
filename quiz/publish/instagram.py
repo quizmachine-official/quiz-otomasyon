@@ -89,8 +89,65 @@ def _publish(channel, creation_id):
     uid, token = _creds(channel)
     return _post(f"{HOST}/{VER}/{uid}/media_publish", token, creation_id=creation_id)["id"]
 
+def _sure(path):
+    """MP4 süresi (sn), ffprobe gerektirmeden: 'mvhd' kutusundan (yayın iş akışında ffmpeg kurulu değil)."""
+    import struct
+    try:
+        with open(path, "rb") as f: data = f.read(8 << 20) if os.path.getsize(path) < (8 << 20) else f.read()
+        i = data.find(b"mvhd")
+        if i < 0: return 0.0
+        v = data[i + 4]
+        if v == 1: ts, du = struct.unpack(">IQ", data[i + 24:i + 36])
+        else: ts, du = struct.unpack(">II", data[i + 16:i + 24])
+        return du / ts if ts else 0.0
+    except Exception: return 0.0
+
+def _gecici_adres(path):
+    """30 Ara: doğrudan dosya yüklemesi ~46 sn üstünü reddediyor; 'video_url' yöntemi 90 sn'yi kabul etti (test).
+    Dosya, herkese açık depodaki geçici bir sürüm ekine konur; paylaşımdan sonra silinir. (adres, ek_id) döner."""
+    repo, tok = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"]
+    h = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"}
+    r = requests.get(f"https://api.github.com/repos/{repo}/releases/tags/ig-gecici", headers=h, timeout=60)
+    if r.status_code == 404:
+        r = requests.post(f"https://api.github.com/repos/{repo}/releases", headers=h, timeout=60,
+                          json={"tag_name": "ig-gecici", "name": "geçici Instagram yüklemeleri", "prerelease": True,
+                                "body": "Instagram paylaşımı için birkaç dakikalık geçici dosyalar; paylaşımdan sonra silinir."})
+    r.raise_for_status(); rel = r.json()
+    ad = f"{int(time.time())}_{os.path.basename(path)}"
+    with open(path, "rb") as f:
+        a = requests.post(f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets", params={"name": ad},
+                          headers={**h, "Content-Type": "video/mp4"}, data=f, timeout=600)
+    a.raise_for_status(); a = a.json()
+    return a["browser_download_url"], a["id"]
+
+def _gecici_sil(ek_id):
+    try:
+        repo, tok = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"]
+        requests.delete(f"https://api.github.com/repos/{repo}/releases/assets/{ek_id}", timeout=60,
+                        headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
+    except Exception: pass
+
+def _video_url(channel, path, media_type, caption=None, thumb_offset=None):
+    uid, token = _creds(channel)
+    url, ek = _gecici_adres(path)
+    try:
+        for attempt in range(3):
+            data = {"media_type": media_type, "video_url": url}
+            if thumb_offset is not None and media_type == "REELS": data["thumb_offset"] = str(int(thumb_offset))
+            if caption: data["caption"] = caption
+            cid = _post(f"{HOST}/{VER}/{uid}/media", token, **data)["id"]
+            try: _wait(channel, cid); return cid, ek
+            except RuntimeError as e:
+                if attempt == 2: raise
+                time.sleep(45 * (attempt + 1))
+    except Exception:
+        _gecici_sil(ek); raise
+
 def _video(channel, path, media_type, caption=None, carousel_item=False, thumb_offset=None):
-    """Yükleme sunucusu ara sıra 'ProcessingFailedError' veriyor; yeni kapsayıcıyla 3 kez denenir."""
+    """Yükleme sunucusu ara sıra 'ProcessingFailedError' veriyor; yeni kapsayıcıyla 3 kez denenir.
+    44 sn'den uzun Reels 'video_url' yöntemiyle gider (geçici adres paylaşımdan sonra silinir)."""
+    if media_type == "REELS" and not carousel_item and _sure(path) > 44 and os.environ.get("GITHUB_TOKEN"):
+        cid, ek = _video_url(channel, path, media_type, caption, thumb_offset); _GECICI.append(ek); return cid
     for attempt in range(3):
         cid = _container(channel, media_type, caption, carousel_item, thumb_offset)
         try:
@@ -100,10 +157,14 @@ def _video(channel, path, media_type, caption=None, carousel_item=False, thumb_o
             if attempt == 2 or not any(k in str(e) for k in ("ProcessingFailed", "işleme hatası", "zaman aşımı")): raise
             time.sleep(45 * (attempt + 1))
 
+_GECICI = []
+
 def publish(entry, log=print):
     ch, kind = entry["channel"], entry["kind"]
     if kind == "reel":
-        mid = _publish(ch, _video(ch, entry["file"], "REELS", entry.get("caption"), thumb_offset=entry.get("thumb_offset")))
+        try: mid = _publish(ch, _video(ch, entry["file"], "REELS", entry.get("caption"), thumb_offset=entry.get("thumb_offset")))
+        finally:
+            while _GECICI: _gecici_sil(_GECICI.pop())
     elif kind == "story":
         mid = _publish(ch, _video(ch, entry["file"], "STORIES"))
     elif kind == "carousel":

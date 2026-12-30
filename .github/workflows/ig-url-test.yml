@@ -17,12 +17,10 @@ jobs:
       - run: |
           git fetch -q origin ornek-reel && git show origin/ornek-reel:merdiven_hizli_mod.mp4 > /tmp/src.mp4
           mkdir -p /tmp/t; for s in $(echo ${{ inputs.sureler }} | tr , ' '); do ffmpeg -y -loglevel error -stream_loop 3 -i /tmp/src.mp4 -t $s -c:v libx264 -preset veryfast -b:v 3500k -maxrate 3500k -bufsize 7000k -r 30 -g 60 -pix_fmt yuv420p -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart /tmp/t/test_$s.mp4; done
-          gh release create ig-sure-test /tmp/t/*.mp4 --title "gecici test" --notes "gecici, silinecek" --prerelease
-        env: { GH_TOKEN: "${{ github.token }}" }
-      - run: python -m quiz.tools.ig_url_test "https://github.com/${{ github.repository }}/releases/download/ig-sure-test" ${{ inputs.sureler }}
+      - run: python -m quiz.tools.ig_url_test2 /tmp/t/test_60.mp4
         env:
           IG_TOKEN_TR: ${{ secrets.IG_TOKEN_TR }}
           IG_USER_ID_TR: ${{ secrets.IG_USER_ID_TR }}
-      - if: always()
-        run: gh release delete ig-sure-test --yes --cleanup-tag || true
-        env: { GH_TOKEN: "${{ github.token }}" }
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+
