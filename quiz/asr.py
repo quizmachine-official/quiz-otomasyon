@@ -103,11 +103,14 @@ def check(audio, sr, refs, lang):
     if not rep and len(rw) >= 4:
         head = " ".join(rw[:4]); joined = " ".join(hyp)
         rep = joined.count(head) >= 2 or _sim(" ".join(hyp[len(rw):len(rw) + 4]), head) > 0.8
-    if not rep and len(hyp) > len(rw):   # 30 Ara: kısa tekrar ("Hazır mısın? Hazır mısın?") — metinde olmayan fazladan ikili
-        from collections import Counter
-        cb = lambda ws: Counter(zip(ws, ws[1:]))
-        ch, cr = cb(hyp), cb(rw)
-        rep = any(v > cr.get(k, 0) and len(k[0] + k[1]) >= 6 and sum(_sim(k[0] + k[1], a + b) > 0.8 for a, b in cr) > 0 for k, v in ch.items())
+    if not rep and len(rw) <= 25 and len(hyp) > len(rw):   # 30 Ara: kısa cümlede sondaki tekrar ("Hazır mısın? Hazır mısın?")
+        # yalnız kısa cümlelerde ve metinde BİR kez geçen bir ikili seste art arda (en çok 2 kelime arayla) yinelenirse;
+        # uzun anlatımda Whisper'ın parça birleştirmesi yanlış alarm veriyordu
+        for i in range(len(hyp) - 3):
+            for j in range(i + 2, min(len(hyp) - 1, i + 5)):
+                if _sim(hyp[i] + hyp[i + 1], hyp[j] + hyp[j + 1]) > 0.85 and len(hyp[i] + hyp[i + 1]) >= 6:
+                    n_ref = sum(_sim(hyp[i] + hyp[i + 1], rw[k] + rw[k + 1]) > 0.85 for k in range(len(rw) - 1))
+                    if n_ref == 1: rep = True
     if rep: score = min(score, 0.4); bad = bad + ["<tekrar>"]
     if hyp[:2] in (["türkçe", "oku"], ["read", "this"]) or any(w in hyp for w in ("telaffuzla", "talimat", "abartısız", "host")):
         score = 0.0; bad = bad + ["<talimat okundu>"]
