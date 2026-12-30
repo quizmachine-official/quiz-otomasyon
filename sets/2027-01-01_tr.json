@@ -29,7 +29,7 @@
  ],
  "thumb_top": "ZEKA TESTİ",
  "thumb_badge": "30 MANTIK SORUSU",
- "thumb_img": "Rubik's Cube",
+ "thumb_img": "Snail",
  "reel_caption": "Bu mantık sorusunu kaç saniyede çözersin? Cevabını yorumlara yaz 🧩 #quiz #zekatesti #mantık #bilmece",
  "carousel_caption": "Kaydır, düşün, son sayfada kontrol et! 🧩 #quiz #mantıksoruları #bulmaca #2027",
  "questions": [
@@ -113,7 +113,10 @@
    "img_ara": [
     "Measuring tape roll",
     "Height measuring scale"
-   ]
+   ],
+   "img_dosya": "2023 Metr krawiecki.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Hangisi diğerlerinden farklıdır?",
@@ -130,7 +133,9 @@
    "img_ara": [
     "Cube block",
     "Wooden geometric shapes"
-   ]
+   ],
+   "img_dosya": "Mirror Cube solved.png",
+   "img_onay": true
   },
   {
    "q": "Bir düzine yumurtanın yarısının yarısı kaç yumurtadır?",
@@ -421,7 +426,10 @@
    "img_ara": [
     "Pencils",
     "Graphite pencil"
-   ]
+   ],
+   "img_dosya": "Closeup of pencil graphite.JPG",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "5 makine 5 dakikada 5 ürün yapıyor. 100 makine 100 ürünü kaç dakikada yapar?",
@@ -520,5 +528,14 @@
   18,
   27
  ],
- "story_pick": 0
+ "story_pick": 0,
+ "imkansiz_q": 27,
+ "thumb_q": 21,
+ "thumb_style": "kart",
+ "thumb_dosya": "Snail.jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "BU SORUYU",
+  "ÇÖZEBİLİR MİSİN?"
+ ]
 }
