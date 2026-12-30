@@ -9,13 +9,16 @@ CUMLELER = [
 ]
 METIN = " ".join(CUMLELER)
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-key = os.environ["ELEVENLABS_API_KEY"]; H = {"xi-api-key": key}
+key = os.environ.get("ELEVENLABS_API_KEY", "").strip(); H = {"xi-api-key": key}
+print("ANAHTAR", "var" if key else "YOK", len(key))
+_u = requests.get("https://api.elevenlabs.io/v1/user/subscription", headers=H, timeout=60); print("ABONELIK", _u.status_code, _u.text[:200])
 
 # Türkçe konuşan erkek sesler (paylaşılan kütüphane); yoksa hazır çok dilli sesler
 sesler = []
 try:
-    r = requests.get("https://api.elevenlabs.io/v1/shared-voices", headers=H, timeout=60,
-                     params={"language": "tr", "gender": "male", "page_size": 20, "sort": "usage_character_count_1y"}).json()
+    r_ = requests.get("https://api.elevenlabs.io/v1/shared-voices", headers=H, timeout=60,
+                     params={"language": "tr", "gender": "male", "page_size": 20, "sort": "usage_character_count_1y"})
+    print("KUTUPHANE", r_.status_code, r_.text[:200]); r = r_.json()
     for v in r.get("voices", [])[:2]:
         try:
             requests.post(f"https://api.elevenlabs.io/v1/voices/add/{v['public_owner_id']}/{v['voice_id']}", headers=H, timeout=60,
@@ -24,7 +27,7 @@ try:
         except Exception as e: print("ses eklenemedi", v.get("name"), e)
 except Exception as e: print("kütüphane okunamadı", e)
 if not sesler:
-    r = requests.get("https://api.elevenlabs.io/v1/voices", headers=H, timeout=60).json()
+    r_ = requests.get("https://api.elevenlabs.io/v1/voices", headers=H, timeout=60); print("SESLISTESI", r_.status_code, r_.text[:200]); r = r_.json()
     sesler = [(v["voice_id"], v["name"]) for v in r.get("voices", []) if (v.get("labels") or {}).get("gender") == "male"][:2]
 print("SESLER", sesler)
 for model in ("eleven_v3", "eleven_multilingual_v2"):
