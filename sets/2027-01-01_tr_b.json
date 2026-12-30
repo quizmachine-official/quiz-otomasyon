@@ -66,7 +66,9 @@
    "img_ara": [
     "Double helix model",
     "DNA double helix sculpture model"
-   ]
+   ],
+   "img_dosya": "ov:8ddf5cfb-6759-4727-9eda-6be7a58232fb",
+   "img_onay": true
   },
   {
    "q": "Aziz Sancar Nobel Ödülü'nü hangi yıl kazandı?",
@@ -78,7 +80,8 @@
    ],
    "a": 2,
    "why": "2015 Nobel Kimya Ödülü'nü aldı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_yok": true
   },
   {
    "q": "Aziz Sancar akademik kariyerinin büyük bölümünü hangi ülkede geçirdi?",
@@ -90,7 +93,8 @@
    ],
    "a": 2,
    "why": "Uzun yıllar ABD'deki Kuzey Karolina Üniversitesi'nde çalıştı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_yok": true
   },
   {
    "q": "Aziz Sancar üniversitede ilk olarak hangi alanda eğitim aldı?",
@@ -107,7 +111,9 @@
    "img_ara": [
     "Medical stethoscope",
     "Stethoscope on table"
-   ]
+   ],
+   "img_dosya": "2023 Stetoskop.jpg",
+   "img_onay": true
   },
   {
    "q": "Aziz Sancar Nobel madalyasının aslını nereye bağışladı?",
@@ -125,7 +131,9 @@
    "img_ara": [
     "Anıtkabir Ankara",
     "Anitkabir mausoleum"
-   ]
+   ],
+   "img_dosya": "Anıtkabir, Ankara, Turquía, 2024-10-03, DD 27.jpg",
+   "img_onay": true
   },
   {
    "q": "2015 Nobel Kimya Ödülü'nü toplam kaç bilim insanı paylaştı?",
@@ -137,7 +145,12 @@
    ],
    "a": 2,
    "why": "Ödül Sancar, Tomas Lindahl ve Paul Modrich arasında paylaşıldı.",
-   "lvl": "easy"
+   "lvl": "easy",
+   "konu_img": "Chemistry laboratory glassware",
+   "konu_alt": [
+    "Laboratory flasks",
+    "Erlenmeyer flask"
+   ]
   },
   {
    "q": "Aziz Sancar Mardin'in hangi ilçesinde doğdu?",
@@ -150,10 +163,10 @@
    "a": 2,
    "why": "Savur, Mardin'in tarihî ilçelerinden biridir.",
    "lvl": "medium",
-   "img": "Savur, Mardin",
-   "img_ara": [
-    "Savur Mardin",
-    "Savur ilçesi"
+   "konu_img": "Mardin stone house",
+   "konu_alt": [
+    "Mardin old town architecture",
+    "Mardin stone doorway"
    ]
   },
   {
@@ -167,11 +180,7 @@
    "a": 2,
    "why": "1969'da İstanbul Tıp Fakültesi'nden mezun oldu.",
    "lvl": "medium",
-   "img": "Istanbul University main gate",
-   "img_ara": [
-    "İstanbul Üniversitesi Beyazıt kapısı",
-    "Istanbul University Beyazit campus"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Aziz Sancar ABD'de uzun yıllar hangi üniversitede profesörlük yaptı?",
@@ -188,7 +197,9 @@
    "img_ara": [
     "Old Well UNC",
     "University of North Carolina Old Well"
-   ]
+   ],
+   "img_dosya": "UNC Chapel Hill - Old Well with flowers.jpg",
+   "img_onay": true
   },
   {
    "q": "Aziz Sancar doktorasını ABD'de hangi üniversitede yaptı?",
@@ -237,7 +248,9 @@
    "img_ara": [
     "Sun in blue sky",
     "Blacklight UV lamp"
-   ]
+   ],
+   "img_dosya": "ov:f01eab7a-7658-4b09-b155-f4a83bd08a16",
+   "img_onay": true
   },
   {
    "q": "Işık enerjisini kullanarak UV hasarını onaran, Sancar'ın çalıştığı enzim?",
@@ -251,7 +264,12 @@
    "why": "Fotoliyaz, görünür ışığın enerjisiyle DNA hasarını onarır.",
    "lvl": "hard",
    "bubble_ask": "Laboratuvar önlüklerini giyin!",
-   "fact": "Fotoliyaz birçok bitki ve hayvanda bulunur ama insan dahil plasentalı memelilerde yoktur."
+   "fact": "Fotoliyaz birçok bitki ve hayvanda bulunur ama insan dahil plasentalı memelilerde yoktur.",
+   "konu_img": "Laboratory microscope",
+   "konu_alt": [
+    "Optical microscope",
+    "Microscope"
+   ]
   },
   {
    "q": "Nobel'de Sancar'ın haritalamasıyla öne çıkan DNA onarım mekanizması?",
@@ -263,7 +281,12 @@
    ],
    "a": 0,
    "why": "Uyumsuz baz onarımı Modrich'in, baz eksizyon onarımı Lindahl'ın alanıdır.",
-   "lvl": "hard"
+   "lvl": "hard",
+   "konu_img": "Laboratory pipette",
+   "konu_alt": [
+    "Micropipette",
+    "Test tubes rack"
+   ]
   },
   {
    "q": "Nobel'i paylaştığı Tomas Lindahl hangi ülkenin bilim insanıdır?",
@@ -280,7 +303,9 @@
    "img_ara": [
     "Stockholm Gamla stan",
     "Stockholm skyline"
-   ]
+   ],
+   "img_dosya": "The Royal Palace (15891592359).jpg",
+   "img_onay": true
   },
   {
    "q": "Nobel Kimya Ödülü'nü hangi kurum seçer?",
@@ -307,7 +332,12 @@
    ],
    "a": 0,
    "why": "Kriptokromlar, vücudun günlük ritminde rol oynar.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "konu_img": "Petri dish",
+   "konu_alt": [
+    "Petri dish bacteria culture",
+    "Laboratory centrifuge"
+   ]
   },
   {
    "q": "Sancar 2005'te hangi kuruma seçilen ilk Türk kökenli bilim insanı oldu?",
