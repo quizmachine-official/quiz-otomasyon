@@ -187,13 +187,12 @@
    "a": 1,
    "why": "1 pm minus 3 hours is 10 am.",
    "lvl": "easy",
-   "img": "Alarm clock",
+   "img": "Analog clock",
    "img_ara": [
-    "Analog alarm clock",
-    "Mechanical alarm clock"
+    "Wall clock"
    ],
    "img_onay": true,
-   "img_dosya": "001 2020 04 21 Uhren fuer den Innenbereich.jpg"
+   "img_dosya": "An analog clock.JPG"
   },
   {
    "q": "A farmer has 17 sheep. All but 9 run away. How many are left?",

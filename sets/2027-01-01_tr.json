@@ -29,7 +29,7 @@
  ],
  "thumb_top": "ZEKA TESTİ",
  "thumb_badge": "30 MANTIK SORUSU",
- "thumb_img": "Snail",
+ "thumb_img": "Seven-segment display",
  "reel_caption": "Bu mantık sorusunu kaç saniyede çözersin? Cevabını yorumlara yaz 🧩 #quiz #zekatesti #mantık #bilmece",
  "carousel_caption": "Kaydır, düşün, son sayfada kontrol et! 🧩 #quiz #mantıksoruları #bulmaca #2027",
  "questions": [
@@ -392,9 +392,12 @@
    "a": 1,
    "why": "12 saatte 11 kez çakışırlar; 24 saatte 22 kez.",
    "lvl": "hard",
-   "img": "Alarm clock",
-   "img_dosya": "001 2020 04 21 Uhren fuer den Innenbereich.jpg",
+   "img": "Analog clock",
+   "img_dosya": "An analog clock.JPG",
    "img_onay": true,
+   "img_ara": [
+    "Wall clock"
+   ],
    "img_acik": true
   },
   {
@@ -530,9 +533,9 @@
  ],
  "story_pick": 0,
  "imkansiz_q": 27,
- "thumb_q": 21,
+ "thumb_q": 29,
  "thumb_style": "kart",
- "thumb_dosya": "Snail.jpg",
+ "thumb_dosya": "LED-7-Segment-Display.jpg",
  "thumb_img_onay": true,
  "thumb_hook": [
   "BU SORUYU",
