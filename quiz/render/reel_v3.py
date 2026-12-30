@@ -7,6 +7,7 @@ import quiz_long as Q
 from quiz_long import font, ease, pop, wrap, with_alpha, F_BOLD, F_REG, ORANGE, WHITE, GREEN, GREEN_D, RED, SOFT, LETTERS
 
 W, H = 1080, 1920
+SAFE_CX = (30 + (W - 130)) / 2   # 30 Ara: sağdaki platform düğmeleri hariç güvenli alanın ortası
 NAVY = Q.NAVY; YEL = (255, 214, 0)
 LV = Q.LV_COL
 
@@ -123,18 +124,21 @@ def frame_q(t, S, T, q, idx, n, final, R, lvl, TA):
         d.rectangle((60 + j * seg + 3, 322, 60 + (j + 1) * seg - 3, 330), fill=with_alpha(cj, 255 if j <= idx else 50))
     k = ease(t_anim / 0.35); dx = (1 - k) * 80
     if not has:
-        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(gl).ellipse((W / 2 - 300, 380, W / 2 + 300, 960), fill=with_alpha(LV.get(lvl, ORANGE) if lvl else ORANGE, 110))
+        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(gl).ellipse((SAFE_CX - 280, 270, SAFE_CX + 280, 810), fill=with_alpha(LV.get(lvl, ORANGE) if lvl else ORANGE, 110))
         img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(80)))
-        Q.paste_mascot(img, 300, W / 2 + dx, 660 + (7 * math.sin(t * 2.2) if asking else 0), scale=max(0.01, k))
+        Q.paste_mascot(img, 300, SAFE_CX + dx, 540 + (7 * math.sin(t * 2.2) if asking else 0), scale=max(0.01, k))
     elif hide > 0.02:
-        d.text((W / 2 + dx, 640), "?", font=font(Q.F_DISP, 300), fill=with_alpha(WHITE, 200 * hide * k), anchor="mm")
+        d.text((SAFE_CX + dx, 520), "?", font=font(Q.F_DISP, 300), fill=with_alpha(WHITE, 200 * hide * k), anchor="mm")
     # soru
-    fq = font(F_BOLD, 70); lines = wrap(d, q["q"], fq, 960)
-    while len(lines) > 4 and fq.size > 50: fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, 960)
-    lh = int(fq.size * 1.2); y = 1150 - len(lines) * lh
-    band = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(band).rounded_rectangle((40, y - 30, W - 40, y + len(lines) * lh + 20), radius=40, fill=NAVY + (int(140 * k),))
+    # 30 Ara kullanıcı: YouTube/Instagram arayüzü sağdaki düğmelerle ve alttaki kanal adıyla yazıyı kapatıyordu →
+    # güvenli alan: sağda ~150 px, altta ~420 px boş; soru 840 px genişlikte, güvenli alanın ortasında
+    QX = SAFE_CX
+    fq = font(F_BOLD, 70); lines = wrap(d, q["q"], fq, 840)
+    while len(lines) > 4 and fq.size > 50: fq = font(F_BOLD, fq.size - 4); lines = wrap(d, q["q"], fq, 840)
+    lh = int(fq.size * 1.2); y = 1080 - len(lines) * lh
+    band = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(band).rounded_rectangle((30, y - 30, W - 130, y + len(lines) * lh + 20), radius=40, fill=NAVY + (int(140 * k),))
     img.alpha_composite(band.filter(ImageFilter.GaussianBlur(26)))
-    for ln in lines: ct(d, W / 2 + dx, y, ln, fq, with_alpha(WHITE, 255 * k), stroke_width=2, stroke_fill=(0, 0, 0, int(110 * k))); y += lh
+    for ln in lines: ct(d, QX + dx, y, ln, fq, with_alpha(WHITE, 255 * k), stroke_width=2, stroke_fill=(0, 0, 0, int(110 * k))); y += lh
     # sayaç / onay / açık uçlu
     cx, cy, r = W - 140, 470, 84
     if tm < TA:
@@ -153,7 +157,7 @@ def frame_q(t, S, T, q, idx, n, final, R, lvl, TA):
             hop = -26 * math.sin(min(1, (tm - TA - 0.2) / 0.5) * math.pi) if tm - TA - 0.2 < 0.5 else 0
             Q.paste_mascot(img, 110, cx, cy + 170 + hop, scale=max(0.01, mk))
     # şıklar (alt alta)
-    top, bh, gap = 1185, 108, 16; x0, x1 = 70, W - 70; fl = font(Q.F_DISP, 38)
+    top, bh, gap = 1110, 100, 14; x0, x1 = 50, W - 140; fl = font(Q.F_DISP, 38)
     for i, opt in enumerate(q["opts"][:4]):
         ap = ease((t_anim - 0.25 - i * 0.08) / 0.3)
         if ap <= 0: continue
