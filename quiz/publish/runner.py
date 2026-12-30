@@ -65,6 +65,28 @@ def theme_of(day, lang, slot=""):
                 return r.get(f"playlist_{lang}") or r["tr_theme" if lang == "tr" else "en_theme"]
     return ""
 
+YT_SINIR = 10   # 30 Ara: TR kanalı 24 saatte 10 yüklemeden sonra "exceeded the number of videos" verdi
+
+def _yukleme_bekle(channel, log=print, azami_dk=100):
+    """Son 24 saatteki yüklemeler sınırdaysa en eskisi pencereden çıkana kadar bekler (en çok azami_dk)."""
+    import glob, time
+    bitis = time.time() + azami_dk * 60
+    while True:
+        zam = []
+        for f in glob.glob(os.path.join(ROOT, "state", "*.json")):
+            try: st_ = json.load(open(f))
+            except Exception: continue
+            for k, v in st_.get("done", {}).items():
+                if k.startswith("youtube:") and v.get("channel") == channel and v.get("at"):
+                    try: zam.append(datetime.fromisoformat(v["at"]).timestamp())
+                    except Exception: pass
+        simdi = time.time(); pencere = sorted(t for t in zam if t > simdi - 86400)
+        if len(pencere) < YT_SINIR: return True
+        bekle = pencere[len(pencere) - YT_SINIR] + 86400 + 90 - simdi
+        if simdi + bekle > bitis:
+            log(f"[youtube/{channel}] 24 saatlik sınır dolu ({len(pencere)}); {bekle / 60:.0f} dk beklemek gerekiyor, atlanıyor"); return False
+        log(f"[youtube/{channel}] 24 saatlik sınır dolu ({len(pencere)}); {bekle / 60:.0f} dk bekleniyor"); time.sleep(max(30, bekle))
+
 def do_youtube(day):
     from . import youtube
     from quiz.engage import add_to_playlist
@@ -74,6 +96,8 @@ def do_youtube(day):
     for e in entries(day, base):
         if e["platform"] != "youtube" or key(e) in st["done"] or st["cancelled"]:
             continue
+        if not _yukleme_bekle(e["channel"], log):
+            st["errors"].append(f"{key(e)}: 24 saat sınırı (bekleme süresi aşıldı)"); save_state(st); continue
         if "description" in e:
             vid = vids.get((e["channel"], e.get("slot", "")))
             e["description"] = e["description"].replace("{video_url}", f"https://www.youtube.com/watch?v={vid}" if vid else "")
