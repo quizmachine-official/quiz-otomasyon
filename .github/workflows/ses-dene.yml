@@ -1,0 +1,24 @@
+name: Seslendirme cümle denemesi
+on:
+  workflow_dispatch:
+    inputs:
+      c1: {description: "cümle 1", required: true}
+      c2: {description: "cümle 2", required: false, default: ""}
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - run: python -m quiz.tools.ses_dene /tmp/s "${{ inputs.c1 }}" ${{ inputs.c2 != '' && format('"{0}"', inputs.c2) || '' }}
+        env: { GEMINI_TTS_KEY: "${{ secrets.GEMINI_TTS_KEY }}", GOOGLE_TTS_KEY: "${{ secrets.GOOGLE_TTS_KEY }}" }
+      - run: |
+          git config user.name quiz-bot && git config user.email quiz-bot@users.noreply.github.com
+          for f in /tmp/s/*.wav; do ffmpeg -y -loglevel error -i $f -b:a 128k ${f%.wav}.mp3; done
+          git checkout -q --orphan ses-dene && git rm -rqf --cached . && git clean -fdq
+          cp /tmp/s/*.mp3 . && git add *.mp3 && git commit -qm deneme && git push -qf origin ses-dene
