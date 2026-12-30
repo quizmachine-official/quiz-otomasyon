@@ -1,0 +1,4 @@
+stil: None  kapak sorusu: None
+kapak görseli (thumb_img): YOK
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: None
