@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:26:52.740460+03:00",
+ "updated": "2026-12-30T23:04:27.341216+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,10 +9,127 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 15282,
-    "videos": 104,
+    "views": 15288,
+    "videos": 107,
     "verified": true,
     "list": [
+     {
+      "id": "cHUtQNejqKY",
+      "title": "Naim Süleymanoğlu | Zor Seviye Turu #shorts",
+      "published": "2026-12-30T19:42:16Z",
+      "publish_at": "2026-12-31T13:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 48,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=cHUtQNejqKY"
+     },
+     {
+      "id": "us-e3OEIk4I",
+      "title": "Naim Süleymanoğlu | Kolay Seviye Turu #shorts",
+      "published": "2026-12-30T19:42:09Z",
+      "publish_at": "2026-12-31T11:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 42,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=us-e3OEIk4I"
+     },
+     {
+      "id": "Eu0-vIGkEVI",
+      "title": "Naim Süleymanoğlu Testi: Sadece Gerçek Hayranlar 20/20 Yapar 🏋️ | Sporcular Serisi",
+      "published": "2026-12-30T19:12:19Z",
+      "publish_at": "2026-12-31T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 326,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=Eu0-vIGkEVI"
+     },
+     {
+      "id": "H1UgX2WW_Ec",
+      "title": "YILBAŞI TESTİ | Uzman Seviye Turu #shorts",
+      "published": "2026-12-30T19:11:51Z",
+      "publish_at": "2027-01-01T07:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 48,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=H1UgX2WW_Ec"
+     },
+     {
+      "id": "KZwmi0r2ltc",
+      "title": "YILBAŞI TESTİ | Kolay Seviye Turu #shorts",
+      "published": "2026-12-30T19:11:43Z",
+      "publish_at": "2026-12-31T18:30:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 45,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=KZwmi0r2ltc"
+     },
+     {
+      "id": "QzoMVRzZDJ4",
+      "title": "Yılbaşı Testi: Dünyada Yeni Yıl Nasıl Kutlanır? 🎆",
+      "published": "2026-12-30T19:11:33Z",
+      "publish_at": "2026-12-31T17:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 455,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=QzoMVRzZDJ4"
+     },
+     {
+      "id": "r1ngmd370oE",
+      "title": "AFGANİSTAN | Kolay Seviye Turu #shorts",
+      "published": "2026-12-30T18:30:36Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 44,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=r1ngmd370oE"
+     },
+     {
+      "id": "y4-qm-7_idg",
+      "title": "Afganistan Testi: Hindukuş'un Ülkesi 🏔️ | Ülkeler Serisi #1",
+      "published": "2026-12-30T17:00:31Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 326,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=y4-qm-7_idg"
+     },
+     {
+      "id": "KYQJubp5Jvw",
+      "title": "HANGİSİ PAHALI? | Orta Seviye Turu #shorts",
+      "published": "2026-12-30T14:11:30Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "duration": 46,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=KYQJubp5Jvw"
+     },
      {
       "id": "ImMbWA08uYU",
       "title": "HANGİSİ PAHALI? | Zor Seviye Turu #shorts",
@@ -45,7 +162,7 @@
       "published": "2026-12-30T07:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 46,
@@ -66,38 +183,12 @@
       "url": "https://www.youtube.com/watch?v=SdKyXWfFhE8"
      },
      {
-      "id": "r1ngmd370oE",
-      "title": "AFGANİSTAN | Kolay Seviye Turu #shorts",
-      "published": "2026-12-29T19:40:41Z",
-      "publish_at": "2026-12-30T18:30:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 44,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=r1ngmd370oE"
-     },
-     {
-      "id": "y4-qm-7_idg",
-      "title": "Afganistan Testi: Hindukuş'un Ülkesi 🏔️ | Ülkeler Serisi #1",
-      "published": "2026-12-29T19:40:31Z",
-      "publish_at": "2026-12-30T17:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 326,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=y4-qm-7_idg"
-     },
-     {
       "id": "LoraDjC1M5U",
       "title": "ADANA | Kolay Seviye Turu #shorts",
       "published": "2026-12-29T18:30:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 1,
       "comments": 1,
       "duration": 41,
@@ -123,7 +214,7 @@
       "published": "2026-12-29T13:24:45Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "duration": 47,
@@ -149,7 +240,7 @@
       "published": "2026-12-29T13:24:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 1,
       "comments": 1,
       "duration": 451,
@@ -175,7 +266,7 @@
       "published": "2026-12-28T18:30:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 1,
       "comments": 1,
       "duration": 47,
@@ -721,7 +812,7 @@
       "published": "2026-12-20T15:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 23,
+      "views": 24,
       "likes": 1,
       "comments": 1,
       "duration": 822,
@@ -760,7 +851,7 @@
       "published": "2026-12-20T06:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 680,
+      "views": 681,
       "likes": 5,
       "comments": 1,
       "duration": 84,
@@ -1410,8 +1501,35 @@
     "username": "quizmakinesi",
     "followers": 10,
     "following": 0,
-    "posts": 61,
+    "posts": 64,
     "list": [
+     {
+      "id": "18112928744211199",
+      "type": "REELS",
+      "caption": "HANGİSİ DAHA PAHALI? · Orta seviye turu! Kaç tane bildin? 👇\nSkorunu yorumlara yaz! Her gün",
+      "time": "2026-12-30T19:46:54+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dhlb4YnpvQD/"
+     },
+     {
+      "id": "17984407893179037",
+      "type": "REELS",
+      "caption": "Afganistan'ı ne kadar tanıyorsun? Cevabını yorumlara yaz 🏔️ #quiz #afganistan #ülkelerseri",
+      "time": "2026-12-30T18:04:35+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhlQLJ9AtLr/"
+     },
+     {
+      "id": "18036821522687257",
+      "type": "REELS",
+      "caption": "HANGİSİ DAHA PAHALI? · Zor seviye turu! Kaç tane bildin? 👇\nSkorunu yorumlara yaz! Her gün ",
+      "time": "2026-12-30T13:51:49+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhkzPvohz2Q/"
+     },
      {
       "id": "18133991065851171",
       "type": "REELS",
@@ -1834,41 +1952,14 @@
       "likes": 5,
       "comments": 2,
       "url": "https://www.instagram.com/reel/DhOP7NrN5GJ/"
-     },
-     {
-      "id": "18129615751936007",
-      "type": "REELS",
-      "caption": "Mitoloji testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz ⚡ #quiz #genelkü",
-      "time": "2026-12-20T17:39:10+0000",
-      "likes": 0,
-      "comments": 1,
-      "url": "https://www.instagram.com/reel/DhLdV9nJExh/"
-     },
-     {
-      "id": "18348540655257093",
-      "type": "REELS",
-      "caption": "Atasözünü tamamla! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 📜 #quiz #gene",
-      "time": "2026-12-19T17:17:16+0000",
-      "likes": 0,
-      "comments": 1,
-      "url": "https://www.instagram.com/reel/DhI2CfuBGPf/"
-     },
-     {
-      "id": "18033214268697296",
-      "type": "REELS",
-      "caption": "Sanat testi! 4 soruda kendini dene, son sorunun cevabını yorumlara yaz 🎨 #quiz #genelkültü",
-      "time": "2026-12-18T17:23:00+0000",
-      "likes": 1,
-      "comments": 1,
-      "url": "https://www.instagram.com/reel/DhGR5ggIvlA/"
      }
     ]
    },
    "ypp": {
     "as_of": "2026-12-28",
-    "long_watch_hours_365": 8.9,
-    "long_views_365": 258,
-    "shorts_views_90": 3788,
+    "long_watch_hours_365": 9.7,
+    "long_views_365": 294,
+    "shorts_views_90": 3800,
     "shorts_metric": "engagedViews",
     "videos": {
      "OzRhra-lzZo": {
@@ -1923,13 +2014,13 @@
       "avd": 29,
       "avp": 33.1
      },
+     "zfTOvFTYFJo": {
+      "avd": 34,
+      "avp": 42.5
+     },
      "l2f16BcbxoI": {
       "avd": 32,
       "avp": 36.4
-     },
-     "zfTOvFTYFJo": {
-      "avd": 35,
-      "avp": 42.8
      },
      "DogOuo1pCPs": {
       "avd": 36,
@@ -2032,8 +2123,8 @@
       "avp": 66.9
      },
      "mweTj0vCtp0": {
-      "avd": 81,
-      "avp": 9.8
+      "avd": 77,
+      "avp": 9.3
      },
      "dTLOt8Y3OJo": {
       "avd": 12,
@@ -2056,8 +2147,8 @@
       "avp": 84.2
      },
      "LBe14I4zAPA": {
-      "avd": 118,
-      "avp": 14.1
+      "avd": 112,
+      "avp": 13.4
      },
      "wpxwOYlqr4Q": {
       "avd": 10,
@@ -2069,7 +2160,812 @@
      }
     }
    },
-   "retention": {}
+   "retention": {
+    "J_187xIDOHI": [
+     [
+      0.01,
+      0.9
+     ],
+     [
+      0.02,
+      0.8
+     ],
+     [
+      0.03,
+      0.7
+     ],
+     [
+      0.04,
+      0.5
+     ],
+     [
+      0.05,
+      0.6
+     ],
+     [
+      0.06,
+      0.4
+     ],
+     [
+      0.07,
+      0.3
+     ],
+     [
+      0.08,
+      0.2
+     ],
+     [
+      0.09,
+      0.3
+     ],
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.11,
+      0.2
+     ],
+     [
+      0.12,
+      0.2
+     ],
+     [
+      0.13,
+      0.3
+     ],
+     [
+      0.14,
+      0.2
+     ],
+     [
+      0.15,
+      0.3
+     ],
+     [
+      0.16,
+      0.4
+     ],
+     [
+      0.17,
+      0.2
+     ],
+     [
+      0.18,
+      0.3
+     ],
+     [
+      0.19,
+      0.4
+     ],
+     [
+      0.2,
+      0.4
+     ],
+     [
+      0.21,
+      0.3
+     ],
+     [
+      0.22,
+      0.3
+     ],
+     [
+      0.23,
+      0.2
+     ],
+     [
+      0.24,
+      0.3
+     ],
+     [
+      0.25,
+      0.1
+     ],
+     [
+      0.26,
+      0.2
+     ],
+     [
+      0.27,
+      0.4
+     ],
+     [
+      0.28,
+      0.4
+     ],
+     [
+      0.29,
+      0.3
+     ],
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.31,
+      0.2
+     ],
+     [
+      0.32,
+      0.2
+     ],
+     [
+      0.33,
+      0.3
+     ],
+     [
+      0.34,
+      0.3
+     ],
+     [
+      0.35,
+      0.2
+     ],
+     [
+      0.36,
+      0.2
+     ],
+     [
+      0.37,
+      0.3
+     ],
+     [
+      0.38,
+      0.3
+     ],
+     [
+      0.39,
+      0.3
+     ],
+     [
+      0.4,
+      0.3
+     ],
+     [
+      0.41,
+      0.3
+     ],
+     [
+      0.42,
+      0.3
+     ],
+     [
+      0.43,
+      0.3
+     ],
+     [
+      0.44,
+      0.3
+     ],
+     [
+      0.45,
+      0.3
+     ],
+     [
+      0.46,
+      0.3
+     ],
+     [
+      0.47,
+      0.3
+     ],
+     [
+      0.48,
+      0.2
+     ],
+     [
+      0.49,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.51,
+      0.2
+     ],
+     [
+      0.52,
+      0.2
+     ],
+     [
+      0.53,
+      0.2
+     ],
+     [
+      0.54,
+      0.2
+     ],
+     [
+      0.55,
+      0.2
+     ],
+     [
+      0.56,
+      0.2
+     ],
+     [
+      0.57,
+      0.3
+     ],
+     [
+      0.58,
+      0.3
+     ],
+     [
+      0.59,
+      0.4
+     ],
+     [
+      0.6,
+      0.4
+     ],
+     [
+      0.61,
+      0.3
+     ],
+     [
+      0.62,
+      0.2
+     ],
+     [
+      0.63,
+      0.3
+     ],
+     [
+      0.64,
+      0.3
+     ],
+     [
+      0.65,
+      0.3
+     ],
+     [
+      0.66,
+      0.2
+     ],
+     [
+      0.67,
+      0.3
+     ],
+     [
+      0.68,
+      0.3
+     ],
+     [
+      0.69,
+      0.2
+     ],
+     [
+      0.7,
+      0.2
+     ],
+     [
+      0.71,
+      0.2
+     ],
+     [
+      0.72,
+      0.2
+     ],
+     [
+      0.73,
+      0.3
+     ],
+     [
+      0.74,
+      0.3
+     ],
+     [
+      0.75,
+      0.2
+     ],
+     [
+      0.76,
+      0.3
+     ],
+     [
+      0.77,
+      0.2
+     ],
+     [
+      0.78,
+      0.2
+     ],
+     [
+      0.79,
+      0.4
+     ],
+     [
+      0.8,
+      0.3
+     ],
+     [
+      0.81,
+      0.2
+     ],
+     [
+      0.82,
+      0.2
+     ],
+     [
+      0.83,
+      0.3
+     ],
+     [
+      0.84,
+      0.3
+     ],
+     [
+      0.85,
+      0.2
+     ],
+     [
+      0.86,
+      0.2
+     ],
+     [
+      0.87,
+      0.2
+     ],
+     [
+      0.88,
+      0.2
+     ],
+     [
+      0.89,
+      0.2
+     ],
+     [
+      0.9,
+      0.2
+     ],
+     [
+      0.91,
+      0.2
+     ],
+     [
+      0.92,
+      0.2
+     ],
+     [
+      0.93,
+      0.3
+     ],
+     [
+      0.94,
+      0.3
+     ],
+     [
+      0.95,
+      0.3
+     ],
+     [
+      0.96,
+      0.2
+     ],
+     [
+      0.97,
+      0.2
+     ],
+     [
+      0.98,
+      0.2
+     ],
+     [
+      0.99,
+      0.1
+     ],
+     [
+      1,
+      0.1
+     ]
+    ],
+    "_all": [
+     [
+      0.01,
+      0.9
+     ],
+     [
+      0.02,
+      0.8
+     ],
+     [
+      0.03,
+      0.7
+     ],
+     [
+      0.04,
+      0.5
+     ],
+     [
+      0.05,
+      0.6
+     ],
+     [
+      0.06,
+      0.4
+     ],
+     [
+      0.07,
+      0.3
+     ],
+     [
+      0.08,
+      0.2
+     ],
+     [
+      0.09,
+      0.3
+     ],
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.11,
+      0.2
+     ],
+     [
+      0.12,
+      0.2
+     ],
+     [
+      0.13,
+      0.3
+     ],
+     [
+      0.14,
+      0.2
+     ],
+     [
+      0.15,
+      0.3
+     ],
+     [
+      0.16,
+      0.4
+     ],
+     [
+      0.17,
+      0.2
+     ],
+     [
+      0.18,
+      0.3
+     ],
+     [
+      0.19,
+      0.4
+     ],
+     [
+      0.2,
+      0.4
+     ],
+     [
+      0.21,
+      0.3
+     ],
+     [
+      0.22,
+      0.3
+     ],
+     [
+      0.23,
+      0.2
+     ],
+     [
+      0.24,
+      0.3
+     ],
+     [
+      0.25,
+      0.1
+     ],
+     [
+      0.26,
+      0.2
+     ],
+     [
+      0.27,
+      0.4
+     ],
+     [
+      0.28,
+      0.4
+     ],
+     [
+      0.29,
+      0.3
+     ],
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.31,
+      0.2
+     ],
+     [
+      0.32,
+      0.2
+     ],
+     [
+      0.33,
+      0.3
+     ],
+     [
+      0.34,
+      0.3
+     ],
+     [
+      0.35,
+      0.2
+     ],
+     [
+      0.36,
+      0.2
+     ],
+     [
+      0.37,
+      0.3
+     ],
+     [
+      0.38,
+      0.3
+     ],
+     [
+      0.39,
+      0.3
+     ],
+     [
+      0.4,
+      0.3
+     ],
+     [
+      0.41,
+      0.3
+     ],
+     [
+      0.42,
+      0.3
+     ],
+     [
+      0.43,
+      0.3
+     ],
+     [
+      0.44,
+      0.3
+     ],
+     [
+      0.45,
+      0.3
+     ],
+     [
+      0.46,
+      0.3
+     ],
+     [
+      0.47,
+      0.3
+     ],
+     [
+      0.48,
+      0.2
+     ],
+     [
+      0.49,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.51,
+      0.2
+     ],
+     [
+      0.52,
+      0.2
+     ],
+     [
+      0.53,
+      0.2
+     ],
+     [
+      0.54,
+      0.2
+     ],
+     [
+      0.55,
+      0.2
+     ],
+     [
+      0.56,
+      0.2
+     ],
+     [
+      0.57,
+      0.3
+     ],
+     [
+      0.58,
+      0.3
+     ],
+     [
+      0.59,
+      0.4
+     ],
+     [
+      0.6,
+      0.4
+     ],
+     [
+      0.61,
+      0.3
+     ],
+     [
+      0.62,
+      0.2
+     ],
+     [
+      0.63,
+      0.3
+     ],
+     [
+      0.64,
+      0.3
+     ],
+     [
+      0.65,
+      0.3
+     ],
+     [
+      0.66,
+      0.2
+     ],
+     [
+      0.67,
+      0.3
+     ],
+     [
+      0.68,
+      0.3
+     ],
+     [
+      0.69,
+      0.2
+     ],
+     [
+      0.7,
+      0.2
+     ],
+     [
+      0.71,
+      0.2
+     ],
+     [
+      0.72,
+      0.2
+     ],
+     [
+      0.73,
+      0.3
+     ],
+     [
+      0.74,
+      0.3
+     ],
+     [
+      0.75,
+      0.2
+     ],
+     [
+      0.76,
+      0.3
+     ],
+     [
+      0.77,
+      0.2
+     ],
+     [
+      0.78,
+      0.2
+     ],
+     [
+      0.79,
+      0.4
+     ],
+     [
+      0.8,
+      0.3
+     ],
+     [
+      0.81,
+      0.2
+     ],
+     [
+      0.82,
+      0.2
+     ],
+     [
+      0.83,
+      0.3
+     ],
+     [
+      0.84,
+      0.3
+     ],
+     [
+      0.85,
+      0.2
+     ],
+     [
+      0.86,
+      0.2
+     ],
+     [
+      0.87,
+      0.2
+     ],
+     [
+      0.88,
+      0.2
+     ],
+     [
+      0.89,
+      0.2
+     ],
+     [
+      0.9,
+      0.2
+     ],
+     [
+      0.91,
+      0.2
+     ],
+     [
+      0.92,
+      0.2
+     ],
+     [
+      0.93,
+      0.3
+     ],
+     [
+      0.94,
+      0.3
+     ],
+     [
+      0.95,
+      0.3
+     ],
+     [
+      0.96,
+      0.2
+     ],
+     [
+      0.97,
+      0.2
+     ],
+     [
+      0.98,
+      0.2
+     ],
+     [
+      0.99,
+      0.1
+     ],
+     [
+      1,
+      0.1
+     ]
+    ]
+   }
   },
   "en": {
    "name": "Quiz Machine",
@@ -2079,17 +2975,69 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1488,
-    "videos": 99,
+    "views": 1494,
+    "videos": 100,
     "verified": true,
     "list": [
+     {
+      "id": "OnTHRxcE3Cw",
+      "title": "NEW YEAR QUIZ | Hard Level Round #shorts",
+      "published": "2026-12-30T19:12:13Z",
+      "publish_at": "2027-01-01T14:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 49,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=OnTHRxcE3Cw"
+     },
+     {
+      "id": "-UMTNRCjfEU",
+      "title": "NEW YEAR QUIZ | Medium Level Round #shorts",
+      "published": "2026-12-30T19:12:07Z",
+      "publish_at": "2027-01-01T09:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 50,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=-UMTNRCjfEU"
+     },
+     {
+      "id": "iIolfuxUP50",
+      "title": "New Year's Eve Quiz: Traditions Around the World 🎆",
+      "published": "2026-12-30T19:11:57Z",
+      "publish_at": "2026-12-31T22:00:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": 933,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=iIolfuxUP50"
+     },
+     {
+      "id": "lsW0Tad0We8",
+      "title": "ALABAMA | Medium Level Round #shorts",
+      "published": "2026-12-30T14:00:36Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "duration": 50,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=lsW0Tad0We8"
+     },
      {
       "id": "35qgSNZx4ic",
       "title": "ALABAMA | Hard Level Round #shorts",
       "published": "2026-12-30T09:00:09Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 15,
+      "views": 27,
       "likes": 0,
       "comments": 1,
       "duration": 50,
@@ -2206,25 +3154,12 @@
       "published": "2026-12-28T22:00:34Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 667,
       "short": false,
       "url": "https://www.youtube.com/watch?v=xt50K-PGsJ4"
-     },
-     {
-      "id": "lsW0Tad0We8",
-      "title": "ALABAMA | Medium Level Round #shorts",
-      "published": "2026-12-28T20:15:12Z",
-      "publish_at": "2026-12-30T14:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 50,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=lsW0Tad0We8"
      },
      {
       "id": "llb_LcWW7b4",
@@ -2999,7 +3934,7 @@
       "published": "2026-12-16T21:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": 919,
@@ -3428,8 +4363,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 29,
+    "posts": 30,
     "list": [
+     {
+      "id": "18087150173473164",
+      "type": "REELS",
+      "caption": "ALABAMA QUIZ · Hard level round! How many did you get? 👇\nDrop your score in the comments! ",
+      "time": "2026-12-30T16:33:20+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhlFu0EPzoN/"
+     },
      {
       "id": "17918343357581972",
       "type": "REELS",
@@ -3695,9 +4639,9 @@
    },
    "ypp": {
     "as_of": "2026-12-28",
-    "long_watch_hours_365": 0.1,
-    "long_views_365": 19,
-    "shorts_views_90": 410,
+    "long_watch_hours_365": 0.2,
+    "long_views_365": 20,
+    "shorts_views_90": 423,
     "shorts_metric": "engagedViews",
     "videos": {
      "soHp70VM7mg": {
@@ -3744,6 +4688,10 @@
       "avd": 52,
       "avp": 52.4
      },
+     "llb_LcWW7b4": {
+      "avd": 18,
+      "avp": 46.7
+     },
      "yzoJXbevDHM": {
       "avd": 9,
       "avp": 24.9
@@ -3751,6 +4699,10 @@
      "Ptg6zquicEs": {
       "avd": 26,
       "avp": 72.9
+     },
+     "RqREHEm4T7Q": {
+      "avd": 19,
+      "avp": 60.2
      },
      "hKlVIMvmyZ4": {
       "avd": 10,
@@ -3792,10 +4744,6 @@
       "avd": 57,
       "avp": 60.9
      },
-     "RqREHEm4T7Q": {
-      "avd": 12,
-      "avp": 38.9
-     },
      "MVtC4SDr-6Y": {
       "avd": 32,
       "avp": 34.7
@@ -3807,6 +4755,10 @@
      "w6X5dhsdnPo": {
       "avd": 45,
       "avp": 47.4
+     },
+     "-9-aZI6kLgY": {
+      "avd": 13,
+      "avp": 38.5
      },
      "DU-6sZ3nGm8": {
       "avd": 50,
@@ -3823,10 +4775,6 @@
      "uP72FAtbIkI": {
       "avd": 31,
       "avp": 28.8
-     },
-     "-9-aZI6kLgY": {
-      "avd": 13,
-      "avp": 38.5
      },
      "DLHXLRlxoTQ": {
       "avd": 29,
@@ -3848,6 +4796,10 @@
       "avd": 19,
       "avp": 51.6
      },
+     "PNF-URMgV2c": {
+      "avd": 9,
+      "avp": 21.3
+     },
      "TNZVTm1FmCw": {
       "avd": 11,
       "avp": 29.9
@@ -3859,6 +4811,10 @@
      "L9vgImp_ayQ": {
       "avd": 32,
       "avp": 33.8
+     },
+     "RXX57ihw8uQ": {
+      "avd": 16,
+      "avp": 48.6
      },
      "TS_yD88h4OE": {
       "avd": 4,
@@ -3884,21 +4840,9 @@
       "avd": 36,
       "avp": 31.8
      },
-     "RXX57ihw8uQ": {
-      "avd": 16,
-      "avp": 48.6
-     },
      "gZ1qnBxeAkE": {
       "avd": 42,
       "avp": 114.3
-     },
-     "KFqQoyko9UM": {
-      "avd": 24,
-      "avp": 66.8
-     },
-     "T_UTYVnirm4": {
-      "avd": 17,
-      "avp": 47.2
      }
     }
    },
@@ -4261,19 +5205,19 @@
   {
    "date": "2026-12-30",
    "tr_yt_subs": 17,
-   "tr_yt_views": 15282,
-   "tr_yt_short_views": 15010,
-   "tr_yt_long_views": 286,
-   "tr_watch_hours": 8.9,
-   "tr_shorts_90": 3788,
+   "tr_yt_views": 15288,
+   "tr_yt_short_views": 15017,
+   "tr_yt_long_views": 288,
+   "tr_watch_hours": 9.7,
+   "tr_shorts_90": 3800,
    "tr_ig_followers": 10,
-   "tr_ig_likes": 75,
+   "tr_ig_likes": 74,
    "en_yt_subs": 3,
-   "en_yt_views": 1488,
-   "en_yt_short_views": 1486,
-   "en_yt_long_views": 23,
-   "en_watch_hours": 0.1,
-   "en_shorts_90": 410,
+   "en_yt_views": 1494,
+   "en_yt_short_views": 1499,
+   "en_yt_long_views": 25,
+   "en_watch_hours": 0.2,
+   "en_shorts_90": 423,
    "en_ig_followers": 0,
    "en_ig_likes": 0
   }
@@ -4390,8 +5334,8 @@
      "sub": "soru 1/3",
      "theme": "Countries Series #1: Afghanistan",
      "at": "2026-12-30T16:00:00+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "17983713177156826",
      "error": null
     },
     {
@@ -4401,8 +5345,8 @@
      "sub": "soru 2/3",
      "theme": "Countries Series #1: Afghanistan",
      "at": "2026-12-30T16:00:01+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18205849963389254",
      "error": null
     },
     {
@@ -4412,8 +5356,8 @@
      "sub": "soru 3/3",
      "theme": "Countries Series #1: Afghanistan",
      "at": "2026-12-30T16:00:02+03:00",
-     "status": "kaçtı",
-     "id": null,
+     "status": "yayında",
+     "id": "18023510975977444",
      "error": null
     },
     {
@@ -4423,7 +5367,7 @@
      "sub": "Zor",
      "theme": "US States Series: Alabama",
      "at": "2026-12-30T17:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "lsW0Tad0We8",
      "error": null
     },
@@ -4434,7 +5378,7 @@
      "sub": null,
      "theme": "Ülkeler Serisi 01: Afganistan",
      "at": "2026-12-30T20:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "y4-qm-7_idg",
      "error": null
     },
@@ -4445,8 +5389,8 @@
      "sub": "yeni video",
      "theme": "Ülkeler Serisi 01: Afganistan",
      "at": "2026-12-30T20:15:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18140414966491488",
      "error": null
     },
     {
@@ -4456,8 +5400,8 @@
      "sub": null,
      "theme": "Ülkeler Serisi 01: Afganistan",
      "at": "2026-12-30T21:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17984407893179037",
      "error": null
     },
     {
@@ -4467,7 +5411,7 @@
      "sub": "Orta",
      "theme": "Ülkeler Serisi 01: Afganistan",
      "at": "2026-12-30T21:30:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "r1ngmd370oE",
      "error": null
     },
@@ -4478,8 +5422,8 @@
      "sub": "cevaplar",
      "theme": "Countries Series #1: Afghanistan",
      "at": "2026-12-30T22:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18137638325499344",
      "error": null
     }
    ]
@@ -4661,8 +5605,8 @@
      "sub": null,
      "theme": "Yılbaşı: Dünyada Yeni Yıl Gelenekleri",
      "at": "2026-12-31T20:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "QzoMVRzZDJ4",
      "error": null
     },
     {
@@ -4694,8 +5638,8 @@
      "sub": "Orta",
      "theme": "Yılbaşı: Dünyada Yeni Yıl Gelenekleri",
      "at": "2026-12-31T21:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "zamanlandı",
+     "id": "KZwmi0r2ltc",
      "error": null
     },
     {
@@ -5452,66 +6396,68 @@
  "system": {
   "sets_ready_until": "2027-01-03",
   "sets_ahead_days": 4,
-  "questions_used": 1560,
+  "questions_used": 1640,
   "runs": [
    {
     "name": "Günlük üretim",
     "status": "success",
-    "at": "2026-12-29T18:58:32Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52591283748"
+    "at": "2026-12-30T18:31:08Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52813654339"
    },
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-30T11:30:09Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52740781373"
+    "at": "2026-12-30T19:43:04Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52826086379"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-30T13:25:56Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52759453821"
+    "at": "2026-12-30T20:02:56Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52829422225"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 3272,
+   "used": 3430,
    "limit": 2000,
-   "used_usd": 17.41,
+   "used_usd": 18.28,
    "limit_usd": 12.0,
-   "per_day_usd": 1.432,
-   "projected_usd": 19.47,
-   "per_month_usd": 44.38,
-   "per_day": 278,
-   "projected": 3672,
-   "per_month_at_pace": 8622,
+   "per_day_usd": 1.433,
+   "projected_usd": 19.95,
+   "per_month_usd": 44.43,
+   "per_day": 279,
+   "projected": 3755,
+   "per_month_at_pace": 8645,
    "by_workflow": {
-    "Günlük üretim": 1052,
-    "Instagram paylaşımları": 564,
+    "Günlük üretim": 1124,
+    "Instagram paylaşımları": 581,
     "Videoyu yeniden üret": 346,
-    "İstatistik": 225,
+    "İstatistik": 227,
     "Simülasyon deneme": 206,
     "Uzun video v2 örneği": 204,
     "Instagram paketini yeniden üret": 158,
-    "Görsel önizleme": 136,
+    "Görsel önizleme": 148,
     "Format örneği": 80,
     "Seslendirmeli video testi": 55,
+    "Görsel adayları": 43,
     "Kapak örnekleri": 39,
     "Dikey format örnekleri": 39,
-    "Görsel adayları": 33,
+    "YouTube eksikleri yükle": 36,
     "Seslendirme denemesi": 28,
     "Teşhis": 19,
     "Listemetre video": 17,
     "Instagram yükleme testi": 14,
     "Instagram süre testi (yayınsız)": 14,
+    "Instagram süre testi video_url (yayınsız)": 9,
     "YouTube izni bağla": 6,
     "Listemetre örnek video": 6,
     "Seslendirme karşılaştırma örneği": 6,
-    "Instagram süre testi video_url (yayınsız)": 6,
     "YouTube bağlantı kontrolü": 4,
     "Kanal açıklaması güncelle": 4,
+    "Seslendirme cümle denemesi": 4,
+    "ElevenLabs ses denemesi": 4,
     "Kapak raporu": 3,
-    "Seslendirme cümle denemesi": 2,
     "Kanal banner güncelle": 1,
     "Bildirim testi": 1,
     "Instagram bağlantı kontrolü": 1,
@@ -5524,16 +6470,16 @@
   },
   "tts": {
    "month": "2026-12",
-   "gemini_usd": 9.89,
+   "gemini_usd": 10.75,
    "cap_usd": 20.0,
-   "gemini_min": 651.4,
+   "gemini_min": 707.5,
    "chirp_chars": 6366,
    "chirp_free": 1000000,
    "fallbacks": 133,
    "engine": "gemini",
    "trial_end": "2027-03-14",
    "trial_active": true,
-   "trial_credit_left_est": 290.11
+   "trial_credit_left_est": 289.25
   },
   "links": {
    "repo": "https://github.com/quizmachine-official/quiz-otomasyon",
