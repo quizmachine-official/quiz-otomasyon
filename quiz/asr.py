@@ -103,6 +103,11 @@ def check(audio, sr, refs, lang):
     if not rep and len(rw) >= 4:
         head = " ".join(rw[:4]); joined = " ".join(hyp)
         rep = joined.count(head) >= 2 or _sim(" ".join(hyp[len(rw):len(rw) + 4]), head) > 0.8
+    if not rep and len(hyp) > len(rw):   # 30 Ara: kısa tekrar ("Hazır mısın? Hazır mısın?") — metinde olmayan fazladan ikili
+        from collections import Counter
+        cb = lambda ws: Counter(zip(ws, ws[1:]))
+        ch, cr = cb(hyp), cb(rw)
+        rep = any(v > cr.get(k, 0) and len(k[0] + k[1]) >= 6 and sum(_sim(k[0] + k[1], a + b) > 0.8 for a, b in cr) > 0 for k, v in ch.items())
     if rep: score = min(score, 0.4); bad = bad + ["<tekrar>"]
     if hyp[:2] in (["türkçe", "oku"], ["read", "this"]) or any(w in hyp for w in ("telaffuzla", "talimat", "abartısız", "host")):
         score = 0.0; bad = bad + ["<talimat okundu>"]
