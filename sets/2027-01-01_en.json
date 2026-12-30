@@ -50,7 +50,10 @@
    "img_ara": [
     "Page-a-day calendar",
     "Tear-off calendar"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "Desk calendar 2022 July 11 - 03-53PM.jpeg",
+   "img_acik": true
   },
   {
    "q": "What comes next: 5, 10, 20, 40, ?",
@@ -67,7 +70,10 @@
    "img_ara": [
     "Wooden abacus",
     "Counting frame"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "ov:697c922b-a9cf-4eda-aa9b-04921e5812e3",
+   "img_acik": true
   },
   {
    "q": "Which letter comes next: J, F, M, A, M, ?",
@@ -80,10 +86,10 @@
    "a": 0,
    "why": "They are the first letters of the months; June is next.",
    "lvl": "easy",
-   "img": "Monthly calendar",
-   "img_ara": [
-    "Paper calendar months",
-    "Calendar pages"
+   "konu_img": "Wooden alphabet blocks",
+   "konu_alt": [
+    "Letter blocks",
+    "Alphabet letter tiles"
    ]
   },
   {
@@ -101,7 +107,10 @@
    "img_ara": [
     "Sand timer",
     "Sandglass"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "Sand Clock.jpg",
+   "img_acik": true
   },
   {
    "q": "On a standard die, opposite faces always add up to what?",
@@ -179,7 +188,9 @@
    "img_ara": [
     "Analog alarm clock",
     "Mechanical alarm clock"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "001 2020 04 21 Uhren fuer den Innenbereich.jpg"
   },
   {
    "q": "A farmer has 17 sheep. All but 9 run away. How many are left?",
@@ -241,10 +252,10 @@
    "a": 1,
    "why": "With 3 socks, two must share a colour.",
    "lvl": "medium",
-   "img": "Pair of socks",
-   "img_ara": [
-    "Socks",
-    "Wool socks"
+   "konu_img": "Black and white socks",
+   "konu_alt": [
+    "Wool socks",
+    "Socks drawer"
    ]
   },
   {
@@ -262,7 +273,10 @@
    "img_ara": [
     "Stairs",
     "Stone staircase"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "At Victoria and Albert Museum 2025 018.jpg",
+   "img_acik": true
   },
   {
    "q": "Two US coins make 30 cents, and one of them is not a nickel. What are they?",
@@ -295,7 +309,10 @@
    "img_ara": [
     "Clock face Roman numerals",
     "Roman numerals sundial"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "Vertical bronze sundial with Roman numerals.jpg",
+   "img_acik": true
   },
   {
    "q": "A square garden has 5 trees on each side, corners included. How many trees?",
@@ -323,7 +340,8 @@
    ],
    "a": 2,
    "why": "Jan, Mar, May, Jul, Aug, Oct and Dec.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_yok": true
   },
   {
    "q": "Mary's father has four daughters: Nana, Nene, Nini and who?",
@@ -336,7 +354,8 @@
    "a": 2,
    "why": "Mary is the fourth daughter.",
    "lvl": "medium",
-   "bubble_reveal": "Always read the question twice!"
+   "bubble_reveal": "Always read the question twice!",
+   "konu_yok": true
   },
   {
    "q": "What is the next number: 1, 1, 2, 3, 5, 8, ?",
@@ -349,10 +368,10 @@
    "a": 2,
    "why": "Each number is the sum of the two before it: 5 + 8.",
    "lvl": "medium",
-   "img": "Romanesco broccoli",
-   "img_ara": [
-    "Sunflower head seeds spiral",
-    "Nautilus shell"
+   "konu_img": "Wooden number tiles",
+   "konu_alt": [
+    "Number magnets",
+    "Plastic numbers"
    ]
   },
   {
@@ -388,7 +407,10 @@
    "img_ara": [
     "Baseball bat",
     "Baseball ball on grass"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "Baseball-2.jpg",
+   "img_acik": true
   },
   {
    "q": "5 machines make 5 widgets in 5 minutes. How long for 100 machines to make 100?",
@@ -421,7 +443,10 @@
    "img_ara": [
     "Analog wall clock",
     "Kitchen wall clock"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "Clock analog clock.jpg",
+   "img_acik": true
   },
   {
    "q": "How many times do the hour and minute hands overlap in 24 hours?",
@@ -434,10 +459,10 @@
    "a": 1,
    "why": "They overlap 11 times every 12 hours.",
    "lvl": "hard",
-   "img": "Grandfather clock",
-   "img_ara": [
-    "Longcase clock",
-    "Tall case clock"
+   "konu_img": "Pocket watch",
+   "konu_alt": [
+    "Open pocket watch",
+    "Antique pocket watch"
    ]
   },
   {
@@ -451,10 +476,10 @@
    "a": 1,
    "why": "6 strikes have 5 gaps of 1 s; 12 strikes have 11 gaps.",
    "lvl": "hard",
-   "img": "Mantel clock",
-   "img_ara": [
-    "Chiming clock",
-    "Striking clock mechanism"
+   "konu_img": "Bronze bell",
+   "konu_alt": [
+    "Church bell",
+    "Clock bell"
    ]
   },
   {
@@ -489,7 +514,10 @@
    "img_ara": [
     "Chess pieces",
     "Wooden chess set"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "Empty wooden chessboard.jpg",
+   "img_acik": true
   },
   {
    "q": "How many Fridays are there in 2027?",
@@ -524,7 +552,10 @@
    "img_ara": [
     "Seven-segment LED digits",
     "Digital clock display"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "LED-7-Segment-Display.jpg",
+   "img_acik": true
   }
  ],
  "reel_picks": [
