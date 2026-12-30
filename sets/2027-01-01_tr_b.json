@@ -29,8 +29,8 @@
  ],
  "thumb_top": "Aziz Sancar",
  "thumb_badge": "NOBEL'E GİDEN YOL",
- "thumb_img": "Nobel Prize medal",
- "thumb_style": "bilim",
+ "thumb_img": "Old Well Chapel Hill",
+ "thumb_style": "kart",
  "reel_caption": "Aziz Sancar'ı ne kadar tanıyorsun? Cevabını yorumlara yaz 🔬 #quiz #azizsancar #nobel #bilim",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🔬 #quiz #azizsancar #dna #bilim",
  "questions": [
@@ -150,7 +150,10 @@
    "konu_alt": [
     "Laboratory flasks",
     "Erlenmeyer flask"
-   ]
+   ],
+   "konu_dosya": "Lab glassware.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "Aziz Sancar Mardin'in hangi ilçesinde doğdu?",
@@ -167,7 +170,9 @@
    "konu_alt": [
     "Mardin old town architecture",
     "Mardin stone doorway"
-   ]
+   ],
+   "konu_dosya": "Mardin P1030223 20080423061301.JPG",
+   "konu_onay": true
   },
   {
    "q": "Aziz Sancar tıp eğitimini hangi üniversitede tamamladı?",
@@ -269,7 +274,10 @@
    "konu_alt": [
     "Optical microscope",
     "Microscope"
-   ]
+   ],
+   "konu_dosya": "Ukrainian microscope (cropped).jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "Nobel'de Sancar'ın haritalamasıyla öne çıkan DNA onarım mekanizması?",
@@ -286,7 +294,10 @@
    "konu_alt": [
     "Micropipette",
     "Test tubes rack"
-   ]
+   ],
+   "konu_dosya": "Metal tube rack-laboratory 2.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "Nobel'i paylaştığı Tomas Lindahl hangi ülkenin bilim insanıdır?",
@@ -333,11 +344,7 @@
    "a": 0,
    "why": "Kriptokromlar, vücudun günlük ritminde rol oynar.",
    "lvl": "expert",
-   "konu_img": "Petri dish",
-   "konu_alt": [
-    "Petri dish bacteria culture",
-    "Laboratory centrifuge"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Sancar 2005'te hangi kuruma seçilen ilk Türk kökenli bilim insanı oldu?",
@@ -384,5 +391,14 @@
   15,
   17
  ],
- "story_pick": 3
+ "story_pick": 3,
+ "thumb_q": 10,
+ "thumb_dosya": "UNC Chapel Hill - Old Well with flowers.jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "AZİZ",
+  "SANCAR"
+ ],
+ "thumb_kicker": "NE KADAR TANIYORSUN?",
+ "imkansiz_q": 15
 }
