@@ -152,8 +152,10 @@
    "why": "Only researchers live there, and only for a while.",
    "lvl": "easy",
    "img": "Antarctica",
-   "img_dosya": "ov:2c0da076-34f2-494e-943b-6eb34baddbe1",
-   "img_onay": true
+   "img_ara": [
+    "Antarctic Peninsula iceberg",
+    "Antarctica glacier landscape"
+   ]
   },
   {
    "q": "Which hopping marsupial is a national symbol of Australia?",
