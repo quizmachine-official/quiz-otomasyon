@@ -45,7 +45,11 @@
    "why": "Kırmızı zemin üzerinde beyaz ay ve yıldız bulunur.",
    "lvl": "easy",
    "bubble_ask": "Yeni yılın ilk genel kültür turu!",
-   "bubble_reveal": "Al bayrağımız!"
+   "bubble_reveal": "Al bayrağımız!",
+   "konu_img": "Crescent moon and star white",
+   "konu_alt": [
+    "White crescent moon night sky"
+   ]
   },
   {
    "q": "Arılar balı hangi yapının içinde depolar?",
@@ -58,7 +62,11 @@
    "a": 1,
    "why": "Altıgen hücrelerden oluşan petekler balmumundan yapılır.",
    "lvl": "easy",
-   "img": "Honeycomb"
+   "img": "Honeycomb with honey",
+   "img_ara": [
+    "Bee honeycomb frame",
+    "Honey comb close-up"
+   ]
   },
   {
    "q": "Pusulanın ibresi hangi yönü gösterir?",
@@ -71,7 +79,9 @@
    "a": 2,
    "why": "Mıknatıslı ibre Dünya'nın manyetik alanına göre kuzeyi gösterir.",
    "lvl": "easy",
-   "img": "Compass"
+   "img": "Compass",
+   "img_onay": true,
+   "img_dosya": "2016 Busola.JPG"
   },
   {
    "q": "Standart bir piyanoda kaç tuş vardır?",
@@ -84,7 +94,10 @@
    "a": 2,
    "why": "52 beyaz ve 36 siyah tuş vardır.",
    "lvl": "easy",
-   "img": "Piano keyboard"
+   "img": "Piano keyboard",
+   "img_onay": true,
+   "img_dosya": "Steinway Vienna 002.JPG",
+   "img_acik": true
   },
   {
    "q": "Ünlü eğik kule Pisa hangi ülkededir?",
@@ -97,7 +110,11 @@
    "a": 1,
    "why": "Pisa Kulesi, İtalya'nın Toskana bölgesindedir.",
    "lvl": "easy",
-   "img": "Leaning Tower of Pisa"
+   "img": "Leaning Tower of Pisa Piazza dei Miracoli",
+   "img_ara": [
+    "Torre di Pisa",
+    "Pisa tower"
+   ]
   },
   {
    "q": "Karagöz ile Hacivat hangi geleneksel sanatın karakterleridir?",
@@ -110,7 +127,9 @@
    "a": 1,
    "why": "Karagöz, perdeye yansıtılan figürlerle oynanan bir gölge oyunudur.",
    "lvl": "easy",
-   "img": "Karagöz and Hacivat"
+   "img": "Karagöz and Hacivat",
+   "img_onay": true,
+   "img_dosya": "Turchia, marionette karagoz, xx secolo, karagöz e hacivat (protagonista e antagonista) 02.jpg"
   },
   {
    "q": "Hangi kıtada kalıcı olarak yaşayan bir nüfus yoktur?",
@@ -123,7 +142,9 @@
    "a": 1,
    "why": "Antarktika'da yalnızca araştırma istasyonlarında geçici olarak kalınır.",
    "lvl": "easy",
-   "img": "Antarctica"
+   "img": "Antarctica",
+   "img_onay": true,
+   "img_dosya": "ov:2c0da076-34f2-494e-943b-6eb34baddbe1"
   },
   {
    "q": "Mimar Sinan'ın 'ustalık eserim' dediği cami hangisidir?",
@@ -137,7 +158,9 @@
    "why": "Edirne'deki Selimiye'yi 80 yaşlarındayken tamamladı.",
    "lvl": "easy",
    "img": "Selimiye Mosque",
-   "fact": "Sinan, Şehzade için 'çıraklık', Süleymaniye için 'kalfalık', Selimiye için 'ustalık eserim' der."
+   "fact": "Sinan, Şehzade için 'çıraklık', Süleymaniye için 'kalfalık', Selimiye için 'ustalık eserim' der.",
+   "img_onay": true,
+   "img_dosya": "Selimiye Mosque (15051985908) (cropped).jpg"
   },
   {
    "q": "Hangisi bir memeli değildir?",
@@ -151,7 +174,9 @@
    "why": "Köpekbalığı bir balıktır; diğerleri yavrularını sütle besler.",
    "lvl": "easy",
    "img": "Great white shark",
-   "bubble_reveal": "Dişleri korkutucu ama memeli değil!"
+   "bubble_reveal": "Dişleri korkutucu ama memeli değil!",
+   "img_onay": true,
+   "img_dosya": "White shark.jpg"
   },
   {
    "q": "Kâğıt ilk kez hangi ülkede icat edildi?",
@@ -164,7 +189,11 @@
    "a": 1,
    "why": "Kâğıt yapımı Çin'de yaygınlaştı ve İpek Yolu ile batıya yayıldı.",
    "lvl": "easy",
-   "img": "Papermaking"
+   "img": "Handmade paper drying",
+   "img_ara": [
+    "Traditional Chinese papermaking",
+    "Xuan paper"
+   ]
   },
   {
    "q": "Periyodik tabloda 'Fe' simgesiyle gösterilen element hangisidir?",
@@ -177,7 +206,9 @@
    "a": 1,
    "why": "Fe, demirin Latince adı 'ferrum'dan gelir.",
    "lvl": "medium",
-   "img": "Iron ore"
+   "img": "Iron ore",
+   "img_onay": true,
+   "img_dosya": "HematitaEZ.jpg"
   },
   {
    "q": "İstanbul'daki Topkapı Sarayı'nı yaptıran padişah kimdir?",
@@ -190,7 +221,10 @@
    "a": 1,
    "why": "Saray, İstanbul'un fethinden sonra Fatih döneminde yapıldı.",
    "lvl": "medium",
-   "img": "Topkapı Palace"
+   "img": "Topkapı Palace",
+   "img_onay": true,
+   "img_dosya": "Topkapı - 01.jpg",
+   "img_acik": true
   },
   {
    "q": "Do, re, mi, fa, sol... Sol notasından sonra hangi nota gelir?",
@@ -203,7 +237,11 @@
    "a": 1,
    "why": "Sıra: do, re, mi, fa, sol, la, si.",
    "lvl": "medium",
-   "img": "Sheet music"
+   "konu_img": "Sheet music",
+   "konu_alt": [
+    "Musical notes on staff paper",
+    "Music score piano"
+   ]
   },
   {
    "q": "Ses hangi ortamda yayılamaz?",
@@ -216,7 +254,9 @@
    "a": 2,
    "why": "Ses titreşimlerinin yayılması için madde gerekir.",
    "lvl": "medium",
-   "img": "Bell jar"
+   "img": "Bell jar",
+   "img_onay": true,
+   "img_dosya": "Kolbenluftpumpe hg.jpg"
   },
   {
    "q": "Klasik bir sudoku tablosu toplam kaç kareden oluşur?",
@@ -229,7 +269,11 @@
    "a": 2,
    "why": "9 satır × 9 sütun = 81 kare.",
    "lvl": "medium",
-   "img": "Sudoku"
+   "img": "Sudoku puzzle newspaper pencil",
+   "img_ara": [
+    "Sudoku paper",
+    "Sudoku solved by hand"
+   ]
   },
   {
    "q": "Tuz Gölü hangi coğrafi bölgemizdedir?",
@@ -242,7 +286,11 @@
    "a": 1,
    "why": "Tuz Gölü, Ankara, Konya ve Aksaray sınırlarındadır.",
    "lvl": "medium",
-   "img": "Lake Tuz"
+   "img": "Tuz Gölü",
+   "img_ara": [
+    "Salt Lake Turkey shore",
+    "Lake Tuz salt crust"
+   ]
   },
   {
    "q": "Hangisinin bayrağı dikdörtgen değil, kare biçimlidir?",
@@ -256,7 +304,9 @@
    "why": "Kare bayrağı olan iki ülke İsviçre ve Vatikan'dır.",
    "lvl": "medium",
    "img": "Matterhorn",
-   "bubble_reveal": "Kare bayrak, kare cevap!"
+   "bubble_reveal": "Kare bayrak, kare cevap!",
+   "img_onay": true,
+   "img_dosya": "Matterhorn from Domhütte - 2.jpg"
   },
   {
    "q": "Kanuni Sultan Süleyman'ın türbesi hangi caminin bahçesindedir?",
@@ -269,7 +319,9 @@
    "a": 1,
    "why": "Türbe, Mimar Sinan'ın yaptığı Süleymaniye külliyesindedir.",
    "lvl": "medium",
-   "img": "Süleymaniye Mosque"
+   "img": "Süleymaniye Mosque",
+   "img_onay": true,
+   "img_dosya": "SüleymaniyeMosqueIstanbul (cropped).jpg"
   },
   {
    "q": "And Dağları'ndaki İnka kenti Machu Picchu hangi ülkededir?",
@@ -282,7 +334,10 @@
    "a": 2,
    "why": "Machu Picchu, Peru'nun Cusco bölgesindedir.",
    "lvl": "medium",
-   "img": "Machu Picchu"
+   "img": "Machu Picchu",
+   "img_onay": true,
+   "img_dosya": "Machu Picchu, 2023 (012).jpg",
+   "img_acik": true
   },
   {
    "q": "Dünyanın en büyük mercan resifi sistemi hangi ülkenin kıyısındadır?",
@@ -295,7 +350,11 @@
    "a": 1,
    "why": "Büyük Set Resifi, Avustralya'nın kuzeydoğu kıyısındadır.",
    "lvl": "medium",
-   "img": "Great Barrier Reef"
+   "img": "Great Barrier Reef coral underwater",
+   "img_ara": [
+    "Great Barrier Reef coral",
+    "Coral reef Queensland"
+   ]
   },
   {
    "q": "Mısır hiyerogliflerinin çözülmesini sağlayan taş hangisidir?",
@@ -310,7 +369,9 @@
    "lvl": "hard",
    "img": "Rosetta Stone",
    "bubble_ask": "Zor sorular başlıyor!",
-   "fact": "Rosetta Taşı'ndaki hiyeroglifleri 1822'de Fransız Jean-François Champollion çözdü."
+   "fact": "Rosetta Taşı'ndaki hiyeroglifleri 1822'de Fransız Jean-François Champollion çözdü.",
+   "img_onay": true,
+   "img_dosya": "Rosetta Stone.JPG"
   },
   {
    "q": "Efes Antik Kenti'ndeki ünlü kütüphane hangisidir?",
@@ -323,7 +384,9 @@
    "a": 0,
    "why": "Celsus Kütüphanesi MS 2. yüzyılda yapıldı.",
    "lvl": "hard",
-   "img": "Library of Celsus"
+   "img": "Library of Celsus",
+   "img_onay": true,
+   "img_dosya": "Ephesus Celsus Library Façade.jpg"
   },
   {
    "q": "Hangi gezegende bir gün, bir yıldan daha uzundur?",
@@ -336,7 +399,11 @@
    "a": 1,
    "why": "Venüs kendi çevresini 243 günde, Güneş'in çevresini 225 günde döner.",
    "lvl": "hard",
-   "img": "Venus"
+   "img": "Venus Mariner 10",
+   "img_ara": [
+    "Venus planet true colour",
+    "Venus Akatsuki"
+   ]
   },
   {
    "q": "Okyanusların bilinen en derin noktası hangi çukurdadır?",
@@ -349,7 +416,11 @@
    "a": 1,
    "why": "Mariana Çukuru'ndaki Challenger Derinliği yaklaşık 11 km'dir.",
    "lvl": "hard",
-   "img": "Mariana Trench"
+   "konu_img": "Bathyscaphe Trieste",
+   "konu_alt": [
+    "Deep sea submersible",
+    "Deep ocean abyss"
+   ]
   },
   {
    "q": "Orhun Yazıtları'nda kullanılan alfabe hangisidir?",
@@ -362,7 +433,9 @@
    "a": 1,
    "why": "Yazıtlar 8. yüzyılda Göktürk alfabesiyle yazıldı.",
    "lvl": "hard",
-   "img": "Orkhon inscriptions"
+   "img": "Orkhon inscriptions",
+   "img_onay": true,
+   "img_dosya": "Bilge Tonyukuk - Orkhon Inscriptions.jpeg"
   },
   {
    "q": "Dünyanın yedi harikasından İskenderiye'deki yapı nedir?",
@@ -375,8 +448,12 @@
    "a": 0,
    "why": "Faros Feneri, Antik Çağ'ın en yüksek yapılarındandı.",
    "lvl": "hard",
-   "img": "Lighthouse of Alexandria",
-   "fact": "Faros Feneri'nin 100 metreden yüksek olduğu tahmin edilir; depremlerle yıkıldı."
+   "img": "Citadel of Qaitbay",
+   "fact": "Faros Feneri'nin 100 metreden yüksek olduğu tahmin edilir; depremlerle yıkıldı.",
+   "img_ara": [
+    "Qaitbay Fort Alexandria",
+    "Alexandria Qaitbay citadel"
+   ]
   },
   {
    "q": "Piri Reis'in denizcilik bilgilerini topladığı ünlü eseri hangisidir?",
@@ -389,7 +466,11 @@
    "a": 0,
    "why": "Eser, Akdeniz kıyılarını ayrıntılı haritalarla anlatır.",
    "lvl": "expert",
-   "img": "Kitab-ı Bahriye"
+   "konu_img": "Sextant",
+   "konu_alt": [
+    "Antique nautical sextant",
+    "Old ship astrolabe"
+   ]
   },
   {
    "q": "Besteci Wolfgang Amadeus Mozart hangi şehirde doğdu?",
@@ -402,7 +483,11 @@
    "a": 1,
    "why": "Mozart 1756'da Salzburg'da doğdu.",
    "lvl": "expert",
-   "img": "Mozart's birthplace"
+   "img": "Mozarts Geburtshaus",
+   "img_ara": [
+    "Mozart birthplace Getreidegasse Salzburg",
+    "Mozart Geburtshaus Salzburg"
+   ]
   },
   {
    "q": "Osman Hamdi Bey'in 'Kaplumbağa Terbiyecisi' tablosu hangi müzededir?",
@@ -415,8 +500,12 @@
    "a": 0,
    "why": "Tablo, İstanbul Beyoğlu'ndaki Pera Müzesi koleksiyonundadır.",
    "lvl": "expert",
-   "img": "Pera Museum",
-   "fact": "Osman Hamdi Bey tablonun iki versiyonunu yaptı; Pera'daki 1906 tarihlidir."
+   "img": "Pera Museum building",
+   "fact": "Osman Hamdi Bey tablonun iki versiyonunu yaptı; Pera'daki 1906 tarihlidir.",
+   "img_ara": [
+    "Pera Müzesi",
+    "Pera Palas Bristol Hotel building Istanbul"
+   ]
   },
   {
    "q": "Kuşlarla sürüngenler arasında geçiş fosili sayılan ünlü canlı hangisidir?",
@@ -429,8 +518,12 @@
    "a": 0,
    "why": "Tüyleri ve dişleri olan bu canlının fosili 1861'de Almanya'da bulundu.",
    "lvl": "expert",
-   "img": "Archaeopteryx",
-   "bubble_reveal": "Yürüyen ansiklopedi sensin!"
+   "img": "Archaeopteryx fossil",
+   "bubble_reveal": "Yürüyen ansiklopedi sensin!",
+   "img_ara": [
+    "Archaeopteryx London specimen",
+    "Archaeopteryx Eichstätt specimen"
+   ]
   }
  ],
  "reel_picks": [
