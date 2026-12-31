@@ -44,9 +44,12 @@
    "a": 0,
    "why": "Yörük, 'yürüyen, göç eden' anlamına gelir.",
    "lvl": "easy",
-   "img": "Black tent",
    "bubble_ask": "Göç yolu başlıyor!",
-   "bubble_reveal": "Yürüyen bilir!"
+   "bubble_reveal": "Yürüyen bilir!",
+   "konu_img": "Mountain dirt trail Taurus",
+   "konu_alt": [
+    "Nomad migration path mountains"
+   ]
   },
   {
    "q": "Geleneksel Yörük çadırları neyden dokunur?",
@@ -59,7 +62,9 @@
    "a": 1,
    "why": "Bu yüzden Yörük çadırına 'kıl çadır' ya da 'kara çadır' denir.",
    "lvl": "easy",
-   "img": "Hair goat"
+   "img": "Hair goat",
+   "img_onay": true,
+   "img_dosya": "Hausziege 04.jpg"
   },
   {
    "q": "Yörüklerin yaz aylarında çıktığı serin dağ otlaklarına ne denir?",
@@ -72,8 +77,12 @@
    "a": 0,
    "why": "Sürüler yazı yaylada, serin otlaklarda geçirir.",
    "lvl": "easy",
-   "img": "Yayla",
-   "fact": "Yaylaya göç genellikle ilkbahar sonunda başlar; sonbaharda sürüler kışlağa döner."
+   "img": "Turkish highland pasture yayla",
+   "fact": "Yaylaya göç genellikle ilkbahar sonunda başlar; sonbaharda sürüler kışlağa döner.",
+   "img_ara": [
+    "Yayla Toros",
+    "Alpine meadow Turkey Black Sea yayla"
+   ]
   },
   {
    "q": "Yörük kadınlarının dokuduğu, düz dokuma yaygıya ne denir?",
@@ -86,7 +95,11 @@
    "a": 0,
    "why": "Kilim, havsız düz dokumadır; halıdan bu yönüyle ayrılır.",
    "lvl": "easy",
-   "img": "Kilim"
+   "img": "Turkish kilim",
+   "img_ara": [
+    "Anatolian kilim",
+    "Kilim rug flat weave"
+   ]
   },
   {
    "q": "Geleneksel Yörük yaşamında geçim ağırlıkla neye dayanır?",
@@ -99,7 +112,11 @@
    "a": 1,
    "why": "Koyun ve keçi sürüleri Yörük ekonomisinin temelidir.",
    "lvl": "easy",
-   "img": "Sheep"
+   "img": "Flock of sheep grazing Turkey",
+   "img_ara": [
+    "Sheep flock pasture",
+    "Herd of sheep meadow"
+   ]
   },
   {
    "q": "Yörüklerin sütü çalkalayıp tereyağı çıkardığı kabın adı nedir?",
@@ -112,7 +129,9 @@
    "a": 0,
    "why": "Yayıkta çalkalanan sütten tereyağı ve ayran elde edilir.",
    "lvl": "easy",
-   "img": "Butter churn"
+   "img": "Butter churn",
+   "img_onay": true,
+   "img_dosya": "Leeds butter churn.jpg"
   },
   {
    "q": "Hayvan derisinden kaplarda olgunlaştırılan geleneksel peynir hangisi?",
@@ -125,7 +144,11 @@
    "a": 1,
    "why": "Tulum peyniri, adını olgunlaştığı deri tulumdan alır.",
    "lvl": "easy",
-   "img": "Tulum cheese"
+   "img": "Tulum peyniri",
+   "img_ara": [
+    "Tulum cheese",
+    "Erzincan tulum peyniri"
+   ]
   },
   {
    "q": "Birlikte göç eden Yörük ailelerinin oluşturduğu küçük topluluğa ne denir?",
@@ -138,7 +161,11 @@
    "a": 0,
    "why": "Oba, birlikte konup göçen çadırlardan oluşur.",
    "lvl": "medium",
-   "img": "Black tent"
+   "img": "Yörük çadırı",
+   "img_ara": [
+    "Kıl çadır",
+    "Black goat hair tent Turkey"
+   ]
   },
   {
    "q": "Yörüklerin kışı geçirdiği, ılık ova ve kıyı yerlerine ne denir?",
@@ -151,8 +178,12 @@
    "a": 1,
    "why": "Göç döngüsü yayla ile kışlak arasında sürer.",
    "lvl": "medium",
-   "img": "Çukurova",
-   "fact": "Akdeniz Yörükleri kışı Çukurova gibi ılık ovalarda, yazı Toros yaylalarında geçirirdi."
+   "img": "Çukurova plain fields",
+   "fact": "Akdeniz Yörükleri kışı Çukurova gibi ılık ovalarda, yazı Toros yaylalarında geçirirdi.",
+   "img_ara": [
+    "Adana plain agriculture",
+    "Çukurova ovası"
+   ]
   },
   {
    "q": "Akdeniz Yörüklerinin yazın çıktığı büyük sıradağlar hangisidir?",
@@ -165,7 +196,9 @@
    "a": 1,
    "why": "Toroslar, Akdeniz Yörüklerinin başlıca yayla bölgesidir.",
    "lvl": "medium",
-   "img": "Taurus Mountains"
+   "img": "Taurus Mountains",
+   "img_onay": true,
+   "img_dosya": "Demirkazik Crest of Aladag Mountains in Nigde Turkey.jpg"
   },
   {
    "q": "Yörük mutfağında yufka ve gözleme pişirilen dışbükey demire ne denir?",
@@ -178,7 +211,9 @@
    "a": 0,
    "why": "Sac, ateşin üzerine kapatılan ince bir demir levhadır.",
    "lvl": "medium",
-   "img": "Saj bread"
+   "img": "Saj bread",
+   "img_onay": true,
+   "img_dosya": "Yufka ekmek.jpg"
   },
   {
    "q": "Yörük göçlerinde ağır yükleri taşıyan geleneksel hayvan hangisidir?",
@@ -192,7 +227,9 @@
    "why": "Develer çadır ve eşyaları yayladan kışlağa taşırdı.",
    "lvl": "medium",
    "img": "Dromedary",
-   "bubble_reveal": "Çölün değil, Toros'un gemisi!"
+   "bubble_reveal": "Çölün değil, Toros'un gemisi!",
+   "img_onay": true,
+   "img_dosya": "07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg"
   },
   {
    "q": "Keçi kılı çadır yağmurda neden su geçirmez?",
@@ -205,7 +242,11 @@
    "a": 0,
    "why": "Kıl ıslanınca şişer, dokuma sıkılaşır ve su geçirmez.",
    "lvl": "medium",
-   "img": "Goat hair"
+   "konu_img": "Goat hair yarn",
+   "konu_alt": [
+    "Goat hair fabric weaving",
+    "Black goat hair textile"
+   ]
   },
   {
    "q": "Kilimlerde ellerini beline koymuş kadını simgeleyen motif hangisidir?",
@@ -218,8 +259,11 @@
    "a": 0,
    "why": "Elibelinde, bereket ve anneliği simgeler.",
    "lvl": "hard",
-   "img": "Turkish carpet",
-   "bubble_ask": "Dokuma ustaları burada mı?"
+   "bubble_ask": "Dokuma ustaları burada mı?",
+   "konu_img": "Kilim weaving loom",
+   "konu_alt": [
+    "Hand loom carpet weaving Turkey"
+   ]
   },
   {
    "q": "Burdur, Isparta ve Antalya çevresinde Yörük kültürüyle anılan yöre?",
@@ -232,7 +276,11 @@
    "a": 0,
    "why": "Teke yöresi, Yörük müziği ve oyunlarıyla da bilinir.",
    "lvl": "hard",
-   "img": "Lake Burdur"
+   "img": "Burdur Gölü",
+   "img_ara": [
+    "Lake Burdur shore",
+    "Burdur Lake Turkey"
+   ]
   },
   {
    "q": "Yazmaların kenarına iğneyle işlenen ince süslemeye ne denir?",
@@ -245,7 +293,11 @@
    "a": 0,
    "why": "Oyaların renk ve biçimleri duygu ve anlam taşır.",
    "lvl": "hard",
-   "img": "Needle lace"
+   "img": "İğne oyası",
+   "img_ara": [
+    "Turkish needle lace oya",
+    "Oya yazma"
+   ]
   },
   {
    "q": "Yörükler soyca Türklerin hangi büyük kolundan gelir?",
@@ -258,7 +310,7 @@
    "a": 0,
    "why": "Anadolu'daki göçer Türkmenler Oğuz boylarındandır.",
    "lvl": "hard",
-   "img": "Oghuz Turks"
+   "konu_yok": true
   },
   {
    "q": "Osmanlı'da Rumeli Yörüklerine 17. yüzyılın sonunda verilen ad nedir?",
@@ -271,8 +323,8 @@
    "a": 0,
    "why": "Rumeli Yörükleri 1690'larda bu adla yeniden düzenlendi.",
    "lvl": "expert",
-   "img": "Rhodope Mountains",
-   "fact": "'Evlâd-ı Fâtihân', 'fatihlerin çocukları' anlamına gelir."
+   "fact": "'Evlâd-ı Fâtihân', 'fatihlerin çocukları' anlamına gelir.",
+   "konu_yok": true
   },
   {
    "q": "Sarıkeçili Yörükleri kışı genellikle hangi ilin kıyı yörelerinde geçirir?",
@@ -285,7 +337,9 @@
    "a": 0,
    "why": "Kışı Mersin yöresinde, yazı Konya'nın Beyşehir yaylalarında geçirirler.",
    "lvl": "expert",
-   "img": "Silifke"
+   "img": "Silifke",
+   "img_onay": true,
+   "img_dosya": "Göksu in Silifke.jpg"
   },
   {
    "q": "Sac ve kazanın ateşin üstünde durduğu üç ayaklı demire ne denir?",
@@ -299,7 +353,9 @@
    "why": "Sacayağı, göçerlerin taşınabilir ocağının temel parçasıdır.",
    "lvl": "expert",
    "img": "Trivet",
-   "bubble_reveal": "Gerçek obalı sensin!"
+   "bubble_reveal": "Gerçek obalı sensin!",
+   "img_onay": true,
+   "img_dosya": "ov:651e55fc-887d-4753-bb19-5343159f30ef"
   }
  ],
  "reel_picks": [
@@ -315,5 +371,6 @@
   13,
   16
  ],
- "story_pick": 2
+ "story_pick": 2,
+ "imkansiz_q": 19
 }
