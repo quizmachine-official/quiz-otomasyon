@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:14:47.871750+03:00",
+ "updated": "2026-12-31T09:05:29.416525+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -9,7 +9,7 @@
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
     "subs": 17,
-    "views": 15288,
+    "views": 15314,
     "videos": 107,
     "verified": true,
     "list": [
@@ -110,9 +110,9 @@
       "published": "2026-12-30T17:00:31Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 326,
       "short": false,
       "url": "https://www.youtube.com/watch?v=y4-qm-7_idg"
@@ -123,7 +123,7 @@
       "published": "2026-12-30T14:11:30Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "duration": 46,
@@ -136,7 +136,7 @@
       "published": "2026-12-30T11:00:37Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 1,
       "comments": 1,
       "duration": 50,
@@ -162,7 +162,7 @@
       "published": "2026-12-30T07:00:14Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 46,
@@ -201,7 +201,7 @@
       "published": "2026-12-29T17:00:04Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "duration": 327,
@@ -253,7 +253,7 @@
       "published": "2026-12-29T07:00:24Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 43,
@@ -1499,7 +1499,7 @@
    },
    "instagram": {
     "username": "quizmakinesi",
-    "followers": 10,
+    "followers": 11,
     "following": 0,
     "posts": 64,
     "list": [
@@ -1956,7 +1956,7 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "long_watch_hours_365": 9.7,
     "long_views_365": 294,
     "shorts_views_90": 3800,
@@ -2975,10 +2975,23 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1494,
-    "videos": 100,
+    "views": 1526,
+    "videos": 101,
     "verified": true,
     "list": [
+     {
+      "id": "7rLpjj7mvis",
+      "title": "Afghanistan Quiz: Land of the Hindu Kush 🏔️ | Countries Series #1",
+      "published": "2026-12-30T22:00:32Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 650,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=7rLpjj7mvis"
+     },
      {
       "id": "OnTHRxcE3Cw",
       "title": "NEW YEAR QUIZ | Hard Level Round #shorts",
@@ -3024,7 +3037,7 @@
       "published": "2026-12-30T14:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 50,
@@ -3084,25 +3097,12 @@
       "url": "https://www.youtube.com/watch?v=vyC_qG5o-HY"
      },
      {
-      "id": "7rLpjj7mvis",
-      "title": "Afghanistan Quiz: Land of the Hindu Kush 🏔️ | Countries Series #1",
-      "published": "2026-12-29T19:40:55Z",
-      "publish_at": "2026-12-30T22:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 650,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=7rLpjj7mvis"
-     },
-     {
       "id": "WPvg6UsqY24",
       "title": "Charlie Chaplin | Expert Level Round #shorts",
       "published": "2026-12-29T17:00:39Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "duration": 42,
@@ -3128,7 +3128,7 @@
       "published": "2026-12-29T11:00:21Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 1,
       "comments": 1,
       "duration": 42,
@@ -3167,8 +3167,8 @@
       "published": "2026-12-28T17:00:35Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 35,
-      "likes": 0,
+      "views": 36,
+      "likes": 1,
       "comments": 1,
       "duration": 40,
       "short": true,
@@ -3804,7 +3804,7 @@
       "published": "2026-12-18T21:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 941,
@@ -4363,8 +4363,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 30,
+    "posts": 31,
     "list": [
+     {
+      "id": "18015363245990429",
+      "type": "REELS",
+      "caption": "How well do you know Afghanistan? Answer in the comments 🏔️ #quiz #afghanistan #geography ",
+      "time": "2026-12-30T23:24:19+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dhl0w7fBOap/"
+     },
      {
       "id": "18087150173473164",
       "type": "REELS",
@@ -4638,7 +4647,7 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "long_watch_hours_365": 0.2,
     "long_views_365": 20,
     "shorts_views_90": 423,
@@ -4676,13 +4685,13 @@
       "avd": 16,
       "avp": 43.2
      },
-     "oIS72Vlc7QQ": {
-      "avd": 15,
-      "avp": 36.9
-     },
      "1FqamAjvomI": {
       "avd": 18,
       "avp": 45.0
+     },
+     "oIS72Vlc7QQ": {
+      "avd": 15,
+      "avp": 36.9
      },
      "pT_mWkUYrxw": {
       "avd": 52,
@@ -4691,10 +4700,6 @@
      "llb_LcWW7b4": {
       "avd": 18,
       "avp": 46.7
-     },
-     "yzoJXbevDHM": {
-      "avd": 9,
-      "avp": 24.9
      },
      "Ptg6zquicEs": {
       "avd": 26,
@@ -4707,6 +4712,10 @@
      "hKlVIMvmyZ4": {
       "avd": 10,
       "avp": 27.6
+     },
+     "yzoJXbevDHM": {
+      "avd": 9,
+      "avp": 24.9
      },
      "FSJ-QI80Hg0": {
       "avd": 18,
@@ -5220,214 +5229,28 @@
    "en_shorts_90": 423,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2026-12-31",
+   "tr_yt_subs": 17,
+   "tr_yt_views": 15314,
+   "tr_yt_short_views": 15026,
+   "tr_yt_long_views": 291,
+   "tr_watch_hours": 9.7,
+   "tr_shorts_90": 3800,
+   "tr_ig_followers": 11,
+   "tr_ig_likes": 74,
+   "en_yt_subs": 3,
+   "en_yt_views": 1526,
+   "en_yt_short_views": 1505,
+   "en_yt_long_views": 26,
+   "en_watch_hours": 0.2,
+   "en_shorts_90": 423,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2026-12-30",
-   "theme_tr": "Ülkeler Serisi 01: Afganistan",
-   "theme_en": "Countries Series #1: Afghanistan",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "US States Series: Alabama",
-     "at": "2026-12-30T01:00:00+03:00",
-     "status": "yayında",
-     "id": "1SV9GaYOLI0",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "US States Series: Alabama",
-     "at": "2026-12-30T02:00:00+03:00",
-     "status": "yayında",
-     "id": "17918343357581972",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "US States Series: Alabama",
-     "at": "2026-12-30T02:30:00+03:00",
-     "status": "yayında",
-     "id": "17917890000484953",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "81 İl Serisi 01: Adana",
-     "at": "2026-12-30T10:00:00+03:00",
-     "status": "hata",
-     "id": "Tp6NQW_QC6Y",
-     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the nu"
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Ülkeler Serisi 01: Afganistan",
-     "at": "2026-12-30T10:00:00+03:00",
-     "status": "yayında",
-     "id": "17928831432454222",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Ülkeler Serisi 01: Afganistan",
-     "at": "2026-12-30T10:00:01+03:00",
-     "status": "yayında",
-     "id": "18406624138167986",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Ülkeler Serisi 01: Afganistan",
-     "at": "2026-12-30T10:00:02+03:00",
-     "status": "yayında",
-     "id": "17973200397198706",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "US States Series: Alabama",
-     "at": "2026-12-30T12:00:00+03:00",
-     "status": "yayında",
-     "id": "35qgSNZx4ic",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Ülkeler Serisi 01: Afganistan",
-     "at": "2026-12-30T14:00:00+03:00",
-     "status": "yayında",
-     "id": "17963605107314881",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Countries Series #1: Afghanistan",
-     "at": "2026-12-30T16:00:00+03:00",
-     "status": "yayında",
-     "id": "17983713177156826",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Countries Series #1: Afghanistan",
-     "at": "2026-12-30T16:00:01+03:00",
-     "status": "yayında",
-     "id": "18205849963389254",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Countries Series #1: Afghanistan",
-     "at": "2026-12-30T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18023510975977444",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "US States Series: Alabama",
-     "at": "2026-12-30T17:00:00+03:00",
-     "status": "yayında",
-     "id": "lsW0Tad0We8",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Ülkeler Serisi 01: Afganistan",
-     "at": "2026-12-30T20:00:00+03:00",
-     "status": "yayında",
-     "id": "y4-qm-7_idg",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Ülkeler Serisi 01: Afganistan",
-     "at": "2026-12-30T20:15:00+03:00",
-     "status": "yayında",
-     "id": "18140414966491488",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Ülkeler Serisi 01: Afganistan",
-     "at": "2026-12-30T21:00:00+03:00",
-     "status": "yayında",
-     "id": "17984407893179037",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Ülkeler Serisi 01: Afganistan",
-     "at": "2026-12-30T21:30:00+03:00",
-     "status": "yayında",
-     "id": "r1ngmd370oE",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Countries Series #1: Afghanistan",
-     "at": "2026-12-30T22:00:00+03:00",
-     "status": "yayında",
-     "id": "18137638325499344",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2026-12-31",
    "theme_tr": "Yılbaşı: Dünyada Yeni Yıl Gelenekleri",
@@ -5440,7 +5263,7 @@
      "sub": null,
      "theme": "Countries Series #1: Afghanistan",
      "at": "2026-12-31T01:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "7rLpjj7mvis",
      "error": null
     },
@@ -5451,8 +5274,8 @@
      "sub": null,
      "theme": "Countries Series #1: Afghanistan",
      "at": "2026-12-31T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18015363245990429",
      "error": null
     },
     {
@@ -5462,8 +5285,8 @@
      "sub": "yeni video",
      "theme": "Countries Series #1: Afghanistan",
      "at": "2026-12-31T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18176054470475118",
      "error": null
     },
     {
@@ -5649,6 +5472,211 @@
      "sub": "cevaplar",
      "theme": "New Year's Traditions Around the World",
      "at": "2026-12-31T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "theme_tr": "Yeni yıla zihin açıcı mantık soruları",
+   "theme_en": "New Year Brain Teasers",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "New Year's Traditions Around the World",
+     "at": "2027-01-01T01:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "iIolfuxUP50",
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "New Year's Traditions Around the World",
+     "at": "2027-01-01T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "New Year's Traditions Around the World",
+     "at": "2027-01-01T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Yılbaşı: Dünyada Yeni Yıl Gelenekleri",
+     "at": "2027-01-01T10:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "H1UgX2WW_Ec",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Yeni yıla zihin açıcı mantık soruları",
+     "at": "2027-01-01T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Yeni yıla zihin açıcı mantık soruları",
+     "at": "2027-01-01T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Yeni yıla zihin açıcı mantık soruları",
+     "at": "2027-01-01T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "New Year's Traditions Around the World",
+     "at": "2027-01-01T12:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "-UMTNRCjfEU",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Yeni yıla zihin açıcı mantık soruları",
+     "at": "2027-01-01T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "New Year Brain Teasers",
+     "at": "2027-01-01T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "New Year Brain Teasers",
+     "at": "2027-01-01T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "New Year Brain Teasers",
+     "at": "2027-01-01T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "New Year's Traditions Around the World",
+     "at": "2027-01-01T17:00:00+03:00",
+     "status": "zamanlandı",
+     "id": "OnTHRxcE3Cw",
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Yeni yıla zihin açıcı mantık soruları",
+     "at": "2027-01-01T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Yeni yıla zihin açıcı mantık soruları",
+     "at": "2027-01-01T20:15:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Yeni yıla zihin açıcı mantık soruları",
+     "at": "2027-01-01T21:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Yeni yıla zihin açıcı mantık soruları",
+     "at": "2027-01-01T21:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "New Year Brain Teasers",
+     "at": "2027-01-01T22:00:00+03:00",
      "status": "bekliyor",
      "id": null,
      "error": null
@@ -6265,14 +6293,6 @@
  ],
  "calendar_b": [
   {
-   "date": "2026-12-30",
-   "tr": "Hangisi daha pahalı? Şaşırtan fiyat karşılaştırmaları",
-   "en": "Which Costs More? Surprising Prices",
-   "playlist_tr": "Genel Kültür Testleri",
-   "playlist_en": "General Knowledge Quizzes",
-   "questions": "30"
-  },
-  {
    "date": "2026-12-31",
    "tr": "Sporcular Serisi: Naim Süleymanoğlu",
    "en": "Sports Legends Series: Michael Jordan",
@@ -6395,7 +6415,7 @@
  ],
  "system": {
   "sets_ready_until": "2027-01-03",
-  "sets_ahead_days": 4,
+  "sets_ahead_days": 3,
   "questions_used": 1640,
   "runs": [
    {
@@ -6407,33 +6427,33 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2026-12-30T19:43:04Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52826086379"
+    "at": "2026-12-31T04:42:27Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52903206893"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2026-12-30T20:13:51Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52831278599"
+    "at": "2026-12-31T06:03:02Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/52912855411"
    }
   ],
   "actions_usage": {
    "month": "2026-12",
-   "used": 3433,
+   "used": 3441,
    "limit": 2000,
-   "used_usd": 18.29,
+   "used_usd": 18.31,
    "limit_usd": 12.0,
-   "per_day_usd": 1.433,
-   "projected_usd": 19.95,
-   "per_month_usd": 44.44,
-   "per_day": 279,
-   "projected": 3756,
-   "per_month_at_pace": 8649,
+   "per_day_usd": 1.395,
+   "projected_usd": 19.35,
+   "per_month_usd": 43.24,
+   "per_day": 273,
+   "projected": 3644,
+   "per_month_at_pace": 8450,
    "by_workflow": {
     "Günlük üretim": 1124,
-    "Instagram paylaşımları": 581,
+    "Instagram paylaşımları": 587,
     "Videoyu yeniden üret": 346,
-    "İstatistik": 230,
+    "İstatistik": 232,
     "Simülasyon deneme": 206,
     "Uzun video v2 örneği": 204,
     "Instagram paketini yeniden üret": 158,
