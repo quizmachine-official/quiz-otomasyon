@@ -29,7 +29,7 @@
  ],
  "thumb_top": "GENEL KÜLTÜR",
  "thumb_badge": "30 KARIŞIK SORU",
- "thumb_img": "Lighthouse of Alexandria",
+ "thumb_img": "Machu Picchu",
  "reel_caption": "Genel kültürüne güveniyor musun? Cevabını yorumlara yaz 🧠 #quiz #genelkültür #bilgiyarışması #test",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🧠 #quiz #genelkültür #tarih #bilim",
  "questions": [
@@ -187,7 +187,10 @@
    "konu_alt": [
     "Paper sheets",
     "Rice paper"
-   ]
+   ],
+   "konu_dosya": "Stack of paper sheets, close-up.jpg",
+   "konu_onay": true,
+   "img_acik": true
   },
   {
    "q": "Periyodik tabloda 'Fe' simgesiyle gösterilen element hangisidir?",
@@ -266,11 +269,7 @@
    "a": 2,
    "why": "9 satır × 9 sütun = 81 kare.",
    "lvl": "medium",
-   "konu_img": "Sudoku book pencil",
-   "konu_alt": [
-    "Number puzzle magazine",
-    "Pencil and eraser"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Tuz Gölü hangi coğrafi bölgemizdedir?",
@@ -287,7 +286,10 @@
    "konu_alt": [
     "Salt crust lake shore",
     "Halite salt crystals"
-   ]
+   ],
+   "konu_dosya": "Tuz Gölü 10 09 1972 Ostseite mit Şereflikoçhisar-Aksaray Sırtı.jpg",
+   "konu_onay": true,
+   "img_acik": true
   },
   {
    "q": "Hangisinin bayrağı dikdörtgen değil, kare biçimlidir?",
@@ -385,7 +387,7 @@
    "img_dosya": "Ephesus Celsus Library Façade.jpg"
   },
   {
-   "q": "Hangi gezegende bir gün, bir yıldan daha uzundur?",
+   "q": "Hangi gezegende kendi ekseninde bir tur, bir yıldan uzun sürer?",
    "opts": [
     "Merkür",
     "Venüs",
@@ -399,7 +401,11 @@
    "konu_alt": [
     "Refracting telescope",
     "Observatory telescope dome"
-   ]
+   ],
+   "konu_dosya": "Mayall Telescope.jpg",
+   "konu_onay": true,
+   "konu_genel": true,
+   "img_acik": true
   },
   {
    "q": "Okyanusların bilinen en derin noktası hangi çukurdadır?",
@@ -521,7 +527,9 @@
    "konu_alt": [
     "Bird fossil limestone",
     "Fossil in limestone slab"
-   ]
+   ],
+   "konu_dosya": "Oligocene feather Vienna.jpg",
+   "konu_onay": true
   }
  ],
  "reel_picks": [
@@ -537,5 +545,14 @@
   20,
   25
  ],
- "story_pick": 6
+ "story_pick": 6,
+ "imkansiz_q": 29,
+ "thumb_q": 19,
+ "thumb_style": "kart",
+ "thumb_dosya": "Machu Picchu, 2023 (012).jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "KAYIP ŞEHİR",
+  "NEREDE?"
+ ]
 }
