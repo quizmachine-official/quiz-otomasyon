@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 21
+kapak görseli (thumb_img): Causeway-code poet-4.jpg — code poet on flickr. (CC BY-SA 2.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/271d089e3e2a.jpg
