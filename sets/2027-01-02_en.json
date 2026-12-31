@@ -108,7 +108,11 @@
    "a": 0,
    "why": "It hangs in the Elizabeth Tower at Westminster.",
    "lvl": "easy",
-   "img": "Elizabeth Tower"
+   "img": "Big Ben clock tower Westminster",
+   "img_ara": [
+    "Elizabeth Tower Palace of Westminster",
+    "Big Ben London"
+   ]
   },
   {
    "q": "Which ocean lies between Africa and Australia?",
@@ -121,7 +125,11 @@
    "a": 1,
    "why": "The Indian Ocean washes both coasts.",
    "lvl": "easy",
-   "img": "Indian Ocean"
+   "img": "Indian Ocean beach",
+   "img_ara": [
+    "Maldives atoll beach",
+    "Indian Ocean coast Mauritius"
+   ]
   },
   {
    "q": "Which European country is shaped like a boot?",
@@ -165,7 +173,9 @@
    "why": "The kangaroo appears on Australia's coat of arms.",
    "lvl": "easy",
    "img": "Red kangaroo",
-   "bubble_reveal": "Hop, hop, correct!"
+   "bubble_reveal": "Hop, hop, correct!",
+   "img_onay": true,
+   "img_dosya": "Macropus giganteus - Brunkerville.jpg"
   },
   {
    "q": "How many strings does a standard guitar have?",
@@ -178,7 +188,11 @@
    "a": 2,
    "why": "A standard guitar has six strings.",
    "lvl": "easy",
-   "img": "Acoustic guitar"
+   "img": "Acoustic guitar",
+   "img_ara": [
+    "Classical guitar",
+    "Guitar strings close-up"
+   ]
   },
   {
    "q": "Which stone helped scholars decode Egyptian hieroglyphs?",
@@ -207,7 +221,9 @@
    "a": 1,
    "why": "Constantinople has been known as Istanbul for centuries.",
    "lvl": "medium",
-   "img": "Hagia Sophia"
+   "img": "Hagia Sophia",
+   "img_onay": true,
+   "img_dosya": "Hagia Sophia (228968325).jpeg"
   },
   {
    "q": "Which element has the chemical symbol 'Fe'?",
@@ -327,7 +343,11 @@
    "a": 2,
    "why": "Cooling lava cracked into mostly six-sided columns.",
    "lvl": "medium",
-   "img": "Giant's Causeway"
+   "img": "Giant's Causeway basalt columns",
+   "img_ara": [
+    "Giant's Causeway hexagonal columns",
+    "Basalt columns Causeway"
+   ]
   },
   {
    "q": "The Library of Celsus is in which ancient city?",
@@ -373,7 +393,11 @@
    "a": 1,
    "why": "Mercury melts at about −39 °C.",
    "lvl": "hard",
-   "img": "Mercury (element)"
+   "img": "Mercury liquid metal droplets",
+   "img_ara": [
+    "Mercury droplets",
+    "Mercury in glass vial"
+   ]
   },
   {
    "q": "Istanbul's Topkapı Palace was home to the rulers of which empire?",
@@ -403,7 +427,10 @@
    "why": "The Moon spins once for every orbit around Earth.",
    "lvl": "hard",
    "img": "Moon",
-   "fact": "The Moon does spin: one turn takes about 27 days, the same as one orbit of Earth."
+   "fact": "The Moon does spin: one turn takes about 27 days, the same as one orbit of Earth.",
+   "img_onay": true,
+   "img_dosya": "FullMoon2010.jpg",
+   "img_acik": true
   },
   {
    "q": "Which river flows through Baghdad?",
@@ -416,7 +443,11 @@
    "a": 1,
    "why": "The Tigris runs through the heart of Baghdad.",
    "lvl": "hard",
-   "img": "Tigris"
+   "img": "Tigris river Baghdad",
+   "img_ara": [
+    "Tigris river",
+    "Tigris riverbank Baghdad"
+   ]
   },
   {
    "q": "Which Ottoman admiral drew a famous world map in 1513?",
@@ -448,7 +479,9 @@
    "why": "W comes from its other name, 'wolfram'.",
    "lvl": "expert",
    "img": "Tungsten",
-   "fact": "Tungsten has the highest melting point of any metal, about 3,422 °C."
+   "fact": "Tungsten has the highest melting point of any metal, about 3,422 °C.",
+   "img_onay": true,
+   "img_dosya": "Tungsten carbide inserts.jpg"
   },
   {
    "q": "Which Italian composer wrote 'The Four Seasons' violin concertos?",
@@ -461,7 +494,11 @@
    "a": 1,
    "why": "Antonio Vivaldi published them in 1725.",
    "lvl": "expert",
-   "img": "Violin"
+   "img": "Violin",
+   "img_ara": [
+    "Baroque violin",
+    "Violin on white background"
+   ]
   },
   {
    "q": "Which is the only letter that appears in no US state's name?",
@@ -479,7 +516,9 @@
    "konu_alt": [
     "Wooden letter tiles",
     "Alphabet letter blocks"
-   ]
+   ],
+   "konu_dosya": "Scrabble game in progress.jpg",
+   "konu_onay": true
   }
  ],
  "reel_picks": [
