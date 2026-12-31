@@ -29,7 +29,7 @@
  ],
  "thumb_top": "GENERAL KNOWLEDGE",
  "thumb_badge": "30 MIXED QUESTIONS",
- "thumb_img": "Giant's Causeway",
+ "thumb_img": "Machu Picchu",
  "reel_caption": "Think your general knowledge is strong? Answer in the comments 🧠 #quiz #trivia #generalknowledge #pubquiz",
  "carousel_caption": "Swipe, answer, check the last page! 🧠 #quiz #trivia #history #science",
  "questions": [
@@ -109,10 +109,8 @@
    "why": "It hangs in the Elizabeth Tower at Westminster.",
    "lvl": "easy",
    "img": "Big Ben clock tower Westminster",
-   "img_ara": [
-    "Elizabeth Tower Palace of Westminster",
-    "Big Ben London"
-   ]
+   "img_dosya": "Palace of Westminster as seen from Westminster Bridge.jpg",
+   "img_onay": true
   },
   {
    "q": "Which ocean lies between Africa and Australia?",
@@ -125,11 +123,7 @@
    "a": 1,
    "why": "The Indian Ocean washes both coasts.",
    "lvl": "easy",
-   "img": "Indian Ocean beach",
-   "img_ara": [
-    "Maldives atoll beach",
-    "Indian Ocean coast Mauritius"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Which European country is shaped like a boot?",
@@ -189,10 +183,8 @@
    "why": "A standard guitar has six strings.",
    "lvl": "easy",
    "img": "Acoustic guitar",
-   "img_ara": [
-    "Classical guitar",
-    "Guitar strings close-up"
-   ]
+   "img_dosya": "Classical guitar bridge, showing tied strings.jpg",
+   "img_onay": true
   },
   {
    "q": "Which stone helped scholars decode Egyptian hieroglyphs?",
@@ -344,10 +336,8 @@
    "why": "Cooling lava cracked into mostly six-sided columns.",
    "lvl": "medium",
    "img": "Giant's Causeway basalt columns",
-   "img_ara": [
-    "Giant's Causeway hexagonal columns",
-    "Basalt columns Causeway"
-   ]
+   "img_dosya": "County Antrim - Giant's Causeway - Tops of Basalt Columns - geograph.org.uk - 3987884.jpg",
+   "img_onay": true
   },
   {
    "q": "The Library of Celsus is in which ancient city?",
@@ -393,10 +383,10 @@
    "a": 1,
    "why": "Mercury melts at about −39 °C.",
    "lvl": "hard",
-   "img": "Mercury liquid metal droplets",
-   "img_ara": [
-    "Mercury droplets",
-    "Mercury in glass vial"
+   "konu_img": "Mercury thermometer",
+   "konu_alt": [
+    "Mercury-in-glass thermometer",
+    "Old glass thermometer"
    ]
   },
   {
@@ -444,10 +434,8 @@
    "why": "The Tigris runs through the heart of Baghdad.",
    "lvl": "hard",
    "img": "Tigris river Baghdad",
-   "img_ara": [
-    "Tigris river",
-    "Tigris riverbank Baghdad"
-   ]
+   "img_dosya": "Mosul river.jpg",
+   "img_onay": true
   },
   {
    "q": "Which Ottoman admiral drew a famous world map in 1513?",
@@ -495,10 +483,9 @@
    "why": "Antonio Vivaldi published them in 1725.",
    "lvl": "expert",
    "img": "Violin",
-   "img_ara": [
-    "Baroque violin",
-    "Violin on white background"
-   ]
+   "img_dosya": "Čelo and Violin with bow on the small table (2019-06-30 13.00.34 by Marko Milivojevic @PIXNIO 2590929).jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Which is the only letter that appears in no US state's name?",
@@ -534,5 +521,13 @@
   19,
   25
  ],
- "story_pick": 7
+ "story_pick": 7,
+ "thumb_q": 3,
+ "thumb_style": "kart",
+ "thumb_dosya": "Machu Picchu, 2023 (012).jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "LOST CITY",
+  "WHERE IS IT?"
+ ]
 }
