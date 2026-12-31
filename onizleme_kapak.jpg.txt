@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 8
+kapak görseli (thumb_img): ov:cf1e9018-5a66-411b-bb22-a3e610e7f632 — Dosseman (CC BY-SA 4.0) https://commons.wikimedia.org/w/index.php?curid=128981714
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/ed79afa411f4.jpg
