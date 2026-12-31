@@ -29,7 +29,7 @@
  ],
  "thumb_top": "YÖRÜKLER",
  "thumb_badge": "ANADOLU'NUN GÖÇERLERİ",
- "thumb_img": "Black tent",
+ "thumb_img": "Yörük çadırı",
  "reel_caption": "Yörük kültürünü ne kadar tanıyorsun? Cevabını yorumlara yaz ⛺ #quiz #yörükler #topluluklarserisi #türkkültürü",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! ⛺ #quiz #yörük #yayla #anadolu",
  "questions": [
@@ -46,10 +46,7 @@
    "lvl": "easy",
    "bubble_ask": "Göç yolu başlıyor!",
    "bubble_reveal": "Yürüyen bilir!",
-   "konu_img": "Mountain dirt trail Taurus",
-   "konu_alt": [
-    "Nomad migration path mountains"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Geleneksel Yörük çadırları neyden dokunur?",
@@ -79,10 +76,8 @@
    "lvl": "easy",
    "img": "Turkish highland pasture yayla",
    "fact": "Yaylaya göç genellikle ilkbahar sonunda başlar; sonbaharda sürüler kışlağa döner.",
-   "img_ara": [
-    "Yayla Toros",
-    "Alpine meadow Turkey Black Sea yayla"
-   ]
+   "img_dosya": "Kaçkarlar Rize.JPG",
+   "img_onay": true
   },
   {
    "q": "Yörük kadınlarının dokuduğu, düz dokuma yaygıya ne denir?",
@@ -96,10 +91,8 @@
    "why": "Kilim, havsız düz dokumadır; halıdan bu yönüyle ayrılır.",
    "lvl": "easy",
    "img": "Turkish kilim",
-   "img_ara": [
-    "Anatolian kilim",
-    "Kilim rug flat weave"
-   ]
+   "img_dosya": "ov:3f93f614-0a3d-4e53-bd88-a9fc8d0f541b",
+   "img_onay": true
   },
   {
    "q": "Geleneksel Yörük yaşamında geçim ağırlıkla neye dayanır?",
@@ -113,10 +106,8 @@
    "why": "Koyun ve keçi sürüleri Yörük ekonomisinin temelidir.",
    "lvl": "easy",
    "img": "Flock of sheep grazing Turkey",
-   "img_ara": [
-    "Sheep flock pasture",
-    "Herd of sheep meadow"
-   ]
+   "img_dosya": "A flock of sheep grazing.jpg",
+   "img_onay": true
   },
   {
    "q": "Yörüklerin sütü çalkalayıp tereyağı çıkardığı kabın adı nedir?",
@@ -145,13 +136,11 @@
    "why": "Tulum peyniri, adını olgunlaştığı deri tulumdan alır.",
    "lvl": "easy",
    "img": "Tulum peyniri",
-   "img_ara": [
-    "Tulum cheese",
-    "Erzincan tulum peyniri"
-   ]
+   "img_dosya": "Obruk peyniri (Obruk cheese).jpg",
+   "img_onay": true
   },
   {
-   "q": "Birlikte göç eden Yörük ailelerinin oluşturduğu küçük topluluğa ne denir?",
+   "q": "Birlikte göç eden Yörük aileleri topluluğuna ne denir?",
    "opts": [
     "Oba",
     "Mahalle",
@@ -162,10 +151,9 @@
    "why": "Oba, birlikte konup göçen çadırlardan oluşur.",
    "lvl": "medium",
    "img": "Yörük çadırı",
-   "img_ara": [
-    "Kıl çadır",
-    "Black goat hair tent Turkey"
-   ]
+   "img_dosya": "ov:cf1e9018-5a66-411b-bb22-a3e610e7f632",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Yörüklerin kışı geçirdiği, ılık ova ve kıyı yerlerine ne denir?",
@@ -178,12 +166,8 @@
    "a": 1,
    "why": "Göç döngüsü yayla ile kışlak arasında sürer.",
    "lvl": "medium",
-   "img": "Çukurova plain fields",
    "fact": "Akdeniz Yörükleri kışı Çukurova gibi ılık ovalarda, yazı Toros yaylalarında geçirirdi.",
-   "img_ara": [
-    "Adana plain agriculture",
-    "Çukurova ovası"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Akdeniz Yörüklerinin yazın çıktığı büyük sıradağlar hangisidir?",
@@ -242,11 +226,7 @@
    "a": 0,
    "why": "Kıl ıslanınca şişer, dokuma sıkılaşır ve su geçirmez.",
    "lvl": "medium",
-   "konu_img": "Goat hair yarn",
-   "konu_alt": [
-    "Goat hair fabric weaving",
-    "Black goat hair textile"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Kilimlerde ellerini beline koymuş kadını simgeleyen motif hangisidir?",
@@ -263,7 +243,11 @@
    "konu_img": "Kilim weaving loom",
    "konu_alt": [
     "Hand loom carpet weaving Turkey"
-   ]
+   ],
+   "konu_dosya": "Loom 2, Lesbos (Skala Sykamias).jpg",
+   "konu_onay": true,
+   "konu_genel": true,
+   "img_acik": true
   },
   {
    "q": "Burdur, Isparta ve Antalya çevresinde Yörük kültürüyle anılan yöre?",
@@ -277,10 +261,9 @@
    "why": "Teke yöresi, Yörük müziği ve oyunlarıyla da bilinir.",
    "lvl": "hard",
    "img": "Burdur Gölü",
-   "img_ara": [
-    "Lake Burdur shore",
-    "Burdur Lake Turkey"
-   ]
+   "img_dosya": "Burdur manzara - panoramio.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Yazmaların kenarına iğneyle işlenen ince süslemeye ne denir?",
@@ -293,11 +276,7 @@
    "a": 0,
    "why": "Oyaların renk ve biçimleri duygu ve anlam taşır.",
    "lvl": "hard",
-   "img": "İğne oyası",
-   "img_ara": [
-    "Turkish needle lace oya",
-    "Oya yazma"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Yörükler soyca Türklerin hangi büyük kolundan gelir?",
@@ -372,5 +351,13 @@
   16
  ],
  "story_pick": 2,
- "imkansiz_q": 19
+ "imkansiz_q": 19,
+ "thumb_q": 8,
+ "thumb_style": "kart",
+ "thumb_dosya": "ov:cf1e9018-5a66-411b-bb22-a3e610e7f632",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "GÖÇERLERİ",
+  "TANIYOR MUSUN?"
+ ]
 }
