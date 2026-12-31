@@ -44,7 +44,6 @@
    "a": 1,
    "why": "Kırmızı zemin üzerinde beyaz ay ve yıldız bulunur.",
    "lvl": "easy",
-   "img": "Flag of Turkey",
    "bubble_ask": "Yeni yılın ilk genel kültür turu!",
    "bubble_reveal": "Al bayrağımız!"
   },
@@ -256,7 +255,7 @@
    "a": 1,
    "why": "Kare bayrağı olan iki ülke İsviçre ve Vatikan'dır.",
    "lvl": "medium",
-   "img": "Flag of Switzerland",
+   "img": "Matterhorn",
    "bubble_reveal": "Kare bayrak, kare cevap!"
   },
   {

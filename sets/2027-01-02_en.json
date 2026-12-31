@@ -270,7 +270,7 @@
    "a": 1,
    "why": "Only Switzerland and Vatican City have square flags.",
    "lvl": "medium",
-   "img": "Flag of Switzerland"
+   "img": "Matterhorn"
   },
   {
    "q": "The Great Barrier Reef lies off the coast of which country?",
@@ -430,7 +430,6 @@
    "a": 1,
    "why": "J is in New Jersey, X in Texas, Z in Arizona.",
    "lvl": "expert",
-   "img": "Flag of the United States",
    "bubble_reveal": "Walking encyclopedia!"
   }
  ],
