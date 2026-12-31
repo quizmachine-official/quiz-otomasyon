@@ -46,10 +46,7 @@
    "lvl": "easy",
    "bubble_ask": "Yeni yılın ilk genel kültür turu!",
    "bubble_reveal": "Al bayrağımız!",
-   "konu_img": "Crescent moon and star white",
-   "konu_alt": [
-    "White crescent moon night sky"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Arılar balı hangi yapının içinde depolar?",
@@ -63,10 +60,8 @@
    "why": "Altıgen hücrelerden oluşan petekler balmumundan yapılır.",
    "lvl": "easy",
    "img": "Honeycomb with honey",
-   "img_ara": [
-    "Bee honeycomb frame",
-    "Honey comb close-up"
-   ]
+   "img_dosya": "Organic Honey (2).JPG",
+   "img_onay": true
   },
   {
    "q": "Pusulanın ibresi hangi yönü gösterir?",
@@ -111,10 +106,9 @@
    "why": "Pisa Kulesi, İtalya'nın Toskana bölgesindedir.",
    "lvl": "easy",
    "img": "Leaning Tower of Pisa Piazza dei Miracoli",
-   "img_ara": [
-    "Torre di Pisa",
-    "Pisa tower"
-   ]
+   "img_dosya": "ov:c13c6abe-c633-478f-8064-7bbc9c9d3fc2",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Karagöz ile Hacivat hangi geleneksel sanatın karakterleridir?",
@@ -189,10 +183,10 @@
    "a": 1,
    "why": "Kâğıt yapımı Çin'de yaygınlaştı ve İpek Yolu ile batıya yayıldı.",
    "lvl": "easy",
-   "img": "Handmade paper drying",
-   "img_ara": [
-    "Traditional Chinese papermaking",
-    "Xuan paper"
+   "konu_img": "Stack of handmade paper sheets",
+   "konu_alt": [
+    "Paper sheets",
+    "Rice paper"
    ]
   },
   {
@@ -241,7 +235,10 @@
    "konu_alt": [
     "Musical notes on staff paper",
     "Music score piano"
-   ]
+   ],
+   "konu_dosya": "Music Sheet, Mozart's Alla Turca.jpg",
+   "konu_onay": true,
+   "img_acik": true
   },
   {
    "q": "Ses hangi ortamda yayılamaz?",
@@ -269,10 +266,10 @@
    "a": 2,
    "why": "9 satır × 9 sütun = 81 kare.",
    "lvl": "medium",
-   "img": "Sudoku puzzle newspaper pencil",
-   "img_ara": [
-    "Sudoku paper",
-    "Sudoku solved by hand"
+   "konu_img": "Sudoku book pencil",
+   "konu_alt": [
+    "Number puzzle magazine",
+    "Pencil and eraser"
    ]
   },
   {
@@ -286,10 +283,10 @@
    "a": 1,
    "why": "Tuz Gölü, Ankara, Konya ve Aksaray sınırlarındadır.",
    "lvl": "medium",
-   "img": "Tuz Gölü",
-   "img_ara": [
-    "Salt Lake Turkey shore",
-    "Lake Tuz salt crust"
+   "konu_img": "Tuz Gölü Aksaray",
+   "konu_alt": [
+    "Salt crust lake shore",
+    "Halite salt crystals"
    ]
   },
   {
@@ -351,10 +348,9 @@
    "why": "Büyük Set Resifi, Avustralya'nın kuzeydoğu kıyısındadır.",
    "lvl": "medium",
    "img": "Great Barrier Reef coral underwater",
-   "img_ara": [
-    "Great Barrier Reef coral",
-    "Coral reef Queensland"
-   ]
+   "img_dosya": "Coral Outcrop Flynn Reef.jpg",
+   "img_onay": true,
+   "img_acik": true
   },
   {
    "q": "Mısır hiyerogliflerinin çözülmesini sağlayan taş hangisidir?",
@@ -399,10 +395,10 @@
    "a": 1,
    "why": "Venüs kendi çevresini 243 günde, Güneş'in çevresini 225 günde döner.",
    "lvl": "hard",
-   "img": "Venus Mariner 10",
-   "img_ara": [
-    "Venus planet true colour",
-    "Venus Akatsuki"
+   "konu_img": "Amateur astronomy telescope",
+   "konu_alt": [
+    "Refracting telescope",
+    "Observatory telescope dome"
    ]
   },
   {
@@ -420,7 +416,11 @@
    "konu_alt": [
     "Deep sea submersible",
     "Deep ocean abyss"
-   ]
+   ],
+   "konu_dosya": "Submersible named Star III in front of Scripps Institution of Oceanography.JPG",
+   "konu_onay": true,
+   "konu_genel": true,
+   "img_acik": true
   },
   {
    "q": "Orhun Yazıtları'nda kullanılan alfabe hangisidir?",
@@ -450,10 +450,8 @@
    "lvl": "hard",
    "img": "Citadel of Qaitbay",
    "fact": "Faros Feneri'nin 100 metreden yüksek olduğu tahmin edilir; depremlerle yıkıldı.",
-   "img_ara": [
-    "Qaitbay Fort Alexandria",
-    "Alexandria Qaitbay citadel"
-   ]
+   "img_dosya": "قلعة قايتباي من الجو.jpg",
+   "img_onay": true
   },
   {
    "q": "Piri Reis'in denizcilik bilgilerini topladığı ünlü eseri hangisidir?",
@@ -470,7 +468,11 @@
    "konu_alt": [
     "Antique nautical sextant",
     "Old ship astrolabe"
-   ]
+   ],
+   "konu_dosya": "Sextant.jpg",
+   "konu_onay": true,
+   "konu_genel": true,
+   "img_acik": true
   },
   {
    "q": "Besteci Wolfgang Amadeus Mozart hangi şehirde doğdu?",
@@ -484,10 +486,8 @@
    "why": "Mozart 1756'da Salzburg'da doğdu.",
    "lvl": "expert",
    "img": "Mozarts Geburtshaus",
-   "img_ara": [
-    "Mozart birthplace Getreidegasse Salzburg",
-    "Mozart Geburtshaus Salzburg"
-   ]
+   "img_dosya": "Salzburg (48489551981).jpg",
+   "img_onay": true
   },
   {
    "q": "Osman Hamdi Bey'in 'Kaplumbağa Terbiyecisi' tablosu hangi müzededir?",
@@ -502,10 +502,8 @@
    "lvl": "expert",
    "img": "Pera Museum building",
    "fact": "Osman Hamdi Bey tablonun iki versiyonunu yaptı; Pera'daki 1906 tarihlidir.",
-   "img_ara": [
-    "Pera Müzesi",
-    "Pera Palas Bristol Hotel building Istanbul"
-   ]
+   "img_dosya": "Peramuzesi nighttime.jpg",
+   "img_onay": true
   },
   {
    "q": "Kuşlarla sürüngenler arasında geçiş fosili sayılan ünlü canlı hangisidir?",
@@ -518,11 +516,11 @@
    "a": 0,
    "why": "Tüyleri ve dişleri olan bu canlının fosili 1861'de Almanya'da bulundu.",
    "lvl": "expert",
-   "img": "Archaeopteryx fossil",
    "bubble_reveal": "Yürüyen ansiklopedi sensin!",
-   "img_ara": [
-    "Archaeopteryx London specimen",
-    "Archaeopteryx Eichstätt specimen"
+   "konu_img": "Fossil feather",
+   "konu_alt": [
+    "Bird fossil limestone",
+    "Fossil in limestone slab"
    ]
   }
  ],
