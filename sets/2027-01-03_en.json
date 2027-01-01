@@ -46,7 +46,9 @@
    "lvl": "easy",
    "img": "Old Trafford",
    "bubble_ask": "Kick-off! First question!",
-   "bubble_reveal": "Early goal!"
+   "bubble_reveal": "Early goal!",
+   "img_onay": true,
+   "img_dosya": "2023 07 31 arne mueseler 00060-Verbessert-RR (53106651455).jpg"
   },
   {
    "q": "Liverpool play their home matches at which stadium?",
@@ -59,7 +61,9 @@
    "a": 1,
    "why": "Liverpool have played at Anfield since 1892.",
    "lvl": "easy",
-   "img": "Anfield"
+   "img": "Anfield",
+   "img_onay": true,
+   "img_dosya": "Liverpool anfield road stadium.jpg"
   },
   {
    "q": "What is Arsenal's famous nickname?",
@@ -72,7 +76,10 @@
    "a": 0,
    "why": "The club began at the Royal Arsenal in Woolwich.",
    "lvl": "easy",
-   "img": "Emirates Stadium"
+   "img": "Emirates Stadium",
+   "img_onay": true,
+   "img_dosya": "London Emirates Stadium arsenal.jpg",
+   "img_acik": true
   },
   {
    "q": "Which London club plays at Stamford Bridge?",
@@ -85,7 +92,9 @@
    "a": 1,
    "why": "Chelsea have played there since 1905.",
    "lvl": "easy",
-   "img": "Stamford Bridge (stadium)"
+   "img": "Stamford Bridge (stadium)",
+   "img_onay": true,
+   "img_dosya": "London Stamford Bridge.jpg"
   },
   {
    "q": "How many points does a team get for a league win?",
@@ -98,7 +107,11 @@
    "a": 2,
    "why": "A win earns 3 points and a draw 1.",
    "lvl": "easy",
-   "img": "Scoreboard"
+   "img": "Football stadium scoreboard",
+   "img_ara": [
+    "Stadium scoreboard football",
+    "Football match scoreboard"
+   ]
   },
   {
    "q": "'El Clásico' is played between Real Madrid and which club?",
@@ -111,7 +124,9 @@
    "a": 1,
    "why": "It is Spain's most famous rivalry.",
    "lvl": "easy",
-   "img": "Camp Nou"
+   "img": "Camp Nou",
+   "img_onay": true,
+   "img_dosya": "Camp Nou aerial.jpg"
   },
   {
    "q": "Which German club plays at the Allianz Arena?",
@@ -124,7 +139,10 @@
    "a": 1,
    "why": "Bayern moved there in 2005.",
    "lvl": "easy",
-   "img": "Allianz Arena"
+   "img": "Allianz Arena",
+   "img_onay": true,
+   "img_dosya": "Allianz Arena 2008-02-09.jpg",
+   "img_acik": true
   },
   {
    "q": "Which club plays its home games at the Etihad Stadium?",
@@ -137,7 +155,9 @@
    "a": 0,
    "why": "City moved to the Etihad in 2003.",
    "lvl": "easy",
-   "img": "City of Manchester Stadium"
+   "img": "City of Manchester Stadium",
+   "img_onay": true,
+   "img_dosya": "City of Manchester Stadium 2023 cropped.jpg"
   },
   {
    "q": "Tottenham Hotspur are commonly known by which short nickname?",
@@ -150,7 +170,10 @@
    "a": 0,
    "why": "'Spurs' comes from the club's name, Hotspur.",
    "lvl": "easy",
-   "img": "Tottenham Hotspur Stadium"
+   "img": "Tottenham Hotspur Stadium",
+   "img_onay": true,
+   "img_dosya": "London Tottenham Hotspur Stadium.jpg",
+   "img_acik": true
   },
   {
    "q": "The Champions League trophy is nicknamed 'Big ___'?",
@@ -163,7 +186,11 @@
    "a": 0,
    "why": "Its two huge handles look like ears.",
    "lvl": "easy",
-   "img": "European Champion Clubs' Cup"
+   "img": "UEFA Champions League trophy",
+   "img_ara": [
+    "Champions League trophy",
+    "Coupe des clubs champions européens"
+   ]
   },
   {
    "q": "In which year did the Premier League begin?",
@@ -176,7 +203,11 @@
    "a": 2,
    "why": "The first season was 1992–93.",
    "lvl": "medium",
-   "img": "Premier League Trophy"
+   "img": "Premier League trophy",
+   "img_ara": [
+    "Premier League Trophy Barclays",
+    "English Premier League trophy"
+   ]
   },
   {
    "q": "Which club won the Premier League in 2015–16 at odds of 5000-1?",
@@ -191,7 +222,9 @@
    "lvl": "medium",
    "img": "King Power Stadium",
    "bubble_reveal": "A true fairy tale!",
-   "bubble_ask": "Who saw this coming?"
+   "bubble_ask": "Who saw this coming?",
+   "img_onay": true,
+   "img_dosya": "Leicester city king power stadium.jpg"
   },
   {
    "q": "Which team went the whole 2003–04 Premier League season unbeaten?",
@@ -204,7 +237,6 @@
    "a": 1,
    "why": "That side is known as 'The Invincibles'.",
    "lvl": "medium",
-   "img": "Highbury",
    "fact": "Arsenal won 26 and drew 12 of their 38 league games in 2003–04."
   },
   {
@@ -218,7 +250,9 @@
    "a": 1,
    "why": "The Turin club is called 'La Vecchia Signora'.",
    "lvl": "medium",
-   "img": "Juventus Stadium"
+   "img": "Juventus Stadium",
+   "img_onay": true,
+   "img_dosya": "ov:d364399f-0c14-4491-a8c0-d760762c3e06"
   },
   {
    "q": "AC Milan's city rivals in the 'Derby della Madonnina' are who?",
@@ -231,7 +265,10 @@
    "a": 1,
    "why": "Both clubs share the San Siro stadium.",
    "lvl": "medium",
-   "img": "San Siro"
+   "img": "San Siro",
+   "img_onay": true,
+   "img_dosya": "Stadio Meazza 2021 3.jpg",
+   "img_acik": true
   },
   {
    "q": "Real Madrid's stadium is named after which kind of figure?",
@@ -244,7 +281,10 @@
    "a": 0,
    "why": "Santiago Bernabéu led the club for 35 years.",
    "lvl": "medium",
-   "img": "Santiago Bernabéu Stadium"
+   "img": "Santiago Bernabéu Stadium",
+   "img_onay": true,
+   "img_dosya": "ov:28c06d35-fddd-4653-a6a1-268313e09ac5",
+   "img_acik": true
   },
   {
    "q": "Germany's 'Der Klassiker' is Bayern Munich against which club?",
@@ -257,7 +297,9 @@
    "a": 1,
    "why": "It is the biggest match in modern German football.",
    "lvl": "medium",
-   "img": "Westfalenstadion"
+   "img": "Westfalenstadion",
+   "img_onay": true,
+   "img_dosya": "Signal iduna park stadium dortmund 4.jpg"
   },
   {
    "q": "La Masia is the famous youth academy of which club?",
@@ -271,7 +313,10 @@
    "why": "Many Barcelona stars came through La Masia.",
    "lvl": "medium",
    "img": "La Masia",
-   "bubble_reveal": "Future stars are made here!"
+   "bubble_reveal": "Future stars are made here!",
+   "img_onay": true,
+   "img_dosya": "La Masia - Centre de Formació Oriol Tort 01.jpg",
+   "img_acik": true
   },
   {
    "q": "Which English club is nicknamed 'the Toffees'?",
@@ -284,7 +329,9 @@
    "a": 0,
    "why": "The name is linked to a local toffee shop near the old ground.",
    "lvl": "medium",
-   "img": "Goodison Park"
+   "img": "Goodison Park",
+   "img_onay": true,
+   "img_dosya": "2023 07 31 arne mueseler 00023-Verbessert-RR (53105680992).jpg"
   },
   {
    "q": "Glasgow's 'Old Firm' derby is Celtic against which club?",
@@ -297,7 +344,9 @@
    "a": 1,
    "why": "It is one of the oldest rivalries in football.",
    "lvl": "medium",
-   "img": "Ibrox Stadium"
+   "img": "Ibrox Stadium",
+   "img_onay": true,
+   "img_dosya": "Ibrox Stadium, Rangers FC (cropped).jpg"
   },
   {
    "q": "Which club won the first Premier League title in 1992–93?",
@@ -310,7 +359,6 @@
    "a": 2,
    "why": "It was United's first league title since 1967.",
    "lvl": "hard",
-   "img": "Old Trafford",
    "bubble_ask": "Cup-night history time!"
   },
   {
@@ -324,7 +372,10 @@
    "a": 1,
    "why": "Blackburn pipped Manchester United on the last day.",
    "lvl": "hard",
-   "img": "Ewood Park"
+   "img": "Ewood Park",
+   "img_onay": true,
+   "img_dosya": "Ewood Park 2011.jpg",
+   "img_acik": true
   },
   {
    "q": "How many times did Nottingham Forest win the European Cup?",
@@ -337,7 +388,10 @@
    "a": 1,
    "why": "Forest won it in 1979 and 1980.",
    "lvl": "hard",
-   "img": "City Ground"
+   "img": "City Ground",
+   "img_onay": true,
+   "img_dosya": "CityGroundFromAboveTrentBridgeCricketGround.jpg",
+   "img_acik": true
   },
   {
    "q": "Which was the first British club to win the European Cup, in 1967?",
@@ -351,7 +405,9 @@
    "why": "Celtic's 'Lisbon Lions' beat Inter in the final.",
    "lvl": "hard",
    "img": "Celtic Park",
-   "fact": "Every player in Celtic's 1967 winning team was born within about 30 miles of Celtic Park."
+   "fact": "Every player in Celtic's 1967 winning team was born within about 30 miles of Celtic Park.",
+   "img_onay": true,
+   "img_dosya": "Celtic Park during an Old Firm derby between Celtic FC and Rangers FC.jpg"
   },
   {
    "q": "The FA Cup, the oldest national football competition, began in which season?",
@@ -364,7 +420,11 @@
    "a": 1,
    "why": "Wanderers won the first final in 1872.",
    "lvl": "hard",
-   "img": "FA Cup"
+   "img": "FA Cup trophy",
+   "img_ara": [
+    "The FA Cup trophy",
+    "Football Association Challenge Cup trophy"
+   ]
   },
   {
    "q": "Which German club is nicknamed 'Die Werkself' (the factory team)?",
@@ -377,7 +437,9 @@
    "a": 1,
    "why": "The club was founded by workers of the Bayer company.",
    "lvl": "hard",
-   "img": "BayArena"
+   "img": "BayArena",
+   "img_onay": true,
+   "img_dosya": "Bayarena Leverkusen 2020.jpg"
   },
   {
    "q": "Which club went unbeaten in the first Football League season, 1888–89?",
@@ -391,7 +453,9 @@
    "why": "Preston were the original 'Invincibles'.",
    "lvl": "expert",
    "img": "Deepdale",
-   "fact": "Preston also won the 1889 FA Cup without conceding a goal, completing the first Double."
+   "fact": "Preston also won the 1889 FA Cup without conceding a goal, completing the first Double.",
+   "img_onay": true,
+   "img_dosya": "Deepdalecomplete.jpg"
   },
   {
    "q": "Which club first won three English league titles in a row, in the 1920s?",
@@ -404,7 +468,9 @@
    "a": 0,
    "why": "Huddersfield won in 1924, 1925 and 1926.",
    "lvl": "expert",
-   "img": "Kirklees Stadium"
+   "img": "Kirklees Stadium",
+   "img_onay": true,
+   "img_dosya": "Huddersfield the-john-smiths-stadium.jpg"
   },
   {
    "q": "Which club won the first five European Cups, from 1956 to 1960?",
@@ -416,8 +482,7 @@
    ],
    "a": 2,
    "why": "Real Madrid dominated the early years of the competition.",
-   "lvl": "expert",
-   "img": "Santiago Bernabéu Stadium"
+   "lvl": "expert"
   },
   {
    "q": "Roughly how tall is the famous arch over Wembley Stadium?",
@@ -432,7 +497,10 @@
    "lvl": "expert",
    "img": "Wembley Stadium",
    "bubble_reveal": "Football encyclopedia!",
-   "fact": "The arch helps support the roof, so no pillars block the fans' view."
+   "fact": "The arch helps support the roof, so no pillars block the fans' view.",
+   "img_onay": true,
+   "img_dosya": "London Wembley.jpg",
+   "img_acik": true
   }
  ],
  "reel_picks": [
