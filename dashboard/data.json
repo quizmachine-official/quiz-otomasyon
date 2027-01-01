@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:24:03.043697+03:00",
+ "updated": "2027-01-01T16:05:34.486798+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -8,17 +8,17 @@
    "youtube": {
     "title": "Quiz Makinesi",
     "handle": "@quizmakinesi",
-    "subs": 17,
+    "subs": 18,
     "views": 15334,
-    "videos": 113,
+    "videos": 117,
     "verified": true,
     "list": [
      {
       "id": "R1sEGuEncfU",
       "title": "Aziz Sancar | Orta Seviye Turu #shorts",
-      "published": "2026-12-31T19:32:10Z",
-      "publish_at": "2027-01-01T13:00:00Z",
-      "privacy": "private",
+      "published": "2027-01-01T13:00:05Z",
+      "publish_at": null,
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -29,12 +29,12 @@
      {
       "id": "Gmy3gNpMo-k",
       "title": "Aziz Sancar | Kolay Seviye Turu #shorts",
-      "published": "2026-12-31T19:32:05Z",
-      "publish_at": "2027-01-01T11:00:00Z",
-      "privacy": "private",
-      "views": 0,
+      "published": "2027-01-01T11:00:28Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 75,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 43,
       "short": true,
       "url": "https://www.youtube.com/watch?v=Gmy3gNpMo-k"
@@ -42,15 +42,28 @@
      {
       "id": "dRs9IVR4W7w",
       "title": "Aziz Sancar Testi: Ne Kadar Tanıyorsun? 🔬 | Bilim İnsanları Serisi",
-      "published": "2026-12-31T19:31:58Z",
-      "publish_at": "2027-01-01T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
+      "published": "2027-01-01T09:00:19Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "duration": 330,
       "short": false,
       "url": "https://www.youtube.com/watch?v=dRs9IVR4W7w"
+     },
+     {
+      "id": "H1UgX2WW_Ec",
+      "title": "YILBAŞI TESTİ | Uzman Seviye Turu #shorts",
+      "published": "2027-01-01T07:00:32Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 147,
+      "likes": 0,
+      "comments": 1,
+      "duration": 48,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=H1UgX2WW_Ec"
      },
      {
       "id": "2u_aUN40KP4",
@@ -97,9 +110,9 @@
       "published": "2026-12-31T18:30:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
-      "likes": 0,
-      "comments": 1,
+      "views": 938,
+      "likes": 2,
+      "comments": 2,
       "duration": 45,
       "short": true,
       "url": "https://www.youtube.com/watch?v=KZwmi0r2ltc"
@@ -123,7 +136,7 @@
       "published": "2026-12-31T13:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 53,
       "likes": 0,
       "comments": 1,
       "duration": 48,
@@ -136,7 +149,7 @@
       "published": "2026-12-31T11:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 50,
       "likes": 0,
       "comments": 1,
       "duration": 42,
@@ -162,7 +175,7 @@
       "published": "2026-12-31T07:00:01Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 67,
       "likes": 0,
       "comments": 1,
       "duration": 49,
@@ -170,25 +183,12 @@
       "url": "https://www.youtube.com/watch?v=SdKyXWfFhE8"
      },
      {
-      "id": "H1UgX2WW_Ec",
-      "title": "YILBAŞI TESTİ | Uzman Seviye Turu #shorts",
-      "published": "2026-12-30T19:11:51Z",
-      "publish_at": "2027-01-01T07:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 48,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=H1UgX2WW_Ec"
-     },
-     {
       "id": "r1ngmd370oE",
       "title": "AFGANİSTAN | Kolay Seviye Turu #shorts",
       "published": "2026-12-30T18:30:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 79,
       "likes": 0,
       "comments": 1,
       "duration": 44,
@@ -214,7 +214,7 @@
       "published": "2026-12-30T14:11:30Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 81,
       "likes": 0,
       "comments": 1,
       "duration": 46,
@@ -227,7 +227,7 @@
       "published": "2026-12-30T11:00:37Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 73,
       "likes": 1,
       "comments": 1,
       "duration": 50,
@@ -526,7 +526,7 @@
       "published": "2026-12-26T13:00:10Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 35,
@@ -1577,10 +1577,37 @@
    },
    "instagram": {
     "username": "quizmakinesi",
-    "followers": 11,
+    "followers": 12,
     "following": 0,
-    "posts": 71,
+    "posts": 74,
     "list": [
+     {
+      "id": "18171396352496320",
+      "type": "REELS",
+      "caption": "Aziz Sancar'ı ne kadar tanıyorsun? Cevabını yorumlara yaz 🔬 #quiz #azizsancar #nobel #bili",
+      "time": "2027-01-01T09:49:00+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhphALlBmTs/"
+     },
+     {
+      "id": "18008492138804108",
+      "type": "REELS",
+      "caption": "YILBAŞI TESTİ · Kolay seviye turu! Kaç tane bildin? 👇\nSkorunu yorumlara yaz! Her gün yeni ",
+      "time": "2027-01-01T09:46:38+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhpgxkVBDrF/"
+     },
+     {
+      "id": "18053861078832191",
+      "type": "REELS",
+      "caption": "YILBAŞI TESTİ · Uzman seviye turu! Kaç tane bildin? 👇\nSkorunu yorumlara yaz! Her gün yeni ",
+      "time": "2027-01-01T08:05:52+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/DhpVLLDBzDH/"
+     },
      {
       "id": "17885117529632638",
       "type": "REELS",
@@ -2003,33 +2030,6 @@
       "likes": 1,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhV-ZYLIe-A/"
-     },
-     {
-      "id": "18256995277313283",
-      "type": "REELS",
-      "caption": "Bu eser kimin? 4 soruda edebiyat bilgini test et, son cevabı yorumlara yaz 📚 #quiz #genelk",
-      "time": "2026-12-24T18:02:50+0000",
-      "likes": 10,
-      "comments": 1,
-      "url": "https://www.instagram.com/reel/DhVzM-rualU/"
-     },
-     {
-      "id": "18100199798673676",
-      "type": "REELS",
-      "caption": "TÜRK MİTOLOJİSİ · Orta seviye turu! Kaç tane bildin? 👇\nTam test YouTube'da: Quiz Makinesi\n",
-      "time": "2026-12-24T13:52:23+0000",
-      "likes": 1,
-      "comments": 1,
-      "url": "https://www.instagram.com/reel/DhVWiyUtjdq/"
-     },
-     {
-      "id": "17964051975260192",
-      "type": "REELS",
-      "caption": "Tepegöz'ü, Şahmeran'ı ne kadar tanıyorsun? Son cevabı yorumlara yaz 🐺 #quiz #genelkültür #",
-      "time": "2026-12-24T09:47:57+0000",
-      "likes": 8,
-      "comments": 2,
-      "url": "https://www.instagram.com/reel/DhU6j6pisiP/"
      }
     ]
    },
@@ -3053,10 +3053,23 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1531,
-    "videos": 104,
+    "views": 1539,
+    "videos": 105,
     "verified": true,
     "list": [
+     {
+      "id": "-UMTNRCjfEU",
+      "title": "NEW YEAR QUIZ | Medium Level Round #shorts",
+      "published": "2027-01-01T09:00:03Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 10,
+      "likes": 0,
+      "comments": 1,
+      "duration": 50,
+      "short": true,
+      "url": "https://www.youtube.com/watch?v=-UMTNRCjfEU"
+     },
      {
       "id": "iIolfuxUP50",
       "title": "New Year's Eve Quiz: Traditions Around the World 🎆",
@@ -3115,7 +3128,7 @@
       "published": "2026-12-31T14:00:07Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "duration": 47,
@@ -3128,7 +3141,7 @@
       "published": "2026-12-31T09:00:01Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 5,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "duration": 56,
@@ -3160,19 +3173,6 @@
       "duration": 49,
       "short": true,
       "url": "https://www.youtube.com/watch?v=OnTHRxcE3Cw"
-     },
-     {
-      "id": "-UMTNRCjfEU",
-      "title": "NEW YEAR QUIZ | Medium Level Round #shorts",
-      "published": "2026-12-30T19:12:07Z",
-      "publish_at": "2027-01-01T09:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 50,
-      "short": true,
-      "url": "https://www.youtube.com/watch?v=-UMTNRCjfEU"
      },
      {
       "id": "lsW0Tad0We8",
@@ -5395,17 +5395,17 @@
   },
   {
    "date": "2027-01-01",
-   "tr_yt_subs": 17,
+   "tr_yt_subs": 18,
    "tr_yt_views": 15334,
-   "tr_yt_short_views": 15044,
-   "tr_yt_long_views": 295,
+   "tr_yt_short_views": 16585,
+   "tr_yt_long_views": 296,
    "tr_watch_hours": 10.2,
    "tr_shorts_90": 3810,
-   "tr_ig_followers": 11,
-   "tr_ig_likes": 68,
+   "tr_ig_followers": 12,
+   "tr_ig_likes": 49,
    "en_yt_subs": 3,
-   "en_yt_views": 1531,
-   "en_yt_short_views": 1516,
+   "en_yt_views": 1539,
+   "en_yt_short_views": 1530,
    "en_yt_long_views": 29,
    "en_watch_hours": 0.2,
    "en_shorts_90": 428,
@@ -5459,7 +5459,7 @@
      "sub": "Zor",
      "theme": "Yılbaşı: Dünyada Yeni Yıl Gelenekleri",
      "at": "2027-01-01T10:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "H1UgX2WW_Ec",
      "error": null
     },
@@ -5470,8 +5470,8 @@
      "sub": "soru 1/3",
      "theme": "Yeni yıla zihin açıcı mantık soruları",
      "at": "2027-01-01T10:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "17919655332583017",
      "error": null
     },
     {
@@ -5481,8 +5481,8 @@
      "sub": "soru 2/3",
      "theme": "Yeni yıla zihin açıcı mantık soruları",
      "at": "2027-01-01T10:00:01+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18160579135532920",
      "error": null
     },
     {
@@ -5492,8 +5492,8 @@
      "sub": "soru 3/3",
      "theme": "Yeni yıla zihin açıcı mantık soruları",
      "at": "2027-01-01T10:00:02+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18104086121657781",
      "error": null
     },
     {
@@ -5503,7 +5503,7 @@
      "sub": "Kolay",
      "theme": "New Year's Traditions Around the World",
      "at": "2027-01-01T12:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "-UMTNRCjfEU",
      "error": null
     },
@@ -5514,8 +5514,8 @@
      "sub": "cevaplar",
      "theme": "Yeni yıla zihin açıcı mantık soruları",
      "at": "2027-01-01T14:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18118842461141620",
      "error": null
     },
     {
@@ -5525,7 +5525,7 @@
      "sub": "soru 1/3",
      "theme": "New Year Brain Teasers",
      "at": "2027-01-01T16:00:00+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -5536,7 +5536,7 @@
      "sub": "soru 2/3",
      "theme": "New Year Brain Teasers",
      "at": "2027-01-01T16:00:01+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -5547,7 +5547,7 @@
      "sub": "soru 3/3",
      "theme": "New Year Brain Teasers",
      "at": "2027-01-01T16:00:02+03:00",
-     "status": "bekliyor",
+     "status": "kaçtı",
      "id": null,
      "error": null
     },
@@ -6560,32 +6560,32 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2027-01-01T04:47:11Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53090400659"
+    "at": "2027-01-01T11:33:10Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53132558404"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2027-01-01T06:23:05Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53100103787"
+    "at": "2027-01-01T13:03:01Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53142266246"
    }
   ],
   "actions_usage": {
    "month": "2027-01",
-   "used": 4,
+   "used": 24,
    "limit": 2000,
-   "used_usd": 0.01,
+   "used_usd": 0.05,
    "limit_usd": 12.0,
-   "per_day_usd": 0.008,
-   "projected_usd": 0.25,
-   "per_month_usd": 0.25,
-   "per_day": 4,
-   "projected": 127,
-   "per_month_at_pace": 124,
+   "per_day_usd": 0.048,
+   "projected_usd": 1.51,
+   "per_month_usd": 1.49,
+   "per_day": 24,
+   "projected": 755,
+   "per_month_at_pace": 744,
    "by_workflow": {
-    "İstatistik": 2,
-    "Anahtar yenileme": 1,
-    "Instagram paylaşımları": 1
+    "Instagram paylaşımları": 19,
+    "İstatistik": 4,
+    "Anahtar yenileme": 1
    },
    "resets": "2027-02-01",
    "billing_url": "https://github.com/settings/billing/usage"
