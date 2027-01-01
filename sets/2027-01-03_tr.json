@@ -242,7 +242,11 @@
    "a": 1,
    "why": "Türkiye, ev sahibi Güney Kore'yi 3-2 yendi.",
    "lvl": "medium",
-   "img": "Flag of South Korea"
+   "img": "Fevernova",
+   "img_ara": [
+    "2002 FIFA World Cup ball",
+    "Adidas Fevernova ball"
+   ]
   },
   {
    "q": "İngiltere'de Premier Lig hangi yıl başladı?",
@@ -338,7 +342,11 @@
    "a": 2,
    "why": "Türkiye, Basel'deki yarı finali Almanya'ya 3-2 kaybetti.",
    "lvl": "hard",
-   "img": "Flag of Germany"
+   "img": "Adidas Europass",
+   "img_ara": [
+    "UEFA Euro 2008 ball",
+    "Europass football"
+   ]
   },
   {
    "q": "Türkiye ilk kez hangi yıl Dünya Kupası'na katıldı?",
@@ -351,7 +359,11 @@
    "a": 2,
    "why": "Türkiye ilk Dünya Kupası'nı 1954'te İsviçre'de oynadı.",
    "lvl": "hard",
-   "img": "Flag of Switzerland"
+   "img": "Jules Rimet Trophy",
+   "img_ara": [
+    "Jules Rimet Cup",
+    "FIFA World Cup Jules Rimet"
+   ]
   },
   {
    "q": "Galatasaray 2000 UEFA Süper Kupası'nda hangi takımı yendi?",

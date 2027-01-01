@@ -177,7 +177,10 @@
    "a": 1,
    "why": "Anadolu Efes iki yıl üst üste Avrupa şampiyonu oldu.",
    "lvl": "medium",
-   "img": "EuroLeague"
+   "img": "EuroLeague trophy",
+   "img_ara": [
+    "Euroleague Basketball trophy"
+   ]
   },
   {
    "q": "NBA şampiyonluğu yaşayan ilk Türk basketbolcu kimdir?",
@@ -203,8 +206,7 @@
    ],
    "a": 1,
    "why": "BAA 1946'da kuruldu, 1949'da NBL ile birleşip NBA oldu.",
-   "lvl": "medium",
-   "img": "Naismith Memorial Basketball Hall of Fame"
+   "lvl": "medium"
   },
   {
    "q": "Voleybolu icat eden William G. Morgan hangi kurumda çalışıyordu?",
@@ -270,7 +272,6 @@
    "a": 3,
    "why": "Finalde Sırbistan'ı 3-2 yenerek şampiyon oldular.",
    "lvl": "medium",
-   "img": "Flag of Turkey",
    "bubble_reveal": "Sultanlar tahtta!"
   },
   {
@@ -283,8 +284,7 @@
    ],
    "a": 2,
    "why": "Erkeklerde 7, kadınlarda 6 numara top kullanılır.",
-   "lvl": "medium",
-   "img": "Spalding"
+   "lvl": "medium"
   },
   {
    "q": "Golfte bir deliği par'ın bir vuruş altında bitirmeye ne denir?",
@@ -390,7 +390,11 @@
    "a": 1,
    "why": "FIBA'nın merkezi İsviçre'nin Mies kasabasındadır.",
    "lvl": "expert",
-   "img": "Flag of Switzerland"
+   "img": "House of Basketball Mies",
+   "img_ara": [
+    "FIBA headquarters Mies",
+    "Maison du basketball Mies"
+   ]
   },
   {
    "q": "Basketbolun ilk olimpiyat turnuvası 1936'da nasıl bir zeminde oynandı?",
@@ -417,7 +421,11 @@
    "a": 1,
    "why": "FIBA'da 6,75 m'dir; NBA'de en uzak noktası 7,24 m'dir.",
    "lvl": "expert",
-   "img": "Three-point field goal"
+   "img": "Three-point line basketball court",
+   "img_ara": [
+    "Basketball three-point line",
+    "Three point line"
+   ]
   },
   {
    "q": "NBA şampiyonlarına verilen kupanın adı kimden gelir?",
