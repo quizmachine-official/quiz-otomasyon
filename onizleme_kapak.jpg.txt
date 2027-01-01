@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 23
+kapak görseli (thumb_img): Flickr - …trialsanderrors - The lighthouse of Fenerbahçe, Constantinople, Turkey, ca. 1899.jpg — …trialsanderrors (CC BY 2.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/a0e2e7f9d61d.jpg
