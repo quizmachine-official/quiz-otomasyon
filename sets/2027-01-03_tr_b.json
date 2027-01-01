@@ -44,9 +44,13 @@
    "a": 0,
    "why": "Serbest atış 1, çizgi içinden atış 2, üçlük çizgisi dışından 3 sayıdır.",
    "lvl": "easy",
-   "img": "Free throw line",
    "bubble_ask": "Top sende, ilk atışı yap!",
-   "bubble_reveal": "Çember bile dokunmadı!"
+   "bubble_reveal": "Çember bile dokunmadı!",
+   "konu_img": "Basketball free throw line",
+   "konu_alt": [
+    "Free throw line court",
+    "Basketball key paint"
+   ]
   },
   {
    "q": "Basketbolda topu sürmeden adım atmaya ne denir?",
@@ -59,7 +63,11 @@
    "a": 1,
    "why": "Top sürülmeden fazla adım atmak 'yürüme' ihlalidir.",
    "lvl": "easy",
-   "img": "Basketball (ball)"
+   "konu_img": "Basketball on court",
+   "konu_alt": [
+    "Basketball ball floor",
+    "Basketball ball"
+   ]
   },
   {
    "q": "FIBA ve NBA'de bir takımın hücum süresi kaç saniyedir?",
@@ -72,7 +80,11 @@
    "a": 1,
    "why": "Takım 24 saniye içinde potaya atış yapmalıdır.",
    "lvl": "easy",
-   "img": "Shot clock"
+   "img": "Shot clock",
+   "img_ara": [
+    "Basketball shot clock",
+    "24 second clock"
+   ]
   },
   {
    "q": "Voleybolda bir takım topa en fazla kaç kez dokunarak karşıya geçirir?",
@@ -85,7 +97,11 @@
    "a": 1,
    "why": "Bloktaki dokunuş hariç üç vuruş hakkı vardır.",
    "lvl": "easy",
-   "img": "Volleyball (ball)"
+   "konu_img": "Volleyball ball",
+   "konu_alt": [
+    "Volleyball",
+    "Volleyball on floor"
+   ]
   },
   {
    "q": "Voleybolda yalnızca savunma yapan, farklı renk forma giyen oyuncu?",
@@ -98,7 +114,11 @@
    "a": 1,
    "why": "Libero servis atamaz ve hücum vuruşu yapamaz.",
    "lvl": "easy",
-   "img": "Volleyball court"
+   "konu_img": "Volleyball knee pads",
+   "konu_alt": [
+    "Knee pads volleyball",
+    "Volleyball shoes"
+   ]
   },
   {
    "q": "Voleybolda rakibin smacını filede durdurma hareketine ne denir?",
@@ -111,7 +131,11 @@
    "a": 1,
    "why": "Blok, filenin üzerinde ellerle yapılır.",
    "lvl": "easy",
-   "img": "Volleyball net"
+   "konu_img": "Volleyball net",
+   "konu_alt": [
+    "Volleyball net close up",
+    "Net volleyball court"
+   ]
   },
   {
    "q": "Teniste kaç tane Grand Slam turnuvası vardır?",
@@ -124,7 +148,10 @@
    "a": 2,
    "why": "Avustralya Açık, Roland Garros, Wimbledon ve ABD Açık.",
    "lvl": "easy",
-   "img": "Tennis ball"
+   "img": "Tennis ball",
+   "img_onay": true,
+   "img_dosya": "Closeup of a tennis ball (2).jpg",
+   "img_acik": true
   },
   {
    "q": "FIBA kurallarında bir basketbol maçının her çeyreği kaç dakikadır?",
@@ -137,7 +164,11 @@
    "a": 1,
    "why": "FIBA'da çeyrekler 10, NBA'de 12 dakikadır.",
    "lvl": "easy",
-   "img": "Scoreboard"
+   "konu_img": "Stopwatch",
+   "konu_alt": [
+    "Stop watch",
+    "Chronometer stopwatch"
+   ]
   },
   {
    "q": "2010 Dünya Basketbol Şampiyonası'nda ev sahibi Türkiye kaçıncı oldu?",
@@ -151,7 +182,10 @@
    "why": "Milli takım finalde ABD'ye yenilerek gümüş madalya aldı.",
    "lvl": "easy",
    "img": "Sinan Erdem Dome",
-   "bubble_reveal": "Unutulmaz bir yaz!"
+   "bubble_reveal": "Unutulmaz bir yaz!",
+   "img_onay": true,
+   "img_dosya": "Sinan Erdem Dome 20250201.jpg",
+   "img_acik": true
   },
   {
    "q": "Hangisi bir basketbol terimi değildir?",
@@ -164,7 +198,10 @@
    "a": 3,
    "why": "Ace, teniste ve voleybolda sayı getiren servistir.",
    "lvl": "easy",
-   "img": "Backboard (basketball)"
+   "img": "Backboard (basketball)",
+   "img_onay": true,
+   "img_dosya": "Lifetime Elite Basketball hoop.jpg",
+   "img_acik": true
   },
   {
    "q": "EuroLeague'i 2021 ve 2022'de üst üste kazanan Türk kulübü hangisi?",
@@ -179,7 +216,8 @@
    "lvl": "medium",
    "img": "EuroLeague trophy",
    "img_ara": [
-    "Euroleague Basketball trophy"
+    "Euroleague Basketball trophy",
+    "EuroLeague cup"
    ]
   },
   {
@@ -194,7 +232,9 @@
    "why": "Mehmet Okur, 2004'te Detroit Pistons ile şampiyon oldu.",
    "lvl": "medium",
    "img": "The Palace of Auburn Hills",
-   "fact": "Mehmet Okur, 2007'de NBA All-Star maçına seçilen ilk Türk oyuncu da oldu."
+   "fact": "Mehmet Okur, 2007'de NBA All-Star maçına seçilen ilk Türk oyuncu da oldu.",
+   "img_onay": true,
+   "img_dosya": "Palace of Auburn Hills, Auburn Hills, Michigan.jpg"
   },
   {
    "q": "NBA, BAA adıyla hangi yıl kuruldu?",
@@ -206,7 +246,12 @@
    ],
    "a": 1,
    "why": "BAA 1946'da kuruldu, 1949'da NBL ile birleşip NBA oldu.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_img": "Vintage basketball",
+   "konu_alt": [
+    "Old leather basketball",
+    "Antique basketball"
+   ]
   },
   {
    "q": "Voleybolu icat eden William G. Morgan hangi kurumda çalışıyordu?",
@@ -219,8 +264,12 @@
    "a": 1,
    "why": "Morgan, voleybolu 1895'te Holyoke'taki YMCA'da tasarladı.",
    "lvl": "medium",
-   "img": "YMCA",
-   "fact": "Basketbol da 1891'de bir YMCA okulunda, Springfield'de doğmuştu."
+   "fact": "Basketbol da 1891'de bir YMCA okulunda, Springfield'de doğmuştu.",
+   "konu_img": "Gymnasium interior",
+   "konu_alt": [
+    "Empty gymnasium",
+    "Old gymnasium"
+   ]
   },
   {
    "q": "Voleybolda beşinci (tie-break) set kaç sayıda biter?",
@@ -233,7 +282,11 @@
    "a": 1,
    "why": "Beşinci set, 2 sayı fark şartıyla 15 sayıda biter.",
    "lvl": "medium",
-   "img": "Volleyball scoreboard"
+   "konu_img": "Referee whistle",
+   "konu_alt": [
+    "Whistle",
+    "Sports whistle"
+   ]
   },
   {
    "q": "Teniste rakibin hiç dokunamadığı servise ne denir?",
@@ -246,7 +299,11 @@
    "a": 0,
    "why": "Let, fileye değen servisin tekrarıdır; deuce 40-40'tır.",
    "lvl": "medium",
-   "img": "Tennis racket"
+   "konu_img": "Tennis racket",
+   "konu_alt": [
+    "Tennis racquet",
+    "Tennis racket strings"
+   ]
   },
   {
    "q": "Voleybol olimpiyatlarda ilk kez hangi şehirde oynandı?",
@@ -259,7 +316,9 @@
    "a": 1,
    "why": "Voleybol 1964 Tokyo Olimpiyatları'nda programa girdi.",
    "lvl": "medium",
-   "img": "Tokyo Tower"
+   "img": "Tokyo Tower",
+   "img_onay": true,
+   "img_dosya": "Tokyo Tower 2023.jpg"
   },
   {
    "q": "Filenin Sultanları ilk Avrupa şampiyonluğunu hangi yıl kazandı?",
@@ -272,7 +331,12 @@
    "a": 3,
    "why": "Finalde Sırbistan'ı 3-2 yenerek şampiyon oldular.",
    "lvl": "medium",
-   "bubble_reveal": "Sultanlar tahtta!"
+   "bubble_reveal": "Sultanlar tahtta!",
+   "konu_img": "Gold medal",
+   "konu_alt": [
+    "Gold medal ribbon",
+    "Medal gold"
+   ]
   },
   {
    "q": "Standart erkek basketbol topu kaç numaradır?",
@@ -284,7 +348,8 @@
    ],
    "a": 2,
    "why": "Erkeklerde 7, kadınlarda 6 numara top kullanılır.",
-   "lvl": "medium"
+   "lvl": "medium",
+   "konu_yok": true
   },
   {
    "q": "Golfte bir deliği par'ın bir vuruş altında bitirmeye ne denir?",
@@ -297,7 +362,10 @@
    "a": 1,
    "why": "Par'ın bir altı birdie, iki altı eagle, bir üstü bogey'dir.",
    "lvl": "medium",
-   "img": "Golf ball"
+   "img": "Golf ball",
+   "img_onay": true,
+   "img_dosya": "Golfball.jpg",
+   "img_acik": true
   },
   {
    "q": "VakıfBank, kadınlar CEV Şampiyonlar Ligi'ni ilk kez hangi sezon kazandı?",
@@ -310,8 +378,12 @@
    "a": 1,
    "why": "VakıfBank 2010-11'de ilk Avrupa şampiyonluğunu yaşadı.",
    "lvl": "hard",
-   "img": "VakıfBank Sports Palace",
-   "bubble_ask": "Kupa sorularına geçiyoruz!"
+   "bubble_ask": "Kupa sorularına geçiyoruz!",
+   "konu_img": "Volleyball trophy",
+   "konu_alt": [
+    "Trophy cup",
+    "Silver trophy cup"
+   ]
   },
   {
    "q": "1996'da Korać Kupası'nı kazanarak Avrupa kupası alan Türk basketbol takımı?",
@@ -324,8 +396,12 @@
    "a": 0,
    "why": "Efes Pilsen, Türk basketbolunun ilk Avrupa kupasını kazandı.",
    "lvl": "hard",
-   "img": "Abdi İpekçi Arena",
-   "fact": "Efes Pilsen 1996 Korać Kupası finalinde İtalyan ekibi Stefanel Milano'yu yendi."
+   "fact": "Efes Pilsen 1996 Korać Kupası finalinde İtalyan ekibi Stefanel Milano'yu yendi.",
+   "konu_img": "Empty basketball arena",
+   "konu_alt": [
+    "Basketball arena interior empty",
+    "Indoor arena seats"
+   ]
   },
   {
    "q": "Erkekler voleybolunda file yüksekliği kaç metredir?",
@@ -338,7 +414,11 @@
    "a": 2,
    "why": "Erkeklerde 2,43 m, kadınlarda 2,24 m'dir.",
    "lvl": "hard",
-   "img": "Volleyball net"
+   "konu_img": "Measuring tape",
+   "konu_alt": [
+    "Tape measure",
+    "Measuring tape metre"
+   ]
   },
   {
    "q": "Bir voleybol sahasının uzunluğu kaç metredir?",
@@ -351,7 +431,11 @@
    "a": 1,
    "why": "Saha 18 m uzunluğunda, 9 m genişliğindedir.",
    "lvl": "hard",
-   "img": "Beach volleyball"
+   "konu_img": "Volleyball court",
+   "konu_alt": [
+    "Empty volleyball court",
+    "Indoor volleyball court"
+   ]
   },
   {
    "q": "Basketbolda çemberin iç çapı yaklaşık kaç santimetredir?",
@@ -364,7 +448,10 @@
    "a": 1,
    "why": "Çember 45 cm, top ise yaklaşık 24 cm çapındadır.",
    "lvl": "hard",
-   "img": "Basketball hoop"
+   "img": "Basketball hoop",
+   "img_onay": true,
+   "img_dosya": "Basketball net.jpg",
+   "img_acik": true
   },
   {
    "q": "Basketbolda 3 ayrı istatistikte çift haneye ulaşmaya ne denir?",
@@ -377,7 +464,7 @@
    "a": 1,
    "why": "Örneğin sayı, ribaunt ve asistte 10 ve üzeri.",
    "lvl": "hard",
-   "img": "Basketball court"
+   "konu_yok": true
   },
   {
    "q": "Uluslararası Basketbol Federasyonu FIBA'nın merkezi hangi ülkededir?",
@@ -390,10 +477,10 @@
    "a": 1,
    "why": "FIBA'nın merkezi İsviçre'nin Mies kasabasındadır.",
    "lvl": "expert",
-   "img": "House of Basketball Mies",
-   "img_ara": [
-    "FIBA headquarters Mies",
-    "Maison du basketball Mies"
+   "konu_img": "Mies Switzerland",
+   "konu_alt": [
+    "Lake Geneva Mies",
+    "Mies Vaud"
    ]
   },
   {
@@ -407,8 +494,12 @@
    "a": 1,
    "why": "Maçlar açık havada toprak tenis kortlarında oynandı.",
    "lvl": "expert",
-   "img": "Clay court",
-   "fact": "1936 finali yağmur altında çamurlu kortta oynandı ve ABD, Kanada'yı 19-8 yendi."
+   "fact": "1936 finali yağmur altında çamurlu kortta oynandı ve ABD, Kanada'yı 19-8 yendi.",
+   "konu_img": "Clay tennis court",
+   "konu_alt": [
+    "Empty clay court",
+    "Clay court tennis lines"
+   ]
   },
   {
    "q": "FIBA kurallarında üç sayı çizgisi potaya kaç metre uzaklıktadır?",
@@ -421,10 +512,10 @@
    "a": 1,
    "why": "FIBA'da 6,75 m'dir; NBA'de en uzak noktası 7,24 m'dir.",
    "lvl": "expert",
-   "img": "Three-point line basketball court",
-   "img_ara": [
-    "Basketball three-point line",
-    "Three point line"
+   "konu_img": "Basketball three-point line",
+   "konu_alt": [
+    "Three point line",
+    "Basketball court lines"
    ]
   },
   {
@@ -439,7 +530,11 @@
    "why": "Kupa, eski NBA komiseri Larry O'Brien'ın adını taşır.",
    "lvl": "expert",
    "img": "Larry O'Brien Championship Trophy",
-   "bubble_reveal": "Gerçek spor ansiklopedisi!"
+   "bubble_reveal": "Gerçek spor ansiklopedisi!",
+   "img_ara": [
+    "Larry O'Brien Trophy",
+    "NBA championship trophy"
+   ]
   }
  ],
  "reel_picks": [
