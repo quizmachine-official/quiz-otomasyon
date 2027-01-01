@@ -29,7 +29,7 @@
  ],
  "thumb_top": "FOOTBALL QUIZ #1",
  "thumb_badge": "PREMIER LEAGUE & EUROPE",
- "thumb_img": "Deepdale",
+ "thumb_img": "Wembley Stadium",
  "reel_caption": "Real football fan? Drop your answer in the comments ⚽ #quiz #football #premierleague #footballsunday",
  "carousel_caption": "Swipe, answer, check the last page! ⚽ #quiz #football #soccer #premierleague",
  "questions": [
@@ -111,7 +111,10 @@
    "konu_alt": [
     "Centre spot football pitch",
     "Halfway line football field"
-   ]
+   ],
+   "konu_dosya": "Aerial view of the Chatham Town FC football pitch.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "'El Clásico' is played between Real Madrid and which club?",
@@ -242,11 +245,7 @@
    "why": "That side is known as 'The Invincibles'.",
    "lvl": "medium",
    "fact": "Arsenal won 26 and drew 12 of their 38 league games in 2003–04.",
-   "konu_img": "Penalty spot football",
-   "konu_alt": [
-    "Penalty mark football pitch",
-    "Football penalty area"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Which Italian club is nicknamed 'the Old Lady'?",
@@ -542,5 +541,13 @@
   23,
   27
  ],
- "story_pick": 4
+ "story_pick": 4,
+ "thumb_q": 30,
+ "thumb_style": "kart",
+ "thumb_dosya": "London Wembley.jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "HOW TALL",
+  "IS THIS ARCH?"
+ ]
 }
