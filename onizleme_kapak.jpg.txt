@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 16
+kapak görseli (thumb_img): Deutsches Fußballmuseum 2015 2-Fevernova.jpg — Nicola (CC BY-SA 4.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/af2d51258dff.jpg
