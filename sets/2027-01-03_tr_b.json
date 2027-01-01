@@ -29,7 +29,7 @@
  ],
  "thumb_top": "SPOR GÜNÜ #2",
  "thumb_badge": "BASKET VE FİLE",
- "thumb_img": "Basketball hoop",
+ "thumb_img": "Backboard (basketball)",
  "reel_caption": "Basketbol ve voleybolu ne kadar biliyorsun? Cevabını yorumlara yaz 🏀🏐 #quiz #basketbol #voleybol #spor",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! 🏀🏐 #quiz #spor #basketbol #voleybol",
  "questions": [
@@ -85,11 +85,7 @@
    "a": 1,
    "why": "Bloktaki dokunuş hariç üç vuruş hakkı vardır.",
    "lvl": "easy",
-   "konu_img": "Volleyball ball sand",
-   "konu_alt": [
-    "Beach volleyball ball",
-    "White volleyball ball"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Voleybolda yalnızca savunma yapan, farklı renk forma giyen oyuncu?",
@@ -314,11 +310,7 @@
    "a": 2,
    "why": "Erkeklerde 7, kadınlarda 6 numara top kullanılır.",
    "lvl": "medium",
-   "konu_img": "Basketball ball close up",
-   "konu_alt": [
-    "Orange basketball",
-    "Basketball texture"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Golfte bir deliği par'ın bir vuruş altında bitirmeye ne denir?",
@@ -395,11 +387,7 @@
    "a": 1,
    "why": "Saha 18 m uzunluğunda, 9 m genişliğindedir.",
    "lvl": "hard",
-   "konu_img": "Empty indoor volleyball court",
-   "konu_alt": [
-    "Volleyball court lines",
-    "Sports hall volleyball court"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Basketbolda çemberin iç çapı yaklaşık kaç santimetredir?",
@@ -412,10 +400,7 @@
    "a": 1,
    "why": "Çember 45 cm, top ise yaklaşık 24 cm çapındadır.",
    "lvl": "hard",
-   "img": "Basketball hoop",
-   "img_onay": true,
-   "img_dosya": "Basketball net.jpg",
-   "img_acik": true
+   "konu_yok": true
   },
   {
    "q": "Basketbolda 3 ayrı istatistikte çift haneye ulaşmaya ne denir?",
@@ -516,5 +501,14 @@
   20,
   27
  ],
- "story_pick": 3
+ "story_pick": 3,
+ "imkansiz_q": 21,
+ "thumb_q": 10,
+ "thumb_style": "kart",
+ "thumb_dosya": "Lifetime Elite Basketball hoop.jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "BU KELİME",
+  "POTAYA AİT Mİ?"
+ ]
 }
