@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:04:18.779163+03:00",
+ "updated": "2027-01-01T09:24:03.043697+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -6566,23 +6566,24 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2027-01-01T06:03:01Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53098027041"
+    "at": "2027-01-01T06:23:05Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53100103787"
    }
   ],
   "actions_usage": {
    "month": "2027-01",
-   "used": 2,
+   "used": 4,
    "limit": 2000,
-   "used_usd": 0.0,
+   "used_usd": 0.01,
    "limit_usd": 12.0,
-   "per_day_usd": 0.004,
-   "projected_usd": 0.13,
-   "per_month_usd": 0.12,
-   "per_day": 2,
-   "projected": 63,
-   "per_month_at_pace": 62,
+   "per_day_usd": 0.008,
+   "projected_usd": 0.25,
+   "per_month_usd": 0.25,
+   "per_day": 4,
+   "projected": 127,
+   "per_month_at_pace": 124,
    "by_workflow": {
+    "İstatistik": 2,
     "Anahtar yenileme": 1,
     "Instagram paylaşımları": 1
    },
