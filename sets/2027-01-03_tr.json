@@ -29,7 +29,7 @@
  ],
  "thumb_top": "FUTBOL TESTİ #1",
  "thumb_badge": "SÜPER LİG VE AVRUPA",
- "thumb_img": "Fenerbahçe Lighthouse",
+ "thumb_img": "Fevernova",
  "reel_caption": "Gerçek futbolsever misin? Cevabını yorumlara yaz ⚽ #quiz #futbol #süperlig #futbolgünü",
  "carousel_caption": "Kaydır, cevapla, son sayfada kontrol et! ⚽ #quiz #futbol #süperlig #avrupa",
  "questions": [
@@ -96,7 +96,10 @@
    "konu_alt": [
     "Centre spot football pitch",
     "Halfway line football field"
-   ]
+   ],
+   "konu_dosya": "Aerial view of the Chatham Town FC football pitch.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "Manchester United'ın iç saha stadyumu hangisidir?",
@@ -173,7 +176,9 @@
    "img_ara": [
     "Champions League trophy",
     "Coupe des clubs champions européens"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "2006 Champions League Trophy.jpg"
   },
   {
    "q": "Fenerbahçe kulübü adını aldığı semtteki hangi yapıdan alır?",
@@ -191,7 +196,9 @@
    "img_ara": [
     "Fenerbahçe Lighthouse Kadıköy",
     "Fenerbahçe lighthouse"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "Deniz Feneri - panoramio.jpg"
   },
   {
    "q": "Süper Lig'i kazanan ilk Anadolu kulübü hangisidir?",
@@ -223,7 +230,9 @@
    "img_ara": [
     "Bursa Büyükşehir Belediye Stadyumu",
     "Timsah Arena Bursa"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "Bursa Büyükşehir Belediye Stadium 20181026 (1).jpg"
   },
   {
    "q": "2019-20 sezonunda Süper Lig şampiyonu hangi takım oldu?",
@@ -240,7 +249,9 @@
    "img_ara": [
     "Başakşehir Fatih Terim Stadium exterior",
     "Fatih Terim Stadyumu"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "ov:25c021f2-26ff-4144-ae17-b5a9fdd8d420"
   },
   {
    "q": "Galatasaray Spor Kulübü'nün kurucusu kimdir?",
@@ -257,7 +268,10 @@
    "img_ara": [
     "Galatasaray High School building",
     "Mekteb-i Sultani"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "ov:9232789e-533d-47c5-9133-831c995f206d",
+   "img_acik": true
   },
   {
    "q": "Galatasaray'da forma giyen 'Karpatların Maradonası' kimdir?",
@@ -310,7 +324,9 @@
    "konu_alt": [
     "Corner flag football pitch",
     "Soccer corner flag"
-   ]
+   ],
+   "konu_dosya": "ov:faf2e44d-8199-4f8a-b141-c49bb69c13b6",
+   "konu_onay": true
   },
   {
    "q": "Real Madrid'in stadyumu adını kimden alır?",
@@ -377,7 +393,9 @@
    "konu_alt": [
     "Soccer goal net",
     "Goal net football"
-   ]
+   ],
+   "konu_dosya": "Soccer goals in the south field in Brastad 3.jpg",
+   "konu_onay": true
   },
   {
    "q": "2015-16'da 5000'e 1 bahis oranına rağmen Premier Lig'i kazanan takım?",
@@ -406,11 +424,7 @@
    "a": 2,
    "why": "Türkiye, Basel'deki yarı finali Almanya'ya 3-2 kaybetti.",
    "lvl": "hard",
-   "konu_img": "Football penalty spot",
-   "konu_alt": [
-    "Penalty mark football pitch",
-    "Penalty area football"
-   ]
+   "konu_yok": true
   },
   {
    "q": "Türkiye ilk kez hangi yıl Dünya Kupası'na katıldı?",
@@ -447,7 +461,10 @@
    "img_ara": [
     "UEFA Super Cup",
     "Supercoupe de l UEFA trophy"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "UEFA Super Cup Trophy (6896943435).jpg",
+   "img_acik": true
   },
   {
    "q": "İlk Türkiye Kupası'nı 1962-63 sezonunda hangi takım kazandı?",
@@ -464,7 +481,10 @@
    "konu_alt": [
     "Football stadium floodlights night",
     "Floodlight pylon stadium"
-   ]
+   ],
+   "konu_dosya": "Floodlights.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "Avrupa kupalarında yarı final oynayan ilk Türk kulübü hangisidir?",
@@ -497,7 +517,10 @@
    "konu_alt": [
     "Empty stadium seats",
     "Stadium stand seats"
-   ]
+   ],
+   "konu_dosya": "Empty Chairs in Stade de France.jpg",
+   "konu_onay": true,
+   "konu_genel": true
   },
   {
    "q": "İskoçya'daki ünlü 'Old Firm' derbisi hangi şehirde oynanır?",
@@ -544,5 +567,14 @@
   22,
   28
  ],
- "story_pick": 2
+ "story_pick": 2,
+ "imkansiz_q": 27,
+ "thumb_q": 16,
+ "thumb_style": "kart",
+ "thumb_dosya": "Deutsches Fußballmuseum 2015 2-Fevernova.jpg",
+ "thumb_img_onay": true,
+ "thumb_hook": [
+  "2002'DE KİMİ",
+  "YENDİK?"
+ ]
 }
