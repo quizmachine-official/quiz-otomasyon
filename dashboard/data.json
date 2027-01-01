@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:05:34.486798+03:00",
+ "updated": "2027-01-01T16:25:45.332926+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -32,7 +32,7 @@
       "published": "2027-01-01T11:00:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 75,
+      "views": 95,
       "likes": 0,
       "comments": 1,
       "duration": 43,
@@ -110,7 +110,7 @@
       "published": "2026-12-31T18:30:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 938,
+      "views": 937,
       "likes": 2,
       "comments": 2,
       "duration": 45,
@@ -227,7 +227,7 @@
       "published": "2026-12-30T11:00:37Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 73,
+      "views": 74,
       "likes": 1,
       "comments": 1,
       "duration": 50,
@@ -5397,7 +5397,7 @@
    "date": "2027-01-01",
    "tr_yt_subs": 18,
    "tr_yt_views": 15334,
-   "tr_yt_short_views": 16585,
+   "tr_yt_short_views": 16605,
    "tr_yt_long_views": 296,
    "tr_watch_hours": 10.2,
    "tr_shorts_90": 3810,
@@ -6566,25 +6566,25 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2027-01-01T13:03:01Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53142266246"
+    "at": "2027-01-01T13:24:47Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53144709240"
    }
   ],
   "actions_usage": {
    "month": "2027-01",
-   "used": 24,
+   "used": 28,
    "limit": 2000,
-   "used_usd": 0.05,
+   "used_usd": 0.06,
    "limit_usd": 12.0,
-   "per_day_usd": 0.048,
-   "projected_usd": 1.51,
-   "per_month_usd": 1.49,
-   "per_day": 24,
-   "projected": 755,
-   "per_month_at_pace": 744,
+   "per_day_usd": 0.056,
+   "projected_usd": 1.76,
+   "per_month_usd": 1.74,
+   "per_day": 28,
+   "projected": 880,
+   "per_month_at_pace": 868,
    "by_workflow": {
     "Instagram paylaşımları": 19,
-    "İstatistik": 4,
+    "İstatistik": 8,
     "Anahtar yenileme": 1
    },
    "resets": "2027-02-01",
