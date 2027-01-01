@@ -107,10 +107,10 @@
    "a": 2,
    "why": "A win earns 3 points and a draw 1.",
    "lvl": "easy",
-   "img": "Football stadium scoreboard",
-   "img_ara": [
-    "Stadium scoreboard football",
-    "Football match scoreboard"
+   "konu_img": "Football on grass",
+   "konu_alt": [
+    "Soccer ball on pitch",
+    "Association football ball grass"
    ]
   },
   {
@@ -190,7 +190,9 @@
    "img_ara": [
     "Champions League trophy",
     "Coupe des clubs champions européens"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "2006 Champions League Trophy.jpg"
   },
   {
    "q": "In which year did the Premier League begin?",
@@ -203,10 +205,10 @@
    "a": 2,
    "why": "The first season was 1992–93.",
    "lvl": "medium",
-   "img": "Premier League trophy",
-   "img_ara": [
-    "Premier League Trophy Barclays",
-    "English Premier League trophy"
+   "konu_img": "Corner flag football pitch",
+   "konu_alt": [
+    "Soccer corner flag",
+    "Corner flag stadium"
    ]
   },
   {
@@ -237,7 +239,12 @@
    "a": 1,
    "why": "That side is known as 'The Invincibles'.",
    "lvl": "medium",
-   "fact": "Arsenal won 26 and drew 12 of their 38 league games in 2003–04."
+   "fact": "Arsenal won 26 and drew 12 of their 38 league games in 2003–04.",
+   "konu_img": "Football boots",
+   "konu_alt": [
+    "Soccer cleats",
+    "Football boots studs"
+   ]
   },
   {
    "q": "Which Italian club is nicknamed 'the Old Lady'?",
@@ -359,7 +366,12 @@
    "a": 2,
    "why": "It was United's first league title since 1967.",
    "lvl": "hard",
-   "bubble_ask": "Cup-night history time!"
+   "bubble_ask": "Cup-night history time!",
+   "konu_img": "Football goal net",
+   "konu_alt": [
+    "Soccer goal net",
+    "Goal net football"
+   ]
   },
   {
    "q": "Blackburn Rovers won the Premier League in which season?",
@@ -424,7 +436,10 @@
    "img_ara": [
     "The FA Cup trophy",
     "Football Association Challenge Cup trophy"
-   ]
+   ],
+   "img_onay": true,
+   "img_dosya": "FA Cup Trophy at Manchester National Football Museum (Ank Kumar) 01.jpg",
+   "img_acik": true
   },
   {
    "q": "Which German club is nicknamed 'Die Werkself' (the factory team)?",
@@ -482,7 +497,12 @@
    ],
    "a": 2,
    "why": "Real Madrid dominated the early years of the competition.",
-   "lvl": "expert"
+   "lvl": "expert",
+   "konu_img": "Stadium floodlights",
+   "konu_alt": [
+    "Football stadium floodlights night",
+    "Floodlight pylon stadium"
+   ]
   },
   {
    "q": "Roughly how tall is the famous arch over Wembley Stadium?",
