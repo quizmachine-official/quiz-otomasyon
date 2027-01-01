@@ -16,4 +16,5 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
           YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+          EK_ID: dRs9IVR4W7w,Gmy3gNpMo-k,R1sEGuEncfU
         run: python -m quiz.yt_check
