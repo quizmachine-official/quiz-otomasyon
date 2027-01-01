@@ -107,10 +107,10 @@
    "a": 2,
    "why": "A win earns 3 points and a draw 1.",
    "lvl": "easy",
-   "konu_img": "Football on grass",
+   "konu_img": "Football pitch centre circle",
    "konu_alt": [
-    "Soccer ball on pitch",
-    "Association football ball grass"
+    "Centre spot football pitch",
+    "Halfway line football field"
    ]
   },
   {
@@ -209,7 +209,9 @@
    "konu_alt": [
     "Soccer corner flag",
     "Corner flag stadium"
-   ]
+   ],
+   "konu_dosya": "Football corner flag 2017.jpg",
+   "konu_onay": true
   },
   {
    "q": "Which club won the Premier League in 2015–16 at odds of 5000-1?",
@@ -240,10 +242,10 @@
    "why": "That side is known as 'The Invincibles'.",
    "lvl": "medium",
    "fact": "Arsenal won 26 and drew 12 of their 38 league games in 2003–04.",
-   "konu_img": "Football boots",
+   "konu_img": "Penalty spot football",
    "konu_alt": [
-    "Soccer cleats",
-    "Football boots studs"
+    "Penalty mark football pitch",
+    "Football penalty area"
    ]
   },
   {
@@ -371,7 +373,9 @@
    "konu_alt": [
     "Soccer goal net",
     "Goal net football"
-   ]
+   ],
+   "konu_dosya": "Football goal net.jpg",
+   "konu_onay": true
   },
   {
    "q": "Blackburn Rovers won the Premier League in which season?",
@@ -502,7 +506,9 @@
    "konu_alt": [
     "Football stadium floodlights night",
     "Floodlight pylon stadium"
-   ]
+   ],
+   "konu_dosya": "Floodlights.jpg",
+   "konu_onay": true
   },
   {
    "q": "Roughly how tall is the famous arch over Wembley Stadium?",
