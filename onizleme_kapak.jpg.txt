@@ -1,0 +1,4 @@
+stil: kart  kapak sorusu: 22
+kapak görseli (thumb_img): Deepdalecomplete.jpg — Hudson6dogs (CC BY-SA 3.0)
+ikinci görsel (thumb_img2): -
+kullanılan fotoğraf: /tmp/gorsel_cache/37d51d423c2f.jpg
