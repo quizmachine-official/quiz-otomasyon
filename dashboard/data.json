@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:04:50.582934+03:00",
+ "updated": "2027-01-02T09:11:49.609436+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -19,7 +19,7 @@
       "published": "2027-01-01T18:30:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 391,
+      "views": 393,
       "likes": 1,
       "comments": 3,
       "duration": 49,
@@ -58,7 +58,7 @@
       "published": "2027-01-01T11:00:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 502,
+      "views": 504,
       "likes": 1,
       "comments": 1,
       "duration": 43,
@@ -5020,9 +5020,7 @@
    "retention": {}
   }
  },
- "errors": [
-  "İzleyici tutma TR YzjNBd3AUV8: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DM"
- ],
+ "errors": [],
  "history": [
   {
    "date": "2026-12-09",
@@ -5436,7 +5434,7 @@
    "date": "2027-01-02",
    "tr_yt_subs": 18,
    "tr_yt_views": 16740,
-   "tr_yt_short_views": 17552,
+   "tr_yt_short_views": 17556,
    "tr_yt_long_views": 305,
    "tr_watch_hours": 10.3,
    "tr_shorts_90": 3819,
@@ -6597,26 +6595,26 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2027-01-02T06:03:03Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53257638826"
+    "at": "2027-01-02T06:10:51Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53258429973"
    }
   ],
   "actions_usage": {
    "month": "2027-01",
-   "used": 113,
+   "used": 116,
    "limit": 2000,
-   "used_usd": 0.4,
+   "used_usd": 0.41,
    "limit_usd": 12.0,
-   "per_day_usd": 0.381,
-   "projected_usd": 11.75,
-   "per_month_usd": 11.82,
-   "per_day": 107,
-   "projected": 3302,
-   "per_month_at_pace": 3323,
+   "per_day_usd": 0.385,
+   "projected_usd": 11.87,
+   "per_month_usd": 11.94,
+   "per_day": 110,
+   "projected": 3374,
+   "per_month_at_pace": 3396,
    "by_workflow": {
     "Instagram paylaşımları": 51,
     "Günlük üretim": 26,
-    "İstatistik": 15,
+    "İstatistik": 18,
     "Görsel adayları": 11,
     "Görsel önizleme": 7,
     "YouTube bağlantı kontrolü": 2,
