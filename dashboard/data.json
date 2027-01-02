@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:08:14.266577+03:00",
+ "updated": "2027-01-02T09:04:50.582934+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -19,9 +19,9 @@
       "published": "2027-01-01T18:30:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 117,
-      "likes": 0,
-      "comments": 1,
+      "views": 391,
+      "likes": 1,
+      "comments": 3,
       "duration": 49,
       "short": true,
       "url": "https://www.youtube.com/watch?v=SliLiVz8jeA"
@@ -32,7 +32,7 @@
       "published": "2027-01-01T17:00:23Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 1,
       "comments": 1,
       "duration": 472,
@@ -45,7 +45,7 @@
       "published": "2027-01-01T13:00:05Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 36,
+      "views": 52,
       "likes": 0,
       "comments": 1,
       "duration": 46,
@@ -58,8 +58,8 @@
       "published": "2027-01-01T11:00:28Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 327,
-      "likes": 0,
+      "views": 502,
+      "likes": 1,
       "comments": 1,
       "duration": 43,
       "short": true,
@@ -84,7 +84,7 @@
       "published": "2027-01-01T07:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 191,
+      "views": 221,
       "likes": 0,
       "comments": 1,
       "duration": 48,
@@ -110,7 +110,7 @@
       "published": "2026-12-31T18:30:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 939,
+      "views": 940,
       "likes": 2,
       "comments": 2,
       "duration": 45,
@@ -136,7 +136,7 @@
       "published": "2026-12-31T13:00:36Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 59,
+      "views": 68,
       "likes": 0,
       "comments": 1,
       "duration": 48,
@@ -162,7 +162,7 @@
       "published": "2026-12-31T09:00:02Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 326,
@@ -175,7 +175,7 @@
       "published": "2026-12-31T07:00:01Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 68,
+      "views": 70,
       "likes": 0,
       "comments": 1,
       "duration": 49,
@@ -318,7 +318,7 @@
       "published": "2026-12-29T13:24:29Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 1,
       "comments": 1,
       "duration": 451,
@@ -474,7 +474,7 @@
       "published": "2026-12-27T09:00:32Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 860,
@@ -760,7 +760,7 @@
       "published": "2026-12-22T17:00:22Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 67,
+      "views": 68,
       "likes": 0,
       "comments": 1,
       "duration": 833,
@@ -1595,8 +1595,8 @@
       "type": "REELS",
       "caption": "Bu mantık sorusunu kaç saniyede çözersin? Cevabını yorumlara yaz 🧩 #quiz #zekatesti #mantı",
       "time": "2027-01-01T18:50:03+0000",
-      "likes": 0,
-      "comments": 1,
+      "likes": 2,
+      "comments": 2,
       "url": "https://www.instagram.com/reel/Dhqe9poAs2t/"
      },
      {
@@ -2034,7 +2034,7 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "long_watch_hours_365": 10.3,
     "long_views_365": 315,
     "shorts_views_90": 3819,
@@ -3053,10 +3053,23 @@
     "title": "Quiz Machine",
     "handle": "@quizmachinee",
     "subs": 3,
-    "views": 1548,
-    "videos": 106,
+    "views": 1571,
+    "videos": 107,
     "verified": true,
     "list": [
+     {
+      "id": "Mba0rcqoWPM",
+      "title": "New Year Brain Teasers: 30 Logic Puzzles 🧩",
+      "published": "2027-01-01T22:00:39Z",
+      "publish_at": null,
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "duration": 963,
+      "short": false,
+      "url": "https://www.youtube.com/watch?v=Mba0rcqoWPM"
+     },
      {
       "id": "OnTHRxcE3Cw",
       "title": "NEW YEAR QUIZ | Hard Level Round #shorts",
@@ -3076,7 +3089,7 @@
       "published": "2027-01-01T09:00:03Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "duration": 50,
@@ -3089,7 +3102,7 @@
       "published": "2026-12-31T22:00:38Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 933,
@@ -3123,25 +3136,12 @@
       "url": "https://www.youtube.com/watch?v=NDjtvBbTYPw"
      },
      {
-      "id": "Mba0rcqoWPM",
-      "title": "New Year Brain Teasers: 30 Logic Puzzles 🧩",
-      "published": "2026-12-31T19:31:37Z",
-      "publish_at": "2027-01-01T22:00:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": 963,
-      "short": false,
-      "url": "https://www.youtube.com/watch?v=Mba0rcqoWPM"
-     },
-     {
       "id": "svrfjfL2DEw",
       "title": "AFGHANISTAN | Easy Level Round #shorts",
       "published": "2026-12-31T14:00:07Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 3,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "duration": 47,
@@ -3154,7 +3154,7 @@
       "published": "2026-12-31T09:00:01Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 8,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "duration": 56,
@@ -3206,7 +3206,7 @@
       "published": "2026-12-29T22:00:33Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "duration": 667,
@@ -3661,7 +3661,7 @@
       "published": "2026-12-22T22:00:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": 905,
@@ -4480,8 +4480,17 @@
     "username": "quizmachinee",
     "followers": 0,
     "following": 0,
-    "posts": 35,
+    "posts": 36,
     "list": [
+     {
+      "id": "18154200472586083",
+      "type": "REELS",
+      "caption": "How fast can you solve this one? Answer in the comments 🧩 #quiz #brainteaser #logic #riddl",
+      "time": "2027-01-01T23:20:00+0000",
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.instagram.com/reel/Dhq93HrMFDO/"
+     },
      {
       "id": "18186298996435715",
       "type": "REELS",
@@ -4800,9 +4809,9 @@
     ]
    },
    "ypp": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "long_watch_hours_365": 0.2,
-    "long_views_365": 27,
+    "long_views_365": 26,
     "shorts_views_90": 433,
     "shorts_metric": "engagedViews",
     "videos": {
@@ -5011,7 +5020,9 @@
    "retention": {}
   }
  },
- "errors": [],
+ "errors": [
+  "İzleyici tutma TR YzjNBd3AUV8: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DM"
+ ],
  "history": [
   {
    "date": "2026-12-09",
@@ -5420,214 +5431,28 @@
    "en_shorts_90": 433,
    "en_ig_followers": 0,
    "en_ig_likes": 0
+  },
+  {
+   "date": "2027-01-02",
+   "tr_yt_subs": 18,
+   "tr_yt_views": 16740,
+   "tr_yt_short_views": 17552,
+   "tr_yt_long_views": 305,
+   "tr_watch_hours": 10.3,
+   "tr_shorts_90": 3819,
+   "tr_ig_followers": 12,
+   "tr_ig_likes": 38,
+   "en_yt_subs": 3,
+   "en_yt_views": 1571,
+   "en_yt_short_views": 1542,
+   "en_yt_long_views": 33,
+   "en_watch_hours": 0.2,
+   "en_shorts_90": 433,
+   "en_ig_followers": 0,
+   "en_ig_likes": 0
   }
  ],
  "plan": [
-  {
-   "date": "2027-01-01",
-   "theme_tr": "Yeni yıla zihin açıcı mantık soruları",
-   "theme_en": "New Year Brain Teasers",
-   "items": [
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "New Year's Traditions Around the World",
-     "at": "2027-01-01T01:00:00+03:00",
-     "status": "yayında",
-     "id": "iIolfuxUP50",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "New Year's Traditions Around the World",
-     "at": "2027-01-01T02:00:00+03:00",
-     "status": "yayında",
-     "id": "18105246359103823",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "New Year's Traditions Around the World",
-     "at": "2027-01-01T02:30:00+03:00",
-     "status": "yayında",
-     "id": "18018641087763452",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "Yılbaşı: Dünyada Yeni Yıl Gelenekleri",
-     "at": "2027-01-01T10:00:00+03:00",
-     "status": "yayında",
-     "id": "H1UgX2WW_Ec",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "Yeni yıla zihin açıcı mantık soruları",
-     "at": "2027-01-01T10:00:00+03:00",
-     "status": "yayında",
-     "id": "17919655332583017",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "Yeni yıla zihin açıcı mantık soruları",
-     "at": "2027-01-01T10:00:01+03:00",
-     "status": "yayında",
-     "id": "18160579135532920",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "Yeni yıla zihin açıcı mantık soruları",
-     "at": "2027-01-01T10:00:02+03:00",
-     "status": "yayında",
-     "id": "18104086121657781",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Kolay",
-     "theme": "New Year's Traditions Around the World",
-     "at": "2027-01-01T12:00:00+03:00",
-     "status": "yayında",
-     "id": "-UMTNRCjfEU",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "Yeni yıla zihin açıcı mantık soruları",
-     "at": "2027-01-01T14:00:00+03:00",
-     "status": "yayında",
-     "id": "18118842461141620",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 1/3",
-     "theme": "New Year Brain Teasers",
-     "at": "2027-01-01T16:00:00+03:00",
-     "status": "yayında",
-     "id": "18365036551170006",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 2/3",
-     "theme": "New Year Brain Teasers",
-     "at": "2027-01-01T16:00:01+03:00",
-     "status": "yayında",
-     "id": "17986942338138521",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "soru 3/3",
-     "theme": "New Year Brain Teasers",
-     "at": "2027-01-01T16:00:02+03:00",
-     "status": "yayında",
-     "id": "18205384048391593",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Zor",
-     "theme": "New Year's Traditions Around the World",
-     "at": "2027-01-01T17:00:00+03:00",
-     "status": "yayında",
-     "id": "OnTHRxcE3Cw",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "video",
-     "sub": null,
-     "theme": "Yeni yıla zihin açıcı mantık soruları",
-     "at": "2027-01-01T20:00:00+03:00",
-     "status": "yayında",
-     "id": "KzQXJ2tdTIs",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "yeni video",
-     "theme": "Yeni yıla zihin açıcı mantık soruları",
-     "at": "2027-01-01T20:15:00+03:00",
-     "status": "yayında",
-     "id": "18122210924158523",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "instagram",
-     "kind": "reel",
-     "sub": null,
-     "theme": "Yeni yıla zihin açıcı mantık soruları",
-     "at": "2027-01-01T21:00:00+03:00",
-     "status": "yayında",
-     "id": "18143430058781865",
-     "error": null
-    },
-    {
-     "lang": "tr",
-     "platform": "youtube",
-     "kind": "short",
-     "sub": "Orta",
-     "theme": "Yeni yıla zihin açıcı mantık soruları",
-     "at": "2027-01-01T21:30:00+03:00",
-     "status": "yayında",
-     "id": "SliLiVz8jeA",
-     "error": null
-    },
-    {
-     "lang": "en",
-     "platform": "instagram",
-     "kind": "story",
-     "sub": "cevaplar",
-     "theme": "New Year Brain Teasers",
-     "at": "2027-01-01T22:00:00+03:00",
-     "status": "yayında",
-     "id": "18089225486339679",
-     "error": null
-    }
-   ]
-  },
   {
    "date": "2027-01-02",
    "theme_tr": "Genel Kültür: 30 Karışık Soru",
@@ -5640,7 +5465,7 @@
      "sub": null,
      "theme": "New Year Brain Teasers",
      "at": "2027-01-02T01:00:00+03:00",
-     "status": "zamanlandı",
+     "status": "yayında",
      "id": "Mba0rcqoWPM",
      "error": null
     },
@@ -5651,8 +5476,8 @@
      "sub": null,
      "theme": "New Year Brain Teasers",
      "at": "2027-01-02T02:00:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18154200472586083",
      "error": null
     },
     {
@@ -5662,8 +5487,8 @@
      "sub": "yeni video",
      "theme": "New Year Brain Teasers",
      "at": "2027-01-02T02:30:00+03:00",
-     "status": "bekliyor",
-     "id": null,
+     "status": "yayında",
+     "id": "18091666949322115",
      "error": null
     },
     {
@@ -5827,6 +5652,211 @@
      "sub": "cevaplar",
      "theme": "General Knowledge: 30 Mixed Questions",
      "at": "2027-01-02T22:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "theme_tr": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+   "theme_en": "Football Sunday #1: Premier League and Europe's top leagues",
+   "items": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "General Knowledge: 30 Mixed Questions",
+     "at": "2027-01-03T01:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "General Knowledge: 30 Mixed Questions",
+     "at": "2027-01-03T02:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "General Knowledge: 30 Mixed Questions",
+     "at": "2027-01-03T02:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "Genel Kültür: 30 Karışık Soru",
+     "at": "2027-01-03T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+     "at": "2027-01-03T10:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+     "at": "2027-01-03T10:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+     "at": "2027-01-03T10:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Kolay",
+     "theme": "General Knowledge: 30 Mixed Questions",
+     "at": "2027-01-03T12:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+     "at": "2027-01-03T14:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 1/3",
+     "theme": "Football Sunday #1: Premier League and Europe's top leagues",
+     "at": "2027-01-03T16:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 2/3",
+     "theme": "Football Sunday #1: Premier League and Europe's top leagues",
+     "at": "2027-01-03T16:00:01+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "soru 3/3",
+     "theme": "Football Sunday #1: Premier League and Europe's top leagues",
+     "at": "2027-01-03T16:00:02+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Zor",
+     "theme": "General Knowledge: 30 Mixed Questions",
+     "at": "2027-01-03T17:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "video",
+     "sub": null,
+     "theme": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+     "at": "2027-01-03T20:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "yeni video",
+     "theme": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+     "at": "2027-01-03T20:15:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "instagram",
+     "kind": "reel",
+     "sub": null,
+     "theme": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+     "at": "2027-01-03T21:00:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "tr",
+     "platform": "youtube",
+     "kind": "short",
+     "sub": "Orta",
+     "theme": "Futbol Günü #1: Süper Lig ağırlıklı karışık (Beşiktaş, Galatasaray, Fenerbahçe, Trabzonspor ve Avrupa'nın büyük ligleri)",
+     "at": "2027-01-03T21:30:00+03:00",
+     "status": "bekliyor",
+     "id": null,
+     "error": null
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "kind": "story",
+     "sub": "cevaplar",
+     "theme": "Football Sunday #1: Premier League and Europe's top leagues",
+     "at": "2027-01-03T22:00:00+03:00",
      "status": "bekliyor",
      "id": null,
      "error": null
@@ -6443,14 +6473,6 @@
  ],
  "calendar_b": [
   {
-   "date": "2027-01-01",
-   "tr": "Bilim İnsanları Serisi: Aziz Sancar",
-   "en": "Great Minds Series: Albert Einstein",
-   "playlist_tr": "Bilim İnsanları Serisi",
-   "playlist_en": "Great Minds Series",
-   "questions": "20"
-  },
-  {
    "date": "2027-01-02",
    "tr": "Topluluklar Serisi: Yörükler, Anadolu'nun göçerleri",
    "en": "Peoples Series: The Vikings",
@@ -6557,7 +6579,7 @@
  ],
  "system": {
   "sets_ready_until": "2027-01-03",
-  "sets_ahead_days": 2,
+  "sets_ahead_days": 1,
   "questions_used": 1720,
   "runs": [
    {
@@ -6569,32 +6591,32 @@
    {
     "name": "Paylaşım",
     "status": "success",
-    "at": "2027-01-01T19:38:13Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53189117123"
+    "at": "2027-01-02T04:34:21Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53248845677"
    },
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2027-01-01T20:07:07Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53192564215"
+    "at": "2027-01-02T06:03:03Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53257638826"
    }
   ],
   "actions_usage": {
    "month": "2027-01",
-   "used": 106,
+   "used": 113,
    "limit": 2000,
-   "used_usd": 0.39,
+   "used_usd": 0.4,
    "limit_usd": 12.0,
-   "per_day_usd": 0.388,
-   "projected_usd": 12.09,
-   "per_month_usd": 12.03,
-   "per_day": 106,
-   "projected": 3303,
-   "per_month_at_pace": 3286,
+   "per_day_usd": 0.381,
+   "projected_usd": 11.75,
+   "per_month_usd": 11.82,
+   "per_day": 107,
+   "projected": 3302,
+   "per_month_at_pace": 3323,
    "by_workflow": {
-    "Instagram paylaşımları": 46,
+    "Instagram paylaşımları": 51,
     "Günlük üretim": 26,
-    "İstatistik": 13,
+    "İstatistik": 15,
     "Görsel adayları": 11,
     "Görsel önizleme": 7,
     "YouTube bağlantı kontrolü": 2,
