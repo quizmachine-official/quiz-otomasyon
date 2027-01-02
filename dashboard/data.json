@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:04:20.022132+03:00",
+ "updated": "2027-01-02T16:16:44.969258+03:00",
  "channels": {
   "tr": {
    "name": "Quiz Makinesi",
@@ -19,7 +19,7 @@
       "published": "2027-01-02T07:00:15Z",
       "publish_at": null,
       "privacy": "public",
-      "views": 481,
+      "views": 491,
       "likes": 1,
       "comments": 1,
       "duration": 49,
@@ -5434,7 +5434,7 @@
    "date": "2027-01-02",
    "tr_yt_subs": 20,
    "tr_yt_views": 17699,
-   "tr_yt_short_views": 18242,
+   "tr_yt_short_views": 18252,
    "tr_yt_long_views": 318,
    "tr_watch_hours": 10.3,
    "tr_shorts_90": 3819,
@@ -6595,26 +6595,26 @@
    {
     "name": "İstatistik",
     "status": "in_progress",
-    "at": "2027-01-02T13:02:58Z",
-    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53301115022"
+    "at": "2027-01-02T13:15:33Z",
+    "url": "https://github.com/quizmachine-official/quiz-otomasyon/actions/runs/53302500983"
    }
   ],
   "actions_usage": {
    "month": "2027-01",
-   "used": 124,
+   "used": 126,
    "limit": 2000,
-   "used_usd": 0.42,
+   "used_usd": 0.43,
    "limit_usd": 12.0,
-   "per_day_usd": 0.315,
-   "projected_usd": 9.71,
-   "per_month_usd": 9.77,
-   "per_day": 92,
-   "projected": 2839,
-   "per_month_at_pace": 2857,
+   "per_day_usd": 0.316,
+   "projected_usd": 9.74,
+   "per_month_usd": 9.8,
+   "per_day": 93,
+   "projected": 2866,
+   "per_month_at_pace": 2885,
    "by_workflow": {
     "Instagram paylaşımları": 57,
     "Günlük üretim": 26,
-    "İstatistik": 20,
+    "İstatistik": 22,
     "Görsel adayları": 11,
     "Görsel önizleme": 7,
     "YouTube bağlantı kontrolü": 2,
